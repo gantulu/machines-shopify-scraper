@@ -1,0 +1,13 @@
+{
+  "name": "machines-shopify-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public storefront catalog scraper for Machines Malaysia (Shopify).",
+  "scripts": {
+    "scrape": "node scripts/scrape.js",
+    "scrape:products": "node scripts/scrape.js --products-only"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "fast-xml-parser": "^5.2.5" }
+}
