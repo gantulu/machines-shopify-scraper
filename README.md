@@ -10,6 +10,20 @@ A Node.js scraper for publicly accessible product data on `machines.com.my`.
 - Variant SKU, barcode, options and availability
 - Product images and timestamps
 
+## Product JSON reference (schema v1.1)
+
+A concrete reference endpoint is:
+
+`https://www.machines.com.my/products/iphone-18-pro-mjrr4x-a.js`
+
+The scraper requests the same endpoint pattern for every discovered handle:
+
+`GET https://www.machines.com.my/products/{handle}.js`
+
+Each saved product file contains normalized fields for catalog use (identity, title, handle, URLs, vendor, product type, tags, description, timestamps, availability, prices, options, variants, images, and selling-plan fields). Variant records retain identifiers, title, SKU, barcode, price, compare-at price, option values, availability, weight, and shipping/tax flags when supplied by the endpoint.
+
+For lossless compatibility, schema v1.1 also stores the complete original Ajax response in the `shopify` object. This means fields added or returned by the storefront are retained even when they are not yet mapped to top-level normalized fields. The top-level `currency` is the configured store currency hint; it is not proof that every returned price was converted to that currency.
+
 ## Data source and limitations
 
 The scraper discovers product handles from the public Shopify sitemap and retrieves each product through the Shopify Ajax Product endpoint:
