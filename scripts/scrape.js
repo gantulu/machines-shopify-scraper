@@ -78,8 +78,10 @@ async function fallbackProductHandles() {
   return [...handles];
 }
 function normalize(product) {
+  // Keep a normalized, stable schema while preserving the complete Ajax payload
+  // so newly exposed Shopify fields are not silently discarded.
   return {
-    schema_version: "1.0",
+    schema_version: "1.1",
     source: "machines.com.my",
     id: product.id ?? null,
     title: product.title ?? null,
@@ -97,18 +99,38 @@ function normalize(product) {
     price: product.price ?? null,
     price_min: product.price_min ?? null,
     price_max: product.price_max ?? null,
+    price_varies: product.price_varies ?? null,
     compare_at_price: product.compare_at_price ?? null,
+    compare_at_price_min: product.compare_at_price_min ?? null,
+    compare_at_price_max: product.compare_at_price_max ?? null,
+    compare_at_price_varies: product.compare_at_price_varies ?? null,
     currency: config.currency || null,
     options: product.options ?? [],
     variants: (product.variants ?? []).map(v => ({
-      id: v.id ?? null, title: v.title ?? null, sku: v.sku ?? null,
-      price: v.price ?? null, compare_at_price: v.compare_at_price ?? null,
-      available: v.available ?? null, barcode: v.barcode ?? null,
-      option1: v.option1 ?? null, option2: v.option2 ?? null, option3: v.option3 ?? null,
-      weight: v.weight ?? null, requires_shipping: v.requires_shipping ?? null
+      id: v.id ?? null,
+      title: v.title ?? null,
+      public_title: v.public_title ?? null,
+      sku: v.sku ?? null,
+      price: v.price ?? null,
+      compare_at_price: v.compare_at_price ?? null,
+      available: v.available ?? null,
+      barcode: v.barcode ?? null,
+      option1: v.option1 ?? null,
+      option2: v.option2 ?? null,
+      option3: v.option3 ?? null,
+      weight: v.weight ?? null,
+      weight_unit: v.weight_unit ?? null,
+      grams: v.grams ?? null,
+      taxable: v.taxable ?? null,
+      requires_shipping: v.requires_shipping ?? null,
+      featured_image: v.featured_image ?? null
     })),
     images: (product.images ?? []).map(image => typeof image === "string" ? image : image.src).filter(Boolean),
     featured_image: product.featured_image ?? null,
+    requires_selling_plan: product.requires_selling_plan ?? null,
+    selling_plan_groups: product.selling_plan_groups ?? [],
+    // Exact source response from /products/{handle}.js for lossless downstream use.
+    shopify: product,
     scraped_at: new Date().toISOString()
   };
 }
