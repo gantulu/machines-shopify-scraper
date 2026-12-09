@@ -29,7 +29,8 @@ function safeName(value) {
     .replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-|-$/g, "") || "uncategorized";
 }
 function categoryFor(product) {
-  const haystack = [product.product_type, product.vendor, ...(product.tags || []), product.handle, product.title]
+  // Do not classify from vendor: the store name itself can contain category keywords.
+  const haystack = [product.product_type, ...(product.tags || []), product.handle, product.title]
     .filter(Boolean).join(" ").toLowerCase();
   for (const category of categoryConfig.categories) {
     if (category.collections.some(term => haystack.includes(term.replace(/-/g, " ")) || haystack.includes(term))) return category.name;
