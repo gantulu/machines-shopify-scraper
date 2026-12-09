@@ -167,7 +167,7 @@ for (let i = 0; i < handles.length; i++) {
 }
 await fs.mkdir(path.join(OUT, "products"), { recursive: true });
 await fs.writeFile(path.join(OUT, "products", "all.json"), JSON.stringify({
-  schema_version: "1.0", source: BASE, scraped_at: new Date().toISOString(),
+  schema_version: "1.1", source: BASE, scraped_at: new Date().toISOString(),
   total: products.length, products
 }, null, 2) + "\n");
 await fs.writeFile(path.join(OUT, "scrape-report.json"), JSON.stringify({
