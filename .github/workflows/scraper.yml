@@ -35,7 +35,7 @@ jobs:
         env:
           MAX_PRODUCTS: ${{ inputs.max_products }}
         run: |
-          node -e "const fs=require('fs'); const p=require('./config/store.json'); p.max_products=Number(process.env.MAX_PRODUCTS)||0; fs.writeFileSync('./config/store.json', JSON.stringify(p,null,2)+'\\n')"
+          node -e "const fs=require('fs'); const p=require('./config/store.json'); p.max_products=Number(process.env.MAX_PRODUCTS)||0; fs.writeFileSync('./config/store.json', JSON.stringify(p,null,2)+'\n')"
       - name: Run scraper
         run: npm run scrape
       - name: Commit catalog updates
