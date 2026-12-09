@@ -1,0 +1,49 @@
+name: Scrape Machines Malaysia catalog
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_products:
+        description: "Maximum products (0 = all discovered products)"
+        required: false
+        default: "0"
+  schedule:
+    - cron: "23 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: machines-shopify-scraper
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Set run limit
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          node -e "const fs=require('fs'); const p=require('./config/store.json'); p.max_products=Number('${{ inputs.max_products }}')||0; fs.writeFileSync('./config/store.json', JSON.stringify(p,null,2)+'\\n')"
+      - name: Run scraper
+        run: npm run scrape
+      - name: Commit catalog updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No catalog changes."
+          else
+            git commit -m "chore(data): update Machines Malaysia catalog"
+            git push
+          fi
