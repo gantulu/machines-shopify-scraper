@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "categories": [
+    {"name":"Mac","collections":["mac","macbook-pro","macbook-air","macbook-neo","imac","mac-mini","mac-studio","mac-pro"]},
+    {"name":"iPad","collections":["ipad","ipad-pro","ipad-air","ipad-mini"]},
+    {"name":"iPhone","collections":["iphone","iphone-18","iphone-17","iphone-air"]},
+    {"name":"Apple Watch","collections":["apple-watch","watch"]},
+    {"name":"AirPods","collections":["airpods"]},
+    {"name":"Accessories","collections":["accessories","apple-accessories"]}
+  ]
+}
