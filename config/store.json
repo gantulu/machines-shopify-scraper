@@ -1,0 +1,8 @@
+{
+  "store_domain": "https://www.machines.com.my",
+  "locale": "",
+  "currency": "MYR",
+  "request_delay_ms": 1200,
+  "max_products": 0,
+  "output_dir": "data"
+}
