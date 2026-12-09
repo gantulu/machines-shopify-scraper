@@ -1,0 +1,2823 @@
+{
+  "schema_version": "1.1",
+  "source": "https://www.machines.com.my",
+  "scraped_at": "2026-12-09T06:32:28.459Z",
+  "total": 9,
+  "products": [
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 11583118031,
+      "title": "Smart Keyboard for iPad and iPad Air",
+      "handle": "smart-keyboard-for-ipad-pro-10-5-inch-ipad-pro",
+      "url": "https://www.machines.com.my/products/smart-keyboard-for-ipad-pro-10-5-inch-ipad-pro",
+      "api_url": "https://www.machines.com.my/products/smart-keyboard-for-ipad-pro-10-5-inch-ipad-pro.js",
+      "vendor": "Machines",
+      "product_type": "iPad Accessories",
+      "tags": [
+        "3.3 2021",
+        "6.6",
+        "6.6 sale",
+        "all",
+        "cansdd",
+        "Cases & Protection",
+        "EDIT",
+        "EOL June 2021",
+        "express",
+        "Express Delivery",
+        "expressdelivery",
+        "iPad Accessories",
+        "mice & keyboard",
+        "Non-PPT",
+        "NOSPLIT",
+        "OLD",
+        "pick-up",
+        "pickup",
+        "Pickup only",
+        "pickuponly",
+        "same day delivery",
+        "sdd",
+        "split"
+      ],
+      "description": "<p>The Smart Keyboard combines advanced technologies to create a keyboard like no other. It’s a full-size keyboard that’s fully portable, and it connects to iPad Air with the Smart Connector. Just attach the Smart Keyboard and start typing. And when you’re done, it folds to create a slim, lightweight cover.</p>\n<p><strong>Compatibility with :</strong></p>\n<ul>\n<li>iPad Air (3rd Generation)</li>\n<li>iPad Pro 10.5-inch</li>\n<li>iPad (7th generation)</li>\n<li>iPad (8th generation)</li>\n<li>iPad (9th generation)</li>\n</ul>\n<p> </p>\n<p style=\"font-size: 11px; color: #666;\" data-mce-style=\"font-size: 11px; color: #666;\"><strong>Legal</strong><br> <strong>For images showing Smart Keyboard, please include the following legal line:</strong> Smart Keyboard is sold separately. Compatible with iPad (7th generation), iPad Air (3rd generation) and 10.5-inch iPad Pro.</p>",
+      "published_at": "2025-04-10T15:46:34+08:00",
+      "created_at": "2017-06-09T16:44:59+08:00",
+      "updated_at": null,
+      "available": true,
+      "price": 72900,
+      "price_min": 72900,
+      "price_max": 72900,
+      "price_varies": false,
+      "compare_at_price": 72900,
+      "compare_at_price_min": 72900,
+      "compare_at_price_max": 72900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 45843014351,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MX3L2ZA/A",
+          "price": 72900,
+          "compare_at_price": 72900,
+          "available": true,
+          "barcode": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": true,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_03_5cfac7be-c10a-4df4-abe3-11112bf68b73.jpg?v=1629896168",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_01_301d915d-5774-4ad8-84fe-b0b1b471c6d0.jpg?v=1629896168",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_04_cc683d75-8545-40f0-9b8b-d132e6ddb49e.jpg?v=1629896168",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_02_73bf5c83-b385-4078-8693-1313e2ffb4b9.jpg?v=1629896168"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_03_5cfac7be-c10a-4df4-abe3-11112bf68b73.jpg?v=1629896168",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 11583118031,
+        "title": "Smart Keyboard for iPad and iPad Air",
+        "handle": "smart-keyboard-for-ipad-pro-10-5-inch-ipad-pro",
+        "description": "<p>The Smart Keyboard combines advanced technologies to create a keyboard like no other. It’s a full-size keyboard that’s fully portable, and it connects to iPad Air with the Smart Connector. Just attach the Smart Keyboard and start typing. And when you’re done, it folds to create a slim, lightweight cover.</p>\n<p><strong>Compatibility with :</strong></p>\n<ul>\n<li>iPad Air (3rd Generation)</li>\n<li>iPad Pro 10.5-inch</li>\n<li>iPad (7th generation)</li>\n<li>iPad (8th generation)</li>\n<li>iPad (9th generation)</li>\n</ul>\n<p> </p>\n<p style=\"font-size: 11px; color: #666;\" data-mce-style=\"font-size: 11px; color: #666;\"><strong>Legal</strong><br> <strong>For images showing Smart Keyboard, please include the following legal line:</strong> Smart Keyboard is sold separately. Compatible with iPad (7th generation), iPad Air (3rd generation) and 10.5-inch iPad Pro.</p>",
+        "published_at": "2025-04-10T15:46:34+08:00",
+        "created_at": "2017-06-09T16:44:59+08:00",
+        "vendor": "Machines",
+        "type": "iPad Accessories",
+        "tags": [
+          "3.3 2021",
+          "6.6",
+          "6.6 sale",
+          "all",
+          "cansdd",
+          "Cases & Protection",
+          "EDIT",
+          "EOL June 2021",
+          "express",
+          "Express Delivery",
+          "expressdelivery",
+          "iPad Accessories",
+          "mice & keyboard",
+          "Non-PPT",
+          "NOSPLIT",
+          "OLD",
+          "pick-up",
+          "pickup",
+          "Pickup only",
+          "pickuponly",
+          "same day delivery",
+          "sdd",
+          "split"
+        ],
+        "price": 72900,
+        "price_min": 72900,
+        "price_max": 72900,
+        "available": true,
+        "price_varies": false,
+        "compare_at_price": 72900,
+        "compare_at_price_min": 72900,
+        "compare_at_price_max": 72900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 45843014351,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MX3L2ZA/A",
+            "requires_shipping": true,
+            "taxable": true,
+            "featured_image": null,
+            "available": true,
+            "name": "Smart Keyboard for iPad and iPad Air",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 72900,
+            "weight": 0,
+            "compare_at_price": 72900,
+            "inventory_quantity": 5,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": null,
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_03_5cfac7be-c10a-4df4-abe3-11112bf68b73.jpg?v=1629896168",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_01_301d915d-5774-4ad8-84fe-b0b1b471c6d0.jpg?v=1629896168",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_04_cc683d75-8545-40f0-9b8b-d132e6ddb49e.jpg?v=1629896168",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_02_73bf5c83-b385-4078-8693-1313e2ffb4b9.jpg?v=1629896168"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_03_5cfac7be-c10a-4df4-abe3-11112bf68b73.jpg?v=1629896168",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/smart-keyboard-for-ipad-pro-10-5-inch-ipad-pro",
+        "media": [
+          {
+            "alt": null,
+            "id": 22382794375279,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_03_5cfac7be-c10a-4df4-abe3-11112bf68b73.jpg?v=1629896168"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_03_5cfac7be-c10a-4df4-abe3-11112bf68b73.jpg?v=1629896168",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 22382794408047,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_01_301d915d-5774-4ad8-84fe-b0b1b471c6d0.jpg?v=1629896168"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_01_301d915d-5774-4ad8-84fe-b0b1b471c6d0.jpg?v=1629896168",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 2578903662703,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_04_cc683d75-8545-40f0-9b8b-d132e6ddb49e.jpg?v=1629896168"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_04_cc683d75-8545-40f0-9b8b-d132e6ddb49e.jpg?v=1629896168",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 2578903728239,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_02_73bf5c83-b385-4078-8693-1313e2ffb4b9.jpg?v=1629896168"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Smart_Keyboard_02_73bf5c83-b385-4078-8693-1313e2ffb4b9.jpg?v=1629896168",
+            "width": 800
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:16.993Z"
+    },
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 4420628086895,
+      "title": "Smart Keyboard Folio for iPad Pro 11-inch (4th generation) and iPad Air (5th generation)",
+      "handle": "smart-keyboard-folio-for-ipad-pro-11-inch-4th-generation-and-ipad-air-5th-generation",
+      "url": "https://www.machines.com.my/products/smart-keyboard-folio-for-ipad-pro-11-inch-4th-generation-and-ipad-air-5th-generation",
+      "api_url": "https://www.machines.com.my/products/smart-keyboard-folio-for-ipad-pro-11-inch-4th-generation-and-ipad-air-5th-generation.js",
+      "vendor": "Machines",
+      "product_type": "iPad Accessories",
+      "tags": [
+        "12.04SALE",
+        "3.3 2021",
+        "6.6",
+        "Campaign",
+        "cansdd",
+        "Cases & Protection",
+        "EDIT",
+        "EOL June 2021",
+        "express",
+        "Express Delivery",
+        "expressdelivery",
+        "iPad Accessories",
+        "mice & keyboard",
+        "New Arrival",
+        "Non-PPT",
+        "NOSPLIT",
+        "OLD",
+        "pick-up",
+        "pickup",
+        "Pickup only",
+        "pickuponly",
+        "same day delivery",
+        "SBD2021",
+        "sdd",
+        "split"
+      ],
+      "description": "<p>The Smart Keyboard Folio for the 11-inch iPad Pro is a full-size keyboard when you need it to be, provides elegant front and back protection when you don’t, and allows for convenient viewing angles. And with no charging or pairing required, just attach the keyboard and start typing.</p>\n<p>Compatibility</p>\n<ul>\n<li>iPad Pro 11-inch (4th generation)</li>\n<li>\n<meta charset=\"utf-8\">iPad Pro 11-inch (3rd generation)</li>\n<li>iPad Pro 11-inch (2nd generation)</li>\n<li>iPad Pro 11-inch (1st generation)</li>\n<li>iPad Air (5th generation)</li>\n<li>iPad Air (4th generation)</li>\n</ul>",
+      "published_at": "2025-04-10T15:33:00+08:00",
+      "created_at": "2020-04-16T22:41:12+08:00",
+      "updated_at": null,
+      "available": false,
+      "price": 79900,
+      "price_min": 79900,
+      "price_max": 79900,
+      "price_varies": false,
+      "compare_at_price": 79900,
+      "compare_at_price_min": 79900,
+      "compare_at_price_max": 79900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 31418577846383,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MXNK2ZA/A",
+          "price": 79900,
+          "compare_at_price": 79900,
+          "available": false,
+          "barcode": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": true,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.25.44AM.png?v=1681860352",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.26.53AM.png?v=1681860421",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.07AM.png?v=1681860434",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.16AM.png?v=1681860444",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.25AM.png?v=1681860452"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.25.44AM.png?v=1681860352",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 4420628086895,
+        "title": "Smart Keyboard Folio for iPad Pro 11-inch (4th generation) and iPad Air (5th generation)",
+        "handle": "smart-keyboard-folio-for-ipad-pro-11-inch-4th-generation-and-ipad-air-5th-generation",
+        "description": "<p>The Smart Keyboard Folio for the 11-inch iPad Pro is a full-size keyboard when you need it to be, provides elegant front and back protection when you don’t, and allows for convenient viewing angles. And with no charging or pairing required, just attach the keyboard and start typing.</p>\n<p>Compatibility</p>\n<ul>\n<li>iPad Pro 11-inch (4th generation)</li>\n<li>\n<meta charset=\"utf-8\">iPad Pro 11-inch (3rd generation)</li>\n<li>iPad Pro 11-inch (2nd generation)</li>\n<li>iPad Pro 11-inch (1st generation)</li>\n<li>iPad Air (5th generation)</li>\n<li>iPad Air (4th generation)</li>\n</ul>",
+        "published_at": "2025-04-10T15:33:00+08:00",
+        "created_at": "2020-04-16T22:41:12+08:00",
+        "vendor": "Machines",
+        "type": "iPad Accessories",
+        "tags": [
+          "12.04SALE",
+          "3.3 2021",
+          "6.6",
+          "Campaign",
+          "cansdd",
+          "Cases & Protection",
+          "EDIT",
+          "EOL June 2021",
+          "express",
+          "Express Delivery",
+          "expressdelivery",
+          "iPad Accessories",
+          "mice & keyboard",
+          "New Arrival",
+          "Non-PPT",
+          "NOSPLIT",
+          "OLD",
+          "pick-up",
+          "pickup",
+          "Pickup only",
+          "pickuponly",
+          "same day delivery",
+          "SBD2021",
+          "sdd",
+          "split"
+        ],
+        "price": 79900,
+        "price_min": 79900,
+        "price_max": 79900,
+        "available": false,
+        "price_varies": false,
+        "compare_at_price": 79900,
+        "compare_at_price_min": 79900,
+        "compare_at_price_max": 79900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 31418577846383,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MXNK2ZA/A",
+            "requires_shipping": true,
+            "taxable": true,
+            "featured_image": null,
+            "available": false,
+            "name": "Smart Keyboard Folio for iPad Pro 11-inch (4th generation) and iPad Air (5th generation)",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 79900,
+            "weight": 0,
+            "compare_at_price": 79900,
+            "inventory_quantity": 0,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": null,
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.25.44AM.png?v=1681860352",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.26.53AM.png?v=1681860421",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.07AM.png?v=1681860434",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.16AM.png?v=1681860444",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.25AM.png?v=1681860452"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.25.44AM.png?v=1681860352",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/smart-keyboard-folio-for-ipad-pro-11-inch-4th-generation-and-ipad-air-5th-generation",
+        "media": [
+          {
+            "alt": null,
+            "id": 24651604099183,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 600,
+              "width": 600,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.25.44AM.png?v=1681860352"
+            },
+            "aspect_ratio": 1,
+            "height": 600,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.25.44AM.png?v=1681860352",
+            "width": 600
+          },
+          {
+            "alt": null,
+            "id": 24651604361327,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 600,
+              "width": 600,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.26.53AM.png?v=1681860421"
+            },
+            "aspect_ratio": 1,
+            "height": 600,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.26.53AM.png?v=1681860421",
+            "width": 600
+          },
+          {
+            "alt": null,
+            "id": 24651604426863,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 600,
+              "width": 600,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.07AM.png?v=1681860434"
+            },
+            "aspect_ratio": 1,
+            "height": 600,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.07AM.png?v=1681860434",
+            "width": 600
+          },
+          {
+            "alt": null,
+            "id": 24651604492399,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 600,
+              "width": 600,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.16AM.png?v=1681860444"
+            },
+            "aspect_ratio": 1,
+            "height": 600,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.16AM.png?v=1681860444",
+            "width": 600
+          },
+          {
+            "alt": null,
+            "id": 24651604590703,
+            "position": 5,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 600,
+              "width": 600,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.25AM.png?v=1681860452"
+            },
+            "aspect_ratio": 1,
+            "height": 600,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Screenshot2023-04-19at7.27.25AM.png?v=1681860452",
+            "width": 600
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:18.273Z"
+    },
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 4577499545711,
+      "title": "MagSafe Charger",
+      "handle": "magsafe",
+      "url": "https://www.machines.com.my/products/magsafe",
+      "api_url": "https://www.machines.com.my/products/magsafe.js",
+      "vendor": "Apple",
+      "product_type": "Charger",
+      "tags": [
+        "Accessories",
+        "cansdd",
+        "express",
+        "Express Delivery",
+        "expressdelivery",
+        "iPhone Accessories",
+        "iphone12accessories",
+        "iphone12accs",
+        "MagSafe Accs",
+        "Non-PPT",
+        "NOSPLIT",
+        "OLD",
+        "pick-up",
+        "pickup",
+        "Pickup only",
+        "pickuponly",
+        "Power & Cables",
+        "Product Exclusion",
+        "same day delivery",
+        "sdd"
+      ],
+      "description": "<p class=\"p1\" data-mce-fragment=\"1\"><span class=\"s1\" data-mce-fragment=\"1\">Charge faster and easier with MagSafe wireless chargers that align perfectly every time. And choose from a beautiful range of cases and wallets that snap on, just like that. When you attach a MagSafe accessory,  iPhone recognises it instantly, for an effortless connection to your device.</span></p>\n<p class=\"p1\"><span class=\"s1\"><b>Feature</b></span></p>\n<ul class=\"ul1\">\n<li class=\"li1\">\n<span class=\"s2\"></span><span class=\"s1\">Compatible with iPhone 12 mini, iPhone 12, iPhone 12 Pro, iPhone 12 Pro Max iPhone 13, iPhone 13 mini, iPhone 13 Pro and iPhone 13 Pro Max</span>\n</li>\n<li class=\"li2\">\n<span class=\"s2\"></span><span class=\"s1\">Faster wireless charging with magnetic alignment</span>\n</li>\n<li class=\"li2\">\n<span class=\"s2\"></span><span class=\"s1\">100% recycled rare earth elements in magnets</span>\n</li>\n</ul>",
+      "published_at": "2026-01-15T10:21:03+08:00",
+      "created_at": "2020-10-21T14:59:00+08:00",
+      "updated_at": null,
+      "available": false,
+      "price": 21900,
+      "price_min": 21900,
+      "price_max": 21900,
+      "price_varies": false,
+      "compare_at_price": 21900,
+      "compare_at_price_min": 21900,
+      "compare_at_price_max": 21900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 32158005756015,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MX6X3ZA/A",
+          "price": 21900,
+          "compare_at_price": 21900,
+          "available": false,
+          "barcode": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": true,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-02.jpg?v=1603280269",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-03.jpg?v=1603280269",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-04.jpg?v=1603280270"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 4577499545711,
+        "title": "MagSafe Charger",
+        "handle": "magsafe",
+        "description": "<p class=\"p1\" data-mce-fragment=\"1\"><span class=\"s1\" data-mce-fragment=\"1\">Charge faster and easier with MagSafe wireless chargers that align perfectly every time. And choose from a beautiful range of cases and wallets that snap on, just like that. When you attach a MagSafe accessory,  iPhone recognises it instantly, for an effortless connection to your device.</span></p>\n<p class=\"p1\"><span class=\"s1\"><b>Feature</b></span></p>\n<ul class=\"ul1\">\n<li class=\"li1\">\n<span class=\"s2\"></span><span class=\"s1\">Compatible with iPhone 12 mini, iPhone 12, iPhone 12 Pro, iPhone 12 Pro Max iPhone 13, iPhone 13 mini, iPhone 13 Pro and iPhone 13 Pro Max</span>\n</li>\n<li class=\"li2\">\n<span class=\"s2\"></span><span class=\"s1\">Faster wireless charging with magnetic alignment</span>\n</li>\n<li class=\"li2\">\n<span class=\"s2\"></span><span class=\"s1\">100% recycled rare earth elements in magnets</span>\n</li>\n</ul>",
+        "published_at": "2026-01-15T10:21:03+08:00",
+        "created_at": "2020-10-21T14:59:00+08:00",
+        "vendor": "Apple",
+        "type": "Charger",
+        "tags": [
+          "Accessories",
+          "cansdd",
+          "express",
+          "Express Delivery",
+          "expressdelivery",
+          "iPhone Accessories",
+          "iphone12accessories",
+          "iphone12accs",
+          "MagSafe Accs",
+          "Non-PPT",
+          "NOSPLIT",
+          "OLD",
+          "pick-up",
+          "pickup",
+          "Pickup only",
+          "pickuponly",
+          "Power & Cables",
+          "Product Exclusion",
+          "same day delivery",
+          "sdd"
+        ],
+        "price": 21900,
+        "price_min": 21900,
+        "price_max": 21900,
+        "available": false,
+        "price_varies": false,
+        "compare_at_price": 21900,
+        "compare_at_price_min": 21900,
+        "compare_at_price_max": 21900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 32158005756015,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MX6X3ZA/A",
+            "requires_shipping": true,
+            "taxable": true,
+            "featured_image": null,
+            "available": false,
+            "name": "MagSafe Charger",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 21900,
+            "weight": 0,
+            "compare_at_price": 21900,
+            "inventory_quantity": 0,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": null,
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-02.jpg?v=1603280269",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-03.jpg?v=1603280269",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-04.jpg?v=1603280270"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/magsafe",
+        "media": [
+          {
+            "alt": null,
+            "id": 6829029621871,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 6829029589103,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-02.jpg?v=1603280269"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-02.jpg?v=1603280269",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 6829029556335,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-03.jpg?v=1603280269"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-03.jpg?v=1603280269",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 6829029523567,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-04.jpg?v=1603280270"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-04.jpg?v=1603280270",
+            "width": 800
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:19.541Z"
+    },
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 4585159655535,
+      "title": "MagSafe Duo Charger",
+      "handle": "magsafe-duo-charger",
+      "url": "https://www.machines.com.my/products/magsafe-duo-charger",
+      "api_url": "https://www.machines.com.my/products/magsafe-duo-charger.js",
+      "vendor": "Machines",
+      "product_type": "Apple Watch Accessories",
+      "tags": [
+        "Accessories",
+        "All products",
+        "Apple Watch Accessories",
+        "cansdd",
+        "iPhone Accessories",
+        "MagSafe Accs",
+        "Non-PPT",
+        "NOSPLIT",
+        "OLD",
+        "pickup",
+        "Pickup only",
+        "pickuponly",
+        "Power & Cables"
+      ],
+      "description": "<p>The MagSafe Duo Charger conveniently charges your compatible iPhone, Apple Watch, Wireless Charging Case for AirPods, and other Qi-certified devices. Just place your devices on the charger and a steady, efficient charge begins on contact.</p>\n<p>The charger folds together neatly so you can easily take it with you wherever you go. Recommended: 20W USB-C Power Adapter (sold separately)</p>\n<p><b>What’s in the Box</b></p>\n<ul>\n<li>MagSafe Duo Charger</li>\n<li>USB-C to Lightning Cable (1 m)</li>\n</ul>",
+      "published_at": "2026-12-07T08:08:21+08:00",
+      "created_at": "2020-11-12T10:22:00+08:00",
+      "updated_at": null,
+      "available": true,
+      "price": 69900,
+      "price_min": 69900,
+      "price_max": 69900,
+      "price_varies": false,
+      "compare_at_price": 69900,
+      "compare_at_price_min": 69900,
+      "compare_at_price_max": 69900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 32195736174703,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MHXF3ZA/A",
+          "price": 69900,
+          "compare_at_price": 69900,
+          "available": true,
+          "barcode": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": false,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-02.jpg?v=1605150609",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-03.jpg?v=1605150609",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-04.jpg?v=1605150609"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 4585159655535,
+        "title": "MagSafe Duo Charger",
+        "handle": "magsafe-duo-charger",
+        "description": "<p>The MagSafe Duo Charger conveniently charges your compatible iPhone, Apple Watch, Wireless Charging Case for AirPods, and other Qi-certified devices. Just place your devices on the charger and a steady, efficient charge begins on contact.</p>\n<p>The charger folds together neatly so you can easily take it with you wherever you go. Recommended: 20W USB-C Power Adapter (sold separately)</p>\n<p><b>What’s in the Box</b></p>\n<ul>\n<li>MagSafe Duo Charger</li>\n<li>USB-C to Lightning Cable (1 m)</li>\n</ul>",
+        "published_at": "2026-12-07T08:08:21+08:00",
+        "created_at": "2020-11-12T10:22:00+08:00",
+        "vendor": "Machines",
+        "type": "Apple Watch Accessories",
+        "tags": [
+          "Accessories",
+          "All products",
+          "Apple Watch Accessories",
+          "cansdd",
+          "iPhone Accessories",
+          "MagSafe Accs",
+          "Non-PPT",
+          "NOSPLIT",
+          "OLD",
+          "pickup",
+          "Pickup only",
+          "pickuponly",
+          "Power & Cables"
+        ],
+        "price": 69900,
+        "price_min": 69900,
+        "price_max": 69900,
+        "available": true,
+        "price_varies": false,
+        "compare_at_price": 69900,
+        "compare_at_price_min": 69900,
+        "compare_at_price_max": 69900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 32195736174703,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MHXF3ZA/A",
+            "requires_shipping": true,
+            "taxable": false,
+            "featured_image": null,
+            "available": true,
+            "name": "MagSafe Duo Charger",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 69900,
+            "weight": 0,
+            "compare_at_price": 69900,
+            "inventory_quantity": 11,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": null,
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-02.jpg?v=1605150609",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-03.jpg?v=1605150609",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-04.jpg?v=1605150609"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/magsafe-duo-charger",
+        "media": [
+          {
+            "alt": null,
+            "id": 6883497345135,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 6883497443439,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-02.jpg?v=1605150609"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-02.jpg?v=1605150609",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 6883497410671,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-03.jpg?v=1605150609"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-03.jpg?v=1605150609",
+            "width": 800
+          },
+          {
+            "alt": null,
+            "id": 6883497377903,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 800,
+              "width": 800,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-04.jpg?v=1605150609"
+            },
+            "aspect_ratio": 1,
+            "height": 800,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-04.jpg?v=1605150609",
+            "width": 800
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:20.825Z"
+    },
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 6565853560943,
+      "title": "AirTag 1st Generation",
+      "handle": "airtag",
+      "url": "https://www.machines.com.my/products/airtag",
+      "api_url": "https://www.machines.com.my/products/airtag.js",
+      "vendor": "Apple",
+      "product_type": "AirTag",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "description": "<p>AirTag. Keep track of your keys, wallet, luggage, backpack, and more, all in the Find My app. Play a sound on the built-in speaker, or say “Hey Siri, find my gym bag.” With select iPhone models, Precision Finding can lead you right to your nearby AirTag.If it’s farther away, hundreds of millions of Apple devices in the Find My network can help track it down. All anonymously and encrypted for privacy.</p>",
+      "published_at": "2024-01-23T00:35:51+08:00",
+      "created_at": "2021-04-22T10:13:05+08:00",
+      "updated_at": null,
+      "available": true,
+      "price": 10400,
+      "price_min": 10400,
+      "price_max": 10400,
+      "price_varies": false,
+      "compare_at_price": 13900,
+      "compare_at_price_min": 13900,
+      "compare_at_price_max": 13900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 41346992177263,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MX532ZP/A",
+          "price": 10400,
+          "compare_at_price": 13900,
+          "available": true,
+          "barcode": null,
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": true,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-2__WWEN_e79c9e83-e6d8-4bbb-9973-845cfd33560e.jpg?v=1705407851",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-3__WWEN_e2dafcac-9ac6-4a20-92cb-2847593f3183.jpg?v=1705407851",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-4__WWEN_86045799-563e-4fec-a099-5b37e7368214.jpg?v=1705407851",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-5__WWEN_2f3dc9e6-83db-4c98-84b3-49762c97472f.jpg?v=1705407851",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-6__EAEN_017d6907-0944-4356-b819-1fb943bd9307.jpg?v=1705407851",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-7__WWEN_f5d4cf72-b626-4eef-acb8-5fdb2e3adbfc.jpg?v=1705407851",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-8__WWEN_b0d8fdf7-a1dd-4c27-afe7-60c03a54e93d.jpg?v=1705407851"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 6565853560943,
+        "title": "AirTag 1st Generation",
+        "handle": "airtag",
+        "description": "<p>AirTag. Keep track of your keys, wallet, luggage, backpack, and more, all in the Find My app. Play a sound on the built-in speaker, or say “Hey Siri, find my gym bag.” With select iPhone models, Precision Finding can lead you right to your nearby AirTag.If it’s farther away, hundreds of millions of Apple devices in the Find My network can help track it down. All anonymously and encrypted for privacy.</p>",
+        "published_at": "2024-01-23T00:35:51+08:00",
+        "created_at": "2021-04-22T10:13:05+08:00",
+        "vendor": "Apple",
+        "type": "AirTag",
+        "tags": [
+          "cansdd",
+          "Product Exclusion"
+        ],
+        "price": 10400,
+        "price_min": 10400,
+        "price_max": 10400,
+        "available": true,
+        "price_varies": false,
+        "compare_at_price": 13900,
+        "compare_at_price_min": 13900,
+        "compare_at_price_max": 13900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 41346992177263,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MX532ZP/A",
+            "requires_shipping": true,
+            "taxable": true,
+            "featured_image": null,
+            "available": true,
+            "name": "AirTag 1st Generation",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 10400,
+            "weight": 0,
+            "compare_at_price": 13900,
+            "inventory_quantity": 30,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": null,
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-2__WWEN_e79c9e83-e6d8-4bbb-9973-845cfd33560e.jpg?v=1705407851",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-3__WWEN_e2dafcac-9ac6-4a20-92cb-2847593f3183.jpg?v=1705407851",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-4__WWEN_86045799-563e-4fec-a099-5b37e7368214.jpg?v=1705407851",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-5__WWEN_2f3dc9e6-83db-4c98-84b3-49762c97472f.jpg?v=1705407851",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-6__EAEN_017d6907-0944-4356-b819-1fb943bd9307.jpg?v=1705407851",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-7__WWEN_f5d4cf72-b626-4eef-acb8-5fdb2e3adbfc.jpg?v=1705407851",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-8__WWEN_b0d8fdf7-a1dd-4c27-afe7-60c03a54e93d.jpg?v=1705407851"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/airtag",
+        "media": [
+          {
+            "alt": null,
+            "id": 25554711642223,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 360,
+              "width": 360,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851"
+            },
+            "aspect_ratio": 1,
+            "height": 360,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+            "width": 360
+          },
+          {
+            "alt": null,
+            "id": 25554711674991,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-2__WWEN_e79c9e83-e6d8-4bbb-9973-845cfd33560e.jpg?v=1705407851"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-2__WWEN_e79c9e83-e6d8-4bbb-9973-845cfd33560e.jpg?v=1705407851",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25554711707759,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-3__WWEN_e2dafcac-9ac6-4a20-92cb-2847593f3183.jpg?v=1705407851"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-3__WWEN_e2dafcac-9ac6-4a20-92cb-2847593f3183.jpg?v=1705407851",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25554711740527,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-4__WWEN_86045799-563e-4fec-a099-5b37e7368214.jpg?v=1705407851"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-4__WWEN_86045799-563e-4fec-a099-5b37e7368214.jpg?v=1705407851",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25554711773295,
+            "position": 5,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-5__WWEN_2f3dc9e6-83db-4c98-84b3-49762c97472f.jpg?v=1705407851"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-5__WWEN_2f3dc9e6-83db-4c98-84b3-49762c97472f.jpg?v=1705407851",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25554711806063,
+            "position": 6,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-6__EAEN_017d6907-0944-4356-b819-1fb943bd9307.jpg?v=1705407851"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-6__EAEN_017d6907-0944-4356-b819-1fb943bd9307.jpg?v=1705407851",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25554711838831,
+            "position": 7,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-7__WWEN_f5d4cf72-b626-4eef-acb8-5fdb2e3adbfc.jpg?v=1705407851"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-7__WWEN_f5d4cf72-b626-4eef-acb8-5fdb2e3adbfc.jpg?v=1705407851",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25554711871599,
+            "position": 8,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-8__WWEN_b0d8fdf7-a1dd-4c27-afe7-60c03a54e93d.jpg?v=1705407851"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-8__WWEN_b0d8fdf7-a1dd-4c27-afe7-60c03a54e93d.jpg?v=1705407851",
+            "width": 4000
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:22.103Z"
+    },
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 7192278499439,
+      "title": "iPhone 15 256GB Blue",
+      "handle": "iphone-15-mtp93zp-a",
+      "url": "https://www.machines.com.my/products/iphone-15-mtp93zp-a",
+      "api_url": "https://www.machines.com.my/products/iphone-15-mtp93zp-a.js",
+      "vendor": "Apple",
+      "product_type": "iPhone",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+      "published_at": "2024-01-23T00:35:42+08:00",
+      "created_at": "2023-11-30T13:51:01+08:00",
+      "updated_at": null,
+      "available": false,
+      "price": 349900,
+      "price_min": 349900,
+      "price_max": 349900,
+      "price_varies": false,
+      "compare_at_price": 349900,
+      "compare_at_price_min": 349900,
+      "compare_at_price_max": 349900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 41258200596591,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MTP93ZP/A",
+          "price": 349900,
+          "compare_at_price": 349900,
+          "available": false,
+          "barcode": "195949037511",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": true,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1__GBEN_538888da-327a-4520-b2a4-b9775462fb89.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1_alt__GBEN.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-2__GBEN.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-3__GBEN.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-4__GBEN.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-5__GBEN.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_3685e1cf-9df0-48ee-9125-caadb3a4cdda.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_fa4337b6-73e9-4e8c-8184-49caf6fe82de.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-8__GBEN.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-9__GBEN.jpg?v=1705480835",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/MTP93ZP-A_blue_iphone-15-blue-select-202309_SW_COLOR.png?v=1705480835"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1__GBEN_538888da-327a-4520-b2a4-b9775462fb89.jpg?v=1705480835",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 7192278499439,
+        "title": "iPhone 15 256GB Blue",
+        "handle": "iphone-15-mtp93zp-a",
+        "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+        "published_at": "2024-01-23T00:35:42+08:00",
+        "created_at": "2023-11-30T13:51:01+08:00",
+        "vendor": "Apple",
+        "type": "iPhone",
+        "tags": [
+          "cansdd",
+          "Product Exclusion"
+        ],
+        "price": 349900,
+        "price_min": 349900,
+        "price_max": 349900,
+        "available": false,
+        "price_varies": false,
+        "compare_at_price": 349900,
+        "compare_at_price_min": 349900,
+        "compare_at_price_max": 349900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 41258200596591,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MTP93ZP/A",
+            "requires_shipping": true,
+            "taxable": true,
+            "featured_image": null,
+            "available": false,
+            "name": "iPhone 15 256GB Blue",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 349900,
+            "weight": 0,
+            "compare_at_price": 349900,
+            "inventory_quantity": 0,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": "195949037511",
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1__GBEN_538888da-327a-4520-b2a4-b9775462fb89.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1_alt__GBEN.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-2__GBEN.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-3__GBEN.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-4__GBEN.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-5__GBEN.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_3685e1cf-9df0-48ee-9125-caadb3a4cdda.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_fa4337b6-73e9-4e8c-8184-49caf6fe82de.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-8__GBEN.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-9__GBEN.jpg?v=1705480835",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/MTP93ZP-A_blue_iphone-15-blue-select-202309_SW_COLOR.png?v=1705480835"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1__GBEN_538888da-327a-4520-b2a4-b9775462fb89.jpg?v=1705480835",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/iphone-15-mtp93zp-a",
+        "media": [
+          {
+            "alt": null,
+            "id": 25555335413871,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1__GBEN_538888da-327a-4520-b2a4-b9775462fb89.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1__GBEN_538888da-327a-4520-b2a4-b9775462fb89.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335446639,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1_alt__GBEN.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-1_alt__GBEN.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335479407,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-2__GBEN.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-2__GBEN.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335512175,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-3__GBEN.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-3__GBEN.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335544943,
+            "position": 5,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-4__GBEN.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-4__GBEN.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335577711,
+            "position": 6,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-5__GBEN.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-5__GBEN.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335610479,
+            "position": 7,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_3685e1cf-9df0-48ee-9125-caadb3a4cdda.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_3685e1cf-9df0-48ee-9125-caadb3a4cdda.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335643247,
+            "position": 8,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_fa4337b6-73e9-4e8c-8184-49caf6fe82de.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_fa4337b6-73e9-4e8c-8184-49caf6fe82de.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335676015,
+            "position": 9,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-8__GBEN.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-8__GBEN.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555335708783,
+            "position": 10,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-9__GBEN.jpg?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Blue_PDP_Image_Position-9__GBEN.jpg?v=1705480835",
+            "width": 4000
+          },
+          {
+            "alt": "ColorSwatch",
+            "id": 25555335381103,
+            "position": 11,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 204,
+              "width": 204,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP93ZP-A_blue_iphone-15-blue-select-202309_SW_COLOR.png?v=1705480835"
+            },
+            "aspect_ratio": 1,
+            "height": 204,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP93ZP-A_blue_iphone-15-blue-select-202309_SW_COLOR.png?v=1705480835",
+            "width": 204
+          },
+          {
+            "alt": null,
+            "id": 25328875470959,
+            "position": 12,
+            "preview_image": {
+              "aspect_ratio": 1.778,
+              "height": 1080,
+              "width": 1920,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/115a5823767c44449fd0a9ea6b3512ad.thumbnail.0000000000.jpg?v=1701323598"
+            },
+            "aspect_ratio": 1.775,
+            "duration": 53000,
+            "media_type": "video",
+            "sources": [
+              {
+                "format": "mp4",
+                "height": 480,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/115a5823767c44449fd0a9ea6b3512ad/115a5823767c44449fd0a9ea6b3512ad.SD-480p-1.5Mbps-21354257.mp4",
+                "width": 852
+              },
+              {
+                "format": "mp4",
+                "height": 1080,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/115a5823767c44449fd0a9ea6b3512ad/115a5823767c44449fd0a9ea6b3512ad.HD-1080p-7.2Mbps-21354257.mp4",
+                "width": 1920
+              },
+              {
+                "format": "mp4",
+                "height": 720,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/115a5823767c44449fd0a9ea6b3512ad/115a5823767c44449fd0a9ea6b3512ad.HD-720p-4.5Mbps-21354257.mp4",
+                "width": 1280
+              },
+              {
+                "format": "m3u8",
+                "height": 1080,
+                "mime_type": "application/x-mpegURL",
+                "url": "https://cdn.shopify.com/videos/c/vp/115a5823767c44449fd0a9ea6b3512ad/115a5823767c44449fd0a9ea6b3512ad.m3u8",
+                "width": 1920
+              }
+            ]
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:23.388Z"
+    },
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 7192287248495,
+      "title": "iPhone 15 256GB Black",
+      "handle": "iphone-15-mtp63zp-a",
+      "url": "https://www.machines.com.my/products/iphone-15-mtp63zp-a",
+      "api_url": "https://www.machines.com.my/products/iphone-15-mtp63zp-a.js",
+      "vendor": "Apple",
+      "product_type": "iPhone",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+      "published_at": "2024-01-23T00:35:35+08:00",
+      "created_at": "2023-11-30T13:58:35+08:00",
+      "updated_at": null,
+      "available": true,
+      "price": 349900,
+      "price_min": 349900,
+      "price_max": 349900,
+      "price_varies": false,
+      "compare_at_price": 349900,
+      "compare_at_price_min": 349900,
+      "compare_at_price_max": 349900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 41258246176879,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MTP63ZP/A",
+          "price": 349900,
+          "compare_at_price": 349900,
+          "available": true,
+          "barcode": "195949036972",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": true,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1_alt__GBEN_8e49ca30-95b2-41ba-ae70-566038299ffa.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-2__GBEN_a659fee3-df5f-4386-8301-08f3aff986f7.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-3__GBEN_db1fb607-0352-45b3-b6f2-ca04c388df45.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-4__GBEN_f2b66f0b-3516-42b5-a4e4-b536be850bfd.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-5__GBEN_506fd66d-dab5-4a9d-9709-c821a649ddfd.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_be312c85-4f00-41c6-ad45-e2c5239754b8.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_6cf54ebb-c120-4eaa-b976-42ff69888245.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-8__GBEN_ff147368-3762-41e8-acb2-c08e717f32b8.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-9__GBEN_935dfa4c-a311-4375-b4b1-ad9c114cf0e6.jpg?v=1705480830",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/MTP63ZP-A_black_iphone-15-black-select-202309_SW_COLOR.png?v=1705480830"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN.jpg?v=1705480830",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 7192287248495,
+        "title": "iPhone 15 256GB Black",
+        "handle": "iphone-15-mtp63zp-a",
+        "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+        "published_at": "2024-01-23T00:35:35+08:00",
+        "created_at": "2023-11-30T13:58:35+08:00",
+        "vendor": "Apple",
+        "type": "iPhone",
+        "tags": [
+          "cansdd",
+          "Product Exclusion"
+        ],
+        "price": 349900,
+        "price_min": 349900,
+        "price_max": 349900,
+        "available": true,
+        "price_varies": false,
+        "compare_at_price": 349900,
+        "compare_at_price_min": 349900,
+        "compare_at_price_max": 349900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 41258246176879,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MTP63ZP/A",
+            "requires_shipping": true,
+            "taxable": true,
+            "featured_image": null,
+            "available": true,
+            "name": "iPhone 15 256GB Black",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 349900,
+            "weight": 0,
+            "compare_at_price": 349900,
+            "inventory_quantity": 1,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": "195949036972",
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1_alt__GBEN_8e49ca30-95b2-41ba-ae70-566038299ffa.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-2__GBEN_a659fee3-df5f-4386-8301-08f3aff986f7.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-3__GBEN_db1fb607-0352-45b3-b6f2-ca04c388df45.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-4__GBEN_f2b66f0b-3516-42b5-a4e4-b536be850bfd.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-5__GBEN_506fd66d-dab5-4a9d-9709-c821a649ddfd.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_be312c85-4f00-41c6-ad45-e2c5239754b8.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_6cf54ebb-c120-4eaa-b976-42ff69888245.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-8__GBEN_ff147368-3762-41e8-acb2-c08e717f32b8.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-9__GBEN_935dfa4c-a311-4375-b4b1-ad9c114cf0e6.jpg?v=1705480830",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/MTP63ZP-A_black_iphone-15-black-select-202309_SW_COLOR.png?v=1705480830"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN.jpg?v=1705480830",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/iphone-15-mtp63zp-a",
+        "media": [
+          {
+            "alt": null,
+            "id": 25555319652463,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319685231,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1_alt__GBEN_8e49ca30-95b2-41ba-ae70-566038299ffa.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1_alt__GBEN_8e49ca30-95b2-41ba-ae70-566038299ffa.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319717999,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-2__GBEN_a659fee3-df5f-4386-8301-08f3aff986f7.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-2__GBEN_a659fee3-df5f-4386-8301-08f3aff986f7.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319750767,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-3__GBEN_db1fb607-0352-45b3-b6f2-ca04c388df45.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-3__GBEN_db1fb607-0352-45b3-b6f2-ca04c388df45.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319783535,
+            "position": 5,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-4__GBEN_f2b66f0b-3516-42b5-a4e4-b536be850bfd.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-4__GBEN_f2b66f0b-3516-42b5-a4e4-b536be850bfd.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319816303,
+            "position": 6,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-5__GBEN_506fd66d-dab5-4a9d-9709-c821a649ddfd.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-5__GBEN_506fd66d-dab5-4a9d-9709-c821a649ddfd.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319849071,
+            "position": 7,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_be312c85-4f00-41c6-ad45-e2c5239754b8.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_be312c85-4f00-41c6-ad45-e2c5239754b8.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319881839,
+            "position": 8,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_6cf54ebb-c120-4eaa-b976-42ff69888245.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_6cf54ebb-c120-4eaa-b976-42ff69888245.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319914607,
+            "position": 9,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-8__GBEN_ff147368-3762-41e8-acb2-c08e717f32b8.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-8__GBEN_ff147368-3762-41e8-acb2-c08e717f32b8.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555319947375,
+            "position": 10,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-9__GBEN_935dfa4c-a311-4375-b4b1-ad9c114cf0e6.jpg?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-9__GBEN_935dfa4c-a311-4375-b4b1-ad9c114cf0e6.jpg?v=1705480830",
+            "width": 4000
+          },
+          {
+            "alt": "ColorSwatch",
+            "id": 25555319619695,
+            "position": 11,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 204,
+              "width": 204,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP63ZP-A_black_iphone-15-black-select-202309_SW_COLOR.png?v=1705480830"
+            },
+            "aspect_ratio": 1,
+            "height": 204,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP63ZP-A_black_iphone-15-black-select-202309_SW_COLOR.png?v=1705480830",
+            "width": 204
+          },
+          {
+            "alt": null,
+            "id": 25328896966767,
+            "position": 12,
+            "preview_image": {
+              "aspect_ratio": 1.778,
+              "height": 1080,
+              "width": 1920,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/885156b4e6704a2d91e95af9a2eb43c8.thumbnail.0000000000.jpg?v=1701324040"
+            },
+            "aspect_ratio": 1.775,
+            "duration": 53000,
+            "media_type": "video",
+            "sources": [
+              {
+                "format": "mp4",
+                "height": 480,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/885156b4e6704a2d91e95af9a2eb43c8/885156b4e6704a2d91e95af9a2eb43c8.SD-480p-1.5Mbps-21354700.mp4",
+                "width": 852
+              },
+              {
+                "format": "mp4",
+                "height": 1080,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/885156b4e6704a2d91e95af9a2eb43c8/885156b4e6704a2d91e95af9a2eb43c8.HD-1080p-7.2Mbps-21354700.mp4",
+                "width": 1920
+              },
+              {
+                "format": "mp4",
+                "height": 720,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/885156b4e6704a2d91e95af9a2eb43c8/885156b4e6704a2d91e95af9a2eb43c8.HD-720p-4.5Mbps-21354700.mp4",
+                "width": 1280
+              },
+              {
+                "format": "m3u8",
+                "height": 1080,
+                "mime_type": "application/x-mpegURL",
+                "url": "https://cdn.shopify.com/videos/c/vp/885156b4e6704a2d91e95af9a2eb43c8/885156b4e6704a2d91e95af9a2eb43c8.m3u8",
+                "width": 1920
+              }
+            ]
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:24.672Z"
+    },
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 7192290263151,
+      "title": "iPhone 15 256GB Pink",
+      "handle": "iphone-15-mtp73zp-a",
+      "url": "https://www.machines.com.my/products/iphone-15-mtp73zp-a",
+      "api_url": "https://www.machines.com.my/products/iphone-15-mtp73zp-a.js",
+      "vendor": "Apple",
+      "product_type": "iPhone",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+      "published_at": "2024-01-23T00:35:33+08:00",
+      "created_at": "2023-11-30T14:01:05+08:00",
+      "updated_at": null,
+      "available": true,
+      "price": 349900,
+      "price_min": 349900,
+      "price_max": 349900,
+      "price_varies": false,
+      "compare_at_price": 349900,
+      "compare_at_price_min": 349900,
+      "compare_at_price_max": 349900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 41258260791407,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MTP73ZP/A",
+          "price": 349900,
+          "compare_at_price": 349900,
+          "available": true,
+          "barcode": "195949037153",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": true,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1_alt__GBEN_97da2cb9-8b89-4c91-9e60-3701985b7bed.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-2__GBEN_9f53a68f-8d98-435a-8fd1-5328c419e974.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-3__GBEN_54cd79b4-b1f1-40d6-aef7-770344468f43.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-4__GBEN_7e793585-df21-4f08-9e15-9efc09eb796a.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-5__GBEN_814f7553-a912-40cd-98c6-c590f0013c03.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_4b849cca-105e-4b65-bfbf-441bf1c872aa.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_bd23436f-96e8-457d-8b23-5009b8ad96ba.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-8__GBEN_b4ff4b17-58ca-44ae-a05e-d70bf4ba2a96.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-9__GBEN_e232763f-4824-4d17-9438-f69914e959a6.jpg?v=1705480845",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/MTP73ZP-A_pink_iphone-15-pink-select-202309_SW_COLOR.png?v=1705480845"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 7192290263151,
+        "title": "iPhone 15 256GB Pink",
+        "handle": "iphone-15-mtp73zp-a",
+        "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+        "published_at": "2024-01-23T00:35:33+08:00",
+        "created_at": "2023-11-30T14:01:05+08:00",
+        "vendor": "Apple",
+        "type": "iPhone",
+        "tags": [
+          "cansdd",
+          "Product Exclusion"
+        ],
+        "price": 349900,
+        "price_min": 349900,
+        "price_max": 349900,
+        "available": true,
+        "price_varies": false,
+        "compare_at_price": 349900,
+        "compare_at_price_min": 349900,
+        "compare_at_price_max": 349900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 41258260791407,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MTP73ZP/A",
+            "requires_shipping": true,
+            "taxable": true,
+            "featured_image": null,
+            "available": true,
+            "name": "iPhone 15 256GB Pink",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 349900,
+            "weight": 0,
+            "compare_at_price": 349900,
+            "inventory_quantity": 1,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": "195949037153",
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1_alt__GBEN_97da2cb9-8b89-4c91-9e60-3701985b7bed.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-2__GBEN_9f53a68f-8d98-435a-8fd1-5328c419e974.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-3__GBEN_54cd79b4-b1f1-40d6-aef7-770344468f43.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-4__GBEN_7e793585-df21-4f08-9e15-9efc09eb796a.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-5__GBEN_814f7553-a912-40cd-98c6-c590f0013c03.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_4b849cca-105e-4b65-bfbf-441bf1c872aa.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_bd23436f-96e8-457d-8b23-5009b8ad96ba.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-8__GBEN_b4ff4b17-58ca-44ae-a05e-d70bf4ba2a96.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-9__GBEN_e232763f-4824-4d17-9438-f69914e959a6.jpg?v=1705480845",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/MTP73ZP-A_pink_iphone-15-pink-select-202309_SW_COLOR.png?v=1705480845"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/iphone-15-mtp73zp-a",
+        "media": [
+          {
+            "alt": null,
+            "id": 25555315490927,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315523695,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1_alt__GBEN_97da2cb9-8b89-4c91-9e60-3701985b7bed.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1_alt__GBEN_97da2cb9-8b89-4c91-9e60-3701985b7bed.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315556463,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-2__GBEN_9f53a68f-8d98-435a-8fd1-5328c419e974.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-2__GBEN_9f53a68f-8d98-435a-8fd1-5328c419e974.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315589231,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-3__GBEN_54cd79b4-b1f1-40d6-aef7-770344468f43.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-3__GBEN_54cd79b4-b1f1-40d6-aef7-770344468f43.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315621999,
+            "position": 5,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-4__GBEN_7e793585-df21-4f08-9e15-9efc09eb796a.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-4__GBEN_7e793585-df21-4f08-9e15-9efc09eb796a.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315654767,
+            "position": 6,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-5__GBEN_814f7553-a912-40cd-98c6-c590f0013c03.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-5__GBEN_814f7553-a912-40cd-98c6-c590f0013c03.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315687535,
+            "position": 7,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_4b849cca-105e-4b65-bfbf-441bf1c872aa.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_4b849cca-105e-4b65-bfbf-441bf1c872aa.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315720303,
+            "position": 8,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_bd23436f-96e8-457d-8b23-5009b8ad96ba.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_bd23436f-96e8-457d-8b23-5009b8ad96ba.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315753071,
+            "position": 9,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-8__GBEN_b4ff4b17-58ca-44ae-a05e-d70bf4ba2a96.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-8__GBEN_b4ff4b17-58ca-44ae-a05e-d70bf4ba2a96.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555315785839,
+            "position": 10,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-9__GBEN_e232763f-4824-4d17-9438-f69914e959a6.jpg?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-9__GBEN_e232763f-4824-4d17-9438-f69914e959a6.jpg?v=1705480845",
+            "width": 4000
+          },
+          {
+            "alt": "ColorSwatch",
+            "id": 25555315458159,
+            "position": 11,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 204,
+              "width": 204,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP73ZP-A_pink_iphone-15-pink-select-202309_SW_COLOR.png?v=1705480845"
+            },
+            "aspect_ratio": 1,
+            "height": 204,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP73ZP-A_pink_iphone-15-pink-select-202309_SW_COLOR.png?v=1705480845",
+            "width": 204
+          },
+          {
+            "alt": null,
+            "id": 25328904994927,
+            "position": 12,
+            "preview_image": {
+              "aspect_ratio": 1.778,
+              "height": 1080,
+              "width": 1920,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/b99fa1c7132642839be02da1c384e594.thumbnail.0000000000.jpg?v=1701324191"
+            },
+            "aspect_ratio": 1.775,
+            "duration": 53000,
+            "media_type": "video",
+            "sources": [
+              {
+                "format": "mp4",
+                "height": 480,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/b99fa1c7132642839be02da1c384e594/b99fa1c7132642839be02da1c384e594.SD-480p-1.5Mbps-21354819.mp4",
+                "width": 852
+              },
+              {
+                "format": "mp4",
+                "height": 1080,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/b99fa1c7132642839be02da1c384e594/b99fa1c7132642839be02da1c384e594.HD-1080p-7.2Mbps-21354819.mp4",
+                "width": 1920
+              },
+              {
+                "format": "mp4",
+                "height": 720,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/b99fa1c7132642839be02da1c384e594/b99fa1c7132642839be02da1c384e594.HD-720p-4.5Mbps-21354819.mp4",
+                "width": 1280
+              },
+              {
+                "format": "m3u8",
+                "height": 1080,
+                "mime_type": "application/x-mpegURL",
+                "url": "https://cdn.shopify.com/videos/c/vp/b99fa1c7132642839be02da1c384e594/b99fa1c7132642839be02da1c384e594.m3u8",
+                "width": 1920
+              }
+            ]
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:25.979Z"
+    },
+    {
+      "schema_version": "1.1",
+      "source": "machines.com.my",
+      "id": 7192291836015,
+      "title": "iPhone 15 128GB Black",
+      "handle": "iphone-15-mtp03zp-a",
+      "url": "https://www.machines.com.my/products/iphone-15-mtp03zp-a",
+      "api_url": "https://www.machines.com.my/products/iphone-15-mtp03zp-a.js",
+      "vendor": "Apple",
+      "product_type": "iPhone",
+      "tags": [
+        "cansdd",
+        "Product Exclusion"
+      ],
+      "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+      "published_at": "2024-01-23T00:35:32+08:00",
+      "created_at": "2023-11-30T14:02:20+08:00",
+      "updated_at": null,
+      "available": true,
+      "price": 319900,
+      "price_min": 319900,
+      "price_max": 319900,
+      "price_varies": false,
+      "compare_at_price": 319900,
+      "compare_at_price_min": 319900,
+      "compare_at_price_max": 319900,
+      "compare_at_price_varies": false,
+      "currency": "MYR",
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 41258268426351,
+          "title": "Default Title",
+          "public_title": null,
+          "sku": "MTP03ZP/A",
+          "price": 319900,
+          "compare_at_price": 319900,
+          "available": true,
+          "barcode": "195949036071",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "weight": 0,
+          "weight_unit": null,
+          "grams": null,
+          "taxable": true,
+          "requires_shipping": true,
+          "featured_image": null
+        }
+      ],
+      "images": [
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN_136f6af4-3928-4a1c-a8ca-4bd0b7a647bd.jpg?v=1705480739",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1_alt__GBEN_6e37cfb2-0cc0-416f-b79d-8939013ad602.jpg?v=1705480739",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-2__GBEN_da081615-1409-4109-9ebb-a8240147ddad.jpg?v=1705480739",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-3__GBEN_220e2595-e1dd-4a2d-937e-636bf464b7ce.jpg?v=1705480739",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-4__GBEN_eaf00600-d97f-4223-b7b4-f3d6ec7614d9.jpg?v=1705480739",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-5__GBEN_3b515e76-aa75-422e-a35e-7eceb9954850.jpg?v=1705480739",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_f1b3be1c-5713-4c58-857c-08de56348b65.jpg?v=1705480739",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_84897831-2b23-4384-8094-f75597d57e75.jpg?v=1705480769",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-8__GBEN_8da278bb-40de-48c1-8e25-158c063102ad.jpg?v=1705480769",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-9__GBEN_a6c83f5a-7663-4e29-90a3-0ca5867b7ca1.jpg?v=1705480769",
+        "//cdn.shopify.com/s/files/1/1043/3082/products/MTP03ZP-A_black_iphone-15-black-select-202309_SW_COLOR.png?v=1705480769"
+      ],
+      "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN_136f6af4-3928-4a1c-a8ca-4bd0b7a647bd.jpg?v=1705480739",
+      "requires_selling_plan": false,
+      "selling_plan_groups": [],
+      "shopify": {
+        "id": 7192291836015,
+        "title": "iPhone 15 128GB Black",
+        "handle": "iphone-15-mtp03zp-a",
+        "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+        "published_at": "2024-01-23T00:35:32+08:00",
+        "created_at": "2023-11-30T14:02:20+08:00",
+        "vendor": "Apple",
+        "type": "iPhone",
+        "tags": [
+          "cansdd",
+          "Product Exclusion"
+        ],
+        "price": 319900,
+        "price_min": 319900,
+        "price_max": 319900,
+        "available": true,
+        "price_varies": false,
+        "compare_at_price": 319900,
+        "compare_at_price_min": 319900,
+        "compare_at_price_max": 319900,
+        "compare_at_price_varies": false,
+        "variants": [
+          {
+            "id": 41258268426351,
+            "title": "Default Title",
+            "option1": "Default Title",
+            "option2": null,
+            "option3": null,
+            "sku": "MTP03ZP/A",
+            "requires_shipping": true,
+            "taxable": true,
+            "featured_image": null,
+            "available": true,
+            "name": "iPhone 15 128GB Black",
+            "public_title": null,
+            "options": [
+              "Default Title"
+            ],
+            "price": 319900,
+            "weight": 0,
+            "compare_at_price": 319900,
+            "inventory_quantity": 4,
+            "inventory_management": "shopify",
+            "inventory_policy": "deny",
+            "barcode": "195949036071",
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "quantity_price_breaks": [],
+            "requires_selling_plan": false,
+            "selling_plan_allocations": []
+          }
+        ],
+        "images": [
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN_136f6af4-3928-4a1c-a8ca-4bd0b7a647bd.jpg?v=1705480739",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1_alt__GBEN_6e37cfb2-0cc0-416f-b79d-8939013ad602.jpg?v=1705480739",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-2__GBEN_da081615-1409-4109-9ebb-a8240147ddad.jpg?v=1705480739",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-3__GBEN_220e2595-e1dd-4a2d-937e-636bf464b7ce.jpg?v=1705480739",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-4__GBEN_eaf00600-d97f-4223-b7b4-f3d6ec7614d9.jpg?v=1705480739",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-5__GBEN_3b515e76-aa75-422e-a35e-7eceb9954850.jpg?v=1705480739",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_f1b3be1c-5713-4c58-857c-08de56348b65.jpg?v=1705480739",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_84897831-2b23-4384-8094-f75597d57e75.jpg?v=1705480769",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-8__GBEN_8da278bb-40de-48c1-8e25-158c063102ad.jpg?v=1705480769",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-9__GBEN_a6c83f5a-7663-4e29-90a3-0ca5867b7ca1.jpg?v=1705480769",
+          "//cdn.shopify.com/s/files/1/1043/3082/products/MTP03ZP-A_black_iphone-15-black-select-202309_SW_COLOR.png?v=1705480769"
+        ],
+        "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN_136f6af4-3928-4a1c-a8ca-4bd0b7a647bd.jpg?v=1705480739",
+        "options": [
+          {
+            "name": "Title",
+            "position": 1,
+            "values": [
+              "Default Title"
+            ]
+          }
+        ],
+        "url": "/products/iphone-15-mtp03zp-a",
+        "media": [
+          {
+            "alt": null,
+            "id": 25555314442351,
+            "position": 1,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN_136f6af4-3928-4a1c-a8ca-4bd0b7a647bd.jpg?v=1705480739"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1__GBEN_136f6af4-3928-4a1c-a8ca-4bd0b7a647bd.jpg?v=1705480739",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314475119,
+            "position": 2,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1_alt__GBEN_6e37cfb2-0cc0-416f-b79d-8939013ad602.jpg?v=1705480739"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-1_alt__GBEN_6e37cfb2-0cc0-416f-b79d-8939013ad602.jpg?v=1705480739",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314507887,
+            "position": 3,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-2__GBEN_da081615-1409-4109-9ebb-a8240147ddad.jpg?v=1705480739"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-2__GBEN_da081615-1409-4109-9ebb-a8240147ddad.jpg?v=1705480739",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314540655,
+            "position": 4,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-3__GBEN_220e2595-e1dd-4a2d-937e-636bf464b7ce.jpg?v=1705480739"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-3__GBEN_220e2595-e1dd-4a2d-937e-636bf464b7ce.jpg?v=1705480739",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314573423,
+            "position": 5,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-4__GBEN_eaf00600-d97f-4223-b7b4-f3d6ec7614d9.jpg?v=1705480739"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-4__GBEN_eaf00600-d97f-4223-b7b4-f3d6ec7614d9.jpg?v=1705480739",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314606191,
+            "position": 6,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-5__GBEN_3b515e76-aa75-422e-a35e-7eceb9954850.jpg?v=1705480739"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-5__GBEN_3b515e76-aa75-422e-a35e-7eceb9954850.jpg?v=1705480739",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314638959,
+            "position": 7,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_f1b3be1c-5713-4c58-857c-08de56348b65.jpg?v=1705480739"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_f1b3be1c-5713-4c58-857c-08de56348b65.jpg?v=1705480739",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314671727,
+            "position": 8,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_84897831-2b23-4384-8094-f75597d57e75.jpg?v=1705480769"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_84897831-2b23-4384-8094-f75597d57e75.jpg?v=1705480769",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314704495,
+            "position": 9,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-8__GBEN_8da278bb-40de-48c1-8e25-158c063102ad.jpg?v=1705480769"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-8__GBEN_8da278bb-40de-48c1-8e25-158c063102ad.jpg?v=1705480769",
+            "width": 4000
+          },
+          {
+            "alt": null,
+            "id": 25555314737263,
+            "position": 10,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 4000,
+              "width": 4000,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-9__GBEN_a6c83f5a-7663-4e29-90a3-0ca5867b7ca1.jpg?v=1705480769"
+            },
+            "aspect_ratio": 1,
+            "height": 4000,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Black_PDP_Image_Position-9__GBEN_a6c83f5a-7663-4e29-90a3-0ca5867b7ca1.jpg?v=1705480769",
+            "width": 4000
+          },
+          {
+            "alt": "ColorSwatch",
+            "id": 25555314409583,
+            "position": 11,
+            "preview_image": {
+              "aspect_ratio": 1,
+              "height": 204,
+              "width": 204,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP03ZP-A_black_iphone-15-black-select-202309_SW_COLOR.png?v=1705480769"
+            },
+            "aspect_ratio": 1,
+            "height": 204,
+            "media_type": "image",
+            "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP03ZP-A_black_iphone-15-black-select-202309_SW_COLOR.png?v=1705480769",
+            "width": 204
+          },
+          {
+            "alt": null,
+            "id": 25328908992623,
+            "position": 12,
+            "preview_image": {
+              "aspect_ratio": 1.778,
+              "height": 1080,
+              "width": 1920,
+              "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/1ed24e4dcdb445d986169a8cc711b2b1.thumbnail.0000000000.jpg?v=1701324259"
+            },
+            "aspect_ratio": 1.775,
+            "duration": 53000,
+            "media_type": "video",
+            "sources": [
+              {
+                "format": "mp4",
+                "height": 480,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/1ed24e4dcdb445d986169a8cc711b2b1/1ed24e4dcdb445d986169a8cc711b2b1.SD-480p-1.5Mbps-21354858.mp4",
+                "width": 852
+              },
+              {
+                "format": "mp4",
+                "height": 1080,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/1ed24e4dcdb445d986169a8cc711b2b1/1ed24e4dcdb445d986169a8cc711b2b1.HD-1080p-7.2Mbps-21354858.mp4",
+                "width": 1920
+              },
+              {
+                "format": "mp4",
+                "height": 720,
+                "mime_type": "video/mp4",
+                "url": "https://cdn.shopify.com/videos/c/vp/1ed24e4dcdb445d986169a8cc711b2b1/1ed24e4dcdb445d986169a8cc711b2b1.HD-720p-4.5Mbps-21354858.mp4",
+                "width": 1280
+              },
+              {
+                "format": "m3u8",
+                "height": 1080,
+                "mime_type": "application/x-mpegURL",
+                "url": "https://cdn.shopify.com/videos/c/vp/1ed24e4dcdb445d986169a8cc711b2b1/1ed24e4dcdb445d986169a8cc711b2b1.m3u8",
+                "width": 1920
+              }
+            ]
+          }
+        ],
+        "requires_selling_plan": false,
+        "selling_plan_groups": []
+      },
+      "scraped_at": "2026-12-09T06:32:27.257Z"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 4585159655535,
+  "title": "MagSafe Duo Charger",
+  "handle": "magsafe-duo-charger",
+  "url": "https://www.machines.com.my/products/magsafe-duo-charger",
+  "api_url": "https://www.machines.com.my/products/magsafe-duo-charger.js",
+  "vendor": "Machines",
+  "product_type": "Apple Watch Accessories",
+  "tags": [
+    "Accessories",
+    "All products",
+    "Apple Watch Accessories",
+    "cansdd",
+    "iPhone Accessories",
+    "MagSafe Accs",
+    "Non-PPT",
+    "NOSPLIT",
+    "OLD",
+    "pickup",
+    "Pickup only",
+    "pickuponly",
+    "Power & Cables"
+  ],
+  "description": "<p>The MagSafe Duo Charger conveniently charges your compatible iPhone, Apple Watch, Wireless Charging Case for AirPods, and other Qi-certified devices. Just place your devices on the charger and a steady, efficient charge begins on contact.</p>\n<p>The charger folds together neatly so you can easily take it with you wherever you go. Recommended: 20W USB-C Power Adapter (sold separately)</p>\n<p><b>What’s in the Box</b></p>\n<ul>\n<li>MagSafe Duo Charger</li>\n<li>USB-C to Lightning Cable (1 m)</li>\n</ul>",
+  "published_at": "2026-12-07T08:08:21+08:00",
+  "created_at": "2020-11-12T10:22:00+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 69900,
+  "price_min": 69900,
+  "price_max": 69900,
+  "price_varies": false,
+  "compare_at_price": 69900,
+  "compare_at_price_min": 69900,
+  "compare_at_price_max": 69900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 32195736174703,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHXF3ZA/A",
+      "price": 69900,
+      "compare_at_price": 69900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": false,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-02.jpg?v=1605150609",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-03.jpg?v=1605150609",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-04.jpg?v=1605150609"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 4585159655535,
+    "title": "MagSafe Duo Charger",
+    "handle": "magsafe-duo-charger",
+    "description": "<p>The MagSafe Duo Charger conveniently charges your compatible iPhone, Apple Watch, Wireless Charging Case for AirPods, and other Qi-certified devices. Just place your devices on the charger and a steady, efficient charge begins on contact.</p>\n<p>The charger folds together neatly so you can easily take it with you wherever you go. Recommended: 20W USB-C Power Adapter (sold separately)</p>\n<p><b>What’s in the Box</b></p>\n<ul>\n<li>MagSafe Duo Charger</li>\n<li>USB-C to Lightning Cable (1 m)</li>\n</ul>",
+    "published_at": "2026-12-07T08:08:21+08:00",
+    "created_at": "2020-11-12T10:22:00+08:00",
+    "vendor": "Machines",
+    "type": "Apple Watch Accessories",
+    "tags": [
+      "Accessories",
+      "All products",
+      "Apple Watch Accessories",
+      "cansdd",
+      "iPhone Accessories",
+      "MagSafe Accs",
+      "Non-PPT",
+      "NOSPLIT",
+      "OLD",
+      "pickup",
+      "Pickup only",
+      "pickuponly",
+      "Power & Cables"
+    ],
+    "price": 69900,
+    "price_min": 69900,
+    "price_max": 69900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 69900,
+    "compare_at_price_min": 69900,
+    "compare_at_price_max": 69900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 32195736174703,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHXF3ZA/A",
+        "requires_shipping": true,
+        "taxable": false,
+        "featured_image": null,
+        "available": true,
+        "name": "MagSafe Duo Charger",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 69900,
+        "weight": 0,
+        "compare_at_price": 69900,
+        "inventory_quantity": 11,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-02.jpg?v=1605150609",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-03.jpg?v=1605150609",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-04.jpg?v=1605150609"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magsafe-duo-charger",
+    "media": [
+      {
+        "alt": null,
+        "id": 6883497345135,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-01.jpg?v=1605150607",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 6883497443439,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-02.jpg?v=1605150609"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-02.jpg?v=1605150609",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 6883497410671,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-03.jpg?v=1605150609"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-03.jpg?v=1605150609",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 6883497377903,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-04.jpg?v=1605150609"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Duo-MagSafe-04.jpg?v=1605150609",
+        "width": 800
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-09T06:32:20.825Z"
+}

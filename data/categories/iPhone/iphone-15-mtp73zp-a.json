@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7192290263151,
+  "title": "iPhone 15 256GB Pink",
+  "handle": "iphone-15-mtp73zp-a",
+  "url": "https://www.machines.com.my/products/iphone-15-mtp73zp-a",
+  "api_url": "https://www.machines.com.my/products/iphone-15-mtp73zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+  "published_at": "2024-01-23T00:35:33+08:00",
+  "created_at": "2023-11-30T14:01:05+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 349900,
+  "price_min": 349900,
+  "price_max": 349900,
+  "price_varies": false,
+  "compare_at_price": 349900,
+  "compare_at_price_min": 349900,
+  "compare_at_price_max": 349900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41258260791407,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MTP73ZP/A",
+      "price": 349900,
+      "compare_at_price": 349900,
+      "available": true,
+      "barcode": "195949037153",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1_alt__GBEN_97da2cb9-8b89-4c91-9e60-3701985b7bed.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-2__GBEN_9f53a68f-8d98-435a-8fd1-5328c419e974.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-3__GBEN_54cd79b4-b1f1-40d6-aef7-770344468f43.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-4__GBEN_7e793585-df21-4f08-9e15-9efc09eb796a.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-5__GBEN_814f7553-a912-40cd-98c6-c590f0013c03.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_4b849cca-105e-4b65-bfbf-441bf1c872aa.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_bd23436f-96e8-457d-8b23-5009b8ad96ba.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-8__GBEN_b4ff4b17-58ca-44ae-a05e-d70bf4ba2a96.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-9__GBEN_e232763f-4824-4d17-9438-f69914e959a6.jpg?v=1705480845",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTP73ZP-A_pink_iphone-15-pink-select-202309_SW_COLOR.png?v=1705480845"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7192290263151,
+    "title": "iPhone 15 256GB Pink",
+    "handle": "iphone-15-mtp73zp-a",
+    "description": "<p>iPhone 15 brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+    "published_at": "2024-01-23T00:35:33+08:00",
+    "created_at": "2023-11-30T14:01:05+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 349900,
+    "price_min": 349900,
+    "price_max": 349900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 349900,
+    "compare_at_price_min": 349900,
+    "compare_at_price_max": 349900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41258260791407,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MTP73ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 15 256GB Pink",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 349900,
+        "weight": 0,
+        "compare_at_price": 349900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949037153",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1_alt__GBEN_97da2cb9-8b89-4c91-9e60-3701985b7bed.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-2__GBEN_9f53a68f-8d98-435a-8fd1-5328c419e974.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-3__GBEN_54cd79b4-b1f1-40d6-aef7-770344468f43.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-4__GBEN_7e793585-df21-4f08-9e15-9efc09eb796a.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-5__GBEN_814f7553-a912-40cd-98c6-c590f0013c03.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_4b849cca-105e-4b65-bfbf-441bf1c872aa.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_bd23436f-96e8-457d-8b23-5009b8ad96ba.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-8__GBEN_b4ff4b17-58ca-44ae-a05e-d70bf4ba2a96.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-9__GBEN_e232763f-4824-4d17-9438-f69914e959a6.jpg?v=1705480845",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTP73ZP-A_pink_iphone-15-pink-select-202309_SW_COLOR.png?v=1705480845"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-15-mtp73zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555315490927,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1__GBEN.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315523695,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1_alt__GBEN_97da2cb9-8b89-4c91-9e60-3701985b7bed.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-1_alt__GBEN_97da2cb9-8b89-4c91-9e60-3701985b7bed.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315556463,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-2__GBEN_9f53a68f-8d98-435a-8fd1-5328c419e974.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-2__GBEN_9f53a68f-8d98-435a-8fd1-5328c419e974.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315589231,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-3__GBEN_54cd79b4-b1f1-40d6-aef7-770344468f43.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-3__GBEN_54cd79b4-b1f1-40d6-aef7-770344468f43.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315621999,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-4__GBEN_7e793585-df21-4f08-9e15-9efc09eb796a.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-4__GBEN_7e793585-df21-4f08-9e15-9efc09eb796a.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315654767,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-5__GBEN_814f7553-a912-40cd-98c6-c590f0013c03.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-5__GBEN_814f7553-a912-40cd-98c6-c590f0013c03.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315687535,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_4b849cca-105e-4b65-bfbf-441bf1c872aa.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_4b849cca-105e-4b65-bfbf-441bf1c872aa.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315720303,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_bd23436f-96e8-457d-8b23-5009b8ad96ba.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_bd23436f-96e8-457d-8b23-5009b8ad96ba.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315753071,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-8__GBEN_b4ff4b17-58ca-44ae-a05e-d70bf4ba2a96.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-8__GBEN_b4ff4b17-58ca-44ae-a05e-d70bf4ba2a96.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555315785839,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-9__GBEN_e232763f-4824-4d17-9438-f69914e959a6.jpg?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pink_PDP_Image_Position-9__GBEN_e232763f-4824-4d17-9438-f69914e959a6.jpg?v=1705480845",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555315458159,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP73ZP-A_pink_iphone-15-pink-select-202309_SW_COLOR.png?v=1705480845"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTP73ZP-A_pink_iphone-15-pink-select-202309_SW_COLOR.png?v=1705480845",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25328904994927,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/b99fa1c7132642839be02da1c384e594.thumbnail.0000000000.jpg?v=1701324191"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 53000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/b99fa1c7132642839be02da1c384e594/b99fa1c7132642839be02da1c384e594.SD-480p-1.5Mbps-21354819.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/b99fa1c7132642839be02da1c384e594/b99fa1c7132642839be02da1c384e594.HD-1080p-7.2Mbps-21354819.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/b99fa1c7132642839be02da1c384e594/b99fa1c7132642839be02da1c384e594.HD-720p-4.5Mbps-21354819.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/b99fa1c7132642839be02da1c384e594/b99fa1c7132642839be02da1c384e594.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-09T06:32:25.979Z"
+}

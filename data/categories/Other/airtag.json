@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 6565853560943,
+  "title": "AirTag 1st Generation",
+  "handle": "airtag",
+  "url": "https://www.machines.com.my/products/airtag",
+  "api_url": "https://www.machines.com.my/products/airtag.js",
+  "vendor": "Apple",
+  "product_type": "AirTag",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>AirTag. Keep track of your keys, wallet, luggage, backpack, and more, all in the Find My app. Play a sound on the built-in speaker, or say “Hey Siri, find my gym bag.” With select iPhone models, Precision Finding can lead you right to your nearby AirTag.If it’s farther away, hundreds of millions of Apple devices in the Find My network can help track it down. All anonymously and encrypted for privacy.</p>",
+  "published_at": "2024-01-23T00:35:51+08:00",
+  "created_at": "2021-04-22T10:13:05+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 10400,
+  "price_min": 10400,
+  "price_max": 10400,
+  "price_varies": false,
+  "compare_at_price": 13900,
+  "compare_at_price_min": 13900,
+  "compare_at_price_max": 13900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41346992177263,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MX532ZP/A",
+      "price": 10400,
+      "compare_at_price": 13900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-2__WWEN_e79c9e83-e6d8-4bbb-9973-845cfd33560e.jpg?v=1705407851",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-3__WWEN_e2dafcac-9ac6-4a20-92cb-2847593f3183.jpg?v=1705407851",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-4__WWEN_86045799-563e-4fec-a099-5b37e7368214.jpg?v=1705407851",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-5__WWEN_2f3dc9e6-83db-4c98-84b3-49762c97472f.jpg?v=1705407851",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-6__EAEN_017d6907-0944-4356-b819-1fb943bd9307.jpg?v=1705407851",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-7__WWEN_f5d4cf72-b626-4eef-acb8-5fdb2e3adbfc.jpg?v=1705407851",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-8__WWEN_b0d8fdf7-a1dd-4c27-afe7-60c03a54e93d.jpg?v=1705407851"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 6565853560943,
+    "title": "AirTag 1st Generation",
+    "handle": "airtag",
+    "description": "<p>AirTag. Keep track of your keys, wallet, luggage, backpack, and more, all in the Find My app. Play a sound on the built-in speaker, or say “Hey Siri, find my gym bag.” With select iPhone models, Precision Finding can lead you right to your nearby AirTag.If it’s farther away, hundreds of millions of Apple devices in the Find My network can help track it down. All anonymously and encrypted for privacy.</p>",
+    "published_at": "2024-01-23T00:35:51+08:00",
+    "created_at": "2021-04-22T10:13:05+08:00",
+    "vendor": "Apple",
+    "type": "AirTag",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 10400,
+    "price_min": 10400,
+    "price_max": 10400,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 13900,
+    "compare_at_price_min": 13900,
+    "compare_at_price_max": 13900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41346992177263,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MX532ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirTag 1st Generation",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 10400,
+        "weight": 0,
+        "compare_at_price": 13900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-2__WWEN_e79c9e83-e6d8-4bbb-9973-845cfd33560e.jpg?v=1705407851",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-3__WWEN_e2dafcac-9ac6-4a20-92cb-2847593f3183.jpg?v=1705407851",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-4__WWEN_86045799-563e-4fec-a099-5b37e7368214.jpg?v=1705407851",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-5__WWEN_2f3dc9e6-83db-4c98-84b3-49762c97472f.jpg?v=1705407851",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-6__EAEN_017d6907-0944-4356-b819-1fb943bd9307.jpg?v=1705407851",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-7__WWEN_f5d4cf72-b626-4eef-acb8-5fdb2e3adbfc.jpg?v=1705407851",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-8__WWEN_b0d8fdf7-a1dd-4c27-afe7-60c03a54e93d.jpg?v=1705407851"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airtag",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554711642223,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 360,
+          "width": 360,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851"
+        },
+        "aspect_ratio": 1,
+        "height": 360,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_1_360x_34105217-add8-4322-8a96-eb83de0da0f2.webp?v=1705407851",
+        "width": 360
+      },
+      {
+        "alt": null,
+        "id": 25554711674991,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-2__WWEN_e79c9e83-e6d8-4bbb-9973-845cfd33560e.jpg?v=1705407851"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-2__WWEN_e79c9e83-e6d8-4bbb-9973-845cfd33560e.jpg?v=1705407851",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554711707759,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-3__WWEN_e2dafcac-9ac6-4a20-92cb-2847593f3183.jpg?v=1705407851"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-3__WWEN_e2dafcac-9ac6-4a20-92cb-2847593f3183.jpg?v=1705407851",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554711740527,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-4__WWEN_86045799-563e-4fec-a099-5b37e7368214.jpg?v=1705407851"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-4__WWEN_86045799-563e-4fec-a099-5b37e7368214.jpg?v=1705407851",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554711773295,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-5__WWEN_2f3dc9e6-83db-4c98-84b3-49762c97472f.jpg?v=1705407851"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-5__WWEN_2f3dc9e6-83db-4c98-84b3-49762c97472f.jpg?v=1705407851",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554711806063,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-6__EAEN_017d6907-0944-4356-b819-1fb943bd9307.jpg?v=1705407851"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-6__EAEN_017d6907-0944-4356-b819-1fb943bd9307.jpg?v=1705407851",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554711838831,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-7__WWEN_f5d4cf72-b626-4eef-acb8-5fdb2e3adbfc.jpg?v=1705407851"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-7__WWEN_f5d4cf72-b626-4eef-acb8-5fdb2e3adbfc.jpg?v=1705407851",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554711871599,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-8__WWEN_b0d8fdf7-a1dd-4c27-afe7-60c03a54e93d.jpg?v=1705407851"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirTag_PDP_Image_Position-8__WWEN_b0d8fdf7-a1dd-4c27-afe7-60c03a54e93d.jpg?v=1705407851",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-09T06:32:22.103Z"
+}

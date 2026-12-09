@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 4577499545711,
+  "title": "MagSafe Charger",
+  "handle": "magsafe",
+  "url": "https://www.machines.com.my/products/magsafe",
+  "api_url": "https://www.machines.com.my/products/magsafe.js",
+  "vendor": "Apple",
+  "product_type": "Charger",
+  "tags": [
+    "Accessories",
+    "cansdd",
+    "express",
+    "Express Delivery",
+    "expressdelivery",
+    "iPhone Accessories",
+    "iphone12accessories",
+    "iphone12accs",
+    "MagSafe Accs",
+    "Non-PPT",
+    "NOSPLIT",
+    "OLD",
+    "pick-up",
+    "pickup",
+    "Pickup only",
+    "pickuponly",
+    "Power & Cables",
+    "Product Exclusion",
+    "same day delivery",
+    "sdd"
+  ],
+  "description": "<p class=\"p1\" data-mce-fragment=\"1\"><span class=\"s1\" data-mce-fragment=\"1\">Charge faster and easier with MagSafe wireless chargers that align perfectly every time. And choose from a beautiful range of cases and wallets that snap on, just like that. When you attach a MagSafe accessory,  iPhone recognises it instantly, for an effortless connection to your device.</span></p>\n<p class=\"p1\"><span class=\"s1\"><b>Feature</b></span></p>\n<ul class=\"ul1\">\n<li class=\"li1\">\n<span class=\"s2\"></span><span class=\"s1\">Compatible with iPhone 12 mini, iPhone 12, iPhone 12 Pro, iPhone 12 Pro Max iPhone 13, iPhone 13 mini, iPhone 13 Pro and iPhone 13 Pro Max</span>\n</li>\n<li class=\"li2\">\n<span class=\"s2\"></span><span class=\"s1\">Faster wireless charging with magnetic alignment</span>\n</li>\n<li class=\"li2\">\n<span class=\"s2\"></span><span class=\"s1\">100% recycled rare earth elements in magnets</span>\n</li>\n</ul>",
+  "published_at": "2026-01-15T10:21:03+08:00",
+  "created_at": "2020-10-21T14:59:00+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 21900,
+  "price_min": 21900,
+  "price_max": 21900,
+  "price_varies": false,
+  "compare_at_price": 21900,
+  "compare_at_price_min": 21900,
+  "compare_at_price_max": 21900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 32158005756015,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MX6X3ZA/A",
+      "price": 21900,
+      "compare_at_price": 21900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-02.jpg?v=1603280269",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-03.jpg?v=1603280269",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-04.jpg?v=1603280270"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 4577499545711,
+    "title": "MagSafe Charger",
+    "handle": "magsafe",
+    "description": "<p class=\"p1\" data-mce-fragment=\"1\"><span class=\"s1\" data-mce-fragment=\"1\">Charge faster and easier with MagSafe wireless chargers that align perfectly every time. And choose from a beautiful range of cases and wallets that snap on, just like that. When you attach a MagSafe accessory,  iPhone recognises it instantly, for an effortless connection to your device.</span></p>\n<p class=\"p1\"><span class=\"s1\"><b>Feature</b></span></p>\n<ul class=\"ul1\">\n<li class=\"li1\">\n<span class=\"s2\"></span><span class=\"s1\">Compatible with iPhone 12 mini, iPhone 12, iPhone 12 Pro, iPhone 12 Pro Max iPhone 13, iPhone 13 mini, iPhone 13 Pro and iPhone 13 Pro Max</span>\n</li>\n<li class=\"li2\">\n<span class=\"s2\"></span><span class=\"s1\">Faster wireless charging with magnetic alignment</span>\n</li>\n<li class=\"li2\">\n<span class=\"s2\"></span><span class=\"s1\">100% recycled rare earth elements in magnets</span>\n</li>\n</ul>",
+    "published_at": "2026-01-15T10:21:03+08:00",
+    "created_at": "2020-10-21T14:59:00+08:00",
+    "vendor": "Apple",
+    "type": "Charger",
+    "tags": [
+      "Accessories",
+      "cansdd",
+      "express",
+      "Express Delivery",
+      "expressdelivery",
+      "iPhone Accessories",
+      "iphone12accessories",
+      "iphone12accs",
+      "MagSafe Accs",
+      "Non-PPT",
+      "NOSPLIT",
+      "OLD",
+      "pick-up",
+      "pickup",
+      "Pickup only",
+      "pickuponly",
+      "Power & Cables",
+      "Product Exclusion",
+      "same day delivery",
+      "sdd"
+    ],
+    "price": 21900,
+    "price_min": 21900,
+    "price_max": 21900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 21900,
+    "compare_at_price_min": 21900,
+    "compare_at_price_max": 21900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 32158005756015,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MX6X3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "MagSafe Charger",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 21900,
+        "weight": 0,
+        "compare_at_price": 21900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-02.jpg?v=1603280269",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-03.jpg?v=1603280269",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-04.jpg?v=1603280270"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magsafe",
+    "media": [
+      {
+        "alt": null,
+        "id": 6829029621871,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-01.jpg?v=1603280269",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 6829029589103,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-02.jpg?v=1603280269"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-02.jpg?v=1603280269",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 6829029556335,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-03.jpg?v=1603280269"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-03.jpg?v=1603280269",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 6829029523567,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-04.jpg?v=1603280270"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MagSafe_Changer-PDP-04.jpg?v=1603280270",
+        "width": 800
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-09T06:32:19.541Z"
+}
