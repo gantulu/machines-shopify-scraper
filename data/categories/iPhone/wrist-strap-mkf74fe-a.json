@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511096066159,
+  "title": "Wrist Strap – Burgundy",
+  "handle": "wrist-strap-mkf74fe-a",
+  "url": "https://www.machines.com.my/products/wrist-strap-mkf74fe-a",
+  "api_url": "https://www.machines.com.my/products/wrist-strap-mkf74fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Wrist Strap",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "The Wrist Strap is designed to attach to selected Apple iPhone cases and AirPods Pro for a convenient and hands-free way to carry these products. Beautifully crafted from 100 per cent recycled PET yarns, the strap is comfortable to wear on your wrist all day. Embedded flexible magnets keep the strap neatly aligned. Compatible iPhone 18 Pro and iPhone 18 Pro Max cases: TechWoven Case with MagSafe Silicone Case with MagSafe Clear Case with MagSafe Compatible iPhone Air cases: iPhone Air Bumper iPhone Air Case with MagSafe Compatible iPhone 17 cases: Silicone Case with MagSafe Compatible iPhone 17e cases: Silicone Case with MagSafe Compatible AirPods Pro case: AirPods Pro 2 or later Length: 391 mm (15.4 inches)",
+  "published_at": "2026-09-10T07:17:32+08:00",
+  "created_at": "2026-09-10T03:37:58+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 12900,
+  "price_min": 12900,
+  "price_max": 12900,
+  "price_varies": false,
+  "compare_at_price": 12900,
+  "compare_at_price_min": 12900,
+  "compare_at_price_max": 12900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260368375919,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKF74FE/A",
+      "price": 12900,
+      "compare_at_price": 12900,
+      "available": true,
+      "barcode": "195951381954",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320156_m_jpeg_1.jpg?v=1788982681",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320153_m_jpeg_1.jpg?v=1788982680",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320154_m_jpeg_1.jpg?v=1788982680",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320155_m_jpeg_1.jpg?v=1788982680"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320156_m_jpeg_1.jpg?v=1788982681",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511096066159,
+    "title": "Wrist Strap – Burgundy",
+    "handle": "wrist-strap-mkf74fe-a",
+    "description": "The Wrist Strap is designed to attach to selected Apple iPhone cases and AirPods Pro for a convenient and hands-free way to carry these products. Beautifully crafted from 100 per cent recycled PET yarns, the strap is comfortable to wear on your wrist all day. Embedded flexible magnets keep the strap neatly aligned. Compatible iPhone 18 Pro and iPhone 18 Pro Max cases: TechWoven Case with MagSafe Silicone Case with MagSafe Clear Case with MagSafe Compatible iPhone Air cases: iPhone Air Bumper iPhone Air Case with MagSafe Compatible iPhone 17 cases: Silicone Case with MagSafe Compatible iPhone 17e cases: Silicone Case with MagSafe Compatible AirPods Pro case: AirPods Pro 2 or later Length: 391 mm (15.4 inches)",
+    "published_at": "2026-09-10T07:17:32+08:00",
+    "created_at": "2026-09-10T03:37:58+08:00",
+    "vendor": "Apple",
+    "type": "Wrist Strap",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 12900,
+    "price_min": 12900,
+    "price_max": 12900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 12900,
+    "compare_at_price_min": 12900,
+    "compare_at_price_max": 12900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260368375919,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKF74FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Wrist Strap – Burgundy",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 12900,
+        "weight": 0,
+        "compare_at_price": 12900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951381954",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320156_m_jpeg_1.jpg?v=1788982681",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320153_m_jpeg_1.jpg?v=1788982680",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320154_m_jpeg_1.jpg?v=1788982680",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320155_m_jpeg_1.jpg?v=1788982680"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320156_m_jpeg_1.jpg?v=1788982681",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/wrist-strap-mkf74fe-a",
+    "media": [
+      {
+        "alt": "wrist-strap-burgundy_MKF74",
+        "id": 55506170773615,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320156_m_jpeg_1.jpg?v=1788982681"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320156_m_jpeg_1.jpg?v=1788982681",
+        "width": 4000
+      },
+      {
+        "alt": "wrist-strap-burgundy_MKF74_AV1",
+        "id": 55506170806383,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320153_m_jpeg_1.jpg?v=1788982680"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320153_m_jpeg_1.jpg?v=1788982680",
+        "width": 4000
+      },
+      {
+        "alt": "wrist-strap-burgundy_MKF74_AV2",
+        "id": 55506170839151,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320154_m_jpeg_1.jpg?v=1788982680"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320154_m_jpeg_1.jpg?v=1788982680",
+        "width": 4000
+      },
+      {
+        "alt": "wrist-strap-burgundy_MKF74_AV3",
+        "id": 55506170871919,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320155_m_jpeg_1.jpg?v=1788982680"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320155_m_jpeg_1.jpg?v=1788982680",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:29:56.435Z"
+}

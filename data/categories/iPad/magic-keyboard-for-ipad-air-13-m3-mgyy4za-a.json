@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7907537354863,
+  "title": "Magic Keyboard for iPad Air 13-inch (M3) - US English - Black",
+  "handle": "magic-keyboard-for-ipad-air-13-m3-mgyy4za-a",
+  "url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-air-13-m3-mgyy4za-a",
+  "api_url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-air-13-m3-mgyy4za-a.js",
+  "vendor": "Apple",
+  "product_type": "Magic Keyboard",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Magic Keyboard for iPad Air delivers an amazing typing experience and features a built-in trackpad to handle tasks with precision, a 14-key function row for quick access to controls like screen brightness and volume, and a USB‑C connector for pass‑through charging. The floating cantilever design smoothly adjusts to multiple viewing angles. And a durable outer cover provides front and back protection, perfect for taking iPad Air anywhere.",
+  "published_at": "2025-10-21T10:55:53+08:00",
+  "created_at": "2025-10-15T22:17:38+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 139900,
+  "price_min": 139900,
+  "price_max": 139900,
+  "price_varies": false,
+  "compare_at_price": 139900,
+  "compare_at_price_min": 139900,
+  "compare_at_price_max": 139900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43737853788271,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGYY4ZA/A",
+      "price": 139900,
+      "compare_at_price": 139900,
+      "available": true,
+      "barcode": "195950746211",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250604_m_jpeg_1.jpg?v=1760537860",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250605_m_jpeg_1.jpg?v=1760537860",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250606_m_jpeg_1.jpg?v=1760537860",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250607_m_jpeg_1.jpg?v=1760537860",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250608_m_jpeg_1.jpg?v=1760537860"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250604_m_jpeg_1.jpg?v=1760537860",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7907537354863,
+    "title": "Magic Keyboard for iPad Air 13-inch (M3) - US English - Black",
+    "handle": "magic-keyboard-for-ipad-air-13-m3-mgyy4za-a",
+    "description": "Magic Keyboard for iPad Air delivers an amazing typing experience and features a built-in trackpad to handle tasks with precision, a 14-key function row for quick access to controls like screen brightness and volume, and a USB‑C connector for pass‑through charging. The floating cantilever design smoothly adjusts to multiple viewing angles. And a durable outer cover provides front and back protection, perfect for taking iPad Air anywhere.",
+    "published_at": "2025-10-21T10:55:53+08:00",
+    "created_at": "2025-10-15T22:17:38+08:00",
+    "vendor": "Apple",
+    "type": "Magic Keyboard",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 139900,
+    "price_min": 139900,
+    "price_max": 139900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 139900,
+    "compare_at_price_min": 139900,
+    "compare_at_price_max": 139900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43737853788271,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGYY4ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Magic Keyboard for iPad Air 13-inch (M3) - US English - Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 139900,
+        "weight": 0,
+        "compare_at_price": 139900,
+        "inventory_quantity": 11,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950746211",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250604_m_jpeg_1.jpg?v=1760537860",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250605_m_jpeg_1.jpg?v=1760537860",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250606_m_jpeg_1.jpg?v=1760537860",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250607_m_jpeg_1.jpg?v=1760537860",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250608_m_jpeg_1.jpg?v=1760537860"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250604_m_jpeg_1.jpg?v=1760537860",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magic-keyboard-for-ipad-air-13-m3-mgyy4za-a",
+    "media": [
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-us-english_MGYY4",
+        "id": 30813004562543,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250604_m_jpeg_1.jpg?v=1760537860"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250604_m_jpeg_1.jpg?v=1760537860",
+        "width": 4000
+      },
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-us-english_MGYY4_AV1",
+        "id": 30813004595311,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250605_m_jpeg_1.jpg?v=1760537860"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250605_m_jpeg_1.jpg?v=1760537860",
+        "width": 4000
+      },
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-us-english_MGYY4_AV2",
+        "id": 30813004628079,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250606_m_jpeg_1.jpg?v=1760537860"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250606_m_jpeg_1.jpg?v=1760537860",
+        "width": 4000
+      },
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-us-english_MGYY4_AV3",
+        "id": 30813004660847,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250607_m_jpeg_1.jpg?v=1760537860"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250607_m_jpeg_1.jpg?v=1760537860",
+        "width": 4000
+      },
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-us-english_MGYY4_AV4",
+        "id": 30813004693615,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250608_m_jpeg_1.jpg?v=1760537860"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18250608_m_jpeg_1.jpg?v=1760537860",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:22:40.578Z"
+}

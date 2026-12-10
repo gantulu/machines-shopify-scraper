@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640666996847,
+  "title": "iPhone 16 Pro Clear Case with MagSafe",
+  "handle": "iphone-16-pro-clear-case-with-magsafe-ma7e4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-16-pro-clear-case-with-magsafe-ma7e4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-16-pro-clear-case-with-magsafe-ma7e4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Thin, light and easy to grip — this Apple-designed case shows off the brilliant coloured finish of iPhone 16 Pro while providing extra protection. Crafted with a blend of optically clear polycarbonate and flexible materials, the case fits over the buttons for easy use. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. On the surface, a scratch-resistant coating has been applied to both the interior and exterior. And all materials and coatings are optimised to prevent yellowing over time. With built-in magnets that align perfectly with iPhone 16 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+  "published_at": "2024-09-11T10:25:39+08:00",
+  "created_at": "2024-09-10T21:39:38+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 20900,
+  "price_min": 20900,
+  "price_max": 20900,
+  "price_varies": false,
+  "compare_at_price": 20900,
+  "compare_at_price_min": 20900,
+  "compare_at_price_max": 20900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550881255535,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MA7E4FE/A",
+      "price": 20900,
+      "compare_at_price": 20900,
+      "available": false,
+      "barcode": "195949884856",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_81a205aa-ef17-4c5e-91c1-4b1ca9fd5537.png?v=1726224310",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV1_f206c311-8cc9-4a23-ab4e-5a3b4852081d.png?v=1726224317",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV2_caef6483-c8d3-4fd6-8b9e-3cf37bc8e37b.png?v=1726224323",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV3_af5d06b0-07ba-4445-b4ef-fd8069de149d.png?v=1726224329",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MA7E4FE-A_clear_iphone-16-pro-clear-case-with-magsafe_MA7E4_SW_COLOR_a79462a8-9f78-41f6-9bf6-ee106b0b6823.png?v=1726224331"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_81a205aa-ef17-4c5e-91c1-4b1ca9fd5537.png?v=1726224310",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640666996847,
+    "title": "iPhone 16 Pro Clear Case with MagSafe",
+    "handle": "iphone-16-pro-clear-case-with-magsafe-ma7e4fe-a",
+    "description": "<p>Thin, light and easy to grip — this Apple-designed case shows off the brilliant coloured finish of iPhone 16 Pro while providing extra protection. Crafted with a blend of optically clear polycarbonate and flexible materials, the case fits over the buttons for easy use. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. On the surface, a scratch-resistant coating has been applied to both the interior and exterior. And all materials and coatings are optimised to prevent yellowing over time. With built-in magnets that align perfectly with iPhone 16 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+    "published_at": "2024-09-11T10:25:39+08:00",
+    "created_at": "2024-09-10T21:39:38+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 20900,
+    "price_min": 20900,
+    "price_max": 20900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 20900,
+    "compare_at_price_min": 20900,
+    "compare_at_price_max": 20900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550881255535,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MA7E4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 16 Pro Clear Case with MagSafe",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 20900,
+        "weight": 0,
+        "compare_at_price": 20900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949884856",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_81a205aa-ef17-4c5e-91c1-4b1ca9fd5537.png?v=1726224310",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV1_f206c311-8cc9-4a23-ab4e-5a3b4852081d.png?v=1726224317",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV2_caef6483-c8d3-4fd6-8b9e-3cf37bc8e37b.png?v=1726224323",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV3_af5d06b0-07ba-4445-b4ef-fd8069de149d.png?v=1726224329",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MA7E4FE-A_clear_iphone-16-pro-clear-case-with-magsafe_MA7E4_SW_COLOR_a79462a8-9f78-41f6-9bf6-ee106b0b6823.png?v=1726224331"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_81a205aa-ef17-4c5e-91c1-4b1ca9fd5537.png?v=1726224310",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-16-pro-clear-case-with-magsafe-ma7e4fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099297251439,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_81a205aa-ef17-4c5e-91c1-4b1ca9fd5537.png?v=1726224310"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_81a205aa-ef17-4c5e-91c1-4b1ca9fd5537.png?v=1726224310",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099297513583,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV1_f206c311-8cc9-4a23-ab4e-5a3b4852081d.png?v=1726224317"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV1_f206c311-8cc9-4a23-ab4e-5a3b4852081d.png?v=1726224317",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099297972335,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV2_caef6483-c8d3-4fd6-8b9e-3cf37bc8e37b.png?v=1726224323"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV2_caef6483-c8d3-4fd6-8b9e-3cf37bc8e37b.png?v=1726224323",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099298070639,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV3_af5d06b0-07ba-4445-b4ef-fd8069de149d.png?v=1726224329"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-clear-case-with-magsafe_MA7E4_AV3_af5d06b0-07ba-4445-b4ef-fd8069de149d.png?v=1726224329",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099298136175,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MA7E4FE-A_clear_iphone-16-pro-clear-case-with-magsafe_MA7E4_SW_COLOR_a79462a8-9f78-41f6-9bf6-ee106b0b6823.png?v=1726224331"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MA7E4FE-A_clear_iphone-16-pro-clear-case-with-magsafe_MA7E4_SW_COLOR_a79462a8-9f78-41f6-9bf6-ee106b0b6823.png?v=1726224331",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 27099298791535,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/8f85d54349494864bfbe42855884a750.thumbnail.0000000000.jpg?v=1726224376"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8f85d54349494864bfbe42855884a750/8f85d54349494864bfbe42855884a750.SD-480p-1.5Mbps-34726005.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8f85d54349494864bfbe42855884a750/8f85d54349494864bfbe42855884a750.HD-1080p-7.2Mbps-34726005.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8f85d54349494864bfbe42855884a750/8f85d54349494864bfbe42855884a750.HD-720p-4.5Mbps-34726005.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/8f85d54349494864bfbe42855884a750/8f85d54349494864bfbe42855884a750.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:27.111Z"
+}

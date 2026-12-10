@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7753296380015,
+  "title": "Magic Keyboard for iPad Air 13-inch (M3) - US English - White",
+  "handle": "magic-keyboard-for-ipad-air-13-m3-mdfw4za-a",
+  "url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-air-13-m3-mdfw4za-a",
+  "api_url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-air-13-m3-mdfw4za-a.js",
+  "vendor": "Apple",
+  "product_type": "Magic Keyboard",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Magic Keyboard for iPad Air delivers an amazing typing experience and features a built-in trackpad to handle tasks with precision, a 14-key function row for quick access to controls like screen brightness and volume, and a USB‑C connector for pass‑through charging. The floating cantilever design smoothly adjusts to multiple viewing angles. And a durable outer cover provides front and back protection, perfect for taking iPad Air anywhere.",
+  "published_at": "2025-05-13T15:45:19+08:00",
+  "created_at": "2025-03-06T07:07:44+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 139900,
+  "price_min": 139900,
+  "price_max": 139900,
+  "price_varies": false,
+  "compare_at_price": 139900,
+  "compare_at_price_min": 139900,
+  "compare_at_price_max": 139900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42866541035631,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MDFW4ZA/A",
+      "price": 139900,
+      "compare_at_price": 139900,
+      "available": true,
+      "barcode": "195950262957",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727201_m_jpg_1_553cf4ae-e8cd-43f5-93ff-c3d10fe4799e.jpg?v=1741310903",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16728212_m_jpg_1.jpg?v=1741310903",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727208_m_jpg_1_873fadaa-4912-4f00-94f8-8e84b4cdd6c8.jpg?v=1741310903",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727209_m_jpg_1_7515054f-f751-4bab-bd0a-e95328a2fca9.jpg?v=1741310903",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727210_m_jpg_1_fc7473bd-7738-42bc-9c99-be95225c4be9.jpg?v=1741310902"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727201_m_jpg_1_553cf4ae-e8cd-43f5-93ff-c3d10fe4799e.jpg?v=1741310903",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7753296380015,
+    "title": "Magic Keyboard for iPad Air 13-inch (M3) - US English - White",
+    "handle": "magic-keyboard-for-ipad-air-13-m3-mdfw4za-a",
+    "description": "Magic Keyboard for iPad Air delivers an amazing typing experience and features a built-in trackpad to handle tasks with precision, a 14-key function row for quick access to controls like screen brightness and volume, and a USB‑C connector for pass‑through charging. The floating cantilever design smoothly adjusts to multiple viewing angles. And a durable outer cover provides front and back protection, perfect for taking iPad Air anywhere.",
+    "published_at": "2025-05-13T15:45:19+08:00",
+    "created_at": "2025-03-06T07:07:44+08:00",
+    "vendor": "Apple",
+    "type": "Magic Keyboard",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 139900,
+    "price_min": 139900,
+    "price_max": 139900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 139900,
+    "compare_at_price_min": 139900,
+    "compare_at_price_max": 139900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42866541035631,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MDFW4ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Magic Keyboard for iPad Air 13-inch (M3) - US English - White",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 139900,
+        "weight": 0,
+        "compare_at_price": 139900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950262957",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727201_m_jpg_1_553cf4ae-e8cd-43f5-93ff-c3d10fe4799e.jpg?v=1741310903",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16728212_m_jpg_1.jpg?v=1741310903",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727208_m_jpg_1_873fadaa-4912-4f00-94f8-8e84b4cdd6c8.jpg?v=1741310903",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727209_m_jpg_1_7515054f-f751-4bab-bd0a-e95328a2fca9.jpg?v=1741310903",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727210_m_jpg_1_fc7473bd-7738-42bc-9c99-be95225c4be9.jpg?v=1741310902"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727201_m_jpg_1_553cf4ae-e8cd-43f5-93ff-c3d10fe4799e.jpg?v=1741310903",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magic-keyboard-for-ipad-air-13-m3-mdfw4za-a",
+    "media": [
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-white_MDFW4",
+        "id": 28547125379183,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727201_m_jpg_1_553cf4ae-e8cd-43f5-93ff-c3d10fe4799e.jpg?v=1741310903"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727201_m_jpg_1_553cf4ae-e8cd-43f5-93ff-c3d10fe4799e.jpg?v=1741310903",
+        "width": 4000
+      },
+      {
+        "alt": "MDFW4LL_AV1",
+        "id": 28547125411951,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16728212_m_jpg_1.jpg?v=1741310903"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16728212_m_jpg_1.jpg?v=1741310903",
+        "width": 4000
+      },
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-white_MDFW4_AV2",
+        "id": 28547125444719,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727208_m_jpg_1_873fadaa-4912-4f00-94f8-8e84b4cdd6c8.jpg?v=1741310903"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727208_m_jpg_1_873fadaa-4912-4f00-94f8-8e84b4cdd6c8.jpg?v=1741310903",
+        "width": 4000
+      },
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-white_MDFW4_AV3",
+        "id": 28547125477487,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727209_m_jpg_1_7515054f-f751-4bab-bd0a-e95328a2fca9.jpg?v=1741310903"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727209_m_jpg_1_7515054f-f751-4bab-bd0a-e95328a2fca9.jpg?v=1741310903",
+        "width": 4000
+      },
+      {
+        "alt": "magic-keyboard-for-ipad-air-13-inch-m3-white_MDFW4_AV4",
+        "id": 28547125510255,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727210_m_jpg_1_fc7473bd-7738-42bc-9c99-be95225c4be9.jpg?v=1741310902"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16727210_m_jpg_1_fc7473bd-7738-42bc-9c99-be95225c4be9.jpg?v=1741310902",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:11:18.686Z"
+}

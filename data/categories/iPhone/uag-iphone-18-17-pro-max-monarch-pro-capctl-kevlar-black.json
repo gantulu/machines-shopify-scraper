@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15505850794095,
+  "title": "UAG iPhone 18/17 Pro Max Monarch Pro CapCtl - Kevlar Black",
+  "handle": "uag-iphone-18-17-pro-max-monarch-pro-capctl-kevlar-black",
+  "url": "https://www.machines.com.my/products/uag-iphone-18-17-pro-max-monarch-pro-capctl-kevlar-black",
+  "api_url": "https://www.machines.com.my/products/uag-iphone-18-17-pro-max-monarch-pro-capctl-kevlar-black.js",
+  "vendor": "UAG",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:48+08:00",
+  "created_at": "2026-09-08T09:01:13+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 37900,
+  "price_min": 37900,
+  "price_max": 37900,
+  "price_varies": false,
+  "compare_at_price": 37900,
+  "compare_at_price_min": 37900,
+  "compare_at_price_max": 37900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54247656587375,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "840283932465",
+      "price": 37900,
+      "compare_at_price": 37900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_CAMERA-BUTTON_MONARCH-PRO-KEVLAR_BLACK_STD_01.jpg?v=1789627693",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_STD_06.avif?v=1789630857",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG26_Ecomm_PRM_Series-Features_iPhone18_CameraButton_MonarchPro_Kevlar_Black.avif?v=1789630857",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_STD_08.avif?v=1789630856",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_NDV_04.avif?v=1789630857"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_CAMERA-BUTTON_MONARCH-PRO-KEVLAR_BLACK_STD_01.jpg?v=1789627693",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15505850794095,
+    "title": "UAG iPhone 18/17 Pro Max Monarch Pro CapCtl - Kevlar Black",
+    "handle": "uag-iphone-18-17-pro-max-monarch-pro-capctl-kevlar-black",
+    "description": "",
+    "published_at": "2026-09-18T10:53:48+08:00",
+    "created_at": "2026-09-08T09:01:13+08:00",
+    "vendor": "UAG",
+    "type": "Cases",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 37900,
+    "price_min": 37900,
+    "price_max": 37900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 37900,
+    "compare_at_price_min": 37900,
+    "compare_at_price_max": 37900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54247656587375,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "840283932465",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "UAG iPhone 18/17 Pro Max Monarch Pro CapCtl - Kevlar Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 37900,
+        "weight": 0,
+        "compare_at_price": 37900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_CAMERA-BUTTON_MONARCH-PRO-KEVLAR_BLACK_STD_01.jpg?v=1789627693",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_STD_06.avif?v=1789630857",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG26_Ecomm_PRM_Series-Features_iPhone18_CameraButton_MonarchPro_Kevlar_Black.avif?v=1789630857",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_STD_08.avif?v=1789630856",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_NDV_04.avif?v=1789630857"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_CAMERA-BUTTON_MONARCH-PRO-KEVLAR_BLACK_STD_01.jpg?v=1789627693",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/uag-iphone-18-17-pro-max-monarch-pro-capctl-kevlar-black",
+    "media": [
+      {
+        "alt": null,
+        "id": 55586183446639,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 720,
+          "width": 720,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_CAMERA-BUTTON_MONARCH-PRO-KEVLAR_BLACK_STD_01.jpg?v=1789627693"
+        },
+        "aspect_ratio": 1,
+        "height": 720,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_CAMERA-BUTTON_MONARCH-PRO-KEVLAR_BLACK_STD_01.jpg?v=1789627693",
+        "width": 720
+      },
+      {
+        "alt": null,
+        "id": 55586414723183,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_STD_06.avif?v=1789630857"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_STD_06.avif?v=1789630857",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586414690415,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG26_Ecomm_PRM_Series-Features_iPhone18_CameraButton_MonarchPro_Kevlar_Black.avif?v=1789630857"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG26_Ecomm_PRM_Series-Features_iPhone18_CameraButton_MonarchPro_Kevlar_Black.avif?v=1789630857",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586414657647,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_STD_08.avif?v=1789630856"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_STD_08.avif?v=1789630856",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586414624879,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_NDV_04.avif?v=1789630857"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_KING_MONARCH-PRO-KEVLAR-CAPTURE-BUTTON_BLACK_NDV_04.avif?v=1789630857",
+        "width": 1920
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:28:18.669Z"
+}

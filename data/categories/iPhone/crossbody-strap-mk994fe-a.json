@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511117496431,
+  "title": "Crossbody Strap – Olive",
+  "handle": "crossbody-strap-mk994fe-a",
+  "url": "https://www.machines.com.my/products/crossbody-strap-mk994fe-a",
+  "api_url": "https://www.machines.com.my/products/crossbody-strap-mk994fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Crossbody Strap",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "The Crossbody Strap is designed to attach to selected Apple cases for a convenient and hands‑free way to wear iPhone. Beautifully crafted from 100 per cent recycled PET yarns, the smooth, narrow woven straps drape comfortably across the body. Embedded flexible magnets with stainless steel sliding mechanisms allow you to effortlessly adjust the length for the perfect fit, while keeping both straps securely and neatly aligned. Compatible iPhone Air cases: iPhone Air Bumper iPhone Air Case with MagSafe Compatible iPhone 17 cases: Silicone Case with MagSafe Compatible iPhone 17 Pro and iPhone 17 Pro Max cases: TechWoven Case with MagSafe Silicone Case with MagSafe Compatible iPhone 17e cases: Silicone Case with MagSafe Maximum strap length: 208 cm (81.9 inches) Minimum strap length: 108 cm (42.5 inches)",
+  "published_at": "2026-09-10T07:59:38+08:00",
+  "created_at": "2026-09-10T03:57:48+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 24900,
+  "price_min": 24900,
+  "price_max": 24900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260428177519,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MK994FE/A",
+      "price": 24900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195951407890",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319985_m_jpeg_1.jpg?v=1788983871",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319984_m_jpeg_1.jpg?v=1788983871"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319985_m_jpeg_1.jpg?v=1788983871",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511117496431,
+    "title": "Crossbody Strap – Olive",
+    "handle": "crossbody-strap-mk994fe-a",
+    "description": "The Crossbody Strap is designed to attach to selected Apple cases for a convenient and hands‑free way to wear iPhone. Beautifully crafted from 100 per cent recycled PET yarns, the smooth, narrow woven straps drape comfortably across the body. Embedded flexible magnets with stainless steel sliding mechanisms allow you to effortlessly adjust the length for the perfect fit, while keeping both straps securely and neatly aligned. Compatible iPhone Air cases: iPhone Air Bumper iPhone Air Case with MagSafe Compatible iPhone 17 cases: Silicone Case with MagSafe Compatible iPhone 17 Pro and iPhone 17 Pro Max cases: TechWoven Case with MagSafe Silicone Case with MagSafe Compatible iPhone 17e cases: Silicone Case with MagSafe Maximum strap length: 208 cm (81.9 inches) Minimum strap length: 108 cm (42.5 inches)",
+    "published_at": "2026-09-10T07:59:38+08:00",
+    "created_at": "2026-09-10T03:57:48+08:00",
+    "vendor": "Apple",
+    "type": "Crossbody Strap",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 24900,
+    "price_min": 24900,
+    "price_max": 24900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260428177519,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MK994FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Crossbody Strap – Olive",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 24900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951407890",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319985_m_jpeg_1.jpg?v=1788983871",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319984_m_jpeg_1.jpg?v=1788983871"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319985_m_jpeg_1.jpg?v=1788983871",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/crossbody-strap-mk994fe-a",
+    "media": [
+      {
+        "alt": "crossbody-strap--olive_MK994",
+        "id": 55506307940463,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319985_m_jpeg_1.jpg?v=1788983871"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319985_m_jpeg_1.jpg?v=1788983871",
+        "width": 4000
+      },
+      {
+        "alt": "crossbody-strap--olive_MK994_AV1",
+        "id": 55506307973231,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319984_m_jpeg_1.jpg?v=1788983871"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319984_m_jpeg_1.jpg?v=1788983871",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:35:55.021Z"
+}

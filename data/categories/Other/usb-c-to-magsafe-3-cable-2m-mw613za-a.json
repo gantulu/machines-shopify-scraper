@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7700387332207,
+  "title": "USB-C to MagSafe 3 Cable (2m)",
+  "handle": "usb-c-to-magsafe-3-cable-2m-mw613za-a",
+  "url": "https://www.machines.com.my/products/usb-c-to-magsafe-3-cable-2m-mw613za-a",
+  "api_url": "https://www.machines.com.my/products/usb-c-to-magsafe-3-cable-2m-mw613za-a.js",
+  "vendor": "Apple",
+  "product_type": "Cable",
+  "tags": [
+    "cansdd"
+  ],
+  "description": "<p>This two-metre charge cable features a magnetic MagSafe 3 connector that helps guide the plug to the power port of your MacBook Pro. Pair it with a compatible USB-C power adapter to conveniently charge your MacBook Pro from a power point and take advantage of fast-charging capabilities. The magnetic connection is strong enough to resist most unintended disconnects, but if someone trips on the cable, it releases so your MacBook Pro stays put. An LED turns amber when the battery is charging and green when it’s fully charged. Made with a woven design for long-lasting durability.</p>",
+  "published_at": "2026-07-08T08:18:19+08:00",
+  "created_at": "2024-12-04T01:53:18+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 18900,
+  "price_min": 18900,
+  "price_max": 18900,
+  "price_varies": false,
+  "compare_at_price": 18900,
+  "compare_at_price_min": 18900,
+  "compare_at_price_max": 18900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42698161619055,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MW613ZA/A",
+      "price": 18900,
+      "compare_at_price": 18900,
+      "available": true,
+      "barcode": "195949396465",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MLYV3.png?v=1733248400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MLYV3_AV1.png?v=1733248402",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MLYV3_AV2.jpg?v=1783469997"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MLYV3.png?v=1733248400",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7700387332207,
+    "title": "USB-C to MagSafe 3 Cable (2m)",
+    "handle": "usb-c-to-magsafe-3-cable-2m-mw613za-a",
+    "description": "<p>This two-metre charge cable features a magnetic MagSafe 3 connector that helps guide the plug to the power port of your MacBook Pro. Pair it with a compatible USB-C power adapter to conveniently charge your MacBook Pro from a power point and take advantage of fast-charging capabilities. The magnetic connection is strong enough to resist most unintended disconnects, but if someone trips on the cable, it releases so your MacBook Pro stays put. An LED turns amber when the battery is charging and green when it’s fully charged. Made with a woven design for long-lasting durability.</p>",
+    "published_at": "2026-07-08T08:18:19+08:00",
+    "created_at": "2024-12-04T01:53:18+08:00",
+    "vendor": "Apple",
+    "type": "Cable",
+    "tags": [
+      "cansdd"
+    ],
+    "price": 18900,
+    "price_min": 18900,
+    "price_max": 18900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 18900,
+    "compare_at_price_min": 18900,
+    "compare_at_price_max": 18900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42698161619055,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MW613ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "USB-C to MagSafe 3 Cable (2m)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 18900,
+        "weight": 0,
+        "compare_at_price": 18900,
+        "inventory_quantity": 18,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949396465",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MLYV3.png?v=1733248400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MLYV3_AV1.png?v=1733248402",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MLYV3_AV2.jpg?v=1783469997"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MLYV3.png?v=1733248400",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/usb-c-to-magsafe-3-cable-2m-mw613za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27650739961967,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1.365,
+          "height": 1837,
+          "width": 2508,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MLYV3.png?v=1733248400"
+        },
+        "aspect_ratio": 1.365,
+        "height": 1837,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MLYV3.png?v=1733248400",
+        "width": 2508
+      },
+      {
+        "alt": null,
+        "id": 27650740289647,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MLYV3_AV1.png?v=1733248402"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MLYV3_AV1.png?v=1733248402",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 54623656509551,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MLYV3_AV2.jpg?v=1783469997"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MLYV3_AV2.jpg?v=1783469997",
+        "width": 2000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:08.223Z"
+}

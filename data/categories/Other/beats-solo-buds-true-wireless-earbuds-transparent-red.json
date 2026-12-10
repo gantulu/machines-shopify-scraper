@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7547458584687,
+  "title": "Beats Solo Buds - True Wireless Earbuds (Transparent Red)",
+  "handle": "beats-solo-buds-true-wireless-earbuds-transparent-red",
+  "url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red",
+  "api_url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-transparent-red.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "3PP-Campaign",
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<ul>\n<li>More than a little powerful</li>\n<li>Designed for music first</li>\n<li>Custom dual-layer drivers</li>\n<li>Laser-cut venting</li>\n<li>Four ear tip sizes</li>\n<li>Battery all day</li>\n<li>iOS and Android friendly</li>\n<li>Clear calls and Class 1 Bluetooth®</li>\n</ul>\n<!---->",
+  "published_at": "2024-06-25T15:24:10+08:00",
+  "created_at": "2024-06-25T15:24:11+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 34900,
+  "price_min": 34900,
+  "price_max": 34900,
+  "price_varies": false,
+  "compare_at_price": 34900,
+  "compare_at_price_min": 34900,
+  "compare_at_price_max": 34900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42211007168623,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MUW03ZP/A",
+      "price": 34900,
+      "compare_at_price": 34900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle01_v064.jpg?v=1719823902",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle02_v049.jpg?v=1719823902",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle03_v054.jpg?v=1719823902",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle04_v035.jpg?v=1719823902",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle05_v059.jpg?v=1719823902",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle06_v039.jpg?v=1719823902",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle07_v047.jpg?v=1719823895"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle01_v064.jpg?v=1719823902",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7547458584687,
+    "title": "Beats Solo Buds - True Wireless Earbuds (Transparent Red)",
+    "handle": "beats-solo-buds-true-wireless-earbuds-transparent-red",
+    "description": "<ul>\n<li>More than a little powerful</li>\n<li>Designed for music first</li>\n<li>Custom dual-layer drivers</li>\n<li>Laser-cut venting</li>\n<li>Four ear tip sizes</li>\n<li>Battery all day</li>\n<li>iOS and Android friendly</li>\n<li>Clear calls and Class 1 Bluetooth®</li>\n</ul>\n<!---->",
+    "published_at": "2024-06-25T15:24:10+08:00",
+    "created_at": "2024-06-25T15:24:11+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "3PP-Campaign",
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 34900,
+    "price_min": 34900,
+    "price_max": 34900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 34900,
+    "compare_at_price_min": 34900,
+    "compare_at_price_max": 34900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42211007168623,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MUW03ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Beats Solo Buds - True Wireless Earbuds (Transparent Red)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 34900,
+        "weight": 0,
+        "compare_at_price": 34900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle01_v064.jpg?v=1719823902",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle02_v049.jpg?v=1719823902",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle03_v054.jpg?v=1719823902",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle04_v035.jpg?v=1719823902",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle05_v059.jpg?v=1719823902",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle06_v039.jpg?v=1719823902",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle07_v047.jpg?v=1719823895"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle01_v064.jpg?v=1719823902",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beats-solo-buds-true-wireless-earbuds-transparent-red",
+    "media": [
+      {
+        "alt": null,
+        "id": 26740254081135,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle01_v064.jpg?v=1719823902"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle01_v064.jpg?v=1719823902",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740254048367,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle02_v049.jpg?v=1719823902"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle02_v049.jpg?v=1719823902",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740254015599,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle03_v054.jpg?v=1719823902"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle03_v054.jpg?v=1719823902",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740253982831,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle04_v035.jpg?v=1719823902"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle04_v035.jpg?v=1719823902",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740253950063,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle05_v059.jpg?v=1719823902"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle05_v059.jpg?v=1719823902",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740253917295,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle06_v039.jpg?v=1719823902"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle06_v039.jpg?v=1719823902",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740253884527,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle07_v047.jpg?v=1719823895"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-RED-RGB-Angle07_v047.jpg?v=1719823895",
+        "width": 4250
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:21.883Z"
+}

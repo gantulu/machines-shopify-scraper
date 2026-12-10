@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640652709999,
+  "title": "AirPods Max - Blue",
+  "handle": "airpods-max-mww63za-a",
+  "url": "https://www.machines.com.my/products/airpods-max-mww63za-a",
+  "api_url": "https://www.machines.com.my/products/airpods-max-mww63za-a.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>AirPods Max, the ultimate listening experience. Now in five new colours. An Apple-designed driver provides high-fidelity audio. Every detail, from canopy to cushions, has been designed for an exceptional fit. Pro-level Active Noise Cancellation blocks outside noise, while Transparency mode keeps you connected to your environment. Updated with a USB-C connector for even more convenient charging.</p>",
+  "published_at": "2024-09-11T14:28:01+08:00",
+  "created_at": "2024-09-10T21:21:00+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 209900,
+  "price_min": 209900,
+  "price_max": 209900,
+  "price_varies": false,
+  "compare_at_price": 249900,
+  "compare_at_price_min": 249900,
+  "compare_at_price_max": 249900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550850781295,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MWW63ZA/A",
+      "price": 209900,
+      "compare_at_price": 249900,
+      "available": true,
+      "barcode": "195949544286",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_01__GBGB_f3c86faa-eb76-4a74-8693-b2472f248098.jpg?v=1726225397",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_02__GBGB_c804d5f8-3900-46bb-a905-67a2879439e9.jpg?v=1726225402",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_03__GBGB_2ed1e003-47ba-493e-88ab-fb8131c7cb12.jpg?v=1726225406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_04__GBGB_d0f95b25-230a-4383-9467-d7f2c8d951fc.jpg?v=1726225411",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_05__GBEN_6e248e42-20f9-474f-9d66-f30113680276.jpg?v=1726225416",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_06__GBEN_e5969ab7-db37-43eb-bec1-c10ebc2adb64.jpg?v=1726225421",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_07__GBEN_68a5b04a-b33e-4afa-8907-68c7e12efbaa.jpg?v=1726225425",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_08__GBGB_a1cef75f-29a3-468f-b941-4ba2b405a88b.jpg?v=1726225429",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_09__GBEN_3740a457-588b-4771-a162-3c183cc9eabb.jpg?v=1726225433",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MWW63ZA-A_blue_airpods-max-select-202409-202409-blue_SW_COLOR_04bfddd9-d36c-44fb-82ba-15a97a260ab0.png?v=1726225435"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_01__GBGB_f3c86faa-eb76-4a74-8693-b2472f248098.jpg?v=1726225397",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640652709999,
+    "title": "AirPods Max - Blue",
+    "handle": "airpods-max-mww63za-a",
+    "description": "<p>AirPods Max, the ultimate listening experience. Now in five new colours. An Apple-designed driver provides high-fidelity audio. Every detail, from canopy to cushions, has been designed for an exceptional fit. Pro-level Active Noise Cancellation blocks outside noise, while Transparency mode keeps you connected to your environment. Updated with a USB-C connector for even more convenient charging.</p>",
+    "published_at": "2024-09-11T14:28:01+08:00",
+    "created_at": "2024-09-10T21:21:00+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 209900,
+    "price_min": 209900,
+    "price_max": 209900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 249900,
+    "compare_at_price_min": 249900,
+    "compare_at_price_max": 249900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550850781295,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MWW63ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirPods Max - Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 209900,
+        "weight": 0,
+        "compare_at_price": 249900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949544286",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_01__GBGB_f3c86faa-eb76-4a74-8693-b2472f248098.jpg?v=1726225397",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_02__GBGB_c804d5f8-3900-46bb-a905-67a2879439e9.jpg?v=1726225402",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_03__GBGB_2ed1e003-47ba-493e-88ab-fb8131c7cb12.jpg?v=1726225406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_04__GBGB_d0f95b25-230a-4383-9467-d7f2c8d951fc.jpg?v=1726225411",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_05__GBEN_6e248e42-20f9-474f-9d66-f30113680276.jpg?v=1726225416",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_06__GBEN_e5969ab7-db37-43eb-bec1-c10ebc2adb64.jpg?v=1726225421",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_07__GBEN_68a5b04a-b33e-4afa-8907-68c7e12efbaa.jpg?v=1726225425",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_08__GBGB_a1cef75f-29a3-468f-b941-4ba2b405a88b.jpg?v=1726225429",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_09__GBEN_3740a457-588b-4771-a162-3c183cc9eabb.jpg?v=1726225433",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MWW63ZA-A_blue_airpods-max-select-202409-202409-blue_SW_COLOR_04bfddd9-d36c-44fb-82ba-15a97a260ab0.png?v=1726225435"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_01__GBGB_f3c86faa-eb76-4a74-8693-b2472f248098.jpg?v=1726225397",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-max-mww63za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099350270063,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_01__GBGB_f3c86faa-eb76-4a74-8693-b2472f248098.jpg?v=1726225397"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_01__GBGB_f3c86faa-eb76-4a74-8693-b2472f248098.jpg?v=1726225397",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099350302831,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_02__GBGB_c804d5f8-3900-46bb-a905-67a2879439e9.jpg?v=1726225402"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_02__GBGB_c804d5f8-3900-46bb-a905-67a2879439e9.jpg?v=1726225402",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099350335599,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_03__GBGB_2ed1e003-47ba-493e-88ab-fb8131c7cb12.jpg?v=1726225406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_03__GBGB_2ed1e003-47ba-493e-88ab-fb8131c7cb12.jpg?v=1726225406",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099350794351,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_04__GBGB_d0f95b25-230a-4383-9467-d7f2c8d951fc.jpg?v=1726225411"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_04__GBGB_d0f95b25-230a-4383-9467-d7f2c8d951fc.jpg?v=1726225411",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099350827119,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_05__GBEN_6e248e42-20f9-474f-9d66-f30113680276.jpg?v=1726225416"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_05__GBEN_6e248e42-20f9-474f-9d66-f30113680276.jpg?v=1726225416",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099350990959,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_06__GBEN_e5969ab7-db37-43eb-bec1-c10ebc2adb64.jpg?v=1726225421"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_06__GBEN_e5969ab7-db37-43eb-bec1-c10ebc2adb64.jpg?v=1726225421",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099351089263,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_07__GBEN_68a5b04a-b33e-4afa-8907-68c7e12efbaa.jpg?v=1726225425"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_07__GBEN_68a5b04a-b33e-4afa-8907-68c7e12efbaa.jpg?v=1726225425",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099351122031,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_08__GBGB_a1cef75f-29a3-468f-b941-4ba2b405a88b.jpg?v=1726225429"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_08__GBGB_a1cef75f-29a3-468f-b941-4ba2b405a88b.jpg?v=1726225429",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099351154799,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_09__GBEN_3740a457-588b-4771-a162-3c183cc9eabb.jpg?v=1726225433"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_Max_2024_Blue_PDP_Image_Position_09__GBEN_3740a457-588b-4771-a162-3c183cc9eabb.jpg?v=1726225433",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099351187567,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 58,
+          "width": 58,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWW63ZA-A_blue_airpods-max-select-202409-202409-blue_SW_COLOR_04bfddd9-d36c-44fb-82ba-15a97a260ab0.png?v=1726225435"
+        },
+        "aspect_ratio": 1,
+        "height": 58,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWW63ZA-A_blue_airpods-max-select-202409-202409-blue_SW_COLOR_04bfddd9-d36c-44fb-82ba-15a97a260ab0.png?v=1726225435",
+        "width": 58
+      },
+      {
+        "alt": null,
+        "id": 27099351744623,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/0b5ef726bee445c588288410398a49a4.thumbnail.0000000000.jpg?v=1726225500"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 49000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/0b5ef726bee445c588288410398a49a4/0b5ef726bee445c588288410398a49a4.SD-480p-1.5Mbps-34726977.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/0b5ef726bee445c588288410398a49a4/0b5ef726bee445c588288410398a49a4.HD-1080p-7.2Mbps-34726977.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/0b5ef726bee445c588288410398a49a4/0b5ef726bee445c588288410398a49a4.HD-720p-4.5Mbps-34726977.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/0b5ef726bee445c588288410398a49a4/0b5ef726bee445c588288410398a49a4.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:55.140Z"
+}

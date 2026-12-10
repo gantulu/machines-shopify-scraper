@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876395991151,
+  "title": "iPhone 17 Pro TechWoven Case with MagSafe - Black",
+  "handle": "iphone-17-pro-techwoven-case-with-magsafe-mgf34fe-a",
+  "url": "https://www.machines.com.my/products/iphone-17-pro-techwoven-case-with-magsafe-mgf34fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-17-pro-techwoven-case-with-magsafe-mgf34fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 17 Accessories",
+    "iPhone 17 TechWoven",
+    "Product Exclusion"
+  ],
+  "description": "Designed by Apple, the TechWoven Case with MagSafe offers beautiful personalisation and protection for your iPhone 17 Pro.This case is crafted with a custom technical woven fabric that’s made from 100 per cent recycled polyester. Multicoloured yarns are woven together on a Jacquard loom, creating a tactile texture with a rich depth of colour. The sides of the case are coated with a lightly textured TPU for a better grip. The refined anodised aluminium buttons provide precise feedback.Featuring two connection points, this case can securely attach to the Crossbody Strap, allowing you to conveniently wear your iPhone hands-free.With built-in magnets that align perfectly with iPhone 17 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2.2- or Qi-certified charger.Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+  "published_at": "2025-09-11T10:00:06+08:00",
+  "created_at": "2025-09-10T10:24:22+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 24900,
+  "price_min": 24900,
+  "price_max": 24900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594697179247,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGF34FE/A",
+      "price": 24900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195950663709",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899382_m_jpeg_1.jpg?v=1757471065",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899378_m_jpeg_1.jpg?v=1757471065",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899379_m_jpeg_1.jpg?v=1757471065",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899380_m_jpeg_1.jpg?v=1757471065",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899381_m_jpeg_1.jpg?v=1757471065"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899382_m_jpeg_1.jpg?v=1757471065",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876395991151,
+    "title": "iPhone 17 Pro TechWoven Case with MagSafe - Black",
+    "handle": "iphone-17-pro-techwoven-case-with-magsafe-mgf34fe-a",
+    "description": "Designed by Apple, the TechWoven Case with MagSafe offers beautiful personalisation and protection for your iPhone 17 Pro.This case is crafted with a custom technical woven fabric that’s made from 100 per cent recycled polyester. Multicoloured yarns are woven together on a Jacquard loom, creating a tactile texture with a rich depth of colour. The sides of the case are coated with a lightly textured TPU for a better grip. The refined anodised aluminium buttons provide precise feedback.Featuring two connection points, this case can securely attach to the Crossbody Strap, allowing you to conveniently wear your iPhone hands-free.With built-in magnets that align perfectly with iPhone 17 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2.2- or Qi-certified charger.Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+    "published_at": "2025-09-11T10:00:06+08:00",
+    "created_at": "2025-09-10T10:24:22+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "iPhone 17 Accessories",
+      "iPhone 17 TechWoven",
+      "Product Exclusion"
+    ],
+    "price": 24900,
+    "price_min": 24900,
+    "price_max": 24900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594697179247,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGF34FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 17 Pro TechWoven Case with MagSafe - Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 24900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950663709",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899382_m_jpeg_1.jpg?v=1757471065",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899378_m_jpeg_1.jpg?v=1757471065",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899379_m_jpeg_1.jpg?v=1757471065",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899380_m_jpeg_1.jpg?v=1757471065",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899381_m_jpeg_1.jpg?v=1757471065"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899382_m_jpeg_1.jpg?v=1757471065",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-17-pro-techwoven-case-with-magsafe-mgf34fe-a",
+    "media": [
+      {
+        "alt": "iphone-17-pro-techwoven-case-with-magsafe-black_MGF34",
+        "id": 30555767734383,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899382_m_jpeg_1.jpg?v=1757471065"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899382_m_jpeg_1.jpg?v=1757471065",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-pro-techwoven-case-with-magsafe-black_MGF34_AV1",
+        "id": 30555767767151,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899378_m_jpeg_1.jpg?v=1757471065"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899378_m_jpeg_1.jpg?v=1757471065",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-pro-techwoven-case-with-magsafe-black_MGF34_AV2",
+        "id": 30555767799919,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899379_m_jpeg_1.jpg?v=1757471065"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899379_m_jpeg_1.jpg?v=1757471065",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-pro-techwoven-case-with-magsafe-black_MGF34_AV3",
+        "id": 30555767832687,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899380_m_jpeg_1.jpg?v=1757471065"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899380_m_jpeg_1.jpg?v=1757471065",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-pro-techwoven-case-with-magsafe-black_MGF34_AV4",
+        "id": 30555767865455,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899381_m_jpeg_1.jpg?v=1757471065"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899381_m_jpeg_1.jpg?v=1757471065",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30555768094831,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/7b301a04db53412ea95ba2b5e5fcab32.thumbnail.0000000000.jpg?v=1757471089"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7b301a04db53412ea95ba2b5e5fcab32/7b301a04db53412ea95ba2b5e5fcab32.SD-480p-1.2Mbps-57146267.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7b301a04db53412ea95ba2b5e5fcab32/7b301a04db53412ea95ba2b5e5fcab32.HD-1080p-4.8Mbps-57146267.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7b301a04db53412ea95ba2b5e5fcab32/7b301a04db53412ea95ba2b5e5fcab32.HD-720p-3.0Mbps-57146267.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/7b301a04db53412ea95ba2b5e5fcab32/7b301a04db53412ea95ba2b5e5fcab32.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:18:22.654Z"
+}

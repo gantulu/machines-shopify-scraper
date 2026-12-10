@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7269751455855,
+  "title": "30W USB-C Power Adapter",
+  "handle": "30w-usb-c-power-adapter-mw2g3my-a",
+  "url": "https://www.machines.com.my/products/30w-usb-c-power-adapter-mw2g3my-a",
+  "api_url": "https://www.machines.com.my/products/30w-usb-c-power-adapter-mw2g3my-a.js",
+  "vendor": "Apple",
+  "product_type": "Power Adapter",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>The 30W USB‑C Power Adapter offers fast, efficient charging at home, in the office or on the go. While the power adapter is compatible with any USB‑C device, Apple recommends using it with MacBook Air. You can also use it with selected iPhone and iPad Pro models to take advantage of the fast-charging feature.</p>",
+  "published_at": "2024-04-08T10:45:02+08:00",
+  "created_at": "2024-03-12T14:25:10+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 18900,
+  "price_min": 18900,
+  "price_max": 18900,
+  "price_varies": false,
+  "compare_at_price": 18900,
+  "compare_at_price_min": 18900,
+  "compare_at_price_max": 18900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41526969106543,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MW2G3MY/A",
+      "price": 18900,
+      "compare_at_price": 18900,
+      "available": true,
+      "barcode": "195949376436",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_GEO_MY.png?v=1710224713",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_AV1_GEO_MY.png?v=1710224715",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_AV2_GEO_MY.png?v=1710224719"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_GEO_MY.png?v=1710224713",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7269751455855,
+    "title": "30W USB-C Power Adapter",
+    "handle": "30w-usb-c-power-adapter-mw2g3my-a",
+    "description": "<p>The 30W USB‑C Power Adapter offers fast, efficient charging at home, in the office or on the go. While the power adapter is compatible with any USB‑C device, Apple recommends using it with MacBook Air. You can also use it with selected iPhone and iPad Pro models to take advantage of the fast-charging feature.</p>",
+    "published_at": "2024-04-08T10:45:02+08:00",
+    "created_at": "2024-03-12T14:25:10+08:00",
+    "vendor": "Apple",
+    "type": "Power Adapter",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 18900,
+    "price_min": 18900,
+    "price_max": 18900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 18900,
+    "compare_at_price_min": 18900,
+    "compare_at_price_max": 18900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41526969106543,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MW2G3MY/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "30W USB-C Power Adapter",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 18900,
+        "weight": 0,
+        "compare_at_price": 18900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949376436",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_GEO_MY.png?v=1710224713",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_AV1_GEO_MY.png?v=1710224715",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_AV2_GEO_MY.png?v=1710224719"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_GEO_MY.png?v=1710224713",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/30w-usb-c-power-adapter-mw2g3my-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25824708591727,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_GEO_MY.png?v=1710224713"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_GEO_MY.png?v=1710224713",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25824708690031,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_AV1_GEO_MY.png?v=1710224715"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_AV1_GEO_MY.png?v=1710224715",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25824708853871,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_AV2_GEO_MY.png?v=1710224719"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/30w-usb-c-power-adapter_MY1W2_AV2_GEO_MY.png?v=1710224719",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:05:31.835Z"
+}

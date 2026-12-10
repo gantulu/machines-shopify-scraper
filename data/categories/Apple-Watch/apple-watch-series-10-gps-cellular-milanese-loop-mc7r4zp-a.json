@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640635834479,
+  "title": "Apple Watch Series 10 GPS + Cellular 46mm Slate Titanium Case with Slate Milanese Loop - S/M",
+  "handle": "apple-watch-series-10-gps-cellular-milanese-loop-mc7r4zp-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-10-gps-cellular-milanese-loop-mc7r4zp-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-10-gps-cellular-milanese-loop-mc7r4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Meet Apple Watch Series 10. A bigger display with more screen area and a thinner, lighter design. Get advanced fitness and health features with Sleep Apnoea Notifications, plus faster charging.</p>",
+  "published_at": "2024-09-11T12:09:24+08:00",
+  "created_at": "2024-09-10T21:01:06+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 331900,
+  "price_min": 331900,
+  "price_max": 331900,
+  "price_varies": false,
+  "compare_at_price": 379900,
+  "compare_at_price_min": 379900,
+  "compare_at_price_max": 379900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550828269679,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MC7R4ZP/A",
+      "price": 331900,
+      "compare_at_price": 379900,
+      "available": true,
+      "barcode": "195949896583",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_1__GBEN_7f7a2733-f5f4-4ab3-b3da-a30b67afb61f.jpg?v=1727184509",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_2__GBEN_41a1330b-1ed0-426e-b734-2fb8968c9325.jpg?v=1727184511",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_3__GBEN_79af4096-cb1b-4cdd-8064-3861d6b087a3.jpg?v=1727184513",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_4__GBEN_1b8056dd-c3d9-491c-bbdf-c5de27aa54dd.jpg?v=1727184515",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_5__GBEN_9b9d08f8-3b81-4817-85d6-fc715dcc49c7.jpg?v=1727184517",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_6__GBEN_6642ee61-5a3b-42f9-9b3c-7922ff8d585b.jpg?v=1727184520",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_7__GBEN_b9e2e8ef-a460-4020-8d02-8dc8aa55099e.jpg?v=1727184522",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_8__GBEN_84b355c7-6474-4672-b764-726d6b5c23c2.jpg?v=1727184524",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_9__GBEN_93cadf43-6ce3-4c4b-8444-83566ab0a181.jpg?v=1727184527",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MC7R4ZP-A_slate_watch-case-42-titanium-slate-cell-s10_SW_COLOR.png?v=1727184529",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MC7R4ZP-A_slate_46mm-slate-milaneseloop-s-m_MC7L4ref_SW_COLOR.png?v=1727184531"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_1__GBEN_7f7a2733-f5f4-4ab3-b3da-a30b67afb61f.jpg?v=1727184509",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640635834479,
+    "title": "Apple Watch Series 10 GPS + Cellular 46mm Slate Titanium Case with Slate Milanese Loop - S/M",
+    "handle": "apple-watch-series-10-gps-cellular-milanese-loop-mc7r4zp-a",
+    "description": "<p>Meet Apple Watch Series 10. A bigger display with more screen area and a thinner, lighter design. Get advanced fitness and health features with Sleep Apnoea Notifications, plus faster charging.</p>",
+    "published_at": "2024-09-11T12:09:24+08:00",
+    "created_at": "2024-09-10T21:01:06+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 331900,
+    "price_min": 331900,
+    "price_max": 331900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 379900,
+    "compare_at_price_min": 379900,
+    "compare_at_price_max": 379900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550828269679,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MC7R4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 10 GPS + Cellular 46mm Slate Titanium Case with Slate Milanese Loop - S/M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 331900,
+        "weight": 0,
+        "compare_at_price": 379900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949896583",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_1__GBEN_7f7a2733-f5f4-4ab3-b3da-a30b67afb61f.jpg?v=1727184509",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_2__GBEN_41a1330b-1ed0-426e-b734-2fb8968c9325.jpg?v=1727184511",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_3__GBEN_79af4096-cb1b-4cdd-8064-3861d6b087a3.jpg?v=1727184513",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_4__GBEN_1b8056dd-c3d9-491c-bbdf-c5de27aa54dd.jpg?v=1727184515",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_5__GBEN_9b9d08f8-3b81-4817-85d6-fc715dcc49c7.jpg?v=1727184517",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_6__GBEN_6642ee61-5a3b-42f9-9b3c-7922ff8d585b.jpg?v=1727184520",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_7__GBEN_b9e2e8ef-a460-4020-8d02-8dc8aa55099e.jpg?v=1727184522",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_8__GBEN_84b355c7-6474-4672-b764-726d6b5c23c2.jpg?v=1727184524",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_9__GBEN_93cadf43-6ce3-4c4b-8444-83566ab0a181.jpg?v=1727184527",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MC7R4ZP-A_slate_watch-case-42-titanium-slate-cell-s10_SW_COLOR.png?v=1727184529",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MC7R4ZP-A_slate_46mm-slate-milaneseloop-s-m_MC7L4ref_SW_COLOR.png?v=1727184531"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_1__GBEN_7f7a2733-f5f4-4ab3-b3da-a30b67afb61f.jpg?v=1727184509",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-10-gps-cellular-milanese-loop-mc7r4zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27161562546287,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_1__GBEN_7f7a2733-f5f4-4ab3-b3da-a30b67afb61f.jpg?v=1727184509"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_1__GBEN_7f7a2733-f5f4-4ab3-b3da-a30b67afb61f.jpg?v=1727184509",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161562742895,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_2__GBEN_41a1330b-1ed0-426e-b734-2fb8968c9325.jpg?v=1727184511"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_2__GBEN_41a1330b-1ed0-426e-b734-2fb8968c9325.jpg?v=1727184511",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161562841199,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_3__GBEN_79af4096-cb1b-4cdd-8064-3861d6b087a3.jpg?v=1727184513"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_3__GBEN_79af4096-cb1b-4cdd-8064-3861d6b087a3.jpg?v=1727184513",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161563037807,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_4__GBEN_1b8056dd-c3d9-491c-bbdf-c5de27aa54dd.jpg?v=1727184515"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_4__GBEN_1b8056dd-c3d9-491c-bbdf-c5de27aa54dd.jpg?v=1727184515",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161563136111,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_5__GBEN_9b9d08f8-3b81-4817-85d6-fc715dcc49c7.jpg?v=1727184517"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_5__GBEN_9b9d08f8-3b81-4817-85d6-fc715dcc49c7.jpg?v=1727184517",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161563398255,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_6__GBEN_6642ee61-5a3b-42f9-9b3c-7922ff8d585b.jpg?v=1727184520"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_6__GBEN_6642ee61-5a3b-42f9-9b3c-7922ff8d585b.jpg?v=1727184520",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161563463791,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_7__GBEN_b9e2e8ef-a460-4020-8d02-8dc8aa55099e.jpg?v=1727184522"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_7__GBEN_b9e2e8ef-a460-4020-8d02-8dc8aa55099e.jpg?v=1727184522",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161563562095,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_8__GBEN_84b355c7-6474-4672-b764-726d6b5c23c2.jpg?v=1727184524"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_8__GBEN_84b355c7-6474-4672-b764-726d6b5c23c2.jpg?v=1727184524",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161563693167,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_9__GBEN_93cadf43-6ce3-4c4b-8444-83566ab0a181.jpg?v=1727184527"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Slate_Titanium_Milanese_Loop_Slate_PDP_Image_Position_9__GBEN_93cadf43-6ce3-4c4b-8444-83566ab0a181.jpg?v=1727184527",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27161563955311,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MC7R4ZP-A_slate_watch-case-42-titanium-slate-cell-s10_SW_COLOR.png?v=1727184529"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MC7R4ZP-A_slate_watch-case-42-titanium-slate-cell-s10_SW_COLOR.png?v=1727184529",
+        "width": 204
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27161564053615,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MC7R4ZP-A_slate_46mm-slate-milaneseloop-s-m_MC7L4ref_SW_COLOR.png?v=1727184531"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MC7R4ZP-A_slate_46mm-slate-milaneseloop-s-m_MC7L4ref_SW_COLOR.png?v=1727184531",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 27161564446831,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/7923c38f5579487996b89e52cdaa14ff.thumbnail.0000000000.jpg?v=1727184596"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 52000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7923c38f5579487996b89e52cdaa14ff/7923c38f5579487996b89e52cdaa14ff.SD-480p-1.5Mbps-35245707.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7923c38f5579487996b89e52cdaa14ff/7923c38f5579487996b89e52cdaa14ff.HD-1080p-7.2Mbps-35245707.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7923c38f5579487996b89e52cdaa14ff/7923c38f5579487996b89e52cdaa14ff.HD-720p-4.5Mbps-35245707.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/7923c38f5579487996b89e52cdaa14ff/7923c38f5579487996b89e52cdaa14ff.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:46.195Z"
+}

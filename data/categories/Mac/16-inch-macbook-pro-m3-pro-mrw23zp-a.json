@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196754804847,
+  "title": "16-inch MacBook Pro: Apple M3 Pro chip with 12‑core CPU and 18‑core GPU, 512GB SSD - Space Black",
+  "handle": "16-inch-macbook-pro-m3-pro-mrw23zp-a",
+  "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m3-pro-mrw23zp-a",
+  "api_url": "https://www.machines.com.my/products/16-inch-macbook-pro-m3-pro-mrw23zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>The 16-inch MacBook Pro blasts forward with M3 Pro and M3 Max, radically advanced chips that bring massive performance and capabilities for the most extreme workflows. With best-in-class battery life — up to 22 hours — and a beautiful Liquid Retina XDR display, it’s a pro laptop without equal. Now in a new colour: Space Black.</p>",
+  "published_at": "2024-01-23T00:07:46+08:00",
+  "created_at": "2023-12-08T11:03:06+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 899900,
+  "price_min": 899900,
+  "price_max": 899900,
+  "price_varies": false,
+  "compare_at_price": 1359900,
+  "compare_at_price_min": 1359900,
+  "compare_at_price_max": 1359900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41271020257391,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MRW23ZP/A",
+      "price": 899900,
+      "compare_at_price": 1359900,
+      "available": true,
+      "barcode": "195949074660",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-2__GBEN_e80a2fac-329a-4313-8148-7da54a8518df.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-3__GBEN_c8878b75-fe80-4805-8433-4e6b1695008d.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-4__GBEN_cd3fec97-f8f1-4939-bfb2-71bed77dc6d8.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-5__GBEN_cf892d74-0e7b-4fee-a667-5e592624a616.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-6__GBEN_b30c42a1-d8f6-4505-86f0-a1ba508e1e31.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-7__GBEN_5d54e218-80b5-4930-af91-b6674bf2b4e2.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-8__GBEN_6b56ceb4-68b2-444e-9c98-c8de060660e5.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-9__GBEN_65931680-d8e8-47d0-89f7-26fb1b4d7a1b.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-10__GBEN_6bc4aed3-8df2-46c3-97c9-bb4685b062ba.jpg?v=1705411344",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MRW23ZP-A_spaceblack_mbp-16-spaceblack-cto-hero-202310_SW_COLOR.png?v=1705411344"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406.jpg?v=1705411344",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196754804847,
+    "title": "16-inch MacBook Pro: Apple M3 Pro chip with 12‑core CPU and 18‑core GPU, 512GB SSD - Space Black",
+    "handle": "16-inch-macbook-pro-m3-pro-mrw23zp-a",
+    "description": "<p>The 16-inch MacBook Pro blasts forward with M3 Pro and M3 Max, radically advanced chips that bring massive performance and capabilities for the most extreme workflows. With best-in-class battery life — up to 22 hours — and a beautiful Liquid Retina XDR display, it’s a pro laptop without equal. Now in a new colour: Space Black.</p>",
+    "published_at": "2024-01-23T00:07:46+08:00",
+    "created_at": "2023-12-08T11:03:06+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 899900,
+    "price_min": 899900,
+    "price_max": 899900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 1359900,
+    "compare_at_price_min": 1359900,
+    "compare_at_price_max": 1359900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41271020257391,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MRW23ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "16-inch MacBook Pro: Apple M3 Pro chip with 12‑core CPU and 18‑core GPU, 512GB SSD - Space Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 899900,
+        "weight": 0,
+        "compare_at_price": 1359900,
+        "inventory_quantity": 8,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949074660",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-2__GBEN_e80a2fac-329a-4313-8148-7da54a8518df.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-3__GBEN_c8878b75-fe80-4805-8433-4e6b1695008d.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-4__GBEN_cd3fec97-f8f1-4939-bfb2-71bed77dc6d8.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-5__GBEN_cf892d74-0e7b-4fee-a667-5e592624a616.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-6__GBEN_b30c42a1-d8f6-4505-86f0-a1ba508e1e31.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-7__GBEN_5d54e218-80b5-4930-af91-b6674bf2b4e2.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-8__GBEN_6b56ceb4-68b2-444e-9c98-c8de060660e5.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-9__GBEN_65931680-d8e8-47d0-89f7-26fb1b4d7a1b.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-10__GBEN_6bc4aed3-8df2-46c3-97c9-bb4685b062ba.jpg?v=1705411344",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MRW23ZP-A_spaceblack_mbp-16-spaceblack-cto-hero-202310_SW_COLOR.png?v=1705411344"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406.jpg?v=1705411344",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/16-inch-macbook-pro-m3-pro-mrw23zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555046695023,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-1__GBEN_fdca42b8-853e-4969-ac01-dce194d20406.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046727791,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-2__GBEN_e80a2fac-329a-4313-8148-7da54a8518df.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-2__GBEN_e80a2fac-329a-4313-8148-7da54a8518df.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046760559,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-3__GBEN_c8878b75-fe80-4805-8433-4e6b1695008d.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-3__GBEN_c8878b75-fe80-4805-8433-4e6b1695008d.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046793327,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-4__GBEN_cd3fec97-f8f1-4939-bfb2-71bed77dc6d8.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-4__GBEN_cd3fec97-f8f1-4939-bfb2-71bed77dc6d8.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046826095,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-5__GBEN_cf892d74-0e7b-4fee-a667-5e592624a616.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-5__GBEN_cf892d74-0e7b-4fee-a667-5e592624a616.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046858863,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-6__GBEN_b30c42a1-d8f6-4505-86f0-a1ba508e1e31.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-6__GBEN_b30c42a1-d8f6-4505-86f0-a1ba508e1e31.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046891631,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-7__GBEN_5d54e218-80b5-4930-af91-b6674bf2b4e2.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-7__GBEN_5d54e218-80b5-4930-af91-b6674bf2b4e2.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046924399,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-8__GBEN_6b56ceb4-68b2-444e-9c98-c8de060660e5.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-8__GBEN_6b56ceb4-68b2-444e-9c98-c8de060660e5.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046957167,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-9__GBEN_65931680-d8e8-47d0-89f7-26fb1b4d7a1b.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-9__GBEN_65931680-d8e8-47d0-89f7-26fb1b4d7a1b.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555046989935,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-10__GBEN_6bc4aed3-8df2-46c3-97c9-bb4685b062ba.jpg?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Pro_16_in_M3_Pro_Max_Space_Black_PDP_Image_Position-10__GBEN_6bc4aed3-8df2-46c3-97c9-bb4685b062ba.jpg?v=1705411344",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555046662255,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 96,
+          "width": 96,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MRW23ZP-A_spaceblack_mbp-16-spaceblack-cto-hero-202310_SW_COLOR.png?v=1705411344"
+        },
+        "aspect_ratio": 1,
+        "height": 96,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MRW23ZP-A_spaceblack_mbp-16-spaceblack-cto-hero-202310_SW_COLOR.png?v=1705411344",
+        "width": 96
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:03:38.180Z"
+}

@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7215418703983,
+  "title": "AirPods Max Sky Blue",
+  "handle": "airpods-max-sky-blue",
+  "url": "https://www.machines.com.my/products/airpods-max-sky-blue",
+  "api_url": "https://www.machines.com.my/products/airpods-max-sky-blue.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<div class=\"transparent_2 description\">\n<div class=\"collapseTheTd2 overviewVal\"><span>AirPods Max reimagine over-ear headphones. An Apple-designed driver provides high-fidelity audio. Every detail, from canopy to cushions, has been designed for an exceptional fit. Industry-leading Active Noise Cancellation blocks outside noise, while Transparency mode lets it in.</span></div>\n</div>",
+  "published_at": "2024-01-23T00:04:10+08:00",
+  "created_at": "2024-01-16T20:37:11+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 209900,
+  "price_min": 209900,
+  "price_max": 209900,
+  "price_varies": false,
+  "compare_at_price": 249900,
+  "compare_at_price_min": 249900,
+  "compare_at_price_max": 249900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41347061383279,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGYL3ZA/A",
+      "price": 209900,
+      "compare_at_price": 249900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_01_9377b72b-da34-4596-9b58-c316d23005e6.jpg?v=1705408631",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_02_c0e1c4dc-89a4-4f84-b480-9dee128a5c5b.jpg?v=1705408631",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_fc48ad05-52b0-4ce2-b94a-10c503355527.jpg?v=1705408631",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_4c572477-99f1-4ab2-a12e-c8e74131c466.jpg?v=1705408631",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_03_060faf7e-34f9-4ce9-976a-0c848e0e51be.jpg?v=1705408631"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_01_9377b72b-da34-4596-9b58-c316d23005e6.jpg?v=1705408631",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7215418703983,
+    "title": "AirPods Max Sky Blue",
+    "handle": "airpods-max-sky-blue",
+    "description": "<div class=\"transparent_2 description\">\n<div class=\"collapseTheTd2 overviewVal\"><span>AirPods Max reimagine over-ear headphones. An Apple-designed driver provides high-fidelity audio. Every detail, from canopy to cushions, has been designed for an exceptional fit. Industry-leading Active Noise Cancellation blocks outside noise, while Transparency mode lets it in.</span></div>\n</div>",
+    "published_at": "2024-01-23T00:04:10+08:00",
+    "created_at": "2024-01-16T20:37:11+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 209900,
+    "price_min": 209900,
+    "price_max": 209900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 249900,
+    "compare_at_price_min": 249900,
+    "compare_at_price_max": 249900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41347061383279,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGYL3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirPods Max Sky Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 209900,
+        "weight": 0,
+        "compare_at_price": 249900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_01_9377b72b-da34-4596-9b58-c316d23005e6.jpg?v=1705408631",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_02_c0e1c4dc-89a4-4f84-b480-9dee128a5c5b.jpg?v=1705408631",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_fc48ad05-52b0-4ce2-b94a-10c503355527.jpg?v=1705408631",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_4c572477-99f1-4ab2-a12e-c8e74131c466.jpg?v=1705408631",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_03_060faf7e-34f9-4ce9-976a-0c848e0e51be.jpg?v=1705408631"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_01_9377b72b-da34-4596-9b58-c316d23005e6.jpg?v=1705408631",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-max-sky-blue",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554783141999,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_01_9377b72b-da34-4596-9b58-c316d23005e6.jpg?v=1705408631"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_01_9377b72b-da34-4596-9b58-c316d23005e6.jpg?v=1705408631",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554783174767,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_02_c0e1c4dc-89a4-4f84-b480-9dee128a5c5b.jpg?v=1705408631"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_02_c0e1c4dc-89a4-4f84-b480-9dee128a5c5b.jpg?v=1705408631",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554783207535,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_fc48ad05-52b0-4ce2-b94a-10c503355527.jpg?v=1705408631"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_fc48ad05-52b0-4ce2-b94a-10c503355527.jpg?v=1705408631",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554783240303,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_4c572477-99f1-4ab2-a12e-c8e74131c466.jpg?v=1705408631"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_4c572477-99f1-4ab2-a12e-c8e74131c466.jpg?v=1705408631",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554783273071,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_03_060faf7e-34f9-4ce9-976a-0c848e0e51be.jpg?v=1705408631"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Blue_03_060faf7e-34f9-4ce9-976a-0c848e0e51be.jpg?v=1705408631",
+        "width": 800
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:12.769Z"
+}

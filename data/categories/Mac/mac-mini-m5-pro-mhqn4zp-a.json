@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15480732287087,
+  "title": "Mac mini: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 512GB SSD - Silver",
+  "handle": "mac-mini-m5-pro-mhqn4zp-a",
+  "url": "https://www.machines.com.my/products/mac-mini-m5-pro-mhqn4zp-a",
+  "api_url": "https://www.machines.com.my/products/mac-mini-m5-pro-mhqn4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "macmini2026",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-08-26T12:04:53+08:00",
+  "created_at": "2026-08-25T23:30:44+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 749900,
+  "price_min": 749900,
+  "price_max": 749900,
+  "price_varies": false,
+  "compare_at_price": 749900,
+  "compare_at_price_min": 749900,
+  "compare_at_price_max": 749900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54129859428463,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHQN4ZP/A",
+      "price": 749900,
+      "compare_at_price": 749900,
+      "available": true,
+      "barcode": "195951022451",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MAC_mini_M5_pro.webp?v=1787896175",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_2__MY-EN.jpg?v=1787876067",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_3__MY-EN.jpg?v=1787876067",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_6__MY-EN.jpg?v=1787876067",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_7__MY-EN.jpg?v=1787876186",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_4__MY-EN.jpg?v=1787876068",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_5__MY-EN.jpg?v=1787876068",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_8__MY-EN.jpg?v=1787876067"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MAC_mini_M5_pro.webp?v=1787896175",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15480732287087,
+    "title": "Mac mini: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 512GB SSD - Silver",
+    "handle": "mac-mini-m5-pro-mhqn4zp-a",
+    "description": null,
+    "published_at": "2026-08-26T12:04:53+08:00",
+    "created_at": "2026-08-25T23:30:44+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "macmini2026",
+      "Product Exclusion"
+    ],
+    "price": 749900,
+    "price_min": 749900,
+    "price_max": 749900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 749900,
+    "compare_at_price_min": 749900,
+    "compare_at_price_max": 749900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54129859428463,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHQN4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Mac mini: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 512GB SSD - Silver",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 749900,
+        "weight": 0,
+        "compare_at_price": 749900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951022451",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MAC_mini_M5_pro.webp?v=1787896175",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_2__MY-EN.jpg?v=1787876067",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_3__MY-EN.jpg?v=1787876067",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_6__MY-EN.jpg?v=1787876067",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_7__MY-EN.jpg?v=1787876186",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_4__MY-EN.jpg?v=1787876068",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_5__MY-EN.jpg?v=1787876068",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_8__MY-EN.jpg?v=1787876067"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MAC_mini_M5_pro.webp?v=1787896175",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/mac-mini-m5-pro-mhqn4zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 55306596614255,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MAC_mini_M5_pro.webp?v=1787896175"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MAC_mini_M5_pro.webp?v=1787896175",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55301789155439,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_2__MY-EN.jpg?v=1787876067"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_2__MY-EN.jpg?v=1787876067",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55301789253743,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_3__MY-EN.jpg?v=1787876067"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_3__MY-EN.jpg?v=1787876067",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55301789188207,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_6__MY-EN.jpg?v=1787876067"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_6__MY-EN.jpg?v=1787876067",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55301795151983,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_7__MY-EN.jpg?v=1787876186"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_7__MY-EN.jpg?v=1787876186",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55301789286511,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_4__MY-EN.jpg?v=1787876068"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_4__MY-EN.jpg?v=1787876068",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55301789319279,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_5__MY-EN.jpg?v=1787876068"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_5__MY-EN.jpg?v=1787876068",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55301789220975,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_8__MY-EN.jpg?v=1787876067"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_mini_M5_Pro_PDP_Image_Position_8__MY-EN.jpg?v=1787876067",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:16.964Z"
+}

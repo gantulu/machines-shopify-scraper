@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14912276856943,
+  "title": "iPhone 17e 512GB Black",
+  "handle": "iphone-17e-mhry4x-a",
+  "url": "https://www.machines.com.my/products/iphone-17e-mhry4x-a",
+  "api_url": "https://www.machines.com.my/products/iphone-17e-mhry4x-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "IP17",
+    "iphone17e",
+    "Product Exclusion"
+  ],
+  "description": "iPhone 17e features a beautiful 6.1-inch Super Retina XDR display, the fast and capable A19 chip, all-day battery life and 256GB starting storage.",
+  "published_at": "2026-03-03T11:50:52+08:00",
+  "created_at": "2026-03-03T02:34:41+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 429900,
+  "price_min": 429900,
+  "price_max": 429900,
+  "price_varies": false,
+  "compare_at_price": 429900,
+  "compare_at_price_min": 429900,
+  "compare_at_price_max": 429900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52756569456751,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHRY4X/A",
+      "price": 429900,
+      "compare_at_price": 429900,
+      "available": false,
+      "barcode": "195951031149",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242455_m_jpeg_1_08dfa816-ff46-4c78-a0fc-095499354d11.jpg?v=1772476483",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242485_m_jpeg_1_8f410aa4-470d-460b-a930-6fc53cf83f3e.jpg?v=1772476483",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242457_m_jpeg_1_3d5fa179-f0b8-4515-8fce-bafda65bc34a.jpg?v=1772476483",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242458_m_jpeg_1_69ee4fdd-4aa4-40c2-8afb-c5a1f064dff5.jpg?v=1772476483",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242459_m_jpeg_1_6585a720-66fd-461d-9d73-87a1c742443a.jpg?v=1772476483",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242460_m_jpeg_1_1e7f5287-c5aa-408f-9de9-b2711eef4935.jpg?v=1772476483",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242461_m_jpeg_1_f57cceb3-b19e-406e-a3d6-62542cde0f40.jpg?v=1772476483",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242462_m_jpeg_1_1a316ab9-5835-4c11-8e2b-711c01e0fe34.jpg?v=1772476483"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242455_m_jpeg_1_08dfa816-ff46-4c78-a0fc-095499354d11.jpg?v=1772476483",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14912276856943,
+    "title": "iPhone 17e 512GB Black",
+    "handle": "iphone-17e-mhry4x-a",
+    "description": "iPhone 17e features a beautiful 6.1-inch Super Retina XDR display, the fast and capable A19 chip, all-day battery life and 256GB starting storage.",
+    "published_at": "2026-03-03T11:50:52+08:00",
+    "created_at": "2026-03-03T02:34:41+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "IP17",
+      "iphone17e",
+      "Product Exclusion"
+    ],
+    "price": 429900,
+    "price_min": 429900,
+    "price_max": 429900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 429900,
+    "compare_at_price_min": 429900,
+    "compare_at_price_max": 429900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52756569456751,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHRY4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 17e 512GB Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 429900,
+        "weight": 0,
+        "compare_at_price": 429900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951031149",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242455_m_jpeg_1_08dfa816-ff46-4c78-a0fc-095499354d11.jpg?v=1772476483",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242485_m_jpeg_1_8f410aa4-470d-460b-a930-6fc53cf83f3e.jpg?v=1772476483",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242457_m_jpeg_1_3d5fa179-f0b8-4515-8fce-bafda65bc34a.jpg?v=1772476483",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242458_m_jpeg_1_69ee4fdd-4aa4-40c2-8afb-c5a1f064dff5.jpg?v=1772476483",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242459_m_jpeg_1_6585a720-66fd-461d-9d73-87a1c742443a.jpg?v=1772476483",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242460_m_jpeg_1_1e7f5287-c5aa-408f-9de9-b2711eef4935.jpg?v=1772476483",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242461_m_jpeg_1_f57cceb3-b19e-406e-a3d6-62542cde0f40.jpg?v=1772476483",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242462_m_jpeg_1_1a316ab9-5835-4c11-8e2b-711c01e0fe34.jpg?v=1772476483"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242455_m_jpeg_1_08dfa816-ff46-4c78-a0fc-095499354d11.jpg?v=1772476483",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-17e-mhry4x-a",
+    "media": [
+      {
+        "alt": "iPhone_17e_Black_PDP_Image_Position_1__SEA-EN",
+        "id": 52744706392175,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242455_m_jpeg_1_08dfa816-ff46-4c78-a0fc-095499354d11.jpg?v=1772476483"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242455_m_jpeg_1_08dfa816-ff46-4c78-a0fc-095499354d11.jpg?v=1772476483",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Black_PDP_Image_Position_1b__SEA-EN",
+        "id": 52744706424943,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242485_m_jpeg_1_8f410aa4-470d-460b-a930-6fc53cf83f3e.jpg?v=1772476483"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242485_m_jpeg_1_8f410aa4-470d-460b-a930-6fc53cf83f3e.jpg?v=1772476483",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Black_PDP_Image_Position_2__SEA-EN",
+        "id": 52744706457711,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242457_m_jpeg_1_3d5fa179-f0b8-4515-8fce-bafda65bc34a.jpg?v=1772476483"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242457_m_jpeg_1_3d5fa179-f0b8-4515-8fce-bafda65bc34a.jpg?v=1772476483",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Black_PDP_Image_Position_3__SEA-EN",
+        "id": 52744706490479,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242458_m_jpeg_1_69ee4fdd-4aa4-40c2-8afb-c5a1f064dff5.jpg?v=1772476483"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242458_m_jpeg_1_69ee4fdd-4aa4-40c2-8afb-c5a1f064dff5.jpg?v=1772476483",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Black_PDP_Image_Position_4__SEA-EN",
+        "id": 52744706523247,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242459_m_jpeg_1_6585a720-66fd-461d-9d73-87a1c742443a.jpg?v=1772476483"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242459_m_jpeg_1_6585a720-66fd-461d-9d73-87a1c742443a.jpg?v=1772476483",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Black_PDP_Image_Position_5__SEA-EN",
+        "id": 52744706556015,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242460_m_jpeg_1_1e7f5287-c5aa-408f-9de9-b2711eef4935.jpg?v=1772476483"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242460_m_jpeg_1_1e7f5287-c5aa-408f-9de9-b2711eef4935.jpg?v=1772476483",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Black_PDP_Image_Position_6__SEA-EN",
+        "id": 52744706588783,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242461_m_jpeg_1_f57cceb3-b19e-406e-a3d6-62542cde0f40.jpg?v=1772476483"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242461_m_jpeg_1_f57cceb3-b19e-406e-a3d6-62542cde0f40.jpg?v=1772476483",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Black_PDP_Image_Position_7__SEA-EN",
+        "id": 52744706621551,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242462_m_jpeg_1_1a316ab9-5835-4c11-8e2b-711c01e0fe34.jpg?v=1772476483"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242462_m_jpeg_1_1a316ab9-5835-4c11-8e2b-711c01e0fe34.jpg?v=1772476483",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 52744707080303,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/d16795a3b112488596e10c5e2dcb9455.thumbnail.0000000000.jpg?v=1772476531"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 54000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d16795a3b112488596e10c5e2dcb9455/d16795a3b112488596e10c5e2dcb9455.SD-480p-1.5Mbps-76977992.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d16795a3b112488596e10c5e2dcb9455/d16795a3b112488596e10c5e2dcb9455.HD-1080p-7.2Mbps-76977992.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d16795a3b112488596e10c5e2dcb9455/d16795a3b112488596e10c5e2dcb9455.HD-720p-4.5Mbps-76977992.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/d16795a3b112488596e10c5e2dcb9455/d16795a3b112488596e10c5e2dcb9455.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:24:53.011Z"
+}

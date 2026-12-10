@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196489744495,
+  "title": "iPhone Leather Wallet with MagSafe - Sequoia Green",
+  "handle": "iphone-leather-wallet-with-magsafe-mm0x3fe-a",
+  "url": "https://www.machines.com.my/products/iphone-leather-wallet-with-magsafe-mm0x3fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-leather-wallet-with-magsafe-mm0x3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Wallet",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Designed with both style and function in mind, the new iPhone Leather Wallet with MagSafe is the perfect way to keep your credit and debit cards close at hand. It now supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone.**</p>",
+  "published_at": "2024-01-23T00:14:54+08:00",
+  "created_at": "2023-12-08T02:24:48+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 26900,
+  "price_min": 26900,
+  "price_max": 26900,
+  "price_varies": false,
+  "compare_at_price": 26900,
+  "compare_at_price_min": 26900,
+  "compare_at_price_max": 26900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270553935983,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MM0X3FE/A",
+      "price": 26900,
+      "compare_at_price": 26900,
+      "available": false,
+      "barcode": "194252779606",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-1_en_US_b4416063-d80b-4d11-800e-b4560ca1a246.jpg?v=1705481558",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-2_en_US.jpg?v=1705481558",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-3_en_US.jpg?v=1705481558",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-4_en_US.jpg?v=1705481558",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MM0X3FE-A_sequoiagreen_MM0X3_SW_COLOR.png?v=1705481558"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-1_en_US_b4416063-d80b-4d11-800e-b4560ca1a246.jpg?v=1705481558",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196489744495,
+    "title": "iPhone Leather Wallet with MagSafe - Sequoia Green",
+    "handle": "iphone-leather-wallet-with-magsafe-mm0x3fe-a",
+    "description": "<p>Designed with both style and function in mind, the new iPhone Leather Wallet with MagSafe is the perfect way to keep your credit and debit cards close at hand. It now supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone.**</p>",
+    "published_at": "2024-01-23T00:14:54+08:00",
+    "created_at": "2023-12-08T02:24:48+08:00",
+    "vendor": "Apple",
+    "type": "Wallet",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 26900,
+    "price_min": 26900,
+    "price_max": 26900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 26900,
+    "compare_at_price_min": 26900,
+    "compare_at_price_max": 26900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270553935983,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MM0X3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone Leather Wallet with MagSafe - Sequoia Green",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 26900,
+        "weight": 0,
+        "compare_at_price": 26900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194252779606",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-1_en_US_b4416063-d80b-4d11-800e-b4560ca1a246.jpg?v=1705481558",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-2_en_US.jpg?v=1705481558",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-3_en_US.jpg?v=1705481558",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-4_en_US.jpg?v=1705481558",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MM0X3FE-A_sequoiagreen_MM0X3_SW_COLOR.png?v=1705481558"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-1_en_US_b4416063-d80b-4d11-800e-b4560ca1a246.jpg?v=1705481558",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-leather-wallet-with-magsafe-mm0x3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555936870511,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-1_en_US_b4416063-d80b-4d11-800e-b4560ca1a246.jpg?v=1705481558"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-1_en_US_b4416063-d80b-4d11-800e-b4560ca1a246.jpg?v=1705481558",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555936903279,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-2_en_US.jpg?v=1705481558"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-2_en_US.jpg?v=1705481558",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555936936047,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-3_en_US.jpg?v=1705481558"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-3_en_US.jpg?v=1705481558",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555936968815,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-4_en_US.jpg?v=1705481558"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Leather_Wallet_Sequoia_Green_13_PDP_Image_Position-4_en_US.jpg?v=1705481558",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555936837743,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MM0X3FE-A_sequoiagreen_MM0X3_SW_COLOR.png?v=1705481558"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MM0X3FE-A_sequoiagreen_MM0X3_SW_COLOR.png?v=1705481558",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25353442590831,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/7ea8c7fcd20248738c372a8830849210.thumbnail.0000000000.jpg?v=1701973540"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7ea8c7fcd20248738c372a8830849210/7ea8c7fcd20248738c372a8830849210.SD-480p-1.2Mbps-21674743.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7ea8c7fcd20248738c372a8830849210/7ea8c7fcd20248738c372a8830849210.HD-1080p-4.8Mbps-21674743.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/7ea8c7fcd20248738c372a8830849210/7ea8c7fcd20248738c372a8830849210.HD-720p-3.0Mbps-21674743.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/7ea8c7fcd20248738c372a8830849210/7ea8c7fcd20248738c372a8830849210.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:44.437Z"
+}

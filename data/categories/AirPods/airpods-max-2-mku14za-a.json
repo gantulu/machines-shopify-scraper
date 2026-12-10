@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15914006085743,
+  "title": "AirPods Max 2 - Silver (RED)",
+  "handle": "airpods-max-2-mku14za-a",
+  "url": "https://www.machines.com.my/products/airpods-max-2-mku14za-a",
+  "api_url": "https://www.machines.com.my/products/airpods-max-2-mku14za-a.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "airpodsmax2",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "AirPods Max 2. With up to 1.5x more Active Noise Cancellation than the previous generation, and improved high-fidelity audio — they’re the ultimate over-ear listening experience.",
+  "published_at": "2026-12-01T08:55:39+08:00",
+  "created_at": "2026-11-30T23:44:20+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 229900,
+  "price_min": 229900,
+  "price_max": 229900,
+  "price_varies": false,
+  "compare_at_price": 229900,
+  "compare_at_price_min": 229900,
+  "compare_at_price_max": 229900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68725615100015,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKU14ZA/A",
+      "price": 229900,
+      "compare_at_price": 229900,
+      "available": true,
+      "barcode": "195951408668",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406065_m_jpeg_1.jpg?v=1796053462",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406066_m_jpeg_1.jpg?v=1796053462",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406067_m_jpeg_1.jpg?v=1796053462",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406068_m_jpeg_1.jpg?v=1796053462",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406069_m_jpeg_1.jpg?v=1796053462",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406070_m_jpeg_1.jpg?v=1796053462",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406071_m_jpeg_1.jpg?v=1796053462"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406065_m_jpeg_1.jpg?v=1796053462",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15914006085743,
+    "title": "AirPods Max 2 - Silver (RED)",
+    "handle": "airpods-max-2-mku14za-a",
+    "description": "AirPods Max 2. With up to 1.5x more Active Noise Cancellation than the previous generation, and improved high-fidelity audio — they’re the ultimate over-ear listening experience.",
+    "published_at": "2026-12-01T08:55:39+08:00",
+    "created_at": "2026-11-30T23:44:20+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "airpodsmax2",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 229900,
+    "price_min": 229900,
+    "price_max": 229900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 229900,
+    "compare_at_price_min": 229900,
+    "compare_at_price_max": 229900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68725615100015,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKU14ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirPods Max 2 - Silver (RED)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 229900,
+        "weight": 0,
+        "compare_at_price": 229900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951408668",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406065_m_jpeg_1.jpg?v=1796053462",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406066_m_jpeg_1.jpg?v=1796053462",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406067_m_jpeg_1.jpg?v=1796053462",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406068_m_jpeg_1.jpg?v=1796053462",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406069_m_jpeg_1.jpg?v=1796053462",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406070_m_jpeg_1.jpg?v=1796053462",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406071_m_jpeg_1.jpg?v=1796053462"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406065_m_jpeg_1.jpg?v=1796053462",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-max-2-mku14za-a",
+    "media": [
+      {
+        "alt": "AirPods_Max_2_(RED)_PDP_Image_Position_1__en-MY",
+        "id": 57283530653807,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406065_m_jpeg_1.jpg?v=1796053462"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406065_m_jpeg_1.jpg?v=1796053462",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_(RED)_PDP_Image_Position_2__en-MY",
+        "id": 57283530686575,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406066_m_jpeg_1.jpg?v=1796053462"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406066_m_jpeg_1.jpg?v=1796053462",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_(RED)_PDP_Image_Position_3__en-MY",
+        "id": 57283530719343,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406067_m_jpeg_1.jpg?v=1796053462"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406067_m_jpeg_1.jpg?v=1796053462",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_(RED)_PDP_Image_Position_4__en-MY",
+        "id": 57283530752111,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406068_m_jpeg_1.jpg?v=1796053462"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406068_m_jpeg_1.jpg?v=1796053462",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_(RED)_PDP_Image_Position_5__en-MY",
+        "id": 57283530784879,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406069_m_jpeg_1.jpg?v=1796053462"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406069_m_jpeg_1.jpg?v=1796053462",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_(RED)_PDP_Image_Position_6__en-MY",
+        "id": 57283530817647,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406070_m_jpeg_1.jpg?v=1796053462"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406070_m_jpeg_1.jpg?v=1796053462",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_(RED)_PDP_Image_Position_7__en-MY",
+        "id": 57283530850415,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406071_m_jpeg_1.jpg?v=1796053462"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22406071_m_jpeg_1.jpg?v=1796053462",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 57283531079791,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/b69d3cc6b9f74c47a31aff94eea1d6af.thumbnail.0000000000.jpg?v=1796053497"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 34000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/b69d3cc6b9f74c47a31aff94eea1d6af/b69d3cc6b9f74c47a31aff94eea1d6af.SD-480p-1.5Mbps-103319579.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/b69d3cc6b9f74c47a31aff94eea1d6af/b69d3cc6b9f74c47a31aff94eea1d6af.HD-1080p-7.2Mbps-103319579.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/b69d3cc6b9f74c47a31aff94eea1d6af/b69d3cc6b9f74c47a31aff94eea1d6af.HD-720p-4.5Mbps-103319579.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/b69d3cc6b9f74c47a31aff94eea1d6af/b69d3cc6b9f74c47a31aff94eea1d6af.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:39:46.380Z"
+}

@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7256518787183,
+  "title": "15-inch MacBook Air: Apple M3 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Space Grey",
+  "handle": "15-inch-macbook-air-mxd13zp-a",
+  "url": "https://www.machines.com.my/products/15-inch-macbook-air-mxd13zp-a",
+  "api_url": "https://www.machines.com.my/products/15-inch-macbook-air-mxd13zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Double Day",
+    "Non-PPT",
+    "Product Exclusion",
+    "pwp-microsoft"
+  ],
+  "description": "<p>The M3 chip brings even greater capabilities to the super-portable 15-inch MacBook Air. With up to 18 hours of battery life, you can take it anywhere and blaze through work and play.</p>",
+  "published_at": "2024-03-05T12:08:34+08:00",
+  "created_at": "2024-03-05T06:52:00+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 509900,
+  "price_min": 509900,
+  "price_max": 509900,
+  "price_varies": false,
+  "compare_at_price": 589900,
+  "compare_at_price_min": 589900,
+  "compare_at_price_max": 589900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41494275260527,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXD13ZP/A",
+      "price": 509900,
+      "compare_at_price": 589900,
+      "available": true,
+      "barcode": "195949637810",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_1__GBEN_7a3a5752-371f-4f6e-8dce-b978f7c88d33.jpg?v=1709592723",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_2__GBEN_e082215f-71b0-4204-9b52-c0ece50e7776.jpg?v=1709592725",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_3__GBEN_d9c4918d-712e-478a-a946-59310e2c780b.jpg?v=1709592727",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_4__GBEN_d7d3dc95-2604-454c-81ca-d9a23913a327.jpg?v=1709592729",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_5__GBEN_d00c7f87-d373-4adc-a921-423adefc1df9.jpg?v=1709592731",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_6__GBEN_617b5816-4abf-4852-aef4-7e7590b7a4a9.jpg?v=1709592733",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_7__GBEN_1ad4cea4-cd9f-477d-8d62-c98a0e548626.jpg?v=1709592734",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_8__GBEN_7b9c3a3c-e2b7-4233-9524-a6b00641e4db.jpg?v=1709592736",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_9__GBEN_6ac23f63-34ca-4724-a9fb-145fbb555223.jpg?v=1709592738",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MXD13ZP-A_spacegrey_mba-spacegray-select-202402_SW_COLOR.png?v=1709592740"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_1__GBEN_7a3a5752-371f-4f6e-8dce-b978f7c88d33.jpg?v=1709592723",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7256518787183,
+    "title": "15-inch MacBook Air: Apple M3 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Space Grey",
+    "handle": "15-inch-macbook-air-mxd13zp-a",
+    "description": "<p>The M3 chip brings even greater capabilities to the super-portable 15-inch MacBook Air. With up to 18 hours of battery life, you can take it anywhere and blaze through work and play.</p>",
+    "published_at": "2024-03-05T12:08:34+08:00",
+    "created_at": "2024-03-05T06:52:00+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Double Day",
+      "Non-PPT",
+      "Product Exclusion",
+      "pwp-microsoft"
+    ],
+    "price": 509900,
+    "price_min": 509900,
+    "price_max": 509900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 589900,
+    "compare_at_price_min": 589900,
+    "compare_at_price_max": 589900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41494275260527,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXD13ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "15-inch MacBook Air: Apple M3 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Space Grey",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 509900,
+        "weight": 0,
+        "compare_at_price": 589900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949637810",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_1__GBEN_7a3a5752-371f-4f6e-8dce-b978f7c88d33.jpg?v=1709592723",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_2__GBEN_e082215f-71b0-4204-9b52-c0ece50e7776.jpg?v=1709592725",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_3__GBEN_d9c4918d-712e-478a-a946-59310e2c780b.jpg?v=1709592727",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_4__GBEN_d7d3dc95-2604-454c-81ca-d9a23913a327.jpg?v=1709592729",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_5__GBEN_d00c7f87-d373-4adc-a921-423adefc1df9.jpg?v=1709592731",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_6__GBEN_617b5816-4abf-4852-aef4-7e7590b7a4a9.jpg?v=1709592733",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_7__GBEN_1ad4cea4-cd9f-477d-8d62-c98a0e548626.jpg?v=1709592734",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_8__GBEN_7b9c3a3c-e2b7-4233-9524-a6b00641e4db.jpg?v=1709592736",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_9__GBEN_6ac23f63-34ca-4724-a9fb-145fbb555223.jpg?v=1709592738",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MXD13ZP-A_spacegrey_mba-spacegray-select-202402_SW_COLOR.png?v=1709592740"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_1__GBEN_7a3a5752-371f-4f6e-8dce-b978f7c88d33.jpg?v=1709592723",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/15-inch-macbook-air-mxd13zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25781329723503,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_1__GBEN_7a3a5752-371f-4f6e-8dce-b978f7c88d33.jpg?v=1709592723"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_1__GBEN_7a3a5752-371f-4f6e-8dce-b978f7c88d33.jpg?v=1709592723",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25781329756271,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_2__GBEN_e082215f-71b0-4204-9b52-c0ece50e7776.jpg?v=1709592725"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_2__GBEN_e082215f-71b0-4204-9b52-c0ece50e7776.jpg?v=1709592725",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25781329789039,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_3__GBEN_d9c4918d-712e-478a-a946-59310e2c780b.jpg?v=1709592727"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_3__GBEN_d9c4918d-712e-478a-a946-59310e2c780b.jpg?v=1709592727",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25781329821807,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_4__GBEN_d7d3dc95-2604-454c-81ca-d9a23913a327.jpg?v=1709592729"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_4__GBEN_d7d3dc95-2604-454c-81ca-d9a23913a327.jpg?v=1709592729",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25781329854575,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_5__GBEN_d00c7f87-d373-4adc-a921-423adefc1df9.jpg?v=1709592731"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_5__GBEN_d00c7f87-d373-4adc-a921-423adefc1df9.jpg?v=1709592731",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25781329887343,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_6__GBEN_617b5816-4abf-4852-aef4-7e7590b7a4a9.jpg?v=1709592733"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_6__GBEN_617b5816-4abf-4852-aef4-7e7590b7a4a9.jpg?v=1709592733",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25781329920111,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_7__GBEN_1ad4cea4-cd9f-477d-8d62-c98a0e548626.jpg?v=1709592734"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_7__GBEN_1ad4cea4-cd9f-477d-8d62-c98a0e548626.jpg?v=1709592734",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25781329985647,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_8__GBEN_7b9c3a3c-e2b7-4233-9524-a6b00641e4db.jpg?v=1709592736"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_8__GBEN_7b9c3a3c-e2b7-4233-9524-a6b00641e4db.jpg?v=1709592736",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25781330018415,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_9__GBEN_6ac23f63-34ca-4724-a9fb-145fbb555223.jpg?v=1709592738"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MacBook_Air_15_in_M3_Space_Gray_PDP_Image_Position_9__GBEN_6ac23f63-34ca-4724-a9fb-145fbb555223.jpg?v=1709592738",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25781330051183,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 96,
+          "width": 96,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXD13ZP-A_spacegrey_mba-spacegray-select-202402_SW_COLOR.png?v=1709592740"
+        },
+        "aspect_ratio": 1,
+        "height": 96,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXD13ZP-A_spacegrey_mba-spacegray-select-202402_SW_COLOR.png?v=1709592740",
+        "width": 96
+      },
+      {
+        "alt": null,
+        "id": 25781330083951,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/37f21a2ad872464a808860c123cc3736.thumbnail.0000000000.jpg?v=1709592789"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 53000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/37f21a2ad872464a808860c123cc3736/37f21a2ad872464a808860c123cc3736.SD-480p-1.5Mbps-25431544.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/37f21a2ad872464a808860c123cc3736/37f21a2ad872464a808860c123cc3736.HD-1080p-7.2Mbps-25431544.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/37f21a2ad872464a808860c123cc3736/37f21a2ad872464a808860c123cc3736.HD-720p-4.5Mbps-25431544.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/37f21a2ad872464a808860c123cc3736/37f21a2ad872464a808860c123cc3736.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:05:24.185Z"
+}

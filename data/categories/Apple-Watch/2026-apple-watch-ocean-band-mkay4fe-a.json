@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511102128239,
+  "title": "49mm Translucent Black Ocean Band - Black Titanium Finish",
+  "handle": "2026-apple-watch-ocean-band-mkay4fe-a",
+  "url": "https://www.machines.com.my/products/2026-apple-watch-ocean-band-mkay4fe-a",
+  "api_url": "https://www.machines.com.my/products/2026-apple-watch-ocean-band-mkay4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "Apple Watch accessories 2026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "The Ocean Band is moulded in a high-performance elastomer with a tubular geometry allowing it to stretch for a perfect fit, even over a wetsuit. The corrosion-resistant titanium buckle and adjustable loop secure the strap during high-speed water sports. For extra length, an extension strap is sold separately — perfect if you need extra length to wear the strap over your wetsuit.",
+  "published_at": "2026-09-10T06:20:02+08:00",
+  "created_at": "2026-09-10T03:44:25+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260384792687,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKAY4FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": false,
+      "barcode": "195951376752",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093736_m_jpeg_1.jpg?v=1788983068",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093734_m_jpeg_1.jpg?v=1788983068",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093735_m_jpeg_1.jpg?v=1788983068"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093736_m_jpeg_1.jpg?v=1788983068",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511102128239,
+    "title": "49mm Translucent Black Ocean Band - Black Titanium Finish",
+    "handle": "2026-apple-watch-ocean-band-mkay4fe-a",
+    "description": "The Ocean Band is moulded in a high-performance elastomer with a tubular geometry allowing it to stretch for a perfect fit, even over a wetsuit. The corrosion-resistant titanium buckle and adjustable loop secure the strap during high-speed water sports. For extra length, an extension strap is sold separately — perfect if you need extra length to wear the strap over your wetsuit.",
+    "published_at": "2026-09-10T06:20:02+08:00",
+    "created_at": "2026-09-10T03:44:25+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "Apple Watch accessories 2026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260384792687,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKAY4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "49mm Translucent Black Ocean Band - Black Titanium Finish",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951376752",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093736_m_jpeg_1.jpg?v=1788983068",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093734_m_jpeg_1.jpg?v=1788983068",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093735_m_jpeg_1.jpg?v=1788983068"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093736_m_jpeg_1.jpg?v=1788983068",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2026-apple-watch-ocean-band-mkay4fe-a",
+    "media": [
+      {
+        "alt": "49mm-translucent-black-ocean-band-black-titanium-finish_MKAY4",
+        "id": 55506211274863,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093736_m_jpeg_1.jpg?v=1788983068"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093736_m_jpeg_1.jpg?v=1788983068",
+        "width": 4000
+      },
+      {
+        "alt": "49mm-translucent-black-ocean-band-black-titanium-finish_MKAY4_AV1",
+        "id": 55506211307631,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093734_m_jpeg_1.jpg?v=1788983068"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093734_m_jpeg_1.jpg?v=1788983068",
+        "width": 4000
+      },
+      {
+        "alt": "49mm-translucent-black-ocean-band-black-titanium-finish_MKAY4_AV2",
+        "id": 55506211340399,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093735_m_jpeg_1.jpg?v=1788983068"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093735_m_jpeg_1.jpg?v=1788983068",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:31:45.488Z"
+}

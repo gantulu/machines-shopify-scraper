@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7269751586927,
+  "title": "35W Dual USB-C Port Power Adapter",
+  "handle": "35w-dual-usb-c-port-power-adapter-mw2k3my-a",
+  "url": "https://www.machines.com.my/products/35w-dual-usb-c-port-power-adapter-mw2k3my-a",
+  "api_url": "https://www.machines.com.my/products/35w-dual-usb-c-port-power-adapter-mw2k3my-a.js",
+  "vendor": "Apple",
+  "product_type": "Power Adapter",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>The 35W Dual USB‑C Port Power Adapter allows you to charge two devices at the same time, whether you’re at home, in the office or on the go. Apple recommends using it with MacBook Air. You can also use it with iPhone, iPad, Apple Watch and AirPods.</p>",
+  "published_at": "2024-04-08T10:45:02+08:00",
+  "created_at": "2024-03-12T14:25:20+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 23900,
+  "price_min": 23900,
+  "price_max": 23900,
+  "price_varies": false,
+  "compare_at_price": 23900,
+  "compare_at_price_min": 23900,
+  "compare_at_price_max": 23900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41526969237615,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MW2K3MY/A",
+      "price": 23900,
+      "compare_at_price": 23900,
+      "available": true,
+      "barcode": "195949376658",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_GEO_MY.png?v=1710224727",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_AV1_GEO_MY.png?v=1710224730",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_AV2_GEO_MY.png?v=1710224733"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_GEO_MY.png?v=1710224727",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7269751586927,
+    "title": "35W Dual USB-C Port Power Adapter",
+    "handle": "35w-dual-usb-c-port-power-adapter-mw2k3my-a",
+    "description": "<p>The 35W Dual USB‑C Port Power Adapter allows you to charge two devices at the same time, whether you’re at home, in the office or on the go. Apple recommends using it with MacBook Air. You can also use it with iPhone, iPad, Apple Watch and AirPods.</p>",
+    "published_at": "2024-04-08T10:45:02+08:00",
+    "created_at": "2024-03-12T14:25:20+08:00",
+    "vendor": "Apple",
+    "type": "Power Adapter",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 23900,
+    "price_min": 23900,
+    "price_max": 23900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 23900,
+    "compare_at_price_min": 23900,
+    "compare_at_price_max": 23900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41526969237615,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MW2K3MY/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "35W Dual USB-C Port Power Adapter",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 23900,
+        "weight": 0,
+        "compare_at_price": 23900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949376658",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_GEO_MY.png?v=1710224727",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_AV1_GEO_MY.png?v=1710224730",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_AV2_GEO_MY.png?v=1710224733"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_GEO_MY.png?v=1710224727",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/35w-dual-usb-c-port-power-adapter-mw2k3my-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25824709214319,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1.02,
+          "height": 4000,
+          "width": 4081,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_GEO_MY.png?v=1710224727"
+        },
+        "aspect_ratio": 1.02,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_GEO_MY.png?v=1710224727",
+        "width": 4081
+      },
+      {
+        "alt": null,
+        "id": 25824709378159,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1.025,
+          "height": 4000,
+          "width": 4099,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_AV1_GEO_MY.png?v=1710224730"
+        },
+        "aspect_ratio": 1.025,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_AV1_GEO_MY.png?v=1710224730",
+        "width": 4099
+      },
+      {
+        "alt": null,
+        "id": 25824709476463,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1.02,
+          "height": 4000,
+          "width": 4081,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_AV2_GEO_MY.png?v=1710224733"
+        },
+        "aspect_ratio": 1.02,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/35w-dual-usb-c-port-power-adapter_MNWP3_AV2_GEO_MY.png?v=1710224733",
+        "width": 4081
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:05:33.130Z"
+}

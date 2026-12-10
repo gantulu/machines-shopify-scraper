@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876392943727,
+  "title": "46mm Anchor Blue Sport Loop",
+  "handle": "2025-apple-watch-sport-loop-mffh4fe-a",
+  "url": "https://www.machines.com.my/products/2025-apple-watch-sport-loop-mffh4fe-a",
+  "api_url": "https://www.machines.com.my/products/2025-apple-watch-sport-loop-mffh4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "AW Stripe 2025",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Soft, breathable and lightweight, the Sport Loop features a hook-and-loop fastener for quick and easy adjustment. The double-layer nylon weave has dense loops on the skin side that provide soft cushioning while allowing moisture to escape. This weave is made with 82% recycled yarn, some of which contains material from discarded fishing nets. The Sport Loop contains 45% recycled content by weight, and 100% of the manufacturing electricity is covered by clean energy.",
+  "published_at": "2025-10-08T21:04:56+08:00",
+  "created_at": "2025-09-10T10:23:09+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594690560111,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MFFH4FE/A",
+      "price": 15900,
+      "compare_at_price": 19900,
+      "available": false,
+      "barcode": "195950533323",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899316_m_jpeg_1.jpg?v=1757470991",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899314_m_jpeg_1.jpg?v=1757470991",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899315_m_jpeg_1.jpg?v=1757470991"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899316_m_jpeg_1.jpg?v=1757470991",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876392943727,
+    "title": "46mm Anchor Blue Sport Loop",
+    "handle": "2025-apple-watch-sport-loop-mffh4fe-a",
+    "description": "Soft, breathable and lightweight, the Sport Loop features a hook-and-loop fastener for quick and easy adjustment. The double-layer nylon weave has dense loops on the skin side that provide soft cushioning while allowing moisture to escape. This weave is made with 82% recycled yarn, some of which contains material from discarded fishing nets. The Sport Loop contains 45% recycled content by weight, and 100% of the manufacturing electricity is covered by clean energy.",
+    "published_at": "2025-10-08T21:04:56+08:00",
+    "created_at": "2025-09-10T10:23:09+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "AW Stripe 2025",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594690560111,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MFFH4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "46mm Anchor Blue Sport Loop",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950533323",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899316_m_jpeg_1.jpg?v=1757470991",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899314_m_jpeg_1.jpg?v=1757470991",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899315_m_jpeg_1.jpg?v=1757470991"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899316_m_jpeg_1.jpg?v=1757470991",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-apple-watch-sport-loop-mffh4fe-a",
+    "media": [
+      {
+        "alt": "46mm-anchor-blue-sport-loop_MFFH4",
+        "id": 30555742666863,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899316_m_jpeg_1.jpg?v=1757470991"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899316_m_jpeg_1.jpg?v=1757470991",
+        "width": 4000
+      },
+      {
+        "alt": "46mm-anchor-blue-sport-loop_MFFH4_AV1",
+        "id": 30555742699631,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899314_m_jpeg_1.jpg?v=1757470991"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899314_m_jpeg_1.jpg?v=1757470991",
+        "width": 4000
+      },
+      {
+        "alt": "46mm-anchor-blue-sport-loop_MFFH4_AV2",
+        "id": 30555742732399,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899315_m_jpeg_1.jpg?v=1757470991"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899315_m_jpeg_1.jpg?v=1757470991",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:16:50.447Z"
+}

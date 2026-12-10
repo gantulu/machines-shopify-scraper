@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14914927329391,
+  "title": "15-inch MacBook Air: Apple M5 chip with 10-core CPU and 10-core GPU, 1TB SSD - Sky Blue",
+  "handle": "15-inch-macbook-air-mdvt4zp-a",
+  "url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvt4zp-a",
+  "api_url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvt4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Machines December DDS",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-03-05T13:53:32+08:00",
+  "created_at": "2026-03-04T01:18:29+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 714900,
+  "price_min": 714900,
+  "price_max": 714900,
+  "price_varies": false,
+  "compare_at_price": 764900,
+  "compare_at_price_min": 764900,
+  "compare_at_price_max": 764900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52761795657839,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MDVT4ZP/A",
+      "price": 714900,
+      "compare_at_price": 764900,
+      "available": true,
+      "barcode": "195950699173",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250164_m_jpeg_1.jpg?v=1772558311",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250165_m_jpeg_1.jpg?v=1772558312",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250166_m_jpeg_1.jpg?v=1772558312",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250167_m_jpeg_1.jpg?v=1772558312",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250168_m_jpeg_1.jpg?v=1772558312",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250169_m_jpeg_1.jpg?v=1772558311",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250170_m_jpeg_1.jpg?v=1772558312",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250171_m_jpeg_1.jpg?v=1772558311",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250172_m_jpeg_1.jpg?v=1772558312"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250164_m_jpeg_1.jpg?v=1772558311",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14914927329391,
+    "title": "15-inch MacBook Air: Apple M5 chip with 10-core CPU and 10-core GPU, 1TB SSD - Sky Blue",
+    "handle": "15-inch-macbook-air-mdvt4zp-a",
+    "description": null,
+    "published_at": "2026-03-05T13:53:32+08:00",
+    "created_at": "2026-03-04T01:18:29+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Machines December DDS",
+      "Product Exclusion"
+    ],
+    "price": 714900,
+    "price_min": 714900,
+    "price_max": 714900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 764900,
+    "compare_at_price_min": 764900,
+    "compare_at_price_max": 764900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52761795657839,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MDVT4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "15-inch MacBook Air: Apple M5 chip with 10-core CPU and 10-core GPU, 1TB SSD - Sky Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 714900,
+        "weight": 0,
+        "compare_at_price": 764900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950699173",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250164_m_jpeg_1.jpg?v=1772558311",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250165_m_jpeg_1.jpg?v=1772558312",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250166_m_jpeg_1.jpg?v=1772558312",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250167_m_jpeg_1.jpg?v=1772558312",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250168_m_jpeg_1.jpg?v=1772558312",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250169_m_jpeg_1.jpg?v=1772558311",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250170_m_jpeg_1.jpg?v=1772558312",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250171_m_jpeg_1.jpg?v=1772558311",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250172_m_jpeg_1.jpg?v=1772558312"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250164_m_jpeg_1.jpg?v=1772558311",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/15-inch-macbook-air-mdvt4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_1__MY-EN",
+        "id": 52760557617263,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250164_m_jpeg_1.jpg?v=1772558311"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250164_m_jpeg_1.jpg?v=1772558311",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_2__MY-EN",
+        "id": 52760557650031,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250165_m_jpeg_1.jpg?v=1772558312"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250165_m_jpeg_1.jpg?v=1772558312",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_3__MY-EN",
+        "id": 52760557682799,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250166_m_jpeg_1.jpg?v=1772558312"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250166_m_jpeg_1.jpg?v=1772558312",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_4__MY-EN",
+        "id": 52760557715567,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250167_m_jpeg_1.jpg?v=1772558312"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250167_m_jpeg_1.jpg?v=1772558312",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_5__MY-EN",
+        "id": 52760557748335,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250168_m_jpeg_1.jpg?v=1772558312"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250168_m_jpeg_1.jpg?v=1772558312",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_6__MY-EN",
+        "id": 52760557781103,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250169_m_jpeg_1.jpg?v=1772558311"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250169_m_jpeg_1.jpg?v=1772558311",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_7__MY-EN",
+        "id": 52760557813871,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250170_m_jpeg_1.jpg?v=1772558312"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250170_m_jpeg_1.jpg?v=1772558312",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_8__MY-EN",
+        "id": 52760557846639,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250171_m_jpeg_1.jpg?v=1772558311"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250171_m_jpeg_1.jpg?v=1772558311",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Sky_Blue_PDP_Image_Position_9__MY-EN",
+        "id": 52760557879407,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250172_m_jpeg_1.jpg?v=1772558312"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250172_m_jpeg_1.jpg?v=1772558312",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:25:27.774Z"
+}

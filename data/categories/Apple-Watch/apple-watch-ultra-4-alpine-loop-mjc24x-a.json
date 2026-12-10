@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511117627503,
+  "title": "Apple Watch Ultra 4 GPS + Cellular 49mm Black Titanium Case with Burgundy Alpine Loop - L",
+  "handle": "apple-watch-ultra-4-alpine-loop-mjc24x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-ultra-4-alpine-loop-mjc24x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-ultra-4-alpine-loop-mjc24x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AWUT4",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Ultra 4 is the ultimate running and sports watch with multi-day battery life to go the distance. It delivers game-changing health and fitness tracking, enabled by the most accurate heart rate sensing in a wearable. With high-frequency HRV readings for insights on stress, recovery and your readiness to take on the day. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T05:25:57+08:00",
+  "created_at": "2026-09-10T03:57:52+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 369900,
+  "price_min": 369900,
+  "price_max": 369900,
+  "price_varies": false,
+  "compare_at_price": 369900,
+  "compare_at_price_min": 369900,
+  "compare_at_price_max": 369900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260428406895,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJC24X/A",
+      "price": 369900,
+      "compare_at_price": 369900,
+      "available": true,
+      "barcode": "195951218045",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457024_m_jpeg_1_35d72e22-ccf0-4635-9a15-f572f2741cb1.jpg?v=1788983875",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457025_m_jpeg_1_376bf471-1b06-43c1-9eaf-3f0c5327791f.jpg?v=1788983874",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457026_m_jpeg_1_0a9eb13d-f85b-46cd-ae1a-70dabd1b0fa1.jpg?v=1788983875",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457027_m_jpeg_1_6008b7cd-9738-4008-b1b8-d7abd4fb1199.jpg?v=1788983875",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457028_m_jpeg_1_39d8b3e1-8bfe-4e99-af38-2ac064548b39.jpg?v=1788983874",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457029_m_jpeg_1_addf7a48-5ceb-4878-ab7e-d9437366429d.jpg?v=1788983875",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457030_m_jpeg_1_e14b2ff4-42ed-4d1d-b161-b9eebd18ca6c.jpg?v=1788983874",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457031_m_jpeg_1_dfbf2daf-d7e0-4046-a846-cc44621ec9ce.jpg?v=1788983874"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457024_m_jpeg_1_35d72e22-ccf0-4635-9a15-f572f2741cb1.jpg?v=1788983875",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511117627503,
+    "title": "Apple Watch Ultra 4 GPS + Cellular 49mm Black Titanium Case with Burgundy Alpine Loop - L",
+    "handle": "apple-watch-ultra-4-alpine-loop-mjc24x-a",
+    "description": "Apple Watch Ultra 4 is the ultimate running and sports watch with multi-day battery life to go the distance. It delivers game-changing health and fitness tracking, enabled by the most accurate heart rate sensing in a wearable. With high-frequency HRV readings for insights on stress, recovery and your readiness to take on the day. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T05:25:57+08:00",
+    "created_at": "2026-09-10T03:57:52+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AWUT4",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 369900,
+    "price_min": 369900,
+    "price_max": 369900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 369900,
+    "compare_at_price_min": 369900,
+    "compare_at_price_max": 369900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260428406895,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJC24X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Black Titanium Case with Burgundy Alpine Loop - L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 369900,
+        "weight": 0,
+        "compare_at_price": 369900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951218045",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457024_m_jpeg_1_35d72e22-ccf0-4635-9a15-f572f2741cb1.jpg?v=1788983875",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457025_m_jpeg_1_376bf471-1b06-43c1-9eaf-3f0c5327791f.jpg?v=1788983874",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457026_m_jpeg_1_0a9eb13d-f85b-46cd-ae1a-70dabd1b0fa1.jpg?v=1788983875",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457027_m_jpeg_1_6008b7cd-9738-4008-b1b8-d7abd4fb1199.jpg?v=1788983875",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457028_m_jpeg_1_39d8b3e1-8bfe-4e99-af38-2ac064548b39.jpg?v=1788983874",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457029_m_jpeg_1_addf7a48-5ceb-4878-ab7e-d9437366429d.jpg?v=1788983875",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457030_m_jpeg_1_e14b2ff4-42ed-4d1d-b161-b9eebd18ca6c.jpg?v=1788983874",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457031_m_jpeg_1_dfbf2daf-d7e0-4046-a846-cc44621ec9ce.jpg?v=1788983874"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457024_m_jpeg_1_35d72e22-ccf0-4635-9a15-f572f2741cb1.jpg?v=1788983875",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-ultra-4-alpine-loop-mjc24x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Black_Titanium_Alpine_Loop_Burgundy_PDP_Image_Position_1__en-MY",
+        "id": 55506308792431,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457024_m_jpeg_1_35d72e22-ccf0-4635-9a15-f572f2741cb1.jpg?v=1788983875"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457024_m_jpeg_1_35d72e22-ccf0-4635-9a15-f572f2741cb1.jpg?v=1788983875",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Black_Titanium_Alpine_Loop_Burgundy_PDP_Image_Position_2__en-MY",
+        "id": 55506308825199,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457025_m_jpeg_1_376bf471-1b06-43c1-9eaf-3f0c5327791f.jpg?v=1788983874"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457025_m_jpeg_1_376bf471-1b06-43c1-9eaf-3f0c5327791f.jpg?v=1788983874",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Black_Titanium_Alpine_Loop_Burgundy_PDP_Image_Position_3__en-MY",
+        "id": 55506308857967,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457026_m_jpeg_1_0a9eb13d-f85b-46cd-ae1a-70dabd1b0fa1.jpg?v=1788983875"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457026_m_jpeg_1_0a9eb13d-f85b-46cd-ae1a-70dabd1b0fa1.jpg?v=1788983875",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Black_Titanium_Alpine_Loop_Burgundy_PDP_Image_Position_4__en-MY",
+        "id": 55506308890735,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457027_m_jpeg_1_6008b7cd-9738-4008-b1b8-d7abd4fb1199.jpg?v=1788983875"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457027_m_jpeg_1_6008b7cd-9738-4008-b1b8-d7abd4fb1199.jpg?v=1788983875",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Black_Titanium_Alpine_Loop_Burgundy_PDP_Image_Position_5__en-MY",
+        "id": 55506308923503,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457028_m_jpeg_1_39d8b3e1-8bfe-4e99-af38-2ac064548b39.jpg?v=1788983874"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457028_m_jpeg_1_39d8b3e1-8bfe-4e99-af38-2ac064548b39.jpg?v=1788983874",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Black_Titanium_Alpine_Loop_Burgundy_PDP_Image_Position_6__en-MY",
+        "id": 55506308956271,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457029_m_jpeg_1_addf7a48-5ceb-4878-ab7e-d9437366429d.jpg?v=1788983875"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457029_m_jpeg_1_addf7a48-5ceb-4878-ab7e-d9437366429d.jpg?v=1788983875",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Black_Titanium_Alpine_Loop_Burgundy_PDP_Image_Position_7__en-MY",
+        "id": 55506308989039,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457030_m_jpeg_1_e14b2ff4-42ed-4d1d-b161-b9eebd18ca6c.jpg?v=1788983874"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457030_m_jpeg_1_e14b2ff4-42ed-4d1d-b161-b9eebd18ca6c.jpg?v=1788983874",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Black_Titanium_Alpine_Loop_Burgundy_PDP_Image_Position_8__en-MY",
+        "id": 55506309021807,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457031_m_jpeg_1_dfbf2daf-d7e0-4046-a846-cc44621ec9ce.jpg?v=1788983874"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457031_m_jpeg_1_dfbf2daf-d7e0-4046-a846-cc44621ec9ce.jpg?v=1788983874",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:36:00.137Z"
+}

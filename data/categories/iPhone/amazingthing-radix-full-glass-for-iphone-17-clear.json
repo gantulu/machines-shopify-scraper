@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7874273050735,
+  "title": "AmazingThing Radix Full Glass for iPhone 17 - Clear",
+  "handle": "amazingthing-radix-full-glass-for-iphone-17-clear",
+  "url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-iphone-17-clear",
+  "api_url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-iphone-17-clear.js",
+  "vendor": "AmazingThing",
+  "product_type": "Screen Protector",
+  "tags": [
+    "cansdd",
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "<p>AmazingThing Radix Full Glass is a full-coverage tempered glass screen protector for iPhone 17, giving you edge-to-edge protection without hiding your display.</p>\n<ul>\n<li>Ultra-thin at 330µm, keeping touch response sharp and fitting most cases.</li>\n<li>92% light transmission with an anti-fingerprint, oleophobic coating that resists smudges and oils.</li>\n<li>Refined 3D frame that follows the screen contours, helping reduce edge lifting and dust buildup.</li>\n<li>Five-layer structure: anti-fingerprint coating, tempered glass, optical adhesive, base film and silicone bonding layer.</li>\n</ul>",
+  "published_at": "2025-09-10T10:11:21+08:00",
+  "created_at": "2025-09-08T15:30:21+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 7900,
+  "price_min": 7900,
+  "price_max": 7900,
+  "price_varies": false,
+  "compare_at_price": 7900,
+  "compare_at_price_min": 7900,
+  "compare_at_price_max": 7900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43589369757807,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4896238000006",
+      "price": 7900,
+      "compare_at_price": 7900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_442d4646-d42a-4bca-a981-ca6be1a4aeda.jpg?v=1757383879",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-02_174e32c2-acdd-4851-9cd1-0cb5870b1cdc.jpg?v=1757383879",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-03_57d54dfe-34ff-44b1-b997-0e0f5fa3a5af.jpg?v=1757383879"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_442d4646-d42a-4bca-a981-ca6be1a4aeda.jpg?v=1757383879",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7874273050735,
+    "title": "AmazingThing Radix Full Glass for iPhone 17 - Clear",
+    "handle": "amazingthing-radix-full-glass-for-iphone-17-clear",
+    "description": "<p>AmazingThing Radix Full Glass is a full-coverage tempered glass screen protector for iPhone 17, giving you edge-to-edge protection without hiding your display.</p>\n<ul>\n<li>Ultra-thin at 330µm, keeping touch response sharp and fitting most cases.</li>\n<li>92% light transmission with an anti-fingerprint, oleophobic coating that resists smudges and oils.</li>\n<li>Refined 3D frame that follows the screen contours, helping reduce edge lifting and dust buildup.</li>\n<li>Five-layer structure: anti-fingerprint coating, tempered glass, optical adhesive, base film and silicone bonding layer.</li>\n</ul>",
+    "published_at": "2025-09-10T10:11:21+08:00",
+    "created_at": "2025-09-08T15:30:21+08:00",
+    "vendor": "AmazingThing",
+    "type": "Screen Protector",
+    "tags": [
+      "cansdd",
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 7900,
+    "price_min": 7900,
+    "price_max": 7900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 7900,
+    "compare_at_price_min": 7900,
+    "compare_at_price_max": 7900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43589369757807,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4896238000006",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AmazingThing Radix Full Glass for iPhone 17 - Clear",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 7900,
+        "weight": 0,
+        "compare_at_price": 7900,
+        "inventory_quantity": 10,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_442d4646-d42a-4bca-a981-ca6be1a4aeda.jpg?v=1757383879",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-02_174e32c2-acdd-4851-9cd1-0cb5870b1cdc.jpg?v=1757383879",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-03_57d54dfe-34ff-44b1-b997-0e0f5fa3a5af.jpg?v=1757383879"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_442d4646-d42a-4bca-a981-ca6be1a4aeda.jpg?v=1757383879",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/amazingthing-radix-full-glass-for-iphone-17-clear",
+    "media": [
+      {
+        "alt": null,
+        "id": 30522297778287,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_442d4646-d42a-4bca-a981-ca6be1a4aeda.jpg?v=1757383879"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_442d4646-d42a-4bca-a981-ca6be1a4aeda.jpg?v=1757383879",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 30522297811055,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-02_174e32c2-acdd-4851-9cd1-0cb5870b1cdc.jpg?v=1757383879"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-02_174e32c2-acdd-4851-9cd1-0cb5870b1cdc.jpg?v=1757383879",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 30522297843823,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-03_57d54dfe-34ff-44b1-b997-0e0f5fa3a5af.jpg?v=1757383879"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-03_57d54dfe-34ff-44b1-b997-0e0f5fa3a5af.jpg?v=1757383879",
+        "width": 1080
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:12:39.226Z"
+}

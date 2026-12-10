@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196521005167,
+  "title": "iPhone 14 128GB Starlight",
+  "handle": "iphone-14-mpur3zp-a",
+  "url": "https://www.machines.com.my/products/iphone-14-mpur3zp-a",
+  "api_url": "https://www.machines.com.my/products/iphone-14-mpur3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPhone 14. With the most impressive dual-camera system on iPhone. Capture stunning photos in low light and bright light. Get peace of mind with vital safety features.</p>",
+  "published_at": "2024-01-23T00:09:34+08:00",
+  "created_at": "2023-12-08T06:24:42+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 239900,
+  "price_min": 239900,
+  "price_max": 239900,
+  "price_varies": false,
+  "compare_at_price": 239900,
+  "compare_at_price_min": 239900,
+  "compare_at_price_max": 239900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270722232431,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MPUR3ZP/A",
+      "price": 239900,
+      "compare_at_price": 239900,
+      "available": false,
+      "barcode": "194253408598",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1A__WWEN.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1B__WWEN_08094b59-a02b-4c99-970d-7a664ca5da06.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-2__WWEN_994a7846-fd8a-4832-b8fa-b929b7aea721.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-3__WWEN_1956ab63-6f65-4222-bdef-24dbdd67bee0.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__WWEN_8819997e-e66c-44be-b293-12a7d3859e59.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__WWEN_07ec0cca-eb51-40cc-a939-4f165ff65ba7.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__WWEN_d0886fa4-7f7b-4bdf-aaa1-b4450868fdc1.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__WWEN_4fea8b79-04ea-4cf9-86a7-7437e4220555.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-8__WWEN_e1d888e7-5b82-4ccb-b19f-66a8521b82db.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-9__WWEN_a24045cd-d3fe-4369-b885-c34f186c376c.jpg?v=1705598575",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MPUR3ZP-A_starlight_iphone-14-starlight-select-202209_SW_COLOR.png?v=1705598575"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1A__WWEN.jpg?v=1705598575",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196521005167,
+    "title": "iPhone 14 128GB Starlight",
+    "handle": "iphone-14-mpur3zp-a",
+    "description": "<p>iPhone 14. With the most impressive dual-camera system on iPhone. Capture stunning photos in low light and bright light. Get peace of mind with vital safety features.</p>",
+    "published_at": "2024-01-23T00:09:34+08:00",
+    "created_at": "2023-12-08T06:24:42+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 239900,
+    "price_min": 239900,
+    "price_max": 239900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 239900,
+    "compare_at_price_min": 239900,
+    "compare_at_price_max": 239900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270722232431,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MPUR3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 14 128GB Starlight",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 239900,
+        "weight": 0,
+        "compare_at_price": 239900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253408598",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1A__WWEN.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1B__WWEN_08094b59-a02b-4c99-970d-7a664ca5da06.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-2__WWEN_994a7846-fd8a-4832-b8fa-b929b7aea721.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-3__WWEN_1956ab63-6f65-4222-bdef-24dbdd67bee0.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__WWEN_8819997e-e66c-44be-b293-12a7d3859e59.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__WWEN_07ec0cca-eb51-40cc-a939-4f165ff65ba7.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__WWEN_d0886fa4-7f7b-4bdf-aaa1-b4450868fdc1.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__WWEN_4fea8b79-04ea-4cf9-86a7-7437e4220555.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-8__WWEN_e1d888e7-5b82-4ccb-b19f-66a8521b82db.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-9__WWEN_a24045cd-d3fe-4369-b885-c34f186c376c.jpg?v=1705598575",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MPUR3ZP-A_starlight_iphone-14-starlight-select-202209_SW_COLOR.png?v=1705598575"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1A__WWEN.jpg?v=1705598575",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-14-mpur3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555756580975,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1A__WWEN.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1A__WWEN.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756613743,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1B__WWEN_08094b59-a02b-4c99-970d-7a664ca5da06.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-1B__WWEN_08094b59-a02b-4c99-970d-7a664ca5da06.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756646511,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-2__WWEN_994a7846-fd8a-4832-b8fa-b929b7aea721.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-2__WWEN_994a7846-fd8a-4832-b8fa-b929b7aea721.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756679279,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-3__WWEN_1956ab63-6f65-4222-bdef-24dbdd67bee0.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-3__WWEN_1956ab63-6f65-4222-bdef-24dbdd67bee0.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756712047,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__WWEN_8819997e-e66c-44be-b293-12a7d3859e59.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__WWEN_8819997e-e66c-44be-b293-12a7d3859e59.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756744815,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__WWEN_07ec0cca-eb51-40cc-a939-4f165ff65ba7.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__WWEN_07ec0cca-eb51-40cc-a939-4f165ff65ba7.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756777583,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__WWEN_d0886fa4-7f7b-4bdf-aaa1-b4450868fdc1.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__WWEN_d0886fa4-7f7b-4bdf-aaa1-b4450868fdc1.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756810351,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__WWEN_4fea8b79-04ea-4cf9-86a7-7437e4220555.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__WWEN_4fea8b79-04ea-4cf9-86a7-7437e4220555.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756843119,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-8__WWEN_e1d888e7-5b82-4ccb-b19f-66a8521b82db.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-8__WWEN_e1d888e7-5b82-4ccb-b19f-66a8521b82db.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555756875887,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-9__WWEN_a24045cd-d3fe-4369-b885-c34f186c376c.jpg?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Starlight_PDP_Image_Position-9__WWEN_a24045cd-d3fe-4369-b885-c34f186c376c.jpg?v=1705598575",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555756548207,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPUR3ZP-A_starlight_iphone-14-starlight-select-202209_SW_COLOR.png?v=1705598575"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPUR3ZP-A_starlight_iphone-14-starlight-select-202209_SW_COLOR.png?v=1705598575",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25356571213935,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/c79b7d7d370f4276af26d89a4a7d0d1b.thumbnail.0000000000.jpg?v=1702032460"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 59000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c79b7d7d370f4276af26d89a4a7d0d1b/c79b7d7d370f4276af26d89a4a7d0d1b.SD-480p-1.5Mbps-21710820.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c79b7d7d370f4276af26d89a4a7d0d1b/c79b7d7d370f4276af26d89a4a7d0d1b.HD-1080p-7.2Mbps-21710820.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c79b7d7d370f4276af26d89a4a7d0d1b/c79b7d7d370f4276af26d89a4a7d0d1b.HD-720p-4.5Mbps-21710820.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/c79b7d7d370f4276af26d89a4a7d0d1b/c79b7d7d370f4276af26d89a4a7d0d1b.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:03:31.750Z"
+}

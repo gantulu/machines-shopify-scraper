@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7680512458863,
+  "title": "24-inch iMac with Retina 4.5K display: Apple M4 chip with 10-core CPU and 10-core GPU, 512GB SSD - Pink",
+  "handle": "24-inch-imac-with-retina-4-5k-display-m4-mwv53zp-a",
+  "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwv53zp-a",
+  "api_url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwv53zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "Product Exclusion",
+    "pwp-microsoft"
+  ],
+  "description": "<p>iMac. The ultimate all-in-one desktop. Supercharged by the M4 chip, browsing and multitasking across apps feels snappier. With a stunning 24-inch 4.5K Retina display in an iconic design and advanced camera, mics, and speakers. iMac is brilliant for work and play.</p>",
+  "published_at": "2024-11-01T09:09:47+08:00",
+  "created_at": "2024-10-31T01:42:33+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 709900,
+  "price_min": 709900,
+  "price_max": 709900,
+  "price_varies": false,
+  "compare_at_price": 709900,
+  "compare_at_price_min": 709900,
+  "compare_at_price_max": 709900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42640020865135,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MWV53ZP/A",
+      "price": 709900,
+      "compare_at_price": 709900,
+      "available": false,
+      "barcode": "195949598760",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_1__WWEN_a2416a08-6a7e-441b-8b6e-ff19fc4186c7.jpg?v=1730310156",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_2__WWEN_90d69312-5df9-4f77-9867-404c0948419f.jpg?v=1730310159",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_3__WWEN_3494e68f-3e83-4137-9cef-b5f8a8f30b52.jpg?v=1730310161",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_4__WWEN_9cebbc5d-1fdc-4ac4-9ef6-b821341e9b5f.jpg?v=1730310164",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_5__WWEN_298e1af7-a51c-4b6b-9979-cca149e9be62.jpg?v=1730310166",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_6__WWEN_ce4aa538-45bb-44cd-85dc-13110f7259c2.jpg?v=1730310168",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_7__WWEN_af903304-4b7c-462a-ad60-5b97f4f85a58.jpg?v=1730310170",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_8__WWEN_ea115f57-5fa0-40d7-9ebe-d494e928a07e.jpg?v=1730310172",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_9__WWEN_780af67a-de9b-40e0-9fe8-02103241cea2.jpg?v=1730310174",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MWV53ZP-A_pink_imac-pink-selection-hero-202410_SW_COLOR.jpeg?v=1730310176"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_1__WWEN_a2416a08-6a7e-441b-8b6e-ff19fc4186c7.jpg?v=1730310156",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7680512458863,
+    "title": "24-inch iMac with Retina 4.5K display: Apple M4 chip with 10-core CPU and 10-core GPU, 512GB SSD - Pink",
+    "handle": "24-inch-imac-with-retina-4-5k-display-m4-mwv53zp-a",
+    "description": "<p>iMac. The ultimate all-in-one desktop. Supercharged by the M4 chip, browsing and multitasking across apps feels snappier. With a stunning 24-inch 4.5K Retina display in an iconic design and advanced camera, mics, and speakers. iMac is brilliant for work and play.</p>",
+    "published_at": "2024-11-01T09:09:47+08:00",
+    "created_at": "2024-10-31T01:42:33+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "Product Exclusion",
+      "pwp-microsoft"
+    ],
+    "price": 709900,
+    "price_min": 709900,
+    "price_max": 709900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 709900,
+    "compare_at_price_min": 709900,
+    "compare_at_price_max": 709900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42640020865135,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MWV53ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "24-inch iMac with Retina 4.5K display: Apple M4 chip with 10-core CPU and 10-core GPU, 512GB SSD - Pink",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 709900,
+        "weight": 0,
+        "compare_at_price": 709900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949598760",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_1__WWEN_a2416a08-6a7e-441b-8b6e-ff19fc4186c7.jpg?v=1730310156",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_2__WWEN_90d69312-5df9-4f77-9867-404c0948419f.jpg?v=1730310159",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_3__WWEN_3494e68f-3e83-4137-9cef-b5f8a8f30b52.jpg?v=1730310161",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_4__WWEN_9cebbc5d-1fdc-4ac4-9ef6-b821341e9b5f.jpg?v=1730310164",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_5__WWEN_298e1af7-a51c-4b6b-9979-cca149e9be62.jpg?v=1730310166",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_6__WWEN_ce4aa538-45bb-44cd-85dc-13110f7259c2.jpg?v=1730310168",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_7__WWEN_af903304-4b7c-462a-ad60-5b97f4f85a58.jpg?v=1730310170",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_8__WWEN_ea115f57-5fa0-40d7-9ebe-d494e928a07e.jpg?v=1730310172",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_9__WWEN_780af67a-de9b-40e0-9fe8-02103241cea2.jpg?v=1730310174",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MWV53ZP-A_pink_imac-pink-selection-hero-202410_SW_COLOR.jpeg?v=1730310176"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_1__WWEN_a2416a08-6a7e-441b-8b6e-ff19fc4186c7.jpg?v=1730310156",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/24-inch-imac-with-retina-4-5k-display-m4-mwv53zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27356443574383,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_1__WWEN_a2416a08-6a7e-441b-8b6e-ff19fc4186c7.jpg?v=1730310156"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_1__WWEN_a2416a08-6a7e-441b-8b6e-ff19fc4186c7.jpg?v=1730310156",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356443672687,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_2__WWEN_90d69312-5df9-4f77-9867-404c0948419f.jpg?v=1730310159"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_2__WWEN_90d69312-5df9-4f77-9867-404c0948419f.jpg?v=1730310159",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356443738223,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_3__WWEN_3494e68f-3e83-4137-9cef-b5f8a8f30b52.jpg?v=1730310161"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_3__WWEN_3494e68f-3e83-4137-9cef-b5f8a8f30b52.jpg?v=1730310161",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356443836527,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_4__WWEN_9cebbc5d-1fdc-4ac4-9ef6-b821341e9b5f.jpg?v=1730310164"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_4__WWEN_9cebbc5d-1fdc-4ac4-9ef6-b821341e9b5f.jpg?v=1730310164",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356443902063,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_5__WWEN_298e1af7-a51c-4b6b-9979-cca149e9be62.jpg?v=1730310166"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_5__WWEN_298e1af7-a51c-4b6b-9979-cca149e9be62.jpg?v=1730310166",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356443967599,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_6__WWEN_ce4aa538-45bb-44cd-85dc-13110f7259c2.jpg?v=1730310168"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_6__WWEN_ce4aa538-45bb-44cd-85dc-13110f7259c2.jpg?v=1730310168",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356444033135,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_7__WWEN_af903304-4b7c-462a-ad60-5b97f4f85a58.jpg?v=1730310170"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_7__WWEN_af903304-4b7c-462a-ad60-5b97f4f85a58.jpg?v=1730310170",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356444131439,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_8__WWEN_ea115f57-5fa0-40d7-9ebe-d494e928a07e.jpg?v=1730310172"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_8__WWEN_ea115f57-5fa0-40d7-9ebe-d494e928a07e.jpg?v=1730310172",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356444196975,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_9__WWEN_780af67a-de9b-40e0-9fe8-02103241cea2.jpg?v=1730310174"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Pro_Chip_4-port_24-in_Pink_PDP_Image_Position_9__WWEN_780af67a-de9b-40e0-9fe8-02103241cea2.jpg?v=1730310174",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27356444262511,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 64,
+          "width": 64,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWV53ZP-A_pink_imac-pink-selection-hero-202410_SW_COLOR.jpeg?v=1730310176"
+        },
+        "aspect_ratio": 1,
+        "height": 64,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWV53ZP-A_pink_imac-pink-selection-hero-202410_SW_COLOR.jpeg?v=1730310176",
+        "width": 64
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:09:23.383Z"
+}

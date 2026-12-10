@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7753300607087,
+  "title": "15-inch MacBook Air: Apple M4 chip with 10-core CPU and 10-core GPU, 512GB SSD - Starlight",
+  "handle": "15-inch-macbook-air-mc6k4zp-a",
+  "url": "https://www.machines.com.my/products/15-inch-macbook-air-mc6k4zp-a",
+  "api_url": "https://www.machines.com.my/products/15-inch-macbook-air-mc6k4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "The 15-inch MacBook Air with the M4 chip lets you fly through work and play. With a spacious Liquid Retina display, up to 18 hours of battery life, and a strikingly thin and light design, it’s built to last and can take on just about anything, anywhere.",
+  "published_at": "2025-03-06T10:12:00+08:00",
+  "created_at": "2025-03-06T07:12:33+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 719900,
+  "price_min": 719900,
+  "price_max": 719900,
+  "price_varies": false,
+  "compare_at_price": 719900,
+  "compare_at_price_min": 719900,
+  "compare_at_price_max": 719900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42866551324783,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MC6K4ZP/A",
+      "price": 719900,
+      "compare_at_price": 719900,
+      "available": false,
+      "barcode": "195949892400",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746935_a95cd577-1280-47e8-b3ca-651510d2504f.jpg?v=1741311271",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746936_8601afaa-9330-4bb1-8ae7-3fe4baa7f009.jpg?v=1741311271",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746937_3f0d97f4-7244-42dc-9cbe-dba4300ea99b.jpg?v=1741311271",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746938_a177ca79-af08-44b5-92c7-c766cebacf95.jpg?v=1741311272",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746939_ad8e2d4f-328f-4217-8885-3102ca11d6b0.jpg?v=1741311271",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746941_fbbf2610-c028-4892-b314-9dc88d55f1ba.jpg?v=1741311272",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746942_0daa546e-4069-49fd-b7e6-78541fe61b56.jpg?v=1741311271",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746943_0e1fac26-f8e4-412a-bb28-3a8854a70fec.jpg?v=1741311273",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746944_d6164b56-dc7e-46f1-bbf8-d0b546d4a7b8.jpg?v=1741311271",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746945_6b8209e9-8aac-4fc4-9dbc-25a7203efc20.jpg?v=1741311272",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746946_f3fb61af-800d-4af7-b631-699ee6b176d4.jpg?v=1741311271"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746935_a95cd577-1280-47e8-b3ca-651510d2504f.jpg?v=1741311271",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7753300607087,
+    "title": "15-inch MacBook Air: Apple M4 chip with 10-core CPU and 10-core GPU, 512GB SSD - Starlight",
+    "handle": "15-inch-macbook-air-mc6k4zp-a",
+    "description": "The 15-inch MacBook Air with the M4 chip lets you fly through work and play. With a spacious Liquid Retina display, up to 18 hours of battery life, and a strikingly thin and light design, it’s built to last and can take on just about anything, anywhere.",
+    "published_at": "2025-03-06T10:12:00+08:00",
+    "created_at": "2025-03-06T07:12:33+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 719900,
+    "price_min": 719900,
+    "price_max": 719900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 719900,
+    "compare_at_price_min": 719900,
+    "compare_at_price_max": 719900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42866551324783,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MC6K4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "15-inch MacBook Air: Apple M4 chip with 10-core CPU and 10-core GPU, 512GB SSD - Starlight",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 719900,
+        "weight": 0,
+        "compare_at_price": 719900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949892400",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746935_a95cd577-1280-47e8-b3ca-651510d2504f.jpg?v=1741311271",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746936_8601afaa-9330-4bb1-8ae7-3fe4baa7f009.jpg?v=1741311271",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746937_3f0d97f4-7244-42dc-9cbe-dba4300ea99b.jpg?v=1741311271",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746938_a177ca79-af08-44b5-92c7-c766cebacf95.jpg?v=1741311272",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746939_ad8e2d4f-328f-4217-8885-3102ca11d6b0.jpg?v=1741311271",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746941_fbbf2610-c028-4892-b314-9dc88d55f1ba.jpg?v=1741311272",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746942_0daa546e-4069-49fd-b7e6-78541fe61b56.jpg?v=1741311271",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746943_0e1fac26-f8e4-412a-bb28-3a8854a70fec.jpg?v=1741311273",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746944_d6164b56-dc7e-46f1-bbf8-d0b546d4a7b8.jpg?v=1741311271",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746945_6b8209e9-8aac-4fc4-9dbc-25a7203efc20.jpg?v=1741311272",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746946_f3fb61af-800d-4af7-b631-699ee6b176d4.jpg?v=1741311271"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746935_a95cd577-1280-47e8-b3ca-651510d2504f.jpg?v=1741311271",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/15-inch-macbook-air-mc6k4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_1__WWEN",
+        "id": 28547169157231,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746935_a95cd577-1280-47e8-b3ca-651510d2504f.jpg?v=1741311271"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746935_a95cd577-1280-47e8-b3ca-651510d2504f.jpg?v=1741311271",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_2__WWEN",
+        "id": 28547169189999,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746936_8601afaa-9330-4bb1-8ae7-3fe4baa7f009.jpg?v=1741311271"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746936_8601afaa-9330-4bb1-8ae7-3fe4baa7f009.jpg?v=1741311271",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_3__WWEN",
+        "id": 28547169222767,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746937_3f0d97f4-7244-42dc-9cbe-dba4300ea99b.jpg?v=1741311271"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746937_3f0d97f4-7244-42dc-9cbe-dba4300ea99b.jpg?v=1741311271",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_4__WWEN",
+        "id": 28547169255535,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746938_a177ca79-af08-44b5-92c7-c766cebacf95.jpg?v=1741311272"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746938_a177ca79-af08-44b5-92c7-c766cebacf95.jpg?v=1741311272",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_5__WWEN",
+        "id": 28547169288303,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746939_ad8e2d4f-328f-4217-8885-3102ca11d6b0.jpg?v=1741311271"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746939_ad8e2d4f-328f-4217-8885-3102ca11d6b0.jpg?v=1741311271",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_6_G3__WWEN",
+        "id": 28547169321071,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746941_fbbf2610-c028-4892-b314-9dc88d55f1ba.jpg?v=1741311272"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746941_fbbf2610-c028-4892-b314-9dc88d55f1ba.jpg?v=1741311272",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_7__WWEN",
+        "id": 28547169353839,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746942_0daa546e-4069-49fd-b7e6-78541fe61b56.jpg?v=1741311271"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746942_0daa546e-4069-49fd-b7e6-78541fe61b56.jpg?v=1741311271",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_8__WWEN",
+        "id": 28547169386607,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746943_0e1fac26-f8e4-412a-bb28-3a8854a70fec.jpg?v=1741311273"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746943_0e1fac26-f8e4-412a-bb28-3a8854a70fec.jpg?v=1741311273",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_9__WWEN",
+        "id": 28547169419375,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746944_d6164b56-dc7e-46f1-bbf8-d0b546d4a7b8.jpg?v=1741311271"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746944_d6164b56-dc7e-46f1-bbf8-d0b546d4a7b8.jpg?v=1741311271",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_10__WWEN",
+        "id": 28547169452143,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746945_6b8209e9-8aac-4fc4-9dbc-25a7203efc20.jpg?v=1741311272"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746945_6b8209e9-8aac-4fc4-9dbc-25a7203efc20.jpg?v=1741311272",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-inch_M4_Starlight_PDP_Image_Position_11__WWEN",
+        "id": 28547169484911,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746946_f3fb61af-800d-4af7-b631-699ee6b176d4.jpg?v=1741311271"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746946_f3fb61af-800d-4af7-b631-699ee6b176d4.jpg?v=1741311271",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 28547169976431,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/8765e23c665241be8f54073fdb2af1ed.thumbnail.0000000000.jpg?v=1741216402"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 45000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8765e23c665241be8f54073fdb2af1ed/8765e23c665241be8f54073fdb2af1ed.SD-480p-1.5Mbps-43683899.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8765e23c665241be8f54073fdb2af1ed/8765e23c665241be8f54073fdb2af1ed.HD-1080p-7.2Mbps-43683899.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8765e23c665241be8f54073fdb2af1ed/8765e23c665241be8f54073fdb2af1ed.HD-720p-4.5Mbps-43683899.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/8765e23c665241be8f54073fdb2af1ed/8765e23c665241be8f54073fdb2af1ed.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:12:07.286Z"
+}

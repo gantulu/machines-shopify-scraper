@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876392452207,
+  "title": "42mm Sage Grey Magnetic Link - S/M",
+  "handle": "2025-apple-watch-magnetic-link-mgdd4fe-a",
+  "url": "https://www.machines.com.my/products/2025-apple-watch-magnetic-link-mgdd4fe-a",
+  "api_url": "https://www.machines.com.my/products/2025-apple-watch-magnetic-link-mgdd4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "AW Stripe 2025",
+    "cansdd",
+    "MACAWB80"
+  ],
+  "description": "The Magnetic Link with FineWoven elegantly wraps around the wrist and magically attaches with moulded magnets that gently flex to help maintain security and comfort throughout the day. Made from a durable micro-twill, the FineWoven material has a soft, suede-like feel. It was also designed with the earth in mind — made from 68% post-consumer recycled content and significantly reducing carbon emissions compared to leather.",
+  "published_at": "2025-10-08T21:02:01+08:00",
+  "created_at": "2025-09-10T10:22:57+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594688987247,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGDD4FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": false,
+      "barcode": "195950636826",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898908_m_jpeg_1.jpg?v=1757470979",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898906_m_jpeg_1.jpg?v=1757470979",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898907_m_jpeg_1.jpg?v=1757470979"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898908_m_jpeg_1.jpg?v=1757470979",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876392452207,
+    "title": "42mm Sage Grey Magnetic Link - S/M",
+    "handle": "2025-apple-watch-magnetic-link-mgdd4fe-a",
+    "description": "The Magnetic Link with FineWoven elegantly wraps around the wrist and magically attaches with moulded magnets that gently flex to help maintain security and comfort throughout the day. Made from a durable micro-twill, the FineWoven material has a soft, suede-like feel. It was also designed with the earth in mind — made from 68% post-consumer recycled content and significantly reducing carbon emissions compared to leather.",
+    "published_at": "2025-10-08T21:02:01+08:00",
+    "created_at": "2025-09-10T10:22:57+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "AW Stripe 2025",
+      "cansdd",
+      "MACAWB80"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594688987247,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGDD4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "42mm Sage Grey Magnetic Link - S/M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950636826",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898908_m_jpeg_1.jpg?v=1757470979",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898906_m_jpeg_1.jpg?v=1757470979",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898907_m_jpeg_1.jpg?v=1757470979"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898908_m_jpeg_1.jpg?v=1757470979",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-apple-watch-magnetic-link-mgdd4fe-a",
+    "media": [
+      {
+        "alt": "42mm-sage-gray-magnetic-link-s-m_MGDD4ref",
+        "id": 30555737981039,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898908_m_jpeg_1.jpg?v=1757470979"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898908_m_jpeg_1.jpg?v=1757470979",
+        "width": 4000
+      },
+      {
+        "alt": "42mm-sage-gray-magnetic-link-s-m_MGDD4ref_AV1",
+        "id": 30555738013807,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898906_m_jpeg_1.jpg?v=1757470979"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898906_m_jpeg_1.jpg?v=1757470979",
+        "width": 4000
+      },
+      {
+        "alt": "42mm-sage-gray-magnetic-link-s-m_MGDD4ref_AV2",
+        "id": 30555738046575,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898907_m_jpeg_1.jpg?v=1757470979"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898907_m_jpeg_1.jpg?v=1757470979",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:16:33.728Z"
+}

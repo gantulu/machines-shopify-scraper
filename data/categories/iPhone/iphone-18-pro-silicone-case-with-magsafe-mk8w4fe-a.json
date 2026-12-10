@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511105339503,
+  "title": "iPhone 18 Pro Silicone Case with MagSafe - Crisp Blue",
+  "handle": "iphone-18-pro-silicone-case-with-magsafe-mk8w4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-18-pro-silicone-case-with-magsafe-mk8w4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-18-pro-silicone-case-with-magsafe-mk8w4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "Designed by Apple to complement iPhone 18 Pro, the Silicone Case with MagSafe is a delightful way to protect your iPhone. And it securely attaches to the Wrist Strap or Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. This case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal coupled to a conductive layer to communicate finger movements to Camera Control. With built-in magnets that align perfectly with iPhone 18 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2 25W or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+  "published_at": "2026-09-10T07:37:53+08:00",
+  "created_at": "2026-09-10T03:47:25+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 17900,
+  "price_min": 17900,
+  "price_max": 17900,
+  "price_varies": false,
+  "compare_at_price": 20900,
+  "compare_at_price_min": 20900,
+  "compare_at_price_max": 20900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260394917999,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MK8W4FE/A",
+      "price": 17900,
+      "compare_at_price": 20900,
+      "available": true,
+      "barcode": "195951408279",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320064_m_jpeg_1.jpg?v=1788983249",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320059_m_jpeg_1.jpg?v=1788983249",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320060_m_jpeg_1.jpg?v=1788983249",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320061_m_jpeg_1.jpg?v=1788983249",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320062_m_jpeg_1.jpg?v=1788983249",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320063_m_jpeg_1.jpg?v=1788983249"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320064_m_jpeg_1.jpg?v=1788983249",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511105339503,
+    "title": "iPhone 18 Pro Silicone Case with MagSafe - Crisp Blue",
+    "handle": "iphone-18-pro-silicone-case-with-magsafe-mk8w4fe-a",
+    "description": "Designed by Apple to complement iPhone 18 Pro, the Silicone Case with MagSafe is a delightful way to protect your iPhone. And it securely attaches to the Wrist Strap or Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. This case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal coupled to a conductive layer to communicate finger movements to Camera Control. With built-in magnets that align perfectly with iPhone 18 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2 25W or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+    "published_at": "2026-09-10T07:37:53+08:00",
+    "created_at": "2026-09-10T03:47:25+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 17900,
+    "price_min": 17900,
+    "price_max": 17900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 20900,
+    "compare_at_price_min": 20900,
+    "compare_at_price_max": 20900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260394917999,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MK8W4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 18 Pro Silicone Case with MagSafe - Crisp Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 17900,
+        "weight": 0,
+        "compare_at_price": 20900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951408279",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320064_m_jpeg_1.jpg?v=1788983249",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320059_m_jpeg_1.jpg?v=1788983249",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320060_m_jpeg_1.jpg?v=1788983249",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320061_m_jpeg_1.jpg?v=1788983249",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320062_m_jpeg_1.jpg?v=1788983249",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320063_m_jpeg_1.jpg?v=1788983249"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320064_m_jpeg_1.jpg?v=1788983249",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-18-pro-silicone-case-with-magsafe-mk8w4fe-a",
+    "media": [
+      {
+        "alt": "iphone-18-pro-silicone-case-with-magsafe-crisp-blue_MK8W4",
+        "id": 55506229919855,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320064_m_jpeg_1.jpg?v=1788983249"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320064_m_jpeg_1.jpg?v=1788983249",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-silicone-case-with-magsafe-crisp-blue_MK8W4_AV1",
+        "id": 55506229952623,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320059_m_jpeg_1.jpg?v=1788983249"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320059_m_jpeg_1.jpg?v=1788983249",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-silicone-case-with-magsafe-crisp-blue_MK8W4_AV2",
+        "id": 55506229985391,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320060_m_jpeg_1.jpg?v=1788983249"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320060_m_jpeg_1.jpg?v=1788983249",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-silicone-case-with-magsafe-crisp-blue_MK8W4_AV3",
+        "id": 55506230018159,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320061_m_jpeg_1.jpg?v=1788983249"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320061_m_jpeg_1.jpg?v=1788983249",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-silicone-case-with-magsafe-crisp-blue_MK8W4_AV4",
+        "id": 55506230050927,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320062_m_jpeg_1.jpg?v=1788983249"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320062_m_jpeg_1.jpg?v=1788983249",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-silicone-case-with-magsafe-crisp-blue_MK8W4_AV5",
+        "id": 55506230083695,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320063_m_jpeg_1.jpg?v=1788983249"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320063_m_jpeg_1.jpg?v=1788983249",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:32:34.328Z"
+}

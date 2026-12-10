@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7680581009519,
+  "title": "Magic Mouse - Black Multi-Touch Surface",
+  "handle": "magic-mouse-usb-c-mxk63za-a",
+  "url": "https://www.machines.com.my/products/magic-mouse-usb-c-mxk63za-a",
+  "api_url": "https://www.machines.com.my/products/magic-mouse-usb-c-mxk63za-a.js",
+  "vendor": "Apple",
+  "product_type": "Magic Keyboard",
+  "tags": [
+    "8.8 DDS Voucher",
+    "campaign voucher",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Magic Mouse is wireless and rechargeable, with an optimised foot design that lets it glide smoothly across your desk. The Multi-Touch surface allows you to perform simple gestures such as swiping between web pages and scrolling through documents. The rechargeable battery will power your Magic Mouse for about a month or more between charges. It’s ready to go straight out of the box and pairs automatically with your Mac, and it includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac.</p>",
+  "published_at": "2024-12-20T10:42:32+08:00",
+  "created_at": "2024-10-31T03:44:12+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 39900,
+  "price_min": 39900,
+  "price_max": 39900,
+  "price_varies": false,
+  "compare_at_price": 39900,
+  "compare_at_price_min": 39900,
+  "compare_at_price_max": 39900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42640171401327,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXK63ZA/A",
+      "price": 39900,
+      "compare_at_price": 39900,
+      "available": true,
+      "barcode": "195949656095",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-mouse-black-multi-touch-surface_MXK63.jpg?v=1730317456",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MXK63ZA-A_blackmulti-touchsurface_MXKA3_SW_COLOR.png?v=1730317457"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-mouse-black-multi-touch-surface_MXK63.jpg?v=1730317456",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7680581009519,
+    "title": "Magic Mouse - Black Multi-Touch Surface",
+    "handle": "magic-mouse-usb-c-mxk63za-a",
+    "description": "<p>Magic Mouse is wireless and rechargeable, with an optimised foot design that lets it glide smoothly across your desk. The Multi-Touch surface allows you to perform simple gestures such as swiping between web pages and scrolling through documents. The rechargeable battery will power your Magic Mouse for about a month or more between charges. It’s ready to go straight out of the box and pairs automatically with your Mac, and it includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac.</p>",
+    "published_at": "2024-12-20T10:42:32+08:00",
+    "created_at": "2024-10-31T03:44:12+08:00",
+    "vendor": "Apple",
+    "type": "Magic Keyboard",
+    "tags": [
+      "8.8 DDS Voucher",
+      "campaign voucher",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 39900,
+    "price_min": 39900,
+    "price_max": 39900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 39900,
+    "compare_at_price_min": 39900,
+    "compare_at_price_max": 39900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42640171401327,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXK63ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Magic Mouse - Black Multi-Touch Surface",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 39900,
+        "weight": 0,
+        "compare_at_price": 39900,
+        "inventory_quantity": 16,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949656095",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-mouse-black-multi-touch-surface_MXK63.jpg?v=1730317456",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MXK63ZA-A_blackmulti-touchsurface_MXKA3_SW_COLOR.png?v=1730317457"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-mouse-black-multi-touch-surface_MXK63.jpg?v=1730317456",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magic-mouse-usb-c-mxk63za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27356820177007,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-mouse-black-multi-touch-surface_MXK63.jpg?v=1730317456"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-mouse-black-multi-touch-surface_MXK63.jpg?v=1730317456",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27356820406383,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXK63ZA-A_blackmulti-touchsurface_MXKA3_SW_COLOR.png?v=1730317457"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXK63ZA-A_blackmulti-touchsurface_MXKA3_SW_COLOR.png?v=1730317457",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:01.723Z"
+}

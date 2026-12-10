@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15508339261551,
+  "title": "JTLegend iPhone 18 Pro Max Edge Solid Mag Rotated Stand Case - Matte White",
+  "handle": "jtlegend-iphone-18-pro-max-edge-solid-mag-rotated-stand-case-matte-white",
+  "url": "https://www.machines.com.my/products/jtlegend-iphone-18-pro-max-edge-solid-mag-rotated-stand-case-matte-white",
+  "api_url": "https://www.machines.com.my/products/jtlegend-iphone-18-pro-max-edge-solid-mag-rotated-stand-case-matte-white.js",
+  "vendor": "JTLegend",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:39+08:00",
+  "created_at": "2026-09-09T10:00:24+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 13900,
+  "price_min": 13900,
+  "price_max": 13900,
+  "price_varies": false,
+  "compare_at_price": 13900,
+  "compare_at_price_min": 13900,
+  "compare_at_price_max": 13900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54255496298607,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4711401500803",
+      "price": 13900,
+      "compare_at_price": 13900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite00.jpg?v=1789626730",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite01.jpg?v=1789626730",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite02.jpg?v=1789626730",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite03.jpg?v=1789626730",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite04.jpg?v=1789626730",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite05.jpg?v=1789626730",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite06.jpg?v=1789626730",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite07.jpg?v=1789626730"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite00.jpg?v=1789626730",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15508339261551,
+    "title": "JTLegend iPhone 18 Pro Max Edge Solid Mag Rotated Stand Case - Matte White",
+    "handle": "jtlegend-iphone-18-pro-max-edge-solid-mag-rotated-stand-case-matte-white",
+    "description": "",
+    "published_at": "2026-09-18T10:53:39+08:00",
+    "created_at": "2026-09-09T10:00:24+08:00",
+    "vendor": "JTLegend",
+    "type": "Cases",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 13900,
+    "price_min": 13900,
+    "price_max": 13900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 13900,
+    "compare_at_price_min": 13900,
+    "compare_at_price_max": 13900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54255496298607,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4711401500803",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "JTLegend iPhone 18 Pro Max Edge Solid Mag Rotated Stand Case - Matte White",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 13900,
+        "weight": 0,
+        "compare_at_price": 13900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite00.jpg?v=1789626730",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite01.jpg?v=1789626730",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite02.jpg?v=1789626730",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite03.jpg?v=1789626730",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite04.jpg?v=1789626730",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite05.jpg?v=1789626730",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite06.jpg?v=1789626730",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite07.jpg?v=1789626730"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite00.jpg?v=1789626730",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/jtlegend-iphone-18-pro-max-edge-solid-mag-rotated-stand-case-matte-white",
+    "media": [
+      {
+        "alt": null,
+        "id": 55585928740975,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite00.jpg?v=1789626730"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite00.jpg?v=1789626730",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 55585928773743,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite01.jpg?v=1789626730"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite01.jpg?v=1789626730",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 55585928806511,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite02.jpg?v=1789626730"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite02.jpg?v=1789626730",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 55585928839279,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite03.jpg?v=1789626730"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite03.jpg?v=1789626730",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 55585928872047,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite04.jpg?v=1789626730"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite04.jpg?v=1789626730",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 55585928904815,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite05.jpg?v=1789626730"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite05.jpg?v=1789626730",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 55585928937583,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite06.jpg?v=1789626730"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite06.jpg?v=1789626730",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 55585928970351,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite07.jpg?v=1789626730"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EdgeSolid_MatteWhite07.jpg?v=1789626730",
+        "width": 800
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:28:43.108Z"
+}

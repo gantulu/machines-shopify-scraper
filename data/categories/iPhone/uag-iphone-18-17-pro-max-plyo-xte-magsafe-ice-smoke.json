@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15505760157807,
+  "title": "UAG iPhone 18/17 Pro Max Plyo XTE MagSafe - Ice/Smoke",
+  "handle": "uag-iphone-18-17-pro-max-plyo-xte-magsafe-ice-smoke",
+  "url": "https://www.machines.com.my/products/uag-iphone-18-17-pro-max-plyo-xte-magsafe-ice-smoke",
+  "api_url": "https://www.machines.com.my/products/uag-iphone-18-17-pro-max-plyo-xte-magsafe-ice-smoke.js",
+  "vendor": "UAG",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:50+08:00",
+  "created_at": "2026-09-08T08:43:08+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 14900,
+  "price_min": 14900,
+  "price_max": 14900,
+  "price_varies": false,
+  "compare_at_price": 14900,
+  "compare_at_price_min": 14900,
+  "compare_at_price_max": 14900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54247555498095,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "840283931444",
+      "price": 14900,
+      "compare_at_price": 14900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_PlyoXTE_Ice_Smoke.jpg?v=1788966094"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_PlyoXTE_Ice_Smoke.jpg?v=1788966094",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15505760157807,
+    "title": "UAG iPhone 18/17 Pro Max Plyo XTE MagSafe - Ice/Smoke",
+    "handle": "uag-iphone-18-17-pro-max-plyo-xte-magsafe-ice-smoke",
+    "description": "",
+    "published_at": "2026-09-18T10:53:50+08:00",
+    "created_at": "2026-09-08T08:43:08+08:00",
+    "vendor": "UAG",
+    "type": "Cases",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 14900,
+    "price_min": 14900,
+    "price_max": 14900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 14900,
+    "compare_at_price_min": 14900,
+    "compare_at_price_max": 14900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54247555498095,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "840283931444",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "UAG iPhone 18/17 Pro Max Plyo XTE MagSafe - Ice/Smoke",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 14900,
+        "weight": 0,
+        "compare_at_price": 14900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_PlyoXTE_Ice_Smoke.jpg?v=1788966094"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_PlyoXTE_Ice_Smoke.jpg?v=1788966094",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/uag-iphone-18-17-pro-max-plyo-xte-magsafe-ice-smoke",
+    "media": [
+      {
+        "alt": null,
+        "id": 55504870244463,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_PlyoXTE_Ice_Smoke.jpg?v=1788966094"
+        },
+        "aspect_ratio": 1,
+        "height": 1600,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_PlyoXTE_Ice_Smoke.jpg?v=1788966094",
+        "width": 1600
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:28:14.820Z"
+}

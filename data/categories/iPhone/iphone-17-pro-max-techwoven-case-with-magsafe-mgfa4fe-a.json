@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876398219375,
+  "title": "iPhone 17 Pro Max TechWoven Case with MagSafe - Purple",
+  "handle": "iphone-17-pro-max-techwoven-case-with-magsafe-mgfa4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-17-pro-max-techwoven-case-with-magsafe-mgfa4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-17-pro-max-techwoven-case-with-magsafe-mgfa4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 17 Accessories",
+    "iPhone 17 TechWoven",
+    "Product Exclusion"
+  ],
+  "description": "Designed by Apple, the TechWoven Case with MagSafe offers beautiful personalisation and protection for your iPhone 17 Pro Max. This case is crafted with a custom technical woven fabric that’s made from 100 per cent recycled polyester. Multicoloured yarns are woven together on a Jacquard loom, creating a tactile texture with a rich depth of colour. The sides of the case are coated with a lightly textured TPU for a better grip. The refined anodised aluminium buttons provide precise feedback. Featuring two connection points, this case can securely attach to the Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. With built-in magnets that align perfectly with iPhone 17 Pro Max, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2.2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+  "published_at": "2025-09-11T10:00:05+08:00",
+  "created_at": "2025-09-10T10:25:16+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 24900,
+  "price_min": 24900,
+  "price_max": 24900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594701766767,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGFA4FE/A",
+      "price": 24900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195950663846",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899348_m_jpeg_1.jpg?v=1757471119",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899346_m_jpeg_1.jpg?v=1757471119",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899347_m_jpeg_1.jpg?v=1757471119"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899348_m_jpeg_1.jpg?v=1757471119",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876398219375,
+    "title": "iPhone 17 Pro Max TechWoven Case with MagSafe - Purple",
+    "handle": "iphone-17-pro-max-techwoven-case-with-magsafe-mgfa4fe-a",
+    "description": "Designed by Apple, the TechWoven Case with MagSafe offers beautiful personalisation and protection for your iPhone 17 Pro Max. This case is crafted with a custom technical woven fabric that’s made from 100 per cent recycled polyester. Multicoloured yarns are woven together on a Jacquard loom, creating a tactile texture with a rich depth of colour. The sides of the case are coated with a lightly textured TPU for a better grip. The refined anodised aluminium buttons provide precise feedback. Featuring two connection points, this case can securely attach to the Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. With built-in magnets that align perfectly with iPhone 17 Pro Max, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2.2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+    "published_at": "2025-09-11T10:00:05+08:00",
+    "created_at": "2025-09-10T10:25:16+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "iPhone 17 Accessories",
+      "iPhone 17 TechWoven",
+      "Product Exclusion"
+    ],
+    "price": 24900,
+    "price_min": 24900,
+    "price_max": 24900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594701766767,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGFA4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 17 Pro Max TechWoven Case with MagSafe - Purple",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 24900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 6,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950663846",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899348_m_jpeg_1.jpg?v=1757471119",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899346_m_jpeg_1.jpg?v=1757471119",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899347_m_jpeg_1.jpg?v=1757471119"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899348_m_jpeg_1.jpg?v=1757471119",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-17-pro-max-techwoven-case-with-magsafe-mgfa4fe-a",
+    "media": [
+      {
+        "alt": "iphone-17-pro-max-techwoven-case-with-magsafe-purple_MGFA4",
+        "id": 30555785822319,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899348_m_jpeg_1.jpg?v=1757471119"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899348_m_jpeg_1.jpg?v=1757471119",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-pro-max-techwoven-case-with-magsafe-purple_MGFA4_AV1",
+        "id": 30555785855087,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899346_m_jpeg_1.jpg?v=1757471119"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899346_m_jpeg_1.jpg?v=1757471119",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-pro-max-techwoven-case-with-magsafe-purple_MGFA4_AV2",
+        "id": 30555785887855,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899347_m_jpeg_1.jpg?v=1757471119"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899347_m_jpeg_1.jpg?v=1757471119",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30555785953391,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/919be6dcc0d54c34a8b22744a2c70a77.thumbnail.0000000000.jpg?v=1757471142"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/919be6dcc0d54c34a8b22744a2c70a77/919be6dcc0d54c34a8b22744a2c70a77.SD-480p-1.2Mbps-57146317.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/919be6dcc0d54c34a8b22744a2c70a77/919be6dcc0d54c34a8b22744a2c70a77.HD-1080p-4.8Mbps-57146317.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/919be6dcc0d54c34a8b22744a2c70a77/919be6dcc0d54c34a8b22744a2c70a77.HD-720p-3.0Mbps-57146317.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/919be6dcc0d54c34a8b22744a2c70a77/919be6dcc0d54c34a8b22744a2c70a77.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:19:25.378Z"
+}

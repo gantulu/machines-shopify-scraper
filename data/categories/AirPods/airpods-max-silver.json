@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7215418802287,
+  "title": "AirPods Max Silver",
+  "handle": "airpods-max-silver",
+  "url": "https://www.machines.com.my/products/airpods-max-silver",
+  "api_url": "https://www.machines.com.my/products/airpods-max-silver.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<div class=\"transparent_2 description\">\n<div class=\"collapseTheTd2 overviewVal\"><span>AirPods Max reimagine over-ear headphones. An Apple-designed driver provides high-fidelity audio. Every detail, from canopy to cushions, has been designed for an exceptional fit. Industry-leading Active Noise Cancellation blocks outside noise, while Transparency mode lets it in.</span></div>\n</div>",
+  "published_at": "2024-01-23T00:04:09+08:00",
+  "created_at": "2024-01-16T20:37:21+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 209900,
+  "price_min": 209900,
+  "price_max": 209900,
+  "price_varies": false,
+  "compare_at_price": 249900,
+  "compare_at_price_min": 249900,
+  "compare_at_price_max": 249900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41347062464623,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGYJ3ZA/A",
+      "price": 209900,
+      "compare_at_price": 249900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_01_0c0ba448-aa22-471c-a040-10bf8d9b4110.jpg?v=1705408641",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_02_672f1ba4-38e8-47f1-8e11-ac4cc39db495.jpg?v=1705408641",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_abf6414a-4dfb-425a-8687-abddc1b6ff5f.jpg?v=1705408641",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_59c1060a-7074-4684-b7ba-627145cb9fb5.jpg?v=1705408641",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_03_64adf494-0f79-4c63-a61e-70e8ab6e63a1.jpg?v=1705408641"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_01_0c0ba448-aa22-471c-a040-10bf8d9b4110.jpg?v=1705408641",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7215418802287,
+    "title": "AirPods Max Silver",
+    "handle": "airpods-max-silver",
+    "description": "<div class=\"transparent_2 description\">\n<div class=\"collapseTheTd2 overviewVal\"><span>AirPods Max reimagine over-ear headphones. An Apple-designed driver provides high-fidelity audio. Every detail, from canopy to cushions, has been designed for an exceptional fit. Industry-leading Active Noise Cancellation blocks outside noise, while Transparency mode lets it in.</span></div>\n</div>",
+    "published_at": "2024-01-23T00:04:09+08:00",
+    "created_at": "2024-01-16T20:37:21+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 209900,
+    "price_min": 209900,
+    "price_max": 209900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 249900,
+    "compare_at_price_min": 249900,
+    "compare_at_price_max": 249900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41347062464623,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGYJ3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "AirPods Max Silver",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 209900,
+        "weight": 0,
+        "compare_at_price": 249900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_01_0c0ba448-aa22-471c-a040-10bf8d9b4110.jpg?v=1705408641",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_02_672f1ba4-38e8-47f1-8e11-ac4cc39db495.jpg?v=1705408641",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_abf6414a-4dfb-425a-8687-abddc1b6ff5f.jpg?v=1705408641",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_59c1060a-7074-4684-b7ba-627145cb9fb5.jpg?v=1705408641",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_03_64adf494-0f79-4c63-a61e-70e8ab6e63a1.jpg?v=1705408641"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_01_0c0ba448-aa22-471c-a040-10bf8d9b4110.jpg?v=1705408641",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-max-silver",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554783633519,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_01_0c0ba448-aa22-471c-a040-10bf8d9b4110.jpg?v=1705408641"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_01_0c0ba448-aa22-471c-a040-10bf8d9b4110.jpg?v=1705408641",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554783666287,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_02_672f1ba4-38e8-47f1-8e11-ac4cc39db495.jpg?v=1705408641"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_02_672f1ba4-38e8-47f1-8e11-ac4cc39db495.jpg?v=1705408641",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554783699055,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_abf6414a-4dfb-425a-8687-abddc1b6ff5f.jpg?v=1705408641"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_abf6414a-4dfb-425a-8687-abddc1b6ff5f.jpg?v=1705408641",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554783731823,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_59c1060a-7074-4684-b7ba-627145cb9fb5.jpg?v=1705408641"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_59c1060a-7074-4684-b7ba-627145cb9fb5.jpg?v=1705408641",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554783764591,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_03_64adf494-0f79-4c63-a61e-70e8ab6e63a1.jpg?v=1705408641"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_White_03_64adf494-0f79-4c63-a61e-70e8ab6e63a1.jpg?v=1705408641",
+        "width": 800
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:14.044Z"
+}

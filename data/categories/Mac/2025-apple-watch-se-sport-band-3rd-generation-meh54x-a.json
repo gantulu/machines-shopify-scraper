@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876390944879,
+  "title": "Apple Watch SE 3 GPS 40mm Starlight Aluminium Case with Starlight Sport Band - M/L",
+  "handle": "2025-apple-watch-se-sport-band-3rd-generation-meh54x-a",
+  "url": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-meh54x-a",
+  "api_url": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-meh54x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Machines December DDS",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch SE 3 is packed with essentials like sleep score, Always-On display, Activity rings, and more. All for a great value.Apple Watch SE 3 is packed with health, fitness, connectivity, and safety essentials—all for a great value. Track your sleep score. Get richer health insights in the Vitals app. Stay active with a wide range of workouts. Save time with fast charging. See your info at a glance with the Always-On display. And still get all-day, 18-hour battery life.",
+  "published_at": "2025-09-11T01:31:41+08:00",
+  "created_at": "2025-09-10T10:16:32+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 89900,
+  "price_min": 89900,
+  "price_max": 89900,
+  "price_varies": false,
+  "compare_at_price": 104900,
+  "compare_at_price_min": 104900,
+  "compare_at_price_max": 104900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594680762479,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MEH54X/A",
+      "price": 89900,
+      "compare_at_price": 104900,
+      "available": true,
+      "barcode": "195950608434",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080319_m_jpeg_1_f6ab47e5-28a5-44d0-8d15-b951ea592371.jpg?v=1757470595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080320_m_jpeg_1_16ca382d-3ec1-44b4-a5c6-971859c30947.jpg?v=1757470594",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080321_m_jpeg_1_2580b991-fe76-4367-acab-46256e62cfe9.jpg?v=1757470594",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080322_m_jpeg_1_d5e2ad00-1b4f-43f3-9d68-bfc98da600b7.jpg?v=1757470595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080323_m_jpeg_1_0960101e-6fa9-42b6-9b4a-7bd11a61654d.jpg?v=1757470594",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080324_m_jpeg_1_dde752df-4ee9-453d-a0d3-61f6247b56c9.jpg?v=1757470595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080325_m_jpeg_1_64c3719b-5946-4085-95b4-264cb730696b.jpg?v=1757470595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080326_m_jpeg_1_027b49be-9705-4d6a-8da6-0488983f0059.jpg?v=1757470594"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080319_m_jpeg_1_f6ab47e5-28a5-44d0-8d15-b951ea592371.jpg?v=1757470595",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876390944879,
+    "title": "Apple Watch SE 3 GPS 40mm Starlight Aluminium Case with Starlight Sport Band - M/L",
+    "handle": "2025-apple-watch-se-sport-band-3rd-generation-meh54x-a",
+    "description": "Apple Watch SE 3 is packed with essentials like sleep score, Always-On display, Activity rings, and more. All for a great value.Apple Watch SE 3 is packed with health, fitness, connectivity, and safety essentials—all for a great value. Track your sleep score. Get richer health insights in the Vitals app. Stay active with a wide range of workouts. Save time with fast charging. See your info at a glance with the Always-On display. And still get all-day, 18-hour battery life.",
+    "published_at": "2025-09-11T01:31:41+08:00",
+    "created_at": "2025-09-10T10:16:32+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Machines December DDS",
+      "Product Exclusion"
+    ],
+    "price": 89900,
+    "price_min": 89900,
+    "price_max": 89900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 104900,
+    "compare_at_price_min": 104900,
+    "compare_at_price_max": 104900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594680762479,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MEH54X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch SE 3 GPS 40mm Starlight Aluminium Case with Starlight Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 89900,
+        "weight": 0,
+        "compare_at_price": 104900,
+        "inventory_quantity": 5,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950608434",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080319_m_jpeg_1_f6ab47e5-28a5-44d0-8d15-b951ea592371.jpg?v=1757470595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080320_m_jpeg_1_16ca382d-3ec1-44b4-a5c6-971859c30947.jpg?v=1757470594",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080321_m_jpeg_1_2580b991-fe76-4367-acab-46256e62cfe9.jpg?v=1757470594",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080322_m_jpeg_1_d5e2ad00-1b4f-43f3-9d68-bfc98da600b7.jpg?v=1757470595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080323_m_jpeg_1_0960101e-6fa9-42b6-9b4a-7bd11a61654d.jpg?v=1757470594",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080324_m_jpeg_1_dde752df-4ee9-453d-a0d3-61f6247b56c9.jpg?v=1757470595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080325_m_jpeg_1_64c3719b-5946-4085-95b4-264cb730696b.jpg?v=1757470595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080326_m_jpeg_1_027b49be-9705-4d6a-8da6-0488983f0059.jpg?v=1757470594"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080319_m_jpeg_1_f6ab47e5-28a5-44d0-8d15-b951ea592371.jpg?v=1757470595",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-apple-watch-se-sport-band-3rd-generation-meh54x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_1__WWEN",
+        "id": 30555665334383,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080319_m_jpeg_1_f6ab47e5-28a5-44d0-8d15-b951ea592371.jpg?v=1757470595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080319_m_jpeg_1_f6ab47e5-28a5-44d0-8d15-b951ea592371.jpg?v=1757470595",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_2__WWEN",
+        "id": 30555665367151,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080320_m_jpeg_1_16ca382d-3ec1-44b4-a5c6-971859c30947.jpg?v=1757470594"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080320_m_jpeg_1_16ca382d-3ec1-44b4-a5c6-971859c30947.jpg?v=1757470594",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_3__WWEN",
+        "id": 30555665399919,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080321_m_jpeg_1_2580b991-fe76-4367-acab-46256e62cfe9.jpg?v=1757470594"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080321_m_jpeg_1_2580b991-fe76-4367-acab-46256e62cfe9.jpg?v=1757470594",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_4__WWEN",
+        "id": 30555665432687,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080322_m_jpeg_1_d5e2ad00-1b4f-43f3-9d68-bfc98da600b7.jpg?v=1757470595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080322_m_jpeg_1_d5e2ad00-1b4f-43f3-9d68-bfc98da600b7.jpg?v=1757470595",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_5__WWEN",
+        "id": 30555665465455,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080323_m_jpeg_1_0960101e-6fa9-42b6-9b4a-7bd11a61654d.jpg?v=1757470594"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080323_m_jpeg_1_0960101e-6fa9-42b6-9b4a-7bd11a61654d.jpg?v=1757470594",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_6__WWEN",
+        "id": 30555665498223,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080324_m_jpeg_1_dde752df-4ee9-453d-a0d3-61f6247b56c9.jpg?v=1757470595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080324_m_jpeg_1_dde752df-4ee9-453d-a0d3-61f6247b56c9.jpg?v=1757470595",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_7__WWEN",
+        "id": 30555665530991,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080325_m_jpeg_1_64c3719b-5946-4085-95b4-264cb730696b.jpg?v=1757470595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080325_m_jpeg_1_64c3719b-5946-4085-95b4-264cb730696b.jpg?v=1757470595",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_9__WWEN",
+        "id": 30555665563759,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080326_m_jpeg_1_027b49be-9705-4d6a-8da6-0488983f0059.jpg?v=1757470594"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080326_m_jpeg_1_027b49be-9705-4d6a-8da6-0488983f0059.jpg?v=1757470594",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:16:01.615Z"
+}

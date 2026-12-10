@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511110942831,
+  "title": "Apple Watch Series 12 GPS + Cellular 42mm Pearl White Ceramic Case with Sand Sport Band - M/L",
+  "handle": "apple-watch-series-12-sport-band-mjgx4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjgx4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjgx4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW122026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T05:11:54+08:00",
+  "created_at": "2026-09-10T03:51:36+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 374900,
+  "price_min": 374900,
+  "price_max": 374900,
+  "price_varies": false,
+  "compare_at_price": 404900,
+  "compare_at_price_min": 404900,
+  "compare_at_price_max": 404900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260409663599,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJGX4X/A",
+      "price": 374900,
+      "compare_at_price": 404900,
+      "available": false,
+      "barcode": "195951235998",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470047_m_jpeg_1_9c70d373-46ca-49d1-8eec-b8ef0f9e002a.jpg?v=1788983499",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470048_m_jpeg_1_fd4248e5-d0b9-45ad-ac41-b3299eb77793.jpg?v=1788983499",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470049_m_jpeg_1_b84a3ad6-bb21-4cf7-a495-b1377e985fce.jpg?v=1788983500",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470050_m_jpeg_1_e94acf6f-fa1e-45f7-81aa-3ae2af964399.jpg?v=1788983499",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470051_m_jpeg_1_914a6adb-7aab-42eb-aa46-7c04880e6074.jpg?v=1788983499",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470052_m_jpeg_1_f49e6610-dfc2-4716-b3eb-d78c93f526ec.jpg?v=1788983499",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470053_m_jpeg_1_9fb7d0be-7eaf-4d71-bfba-1388a2c8fb77.jpg?v=1788983499",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470054_m_jpeg_1_42145e1b-cd05-430b-916c-c791e5820768.jpg?v=1788983499"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470047_m_jpeg_1_9c70d373-46ca-49d1-8eec-b8ef0f9e002a.jpg?v=1788983499",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511110942831,
+    "title": "Apple Watch Series 12 GPS + Cellular 42mm Pearl White Ceramic Case with Sand Sport Band - M/L",
+    "handle": "apple-watch-series-12-sport-band-mjgx4x-a",
+    "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T05:11:54+08:00",
+    "created_at": "2026-09-10T03:51:36+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW122026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 374900,
+    "price_min": 374900,
+    "price_max": 374900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 404900,
+    "compare_at_price_min": 404900,
+    "compare_at_price_max": 404900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260409663599,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJGX4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Apple Watch Series 12 GPS + Cellular 42mm Pearl White Ceramic Case with Sand Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 374900,
+        "weight": 0,
+        "compare_at_price": 404900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951235998",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470047_m_jpeg_1_9c70d373-46ca-49d1-8eec-b8ef0f9e002a.jpg?v=1788983499",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470048_m_jpeg_1_fd4248e5-d0b9-45ad-ac41-b3299eb77793.jpg?v=1788983499",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470049_m_jpeg_1_b84a3ad6-bb21-4cf7-a495-b1377e985fce.jpg?v=1788983500",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470050_m_jpeg_1_e94acf6f-fa1e-45f7-81aa-3ae2af964399.jpg?v=1788983499",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470051_m_jpeg_1_914a6adb-7aab-42eb-aa46-7c04880e6074.jpg?v=1788983499",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470052_m_jpeg_1_f49e6610-dfc2-4716-b3eb-d78c93f526ec.jpg?v=1788983499",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470053_m_jpeg_1_9fb7d0be-7eaf-4d71-bfba-1388a2c8fb77.jpg?v=1788983499",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470054_m_jpeg_1_42145e1b-cd05-430b-916c-c791e5820768.jpg?v=1788983499"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470047_m_jpeg_1_9c70d373-46ca-49d1-8eec-b8ef0f9e002a.jpg?v=1788983499",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-12-sport-band-mjgx4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Pearl_White_Ceramic_Sport_Band_Sand_PDP_Image_Position_1__en-MY",
+        "id": 55506262818927,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470047_m_jpeg_1_9c70d373-46ca-49d1-8eec-b8ef0f9e002a.jpg?v=1788983499"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470047_m_jpeg_1_9c70d373-46ca-49d1-8eec-b8ef0f9e002a.jpg?v=1788983499",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Pearl_White_Ceramic_Sport_Band_Sand_PDP_Image_Position_2__en-MY",
+        "id": 55506262851695,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470048_m_jpeg_1_fd4248e5-d0b9-45ad-ac41-b3299eb77793.jpg?v=1788983499"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470048_m_jpeg_1_fd4248e5-d0b9-45ad-ac41-b3299eb77793.jpg?v=1788983499",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Pearl_White_Ceramic_Sport_Band_Sand_PDP_Image_Position_3__en-MY",
+        "id": 55506262884463,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470049_m_jpeg_1_b84a3ad6-bb21-4cf7-a495-b1377e985fce.jpg?v=1788983500"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470049_m_jpeg_1_b84a3ad6-bb21-4cf7-a495-b1377e985fce.jpg?v=1788983500",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Pearl_White_Ceramic_Sport_Band_Sand_PDP_Image_Position_4__en-MY",
+        "id": 55506262917231,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470050_m_jpeg_1_e94acf6f-fa1e-45f7-81aa-3ae2af964399.jpg?v=1788983499"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470050_m_jpeg_1_e94acf6f-fa1e-45f7-81aa-3ae2af964399.jpg?v=1788983499",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Pearl_White_Ceramic_Sport_Band_Sand_PDP_Image_Position_5__en-MY",
+        "id": 55506262949999,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470051_m_jpeg_1_914a6adb-7aab-42eb-aa46-7c04880e6074.jpg?v=1788983499"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470051_m_jpeg_1_914a6adb-7aab-42eb-aa46-7c04880e6074.jpg?v=1788983499",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Pearl_White_Ceramic_Sport_Band_Sand_PDP_Image_Position_6__en-MY",
+        "id": 55506262982767,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470052_m_jpeg_1_f49e6610-dfc2-4716-b3eb-d78c93f526ec.jpg?v=1788983499"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470052_m_jpeg_1_f49e6610-dfc2-4716-b3eb-d78c93f526ec.jpg?v=1788983499",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Pearl_White_Ceramic_Sport_Band_Sand_PDP_Image_Position_7__en-MY",
+        "id": 55506263015535,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470053_m_jpeg_1_9fb7d0be-7eaf-4d71-bfba-1388a2c8fb77.jpg?v=1788983499"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470053_m_jpeg_1_9fb7d0be-7eaf-4d71-bfba-1388a2c8fb77.jpg?v=1788983499",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Pearl_White_Ceramic_Sport_Band_Sand_PDP_Image_Position_8__en-MY",
+        "id": 55506263048303,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470054_m_jpeg_1_42145e1b-cd05-430b-916c-c791e5820768.jpg?v=1788983499"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470054_m_jpeg_1_42145e1b-cd05-430b-916c-c791e5820768.jpg?v=1788983499",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:33:50.175Z"
+}

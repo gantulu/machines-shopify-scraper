@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876395630703,
+  "title": "iPhone Air Bumper - Black",
+  "handle": "iphone-air-bumper-mh004fe-a",
+  "url": "https://www.machines.com.my/products/iphone-air-bumper-mh004fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-air-bumper-mh004fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories",
+    "iPhone Air Case",
+    "Product Exclusion"
+  ],
+  "description": "The slim and lightweight Bumper is made from reinforced polycarbonate for added edge protection. A new button design provides a precise, crisp click feel and responsive feedback. The Bumper beautifully frames iPhone Air, highlighting its incredibly thin design.The Bumper works seamlessly with Camera Control to recognise precise finger movements like clicks and slides.Designed to securely attach to the Crossbody Strap, the Bumper features two connection points, allowing you to conveniently wear your iPhone Air hands‑free.",
+  "published_at": "2025-09-11T10:52:26+08:00",
+  "created_at": "2025-09-10T10:24:14+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 16900,
+  "price_min": 16900,
+  "price_max": 16900,
+  "price_varies": false,
+  "compare_at_price": 16900,
+  "compare_at_price_min": 16900,
+  "compare_at_price_max": 16900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594696392815,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MH004FE/A",
+      "price": 16900,
+      "compare_at_price": 16900,
+      "available": true,
+      "barcode": "195950751345",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899439_m_jpeg_1.jpg?v=1757471056",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899434_m_jpeg_1.jpg?v=1757471056",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899435_m_jpeg_1.jpg?v=1757471056",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899436_m_jpeg_1.jpg?v=1757471056",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899437_m_jpeg_1.jpg?v=1757471057",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899438_m_jpeg_1.jpg?v=1757471056"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899439_m_jpeg_1.jpg?v=1757471056",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876395630703,
+    "title": "iPhone Air Bumper - Black",
+    "handle": "iphone-air-bumper-mh004fe-a",
+    "description": "The slim and lightweight Bumper is made from reinforced polycarbonate for added edge protection. A new button design provides a precise, crisp click feel and responsive feedback. The Bumper beautifully frames iPhone Air, highlighting its incredibly thin design.The Bumper works seamlessly with Camera Control to recognise precise finger movements like clicks and slides.Designed to securely attach to the Crossbody Strap, the Bumper features two connection points, allowing you to conveniently wear your iPhone Air hands‑free.",
+    "published_at": "2025-09-11T10:52:26+08:00",
+    "created_at": "2025-09-10T10:24:14+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories",
+      "iPhone Air Case",
+      "Product Exclusion"
+    ],
+    "price": 16900,
+    "price_min": 16900,
+    "price_max": 16900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 16900,
+    "compare_at_price_min": 16900,
+    "compare_at_price_max": 16900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594696392815,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MH004FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone Air Bumper - Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 16900,
+        "weight": 0,
+        "compare_at_price": 16900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950751345",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899439_m_jpeg_1.jpg?v=1757471056",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899434_m_jpeg_1.jpg?v=1757471056",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899435_m_jpeg_1.jpg?v=1757471056",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899436_m_jpeg_1.jpg?v=1757471056",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899437_m_jpeg_1.jpg?v=1757471057",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899438_m_jpeg_1.jpg?v=1757471056"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899439_m_jpeg_1.jpg?v=1757471056",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-air-bumper-mh004fe-a",
+    "media": [
+      {
+        "alt": "iphone-air-bumper-black_MH004",
+        "id": 30555765112943,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899439_m_jpeg_1.jpg?v=1757471056"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899439_m_jpeg_1.jpg?v=1757471056",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-air-bumper-black_MH004_AV1",
+        "id": 30555765145711,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899434_m_jpeg_1.jpg?v=1757471056"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899434_m_jpeg_1.jpg?v=1757471056",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-air-bumper-black_MH004_AV2",
+        "id": 30555765178479,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899435_m_jpeg_1.jpg?v=1757471056"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899435_m_jpeg_1.jpg?v=1757471056",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-air-bumper-black_MH004_AV3",
+        "id": 30555765211247,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899436_m_jpeg_1.jpg?v=1757471056"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899436_m_jpeg_1.jpg?v=1757471056",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-air-bumper-black_MH004_AV4",
+        "id": 30555765244015,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899437_m_jpeg_1.jpg?v=1757471057"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899437_m_jpeg_1.jpg?v=1757471057",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-air-bumper-black_MH004_AV5",
+        "id": 30555765276783,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899438_m_jpeg_1.jpg?v=1757471056"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899438_m_jpeg_1.jpg?v=1757471056",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:18:11.136Z"
+}

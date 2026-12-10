@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15556915724399,
+  "title": "Beats 360 Over-Ear Headphones - Black with Black Performance Knit Cushions",
+  "handle": "beats-360-over-ear-headphones-black-with-black-performance-knit-cushions",
+  "url": "https://www.machines.com.my/products/beats-360-over-ear-headphones-black-with-black-performance-knit-cushions",
+  "api_url": "https://www.machines.com.my/products/beats-360-over-ear-headphones-black-with-black-performance-knit-cushions.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-28T10:11:22+08:00",
+  "created_at": "2026-09-28T09:24:18+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 124900,
+  "price_min": 124900,
+  "price_max": 124900,
+  "price_varies": false,
+  "compare_at_price": 124900,
+  "compare_at_price_min": 124900,
+  "compare_at_price_max": 124900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 67587934126191,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJE14ZA/A",
+      "price": 124900,
+      "compare_at_price": 124900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-a.jpg?v=1790560139",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-b.jpg?v=1790560139",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-c.jpg?v=1790560139",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-e.jpg?v=1790560139",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-f.jpg?v=1790560139",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-g.jpg?v=1790560139",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-h.jpg?v=1790560139"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-a.jpg?v=1790560139",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15556915724399,
+    "title": "Beats 360 Over-Ear Headphones - Black with Black Performance Knit Cushions",
+    "handle": "beats-360-over-ear-headphones-black-with-black-performance-knit-cushions",
+    "description": "",
+    "published_at": "2026-09-28T10:11:22+08:00",
+    "created_at": "2026-09-28T09:24:18+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 124900,
+    "price_min": 124900,
+    "price_max": 124900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 124900,
+    "compare_at_price_min": 124900,
+    "compare_at_price_max": 124900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 67587934126191,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJE14ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Beats 360 Over-Ear Headphones - Black with Black Performance Knit Cushions",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 124900,
+        "weight": 0,
+        "compare_at_price": 124900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-a.jpg?v=1790560139",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-b.jpg?v=1790560139",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-c.jpg?v=1790560139",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-e.jpg?v=1790560139",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-f.jpg?v=1790560139",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-g.jpg?v=1790560139",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-h.jpg?v=1790560139"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MJE14-a.jpg?v=1790560139",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beats-360-over-ear-headphones-black-with-black-performance-knit-cushions",
+    "media": [
+      {
+        "alt": null,
+        "id": 55707671232623,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-a.jpg?v=1790560139"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-a.jpg?v=1790560139",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55707671265391,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-b.jpg?v=1790560139"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-b.jpg?v=1790560139",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55707671298159,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-c.jpg?v=1790560139"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-c.jpg?v=1790560139",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55707671363695,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-e.jpg?v=1790560139"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-e.jpg?v=1790560139",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55707671396463,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-f.jpg?v=1790560139"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-f.jpg?v=1790560139",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55707671429231,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-g.jpg?v=1790560139"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-g.jpg?v=1790560139",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55707671461999,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-h.jpg?v=1790560139"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJE14-h.jpg?v=1790560139",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55730832015471,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/12a0cf3c6b57438f87521e9c846061a1.thumbnail.0000000000.jpg?v=1790736032"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 160000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/12a0cf3c6b57438f87521e9c846061a1/12a0cf3c6b57438f87521e9c846061a1.SD-480p-1.5Mbps-95955312.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/12a0cf3c6b57438f87521e9c846061a1/12a0cf3c6b57438f87521e9c846061a1.HD-1080p-7.2Mbps-95955312.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/12a0cf3c6b57438f87521e9c846061a1/12a0cf3c6b57438f87521e9c846061a1.HD-720p-4.5Mbps-95955312.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/12a0cf3c6b57438f87521e9c846061a1/12a0cf3c6b57438f87521e9c846061a1.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:44.121Z"
+}

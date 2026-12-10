@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196454944879,
+  "title": "AirTag FineWoven Key Ring - Coral",
+  "handle": "airtag-finewoven-key-ring-mt2m3fe-a",
+  "url": "https://www.machines.com.my/products/airtag-finewoven-key-ring-mt2m3fe-a",
+  "api_url": "https://www.machines.com.my/products/airtag-finewoven-key-ring-mt2m3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "AirTag",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>The FineWoven key ring is thoughtfully crafted from innovative materials. The stainless steel is as striking as it is strong, while the durable micro-twill has a suede-like feel and is made from 68 per cent post-consumer recycled content, significantly reducing carbon emissions compared with leather. And it fits snugly over your AirTag, so you never have to worry about it falling out. AirTag is sold separately.</p>",
+  "published_at": "2026-07-24T09:30:46+08:00",
+  "created_at": "2023-12-07T22:58:29+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 17900,
+  "compare_at_price_min": 17900,
+  "compare_at_price_max": 17900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270419619951,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MT2M3FE/A",
+      "price": 15900,
+      "compare_at_price": 17900,
+      "available": true,
+      "barcode": "194253946090",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_7e495615-2076-4f70-89fd-5d315f03c690.png?v=1705597989",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_AV1.png?v=1705597989",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_AV2.png?v=1705597989",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MT2M3FE-A_coral_MT2M3_SW_COLOR.png?v=1705597989"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_7e495615-2076-4f70-89fd-5d315f03c690.png?v=1705597989",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196454944879,
+    "title": "AirTag FineWoven Key Ring - Coral",
+    "handle": "airtag-finewoven-key-ring-mt2m3fe-a",
+    "description": "<p>The FineWoven key ring is thoughtfully crafted from innovative materials. The stainless steel is as striking as it is strong, while the durable micro-twill has a suede-like feel and is made from 68 per cent post-consumer recycled content, significantly reducing carbon emissions compared with leather. And it fits snugly over your AirTag, so you never have to worry about it falling out. AirTag is sold separately.</p>",
+    "published_at": "2026-07-24T09:30:46+08:00",
+    "created_at": "2023-12-07T22:58:29+08:00",
+    "vendor": "Apple",
+    "type": "AirTag",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 17900,
+    "compare_at_price_min": 17900,
+    "compare_at_price_max": 17900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270419619951,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MT2M3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirTag FineWoven Key Ring - Coral",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 17900,
+        "inventory_quantity": 5,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253946090",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_7e495615-2076-4f70-89fd-5d315f03c690.png?v=1705597989",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_AV1.png?v=1705597989",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_AV2.png?v=1705597989",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MT2M3FE-A_coral_MT2M3_SW_COLOR.png?v=1705597989"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_7e495615-2076-4f70-89fd-5d315f03c690.png?v=1705597989",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airtag-finewoven-key-ring-mt2m3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556163100783,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_7e495615-2076-4f70-89fd-5d315f03c690.png?v=1705597989"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_7e495615-2076-4f70-89fd-5d315f03c690.png?v=1705597989",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556163133551,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_AV1.png?v=1705597989"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_AV1.png?v=1705597989",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556163166319,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_AV2.png?v=1705597989"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/airtag-finewoven-key-ring-coral_MT2M3_AV2.png?v=1705597989",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556163068015,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT2M3FE-A_coral_MT2M3_SW_COLOR.png?v=1705597989"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT2M3FE-A_coral_MT2M3_SW_COLOR.png?v=1705597989",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25352727887983,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/9e5dd8c7322046d1910ff30170b97eca.thumbnail.0000000000.jpg?v=1701961188"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 51000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9e5dd8c7322046d1910ff30170b97eca/9e5dd8c7322046d1910ff30170b97eca.SD-480p-0.9Mbps-21666909.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9e5dd8c7322046d1910ff30170b97eca/9e5dd8c7322046d1910ff30170b97eca.HD-1080p-2.5Mbps-21666909.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9e5dd8c7322046d1910ff30170b97eca/9e5dd8c7322046d1910ff30170b97eca.HD-720p-1.6Mbps-21666909.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/9e5dd8c7322046d1910ff30170b97eca/9e5dd8c7322046d1910ff30170b97eca.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:17.609Z"
+}

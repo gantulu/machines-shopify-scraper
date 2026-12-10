@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7195963654255,
+  "title": "15-inch MacBook Air: Apple M2 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Starlight",
+  "handle": "15-inch-macbook-air-mqkv3zp-a",
+  "url": "https://www.machines.com.my/products/15-inch-macbook-air-mqkv3zp-a",
+  "api_url": "https://www.machines.com.my/products/15-inch-macbook-air-mqkv3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "11/11 Deals",
+    "cansdd",
+    "D.APP",
+    "Double Day",
+    "Non-PPT",
+    "Product Exclusion",
+    "pwp-microsoft"
+  ],
+  "description": "<p>The 15-inch MacBook Air is impossibly thin and has a stunning Liquid Retina display. Supercharged by the M2 chip — and with up to 18 hours of battery life — it delivers incredible performance in an ultra-portable design.</p>",
+  "published_at": "2024-01-23T00:25:33+08:00",
+  "created_at": "2023-12-07T18:33:06+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 399900,
+  "price_min": 399900,
+  "price_max": 399900,
+  "price_varies": false,
+  "compare_at_price": 649900,
+  "compare_at_price_min": 649900,
+  "compare_at_price_max": 649900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41269691318383,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MQKV3ZP/A",
+      "price": 399900,
+      "compare_at_price": 649900,
+      "available": false,
+      "barcode": "194253713074",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_1__global_7b9c14a4-4a4d-4244-b0e1-531dd6b84132.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_2__global.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_3__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_4__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_5__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_6__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_7__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_8__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_9__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_10__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_11__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_12__GBEN.jpg?v=1705597686",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQKV3ZP-A_starlight_mba15-starlight-select-202306_SW_COLOR.png?v=1705597686"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_1__global_7b9c14a4-4a4d-4244-b0e1-531dd6b84132.jpg?v=1705597686",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7195963654255,
+    "title": "15-inch MacBook Air: Apple M2 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Starlight",
+    "handle": "15-inch-macbook-air-mqkv3zp-a",
+    "description": "<p>The 15-inch MacBook Air is impossibly thin and has a stunning Liquid Retina display. Supercharged by the M2 chip — and with up to 18 hours of battery life — it delivers incredible performance in an ultra-portable design.</p>",
+    "published_at": "2024-01-23T00:25:33+08:00",
+    "created_at": "2023-12-07T18:33:06+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "11/11 Deals",
+      "cansdd",
+      "D.APP",
+      "Double Day",
+      "Non-PPT",
+      "Product Exclusion",
+      "pwp-microsoft"
+    ],
+    "price": 399900,
+    "price_min": 399900,
+    "price_max": 399900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 649900,
+    "compare_at_price_min": 649900,
+    "compare_at_price_max": 649900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41269691318383,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MQKV3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "15-inch MacBook Air: Apple M2 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Starlight",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 399900,
+        "weight": 0,
+        "compare_at_price": 649900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253713074",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_1__global_7b9c14a4-4a4d-4244-b0e1-531dd6b84132.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_2__global.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_3__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_4__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_5__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_6__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_7__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_8__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_9__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_10__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_11__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_12__GBEN.jpg?v=1705597686",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQKV3ZP-A_starlight_mba15-starlight-select-202306_SW_COLOR.png?v=1705597686"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_1__global_7b9c14a4-4a4d-4244-b0e1-531dd6b84132.jpg?v=1705597686",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/15-inch-macbook-air-mqkv3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555355730031,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_1__global_7b9c14a4-4a4d-4244-b0e1-531dd6b84132.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_1__global_7b9c14a4-4a4d-4244-b0e1-531dd6b84132.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555355762799,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_2__global.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15-in_M2_Starlight_PDP_Image_Position_2__global.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555355795567,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_3__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_3__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555355828335,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_4__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_4__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555355861103,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_5__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_5__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555355893871,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_6__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_6__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555355926639,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_7__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_7__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555355959407,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_8__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_8__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555355992175,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_9__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_9__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555356024943,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_10__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_10__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555356057711,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_11__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_11__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555356090479,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_12__GBEN.jpg?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MacBook_Air_15_in_M2_Starlight_PDP_Image_Position_12__GBEN.jpg?v=1705597686",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555355697263,
+        "position": 13,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 96,
+          "width": 96,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQKV3ZP-A_starlight_mba15-starlight-select-202306_SW_COLOR.png?v=1705597686"
+        },
+        "aspect_ratio": 1,
+        "height": 96,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQKV3ZP-A_starlight_mba15-starlight-select-202306_SW_COLOR.png?v=1705597686",
+        "width": 96
+      },
+      {
+        "alt": null,
+        "id": 25351940374639,
+        "position": 14,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/dfddd339dc3f4767a50208a29bb25ef3.thumbnail.0000000000.jpg?v=1701945268"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 52000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/dfddd339dc3f4767a50208a29bb25ef3/dfddd339dc3f4767a50208a29bb25ef3.SD-480p-1.5Mbps-21657816.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/dfddd339dc3f4767a50208a29bb25ef3/dfddd339dc3f4767a50208a29bb25ef3.HD-1080p-7.2Mbps-21657816.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/dfddd339dc3f4767a50208a29bb25ef3/dfddd339dc3f4767a50208a29bb25ef3.HD-720p-4.5Mbps-21657816.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/dfddd339dc3f4767a50208a29bb25ef3/dfddd339dc3f4767a50208a29bb25ef3.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:01:26.408Z"
+}

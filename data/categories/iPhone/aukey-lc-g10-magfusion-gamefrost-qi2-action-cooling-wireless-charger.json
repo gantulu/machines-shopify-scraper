@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15505151819887,
+  "title": "Aukey LC-G10 MagFusion GameFrost Qi2 Action Cooling Wireless Charger",
+  "handle": "aukey-lc-g10-magfusion-gamefrost-qi2-action-cooling-wireless-charger",
+  "url": "https://www.machines.com.my/products/aukey-lc-g10-magfusion-gamefrost-qi2-action-cooling-wireless-charger",
+  "api_url": "https://www.machines.com.my/products/aukey-lc-g10-magfusion-gamefrost-qi2-action-cooling-wireless-charger.js",
+  "vendor": "Aukey",
+  "product_type": "Charger",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:19+08:00",
+  "created_at": "2026-09-07T23:15:18+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 19900,
+  "price_min": 19900,
+  "price_max": 19900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54244903878767,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "689323788361",
+      "price": 19900,
+      "compare_at_price": 19900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_4.jpg?v=1788940637",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_1.jpg?v=1788940637",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_3.jpg?v=1788940637",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_5.jpg?v=1788940637",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10_2.jpg?v=1788940637"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_4.jpg?v=1788940637",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15505151819887,
+    "title": "Aukey LC-G10 MagFusion GameFrost Qi2 Action Cooling Wireless Charger",
+    "handle": "aukey-lc-g10-magfusion-gamefrost-qi2-action-cooling-wireless-charger",
+    "description": "",
+    "published_at": "2026-09-18T10:53:19+08:00",
+    "created_at": "2026-09-07T23:15:18+08:00",
+    "vendor": "Aukey",
+    "type": "Charger",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 19900,
+    "price_min": 19900,
+    "price_max": 19900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54244903878767,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "689323788361",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Aukey LC-G10 MagFusion GameFrost Qi2 Action Cooling Wireless Charger",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 19900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_4.jpg?v=1788940637",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_1.jpg?v=1788940637",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_3.jpg?v=1788940637",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_5.jpg?v=1788940637",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10_2.jpg?v=1788940637"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_4.jpg?v=1788940637",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/aukey-lc-g10-magfusion-gamefrost-qi2-action-cooling-wireless-charger",
+    "media": [
+      {
+        "alt": null,
+        "id": 55494961365103,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 0.8,
+          "height": 1350,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_4.jpg?v=1788940637"
+        },
+        "aspect_ratio": 0.8,
+        "height": 1350,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_4.jpg?v=1788940637",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 55494961397871,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 0.8,
+          "height": 1350,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_1.jpg?v=1788940637"
+        },
+        "aspect_ratio": 0.8,
+        "height": 1350,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_1.jpg?v=1788940637",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 55494961430639,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 0.8,
+          "height": 1350,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_3.jpg?v=1788940637"
+        },
+        "aspect_ratio": 0.8,
+        "height": 1350,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_3.jpg?v=1788940637",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 55494961463407,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 0.8,
+          "height": 1350,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_5.jpg?v=1788940637"
+        },
+        "aspect_ratio": 0.8,
+        "height": 1350,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10-_5.jpg?v=1788940637",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 55494961496175,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 0.8,
+          "height": 3000,
+          "width": 2400,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10_2.jpg?v=1788940637"
+        },
+        "aspect_ratio": 0.8,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/LC-G10_2.jpg?v=1788940637",
+        "width": 2400
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:58.097Z"
+}

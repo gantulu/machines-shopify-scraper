@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196468969583,
+  "title": "iPhone FineWoven Wallet with MagSafe - Pacific Blue",
+  "handle": "iphone-finewoven-wallet-with-magsafe-mt263fe-a",
+  "url": "https://www.machines.com.my/products/iphone-finewoven-wallet-with-magsafe-mt263fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-finewoven-wallet-with-magsafe-mt263fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Wallet",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone.**</p>",
+  "published_at": "2024-01-23T00:18:35+08:00",
+  "created_at": "2023-12-07T23:46:18+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 22900,
+  "price_min": 22900,
+  "price_max": 22900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270493741167,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MT263FE/A",
+      "price": 22900,
+      "compare_at_price": 24900,
+      "available": false,
+      "barcode": "194253940425",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_919da5ef-7aab-442a-914c-d1bb57b59920.png?v=1705432928",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV1.png?v=1705432928",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV2.png?v=1705432928",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV3.png?v=1705432928",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV4.png?v=1705432928",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MT263FE-A_pacificblue_MT263_SW_COLOR.png?v=1705432928"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_919da5ef-7aab-442a-914c-d1bb57b59920.png?v=1705432928",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196468969583,
+    "title": "iPhone FineWoven Wallet with MagSafe - Pacific Blue",
+    "handle": "iphone-finewoven-wallet-with-magsafe-mt263fe-a",
+    "description": "<p>Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone.**</p>",
+    "published_at": "2024-01-23T00:18:35+08:00",
+    "created_at": "2023-12-07T23:46:18+08:00",
+    "vendor": "Apple",
+    "type": "Wallet",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 22900,
+    "price_min": 22900,
+    "price_max": 22900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270493741167,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MT263FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone FineWoven Wallet with MagSafe - Pacific Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 22900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253940425",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_919da5ef-7aab-442a-914c-d1bb57b59920.png?v=1705432928",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV1.png?v=1705432928",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV2.png?v=1705432928",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV3.png?v=1705432928",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV4.png?v=1705432928",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MT263FE-A_pacificblue_MT263_SW_COLOR.png?v=1705432928"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_919da5ef-7aab-442a-914c-d1bb57b59920.png?v=1705432928",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-finewoven-wallet-with-magsafe-mt263fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556104183919,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_919da5ef-7aab-442a-914c-d1bb57b59920.png?v=1705432928"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_919da5ef-7aab-442a-914c-d1bb57b59920.png?v=1705432928",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556104216687,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV1.png?v=1705432928"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV1.png?v=1705432928",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556104249455,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV2.png?v=1705432928"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV2.png?v=1705432928",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556104282223,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV3.png?v=1705432928"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV3.png?v=1705432928",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556104314991,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV4.png?v=1705432928"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-finewoven-wallet-with-magsafe-pacific-blue_MT263_AV4.png?v=1705432928",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556104151151,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 0.995,
+          "height": 212,
+          "width": 211,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT263FE-A_pacificblue_MT263_SW_COLOR.png?v=1705432928"
+        },
+        "aspect_ratio": 0.995,
+        "height": 212,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT263FE-A_pacificblue_MT263_SW_COLOR.png?v=1705432928",
+        "width": 211
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:30.377Z"
+}

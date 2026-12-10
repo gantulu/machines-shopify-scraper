@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7192710086767,
+  "title": "iPhone 15 Plus 512GB Blue",
+  "handle": "iphone-15-mu1p3zp-a",
+  "url": "https://www.machines.com.my/products/iphone-15-mu1p3zp-a",
+  "api_url": "https://www.machines.com.my/products/iphone-15-mu1p3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPhone 15 Plus brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+  "published_at": "2024-01-23T00:35:23+08:00",
+  "created_at": "2023-12-01T14:19:49+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 549900,
+  "price_min": 549900,
+  "price_max": 549900,
+  "price_varies": false,
+  "compare_at_price": 549900,
+  "compare_at_price_min": 549900,
+  "compare_at_price_max": 549900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41260003623023,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MU1P3ZP/A",
+      "price": 549900,
+      "compare_at_price": 549900,
+      "available": true,
+      "barcode": "195949043086",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1__GBEN.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1_alt__GBEN_8820d0ad-c3e3-4aef-99f2-108d41b30507.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-2__GBEN_022bdc37-7889-4938-ae7d-2516cd6fc7e6.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-3__GBEN_91d73ab9-ab12-4c6f-8121-3e3de6991c55.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-4__GBEN_7389d855-5bbf-488b-ba5e-bd32c36c6a0d.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-5__GBEN_78a1de94-6a78-41c3-9990-c2d1c9108e93.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_403cf90b-88b7-41b8-b348-bef59489ad93.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_fa3616a6-5ed6-4f62-bf0f-ced7698ceb65.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-8__GBEN_3ed79e43-5a6b-43aa-a27b-b06eebc5a0bd.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-9__GBEN_d6409ebc-4842-49c1-984e-01f3983cc029.jpg?v=1705481032",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MU1P3ZP-A_blue_iphone-15-plus-blue-select-202309_SW_COLOR.png?v=1705481032"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1__GBEN.jpg?v=1705481032",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7192710086767,
+    "title": "iPhone 15 Plus 512GB Blue",
+    "handle": "iphone-15-mu1p3zp-a",
+    "description": "<p>iPhone 15 Plus brings you Dynamic Island, a 48MP Main camera and USB-C — all in a durable colour-infused glass and aluminium design.</p>",
+    "published_at": "2024-01-23T00:35:23+08:00",
+    "created_at": "2023-12-01T14:19:49+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 549900,
+    "price_min": 549900,
+    "price_max": 549900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 549900,
+    "compare_at_price_min": 549900,
+    "compare_at_price_max": 549900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41260003623023,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MU1P3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 15 Plus 512GB Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 549900,
+        "weight": 0,
+        "compare_at_price": 549900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949043086",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1__GBEN.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1_alt__GBEN_8820d0ad-c3e3-4aef-99f2-108d41b30507.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-2__GBEN_022bdc37-7889-4938-ae7d-2516cd6fc7e6.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-3__GBEN_91d73ab9-ab12-4c6f-8121-3e3de6991c55.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-4__GBEN_7389d855-5bbf-488b-ba5e-bd32c36c6a0d.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-5__GBEN_78a1de94-6a78-41c3-9990-c2d1c9108e93.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_403cf90b-88b7-41b8-b348-bef59489ad93.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_fa3616a6-5ed6-4f62-bf0f-ced7698ceb65.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-8__GBEN_3ed79e43-5a6b-43aa-a27b-b06eebc5a0bd.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-9__GBEN_d6409ebc-4842-49c1-984e-01f3983cc029.jpg?v=1705481032",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MU1P3ZP-A_blue_iphone-15-plus-blue-select-202309_SW_COLOR.png?v=1705481032"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1__GBEN.jpg?v=1705481032",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-15-mu1p3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555326763119,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1__GBEN.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1__GBEN.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555326795887,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1_alt__GBEN_8820d0ad-c3e3-4aef-99f2-108d41b30507.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-1_alt__GBEN_8820d0ad-c3e3-4aef-99f2-108d41b30507.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555326828655,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-2__GBEN_022bdc37-7889-4938-ae7d-2516cd6fc7e6.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-2__GBEN_022bdc37-7889-4938-ae7d-2516cd6fc7e6.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555326861423,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-3__GBEN_91d73ab9-ab12-4c6f-8121-3e3de6991c55.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-3__GBEN_91d73ab9-ab12-4c6f-8121-3e3de6991c55.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555326894191,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-4__GBEN_7389d855-5bbf-488b-ba5e-bd32c36c6a0d.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-4__GBEN_7389d855-5bbf-488b-ba5e-bd32c36c6a0d.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555326926959,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-5__GBEN_78a1de94-6a78-41c3-9990-c2d1c9108e93.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-5__GBEN_78a1de94-6a78-41c3-9990-c2d1c9108e93.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555326959727,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_403cf90b-88b7-41b8-b348-bef59489ad93.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-6__GBEN_403cf90b-88b7-41b8-b348-bef59489ad93.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555326992495,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_fa3616a6-5ed6-4f62-bf0f-ced7698ceb65.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_PDP_Image_Position-7__GBEN_fa3616a6-5ed6-4f62-bf0f-ced7698ceb65.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555327025263,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-8__GBEN_3ed79e43-5a6b-43aa-a27b-b06eebc5a0bd.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-8__GBEN_3ed79e43-5a6b-43aa-a27b-b06eebc5a0bd.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555327058031,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-9__GBEN_d6409ebc-4842-49c1-984e-01f3983cc029.jpg?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Plus_Blue_PDP_Image_Position-9__GBEN_d6409ebc-4842-49c1-984e-01f3983cc029.jpg?v=1705481032",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555326730351,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MU1P3ZP-A_blue_iphone-15-plus-blue-select-202309_SW_COLOR.png?v=1705481032"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MU1P3ZP-A_blue_iphone-15-plus-blue-select-202309_SW_COLOR.png?v=1705481032",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25331709968495,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/3d4116de2736498ba8e0354358203914.thumbnail.0000000000.jpg?v=1701411729"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 53000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/3d4116de2736498ba8e0354358203914/3d4116de2736498ba8e0354358203914.SD-480p-1.5Mbps-21403376.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/3d4116de2736498ba8e0354358203914/3d4116de2736498ba8e0354358203914.HD-1080p-7.2Mbps-21403376.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/3d4116de2736498ba8e0354358203914/3d4116de2736498ba8e0354358203914.HD-720p-4.5Mbps-21403376.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/3d4116de2736498ba8e0354358203914/3d4116de2736498ba8e0354358203914.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:00:22.042Z"
+}

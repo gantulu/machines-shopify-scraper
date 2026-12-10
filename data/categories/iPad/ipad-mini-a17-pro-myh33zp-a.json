@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7662223720559,
+  "title": "iPad mini Wi-Fi 512GB - Purple (A17 Pro)",
+  "handle": "ipad-mini-a17-pro-myh33zp-a",
+  "url": "https://www.machines.com.my/products/ipad-mini-a17-pro-myh33zp-a",
+  "api_url": "https://www.machines.com.my/products/ipad-mini-a17-pro-myh33zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPad mini is incredibly portable and powerful, featuring the ultrafast A17 Pro chip, an 8.3-inch Liquid Retina display, plus superfast Wi-Fi 6E. And it works with Apple Pencil Pro, so you can study, work, play, and create from anywhere.</p>",
+  "published_at": "2024-10-16T11:35:23+08:00",
+  "created_at": "2024-10-16T00:31:47+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 399900,
+  "price_min": 399900,
+  "price_max": 399900,
+  "price_varies": false,
+  "compare_at_price": 399900,
+  "compare_at_price_min": 399900,
+  "compare_at_price_max": 399900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42604793495663,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MYH33ZP/A",
+      "price": 399900,
+      "compare_at_price": 399900,
+      "available": true,
+      "barcode": "195949752650",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_1_WiFi__WWEN_c9a4a486-6b9f-4ffb-a07f-4bf0348a7935.jpg?v=1729009911",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_2_WiFi__WWEN_c2a5081c-62c8-4cf8-8239-fb7ee0efee9e.jpg?v=1729009914",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_3_WiFi__WWEN_e041e733-138b-48c1-b024-522fb3751f87.jpg?v=1729009917",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_4_WiFi__WWEN_3615c6cb-3545-4791-a64b-f7c48c3c23e6.jpg?v=1729009919",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_5_WiFi__WWEN_968c1d96-725a-4fef-af1a-a7f905073ffe.jpg?v=1729009922",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_6_WiFi__WWEN_e5f91eb5-26e9-455b-804f-77bdd286e610.jpg?v=1729009925",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_7_WiFi__WWEN_05fa1e92-a66d-4ab7-8583-83cf438cc752.jpg?v=1729009927",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_8_WiFi__WWEN_efb0b911-bed1-49ce-85b5-8813716cadec.jpg?v=1729009930",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_9_WiFi__WWEN_6abf93ab-2678-4e4b-aadd-94ffedc15a49.jpg?v=1729009933",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_10_ALT_WiFi__WWEN_a75f868e-fb3c-4750-a7d9-026d1774edbd.jpg?v=1729009936",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MYH33ZP-A_purple_ipad-mini-select-cell-purple-202109_SW_COLOR.png?v=1729009938"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_1_WiFi__WWEN_c9a4a486-6b9f-4ffb-a07f-4bf0348a7935.jpg?v=1729009911",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7662223720559,
+    "title": "iPad mini Wi-Fi 512GB - Purple (A17 Pro)",
+    "handle": "ipad-mini-a17-pro-myh33zp-a",
+    "description": "<p>iPad mini is incredibly portable and powerful, featuring the ultrafast A17 Pro chip, an 8.3-inch Liquid Retina display, plus superfast Wi-Fi 6E. And it works with Apple Pencil Pro, so you can study, work, play, and create from anywhere.</p>",
+    "published_at": "2024-10-16T11:35:23+08:00",
+    "created_at": "2024-10-16T00:31:47+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 399900,
+    "price_min": 399900,
+    "price_max": 399900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 399900,
+    "compare_at_price_min": 399900,
+    "compare_at_price_max": 399900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42604793495663,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MYH33ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPad mini Wi-Fi 512GB - Purple (A17 Pro)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 399900,
+        "weight": 0,
+        "compare_at_price": 399900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949752650",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_1_WiFi__WWEN_c9a4a486-6b9f-4ffb-a07f-4bf0348a7935.jpg?v=1729009911",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_2_WiFi__WWEN_c2a5081c-62c8-4cf8-8239-fb7ee0efee9e.jpg?v=1729009914",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_3_WiFi__WWEN_e041e733-138b-48c1-b024-522fb3751f87.jpg?v=1729009917",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_4_WiFi__WWEN_3615c6cb-3545-4791-a64b-f7c48c3c23e6.jpg?v=1729009919",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_5_WiFi__WWEN_968c1d96-725a-4fef-af1a-a7f905073ffe.jpg?v=1729009922",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_6_WiFi__WWEN_e5f91eb5-26e9-455b-804f-77bdd286e610.jpg?v=1729009925",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_7_WiFi__WWEN_05fa1e92-a66d-4ab7-8583-83cf438cc752.jpg?v=1729009927",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_8_WiFi__WWEN_efb0b911-bed1-49ce-85b5-8813716cadec.jpg?v=1729009930",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_9_WiFi__WWEN_6abf93ab-2678-4e4b-aadd-94ffedc15a49.jpg?v=1729009933",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_10_ALT_WiFi__WWEN_a75f868e-fb3c-4750-a7d9-026d1774edbd.jpg?v=1729009936",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MYH33ZP-A_purple_ipad-mini-select-cell-purple-202109_SW_COLOR.png?v=1729009938"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_1_WiFi__WWEN_c9a4a486-6b9f-4ffb-a07f-4bf0348a7935.jpg?v=1729009911",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/ipad-mini-a17-pro-myh33zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27300689248367,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_1_WiFi__WWEN_c9a4a486-6b9f-4ffb-a07f-4bf0348a7935.jpg?v=1729009911"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_1_WiFi__WWEN_c9a4a486-6b9f-4ffb-a07f-4bf0348a7935.jpg?v=1729009911",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300689936495,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_2_WiFi__WWEN_c2a5081c-62c8-4cf8-8239-fb7ee0efee9e.jpg?v=1729009914"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_2_WiFi__WWEN_c2a5081c-62c8-4cf8-8239-fb7ee0efee9e.jpg?v=1729009914",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300690722927,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_3_WiFi__WWEN_e041e733-138b-48c1-b024-522fb3751f87.jpg?v=1729009917"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_3_WiFi__WWEN_e041e733-138b-48c1-b024-522fb3751f87.jpg?v=1729009917",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300691640431,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_4_WiFi__WWEN_3615c6cb-3545-4791-a64b-f7c48c3c23e6.jpg?v=1729009919"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_4_WiFi__WWEN_3615c6cb-3545-4791-a64b-f7c48c3c23e6.jpg?v=1729009919",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300692361327,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_5_WiFi__WWEN_968c1d96-725a-4fef-af1a-a7f905073ffe.jpg?v=1729009922"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_5_WiFi__WWEN_968c1d96-725a-4fef-af1a-a7f905073ffe.jpg?v=1729009922",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300693213295,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_6_WiFi__WWEN_e5f91eb5-26e9-455b-804f-77bdd286e610.jpg?v=1729009925"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_6_WiFi__WWEN_e5f91eb5-26e9-455b-804f-77bdd286e610.jpg?v=1729009925",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300694098031,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_7_WiFi__WWEN_05fa1e92-a66d-4ab7-8583-83cf438cc752.jpg?v=1729009927"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_7_WiFi__WWEN_05fa1e92-a66d-4ab7-8583-83cf438cc752.jpg?v=1729009927",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300695277679,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_8_WiFi__WWEN_efb0b911-bed1-49ce-85b5-8813716cadec.jpg?v=1729009930"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_8_WiFi__WWEN_efb0b911-bed1-49ce-85b5-8813716cadec.jpg?v=1729009930",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300695965807,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_9_WiFi__WWEN_6abf93ab-2678-4e4b-aadd-94ffedc15a49.jpg?v=1729009933"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_9_WiFi__WWEN_6abf93ab-2678-4e4b-aadd-94ffedc15a49.jpg?v=1729009933",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300696588399,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_10_ALT_WiFi__WWEN_a75f868e-fb3c-4750-a7d9-026d1774edbd.jpg?v=1729009936"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Purple_PDP_Image_Position_10_ALT_WiFi__WWEN_a75f868e-fb3c-4750-a7d9-026d1774edbd.jpg?v=1729009936",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27300697243759,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYH33ZP-A_purple_ipad-mini-select-cell-purple-202109_SW_COLOR.png?v=1729009938"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYH33ZP-A_purple_ipad-mini-select-cell-purple-202109_SW_COLOR.png?v=1729009938",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:09:10.596Z"
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15659792859247,
+  "title": "24-inch iMac with Retina 4.5K display: Apple M6 chip with 12-core CPU and 12-core GPU, Standard Glass, 16GB ,256GB SSD - Blue",
+  "handle": "24-inch-imac-with-retina-4-5k-display-m6-mh1h4zp-a",
+  "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh1h4zp-a",
+  "api_url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m6-mh1h4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "iMacM6",
+    "Product Exclusion"
+  ],
+  "description": "iMac is a brilliant all-in-one desktop. The M6 chip takes a giant leap in performance and AI capability to speed up daily tasks. The 24‑inch 4.5K Retina display offers a stunning canvas for multitasking. And macOS supports the way you work with powerful apps.",
+  "published_at": "2026-10-27T22:32:24+08:00",
+  "created_at": "2026-10-27T21:23:08+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 749900,
+  "price_min": 749900,
+  "price_max": 749900,
+  "price_varies": false,
+  "compare_at_price": 749900,
+  "compare_at_price_min": 749900,
+  "compare_at_price_max": 749900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68027206500463,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MH1H4ZP/A",
+      "price": 749900,
+      "compare_at_price": 749900,
+      "available": true,
+      "barcode": "195950844382",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335295_m_jpeg_1_3c621312-761a-4e47-9743-1ef79ea82580.jpg?v=1793107390",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335296_m_jpeg_1_ad827c68-c7c8-41ff-b185-944c4ffe3d5d.jpg?v=1793107391",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335297_m_jpeg_1_ce8ca150-7126-4787-ab97-3f04f6123721.jpg?v=1793107390",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335298_m_jpeg_1_82c95e99-7f8e-48eb-a69b-8203caf5d17c.jpg?v=1793107391",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335299_m_jpeg_1_c97b646d-4ecd-431f-b14d-07907a69b648.jpg?v=1793107390",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335300_m_jpeg_1_14f43fb2-49f4-4d10-8549-df15573f0a62.jpg?v=1793107390",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335301_m_jpeg_1_dfb658db-f410-4798-963c-9225aba7fac7.jpg?v=1793107391",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335302_m_jpeg_1_6e91100b-f351-4dba-9cf9-d8a32ef0b963.jpg?v=1793107390"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335295_m_jpeg_1_3c621312-761a-4e47-9743-1ef79ea82580.jpg?v=1793107390",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15659792859247,
+    "title": "24-inch iMac with Retina 4.5K display: Apple M6 chip with 12-core CPU and 12-core GPU, Standard Glass, 16GB ,256GB SSD - Blue",
+    "handle": "24-inch-imac-with-retina-4-5k-display-m6-mh1h4zp-a",
+    "description": "iMac is a brilliant all-in-one desktop. The M6 chip takes a giant leap in performance and AI capability to speed up daily tasks. The 24‑inch 4.5K Retina display offers a stunning canvas for multitasking. And macOS supports the way you work with powerful apps.",
+    "published_at": "2026-10-27T22:32:24+08:00",
+    "created_at": "2026-10-27T21:23:08+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "iMacM6",
+      "Product Exclusion"
+    ],
+    "price": 749900,
+    "price_min": 749900,
+    "price_max": 749900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 749900,
+    "compare_at_price_min": 749900,
+    "compare_at_price_max": 749900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68027206500463,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MH1H4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "24-inch iMac with Retina 4.5K display: Apple M6 chip with 12-core CPU and 12-core GPU, Standard Glass, 16GB ,256GB SSD - Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 749900,
+        "weight": 0,
+        "compare_at_price": 749900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950844382",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335295_m_jpeg_1_3c621312-761a-4e47-9743-1ef79ea82580.jpg?v=1793107390",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335296_m_jpeg_1_ad827c68-c7c8-41ff-b185-944c4ffe3d5d.jpg?v=1793107391",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335297_m_jpeg_1_ce8ca150-7126-4787-ab97-3f04f6123721.jpg?v=1793107390",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335298_m_jpeg_1_82c95e99-7f8e-48eb-a69b-8203caf5d17c.jpg?v=1793107391",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335299_m_jpeg_1_c97b646d-4ecd-431f-b14d-07907a69b648.jpg?v=1793107390",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335300_m_jpeg_1_14f43fb2-49f4-4d10-8549-df15573f0a62.jpg?v=1793107390",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335301_m_jpeg_1_dfb658db-f410-4798-963c-9225aba7fac7.jpg?v=1793107391",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335302_m_jpeg_1_6e91100b-f351-4dba-9cf9-d8a32ef0b963.jpg?v=1793107390"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335295_m_jpeg_1_3c621312-761a-4e47-9743-1ef79ea82580.jpg?v=1793107390",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/24-inch-imac-with-retina-4-5k-display-m6-mh1h4zp-a",
+    "media": [
+      {
+        "alt": "iMac_4-Ports_M6_Blue_PDP_Image_Position_1__en-MY",
+        "id": 56263999094895,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335295_m_jpeg_1_3c621312-761a-4e47-9743-1ef79ea82580.jpg?v=1793107390"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335295_m_jpeg_1_3c621312-761a-4e47-9743-1ef79ea82580.jpg?v=1793107390",
+        "width": 4000
+      },
+      {
+        "alt": "iMac_4-Ports_M6_Blue_PDP_Image_Position_2__en-MY",
+        "id": 56263999127663,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335296_m_jpeg_1_ad827c68-c7c8-41ff-b185-944c4ffe3d5d.jpg?v=1793107391"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335296_m_jpeg_1_ad827c68-c7c8-41ff-b185-944c4ffe3d5d.jpg?v=1793107391",
+        "width": 4000
+      },
+      {
+        "alt": "iMac_4-Ports_M6_Blue_PDP_Image_Position_3__en-MY",
+        "id": 56263999160431,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335297_m_jpeg_1_ce8ca150-7126-4787-ab97-3f04f6123721.jpg?v=1793107390"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335297_m_jpeg_1_ce8ca150-7126-4787-ab97-3f04f6123721.jpg?v=1793107390",
+        "width": 4000
+      },
+      {
+        "alt": "iMac_4-Ports_M6_Blue_PDP_Image_Position_4__en-MY",
+        "id": 56263999193199,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335298_m_jpeg_1_82c95e99-7f8e-48eb-a69b-8203caf5d17c.jpg?v=1793107391"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335298_m_jpeg_1_82c95e99-7f8e-48eb-a69b-8203caf5d17c.jpg?v=1793107391",
+        "width": 4000
+      },
+      {
+        "alt": "iMac_4-Ports_M6_Blue_PDP_Image_Position_5__en-MY",
+        "id": 56263999225967,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335299_m_jpeg_1_c97b646d-4ecd-431f-b14d-07907a69b648.jpg?v=1793107390"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335299_m_jpeg_1_c97b646d-4ecd-431f-b14d-07907a69b648.jpg?v=1793107390",
+        "width": 4000
+      },
+      {
+        "alt": "iMac_4-Ports_M6_Blue_PDP_Image_Position_6__en-MY",
+        "id": 56263999258735,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335300_m_jpeg_1_14f43fb2-49f4-4d10-8549-df15573f0a62.jpg?v=1793107390"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335300_m_jpeg_1_14f43fb2-49f4-4d10-8549-df15573f0a62.jpg?v=1793107390",
+        "width": 4000
+      },
+      {
+        "alt": "iMac_4-Ports_M6_Blue_PDP_Image_Position_7__en-MY",
+        "id": 56263999291503,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335301_m_jpeg_1_dfb658db-f410-4798-963c-9225aba7fac7.jpg?v=1793107391"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335301_m_jpeg_1_dfb658db-f410-4798-963c-9225aba7fac7.jpg?v=1793107391",
+        "width": 4000
+      },
+      {
+        "alt": "iMac_4-Ports_M6_Blue_PDP_Image_Position_8__en-MY",
+        "id": 56263999324271,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335302_m_jpeg_1_6e91100b-f351-4dba-9cf9-d8a32ef0b963.jpg?v=1793107390"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335302_m_jpeg_1_6e91100b-f351-4dba-9cf9-d8a32ef0b963.jpg?v=1793107390",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:38:44.539Z"
+}

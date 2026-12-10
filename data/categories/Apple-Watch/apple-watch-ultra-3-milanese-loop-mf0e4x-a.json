@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876390748271,
+  "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natural Titanium Case with Natural Titanium Milanese Loop - Large",
+  "handle": "apple-watch-ultra-3-milanese-loop-mf0e4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-ultra-3-milanese-loop-mf0e4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-ultra-3-milanese-loop-mf0e4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Ultra 3 now features multiday battery life and the largest, brightest display in an Apple Watch. It also delivers advanced metrics, Custom Workouts, dual-frequency GPS, and invaluable health insights like high or low heart rate notifications and sleep score. It’s not called Ultra for nothing.",
+  "published_at": "2025-09-11T08:05:22+08:00",
+  "created_at": "2025-09-10T10:16:27+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 349900,
+  "price_min": 349900,
+  "price_max": 349900,
+  "price_varies": false,
+  "compare_at_price": 369900,
+  "compare_at_price_min": 369900,
+  "compare_at_price_max": 369900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594680369263,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MF0E4X/A",
+      "price": 349900,
+      "compare_at_price": 369900,
+      "available": false,
+      "barcode": "195950609905",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081345_m_jpeg_1_167bad6a-e00a-4c72-bc2a-43d150b66738.jpg?v=1757470590",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081346_m_jpeg_1_80acdcb7-e6e6-4749-aa82-fee4dadd9be2.jpg?v=1757470589",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081347_m_jpeg_1_ff12166e-5109-4f2e-9c9c-fb57e305ce62.jpg?v=1757470590",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081348_m_jpeg_1_6e956091-ca22-439c-9836-d498227fd988.jpg?v=1757470589",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081349_m_jpeg_1_e430094d-fb07-4c5e-a363-faf3d9844598.jpg?v=1757470589",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081350_m_jpeg_1_88ae65e7-be6e-42a2-b2fc-67b5f528e1ff.jpg?v=1757470590",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081351_m_jpeg_1_f16cf2e3-999e-49a6-9dd3-f18c2e7890be.jpg?v=1757470590"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081345_m_jpeg_1_167bad6a-e00a-4c72-bc2a-43d150b66738.jpg?v=1757470590",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876390748271,
+    "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natural Titanium Case with Natural Titanium Milanese Loop - Large",
+    "handle": "apple-watch-ultra-3-milanese-loop-mf0e4x-a",
+    "description": "Apple Watch Ultra 3 now features multiday battery life and the largest, brightest display in an Apple Watch. It also delivers advanced metrics, Custom Workouts, dual-frequency GPS, and invaluable health insights like high or low heart rate notifications and sleep score. It’s not called Ultra for nothing.",
+    "published_at": "2025-09-11T08:05:22+08:00",
+    "created_at": "2025-09-10T10:16:27+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 349900,
+    "price_min": 349900,
+    "price_max": 349900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 369900,
+    "compare_at_price_min": 369900,
+    "compare_at_price_max": 369900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594680369263,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MF0E4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Apple Watch Ultra 3 GPS + Cellular 49mm Natural Titanium Case with Natural Titanium Milanese Loop - Large",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 349900,
+        "weight": 0,
+        "compare_at_price": 369900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950609905",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081345_m_jpeg_1_167bad6a-e00a-4c72-bc2a-43d150b66738.jpg?v=1757470590",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081346_m_jpeg_1_80acdcb7-e6e6-4749-aa82-fee4dadd9be2.jpg?v=1757470589",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081347_m_jpeg_1_ff12166e-5109-4f2e-9c9c-fb57e305ce62.jpg?v=1757470590",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081348_m_jpeg_1_6e956091-ca22-439c-9836-d498227fd988.jpg?v=1757470589",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081349_m_jpeg_1_e430094d-fb07-4c5e-a363-faf3d9844598.jpg?v=1757470589",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081350_m_jpeg_1_88ae65e7-be6e-42a2-b2fc-67b5f528e1ff.jpg?v=1757470590",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081351_m_jpeg_1_f16cf2e3-999e-49a6-9dd3-f18c2e7890be.jpg?v=1757470590"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081345_m_jpeg_1_167bad6a-e00a-4c72-bc2a-43d150b66738.jpg?v=1757470590",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-ultra-3-milanese-loop-mf0e4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_1__WWEN",
+        "id": 30555662680175,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081345_m_jpeg_1_167bad6a-e00a-4c72-bc2a-43d150b66738.jpg?v=1757470590"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081345_m_jpeg_1_167bad6a-e00a-4c72-bc2a-43d150b66738.jpg?v=1757470590",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_2__WWEN",
+        "id": 30555662712943,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081346_m_jpeg_1_80acdcb7-e6e6-4749-aa82-fee4dadd9be2.jpg?v=1757470589"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081346_m_jpeg_1_80acdcb7-e6e6-4749-aa82-fee4dadd9be2.jpg?v=1757470589",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_3__WWEN",
+        "id": 30555662745711,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081347_m_jpeg_1_ff12166e-5109-4f2e-9c9c-fb57e305ce62.jpg?v=1757470590"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081347_m_jpeg_1_ff12166e-5109-4f2e-9c9c-fb57e305ce62.jpg?v=1757470590",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_5__WWEN",
+        "id": 30555662778479,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081348_m_jpeg_1_6e956091-ca22-439c-9836-d498227fd988.jpg?v=1757470589"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081348_m_jpeg_1_6e956091-ca22-439c-9836-d498227fd988.jpg?v=1757470589",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_6__WWEN",
+        "id": 30555662811247,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081349_m_jpeg_1_e430094d-fb07-4c5e-a363-faf3d9844598.jpg?v=1757470589"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081349_m_jpeg_1_e430094d-fb07-4c5e-a363-faf3d9844598.jpg?v=1757470589",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_8__WWEN",
+        "id": 30555662844015,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081350_m_jpeg_1_88ae65e7-be6e-42a2-b2fc-67b5f528e1ff.jpg?v=1757470590"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081350_m_jpeg_1_88ae65e7-be6e-42a2-b2fc-67b5f528e1ff.jpg?v=1757470590",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_9__WWEN",
+        "id": 30555662876783,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081351_m_jpeg_1_f16cf2e3-999e-49a6-9dd3-f18c2e7890be.jpg?v=1757470590"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081351_m_jpeg_1_f16cf2e3-999e-49a6-9dd3-f18c2e7890be.jpg?v=1757470590",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:15:55.176Z"
+}

@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511110746223,
+  "title": "Apple Watch Series 12 GPS 46mm Light Gold Aluminium Case with Sand Sport Band - M/L",
+  "handle": "apple-watch-series-12-sport-band-mjep4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjep4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjep4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW122026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T05:11:54+08:00",
+  "created_at": "2026-09-10T03:51:33+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 174900,
+  "price_min": 174900,
+  "price_max": 174900,
+  "price_varies": false,
+  "compare_at_price": 204900,
+  "compare_at_price_min": 204900,
+  "compare_at_price_max": 204900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260409172079,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJEP4X/A",
+      "price": 174900,
+      "compare_at_price": 204900,
+      "available": true,
+      "barcode": "195951227672",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469895_m_jpeg_1_12d5a506-7c73-4b06-aa59-f76b1f7e574e.jpg?v=1788983496",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469896_m_jpeg_1_48403356-176b-4e60-9ee2-3bb0937c3c2d.jpg?v=1788983496",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469897_m_jpeg_1_8bfaa397-390e-4716-bf11-545f65caaaab.jpg?v=1788983496",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469898_m_jpeg_1_2a2fb9af-636a-4214-922a-0dae19739a8c.jpg?v=1788983496",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469899_m_jpeg_1_3a0de9c0-179a-4d8a-a50d-4d82545f7392.jpg?v=1788983496",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469900_m_jpeg_1_2430d5e0-9e78-4cd4-8662-1ffce87d9af8.jpg?v=1788983496",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469901_m_jpeg_1_0b90b83d-ede0-41c8-8760-e6249d472582.jpg?v=1788983496",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469902_m_jpeg_1_e48b1d96-e67d-4a59-bdac-13ef6d0623ff.jpg?v=1788983497"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469895_m_jpeg_1_12d5a506-7c73-4b06-aa59-f76b1f7e574e.jpg?v=1788983496",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511110746223,
+    "title": "Apple Watch Series 12 GPS 46mm Light Gold Aluminium Case with Sand Sport Band - M/L",
+    "handle": "apple-watch-series-12-sport-band-mjep4x-a",
+    "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T05:11:54+08:00",
+    "created_at": "2026-09-10T03:51:33+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW122026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 174900,
+    "price_min": 174900,
+    "price_max": 174900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 204900,
+    "compare_at_price_min": 204900,
+    "compare_at_price_max": 204900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260409172079,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJEP4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 12 GPS 46mm Light Gold Aluminium Case with Sand Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 174900,
+        "weight": 0,
+        "compare_at_price": 204900,
+        "inventory_quantity": 6,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951227672",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469895_m_jpeg_1_12d5a506-7c73-4b06-aa59-f76b1f7e574e.jpg?v=1788983496",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469896_m_jpeg_1_48403356-176b-4e60-9ee2-3bb0937c3c2d.jpg?v=1788983496",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469897_m_jpeg_1_8bfaa397-390e-4716-bf11-545f65caaaab.jpg?v=1788983496",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469898_m_jpeg_1_2a2fb9af-636a-4214-922a-0dae19739a8c.jpg?v=1788983496",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469899_m_jpeg_1_3a0de9c0-179a-4d8a-a50d-4d82545f7392.jpg?v=1788983496",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469900_m_jpeg_1_2430d5e0-9e78-4cd4-8662-1ffce87d9af8.jpg?v=1788983496",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469901_m_jpeg_1_0b90b83d-ede0-41c8-8760-e6249d472582.jpg?v=1788983496",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469902_m_jpeg_1_e48b1d96-e67d-4a59-bdac-13ef6d0623ff.jpg?v=1788983497"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469895_m_jpeg_1_12d5a506-7c73-4b06-aa59-f76b1f7e574e.jpg?v=1788983496",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-12-sport-band-mjep4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_Light_Gold_Aluminum_Sport_Band_Sand_PDP_Image_Position_1__en-MY",
+        "id": 55506261770351,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469895_m_jpeg_1_12d5a506-7c73-4b06-aa59-f76b1f7e574e.jpg?v=1788983496"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469895_m_jpeg_1_12d5a506-7c73-4b06-aa59-f76b1f7e574e.jpg?v=1788983496",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_Light_Gold_Aluminum_Sport_Band_Sand_PDP_Image_Position_2__en-MY",
+        "id": 55506261803119,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469896_m_jpeg_1_48403356-176b-4e60-9ee2-3bb0937c3c2d.jpg?v=1788983496"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469896_m_jpeg_1_48403356-176b-4e60-9ee2-3bb0937c3c2d.jpg?v=1788983496",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_Light_Gold_Aluminum_Sport_Band_Sand_PDP_Image_Position_3__en-MY",
+        "id": 55506261835887,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469897_m_jpeg_1_8bfaa397-390e-4716-bf11-545f65caaaab.jpg?v=1788983496"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469897_m_jpeg_1_8bfaa397-390e-4716-bf11-545f65caaaab.jpg?v=1788983496",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_Light_Gold_Aluminum_Sport_Band_Sand_PDP_Image_Position_4__en-MY",
+        "id": 55506261868655,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469898_m_jpeg_1_2a2fb9af-636a-4214-922a-0dae19739a8c.jpg?v=1788983496"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469898_m_jpeg_1_2a2fb9af-636a-4214-922a-0dae19739a8c.jpg?v=1788983496",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_Light_Gold_Aluminum_Sport_Band_Sand_PDP_Image_Position_5__en-MY",
+        "id": 55506261901423,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469899_m_jpeg_1_3a0de9c0-179a-4d8a-a50d-4d82545f7392.jpg?v=1788983496"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469899_m_jpeg_1_3a0de9c0-179a-4d8a-a50d-4d82545f7392.jpg?v=1788983496",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_Light_Gold_Aluminum_Sport_Band_Sand_PDP_Image_Position_6__en-MY",
+        "id": 55506261934191,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469900_m_jpeg_1_2430d5e0-9e78-4cd4-8662-1ffce87d9af8.jpg?v=1788983496"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469900_m_jpeg_1_2430d5e0-9e78-4cd4-8662-1ffce87d9af8.jpg?v=1788983496",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_Light_Gold_Aluminum_Sport_Band_Sand_PDP_Image_Position_7__en-MY",
+        "id": 55506261966959,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469901_m_jpeg_1_0b90b83d-ede0-41c8-8760-e6249d472582.jpg?v=1788983496"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469901_m_jpeg_1_0b90b83d-ede0-41c8-8760-e6249d472582.jpg?v=1788983496",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_Light_Gold_Aluminum_Sport_Band_Sand_PDP_Image_Position_8__en-MY",
+        "id": 55506261999727,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469902_m_jpeg_1_e48b1d96-e67d-4a59-bdac-13ef6d0623ff.jpg?v=1788983497"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469902_m_jpeg_1_e48b1d96-e67d-4a59-bdac-13ef6d0623ff.jpg?v=1788983497",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:33:46.310Z"
+}

@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14914928476271,
+  "title": "14-inch MacBook Pro: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 2TB SSD - Space Black",
+  "handle": "14-inch-macbook-pro-m5-pro-mjlw4zp-a",
+  "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-pro-mjlw4zp-a",
+  "api_url": "https://www.machines.com.my/products/14-inch-macbook-pro-m5-pro-mjlw4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-03-05T15:49:14+08:00",
+  "created_at": "2026-03-04T01:19:57+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 1254900,
+  "price_min": 1254900,
+  "price_max": 1254900,
+  "price_varies": false,
+  "compare_at_price": 1254900,
+  "compare_at_price_min": 1254900,
+  "compare_at_price_max": 1254900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52761798574191,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJLW4ZP/A",
+      "price": 1254900,
+      "compare_at_price": 1254900,
+      "available": true,
+      "barcode": "195951255446",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250355_m_jpeg_1_4f582885-d201-4756-abf1-dff7bab33544.jpg?v=1772558400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250356_m_jpeg_1_04c0e5f4-b98e-430d-9660-5816fd4cc535.jpg?v=1772558400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250357_m_jpeg_1_0a843e78-c298-4d8b-8dad-1383cf2ae376.jpg?v=1772558400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250358_m_jpeg_1_3ca8aa73-1fe6-410f-ba58-a6400f192678.jpg?v=1772558400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250359_m_jpeg_1_85bc9475-4b1b-4fee-9b85-3afc5fac1628.jpg?v=1772558400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250360_m_jpeg_1_44e391e4-3eee-4211-a8ae-1e7a2e1cc33a.jpg?v=1772558400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250361_m_jpeg_1_1e021fbd-b900-469c-abee-3897ea87c9d0.jpg?v=1772558400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250362_m_jpeg_1_61a14e8a-2cad-48e4-81ab-8353afa22df5.jpg?v=1772558400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250363_m_jpeg_1_3ecce58e-3fef-4845-8156-fb9f0102ddf5.jpg?v=1772558400"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250355_m_jpeg_1_4f582885-d201-4756-abf1-dff7bab33544.jpg?v=1772558400",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14914928476271,
+    "title": "14-inch MacBook Pro: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 2TB SSD - Space Black",
+    "handle": "14-inch-macbook-pro-m5-pro-mjlw4zp-a",
+    "description": null,
+    "published_at": "2026-03-05T15:49:14+08:00",
+    "created_at": "2026-03-04T01:19:57+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 1254900,
+    "price_min": 1254900,
+    "price_max": 1254900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 1254900,
+    "compare_at_price_min": 1254900,
+    "compare_at_price_max": 1254900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52761798574191,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJLW4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "14-inch MacBook Pro: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 2TB SSD - Space Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1254900,
+        "weight": 0,
+        "compare_at_price": 1254900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951255446",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250355_m_jpeg_1_4f582885-d201-4756-abf1-dff7bab33544.jpg?v=1772558400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250356_m_jpeg_1_04c0e5f4-b98e-430d-9660-5816fd4cc535.jpg?v=1772558400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250357_m_jpeg_1_0a843e78-c298-4d8b-8dad-1383cf2ae376.jpg?v=1772558400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250358_m_jpeg_1_3ca8aa73-1fe6-410f-ba58-a6400f192678.jpg?v=1772558400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250359_m_jpeg_1_85bc9475-4b1b-4fee-9b85-3afc5fac1628.jpg?v=1772558400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250360_m_jpeg_1_44e391e4-3eee-4211-a8ae-1e7a2e1cc33a.jpg?v=1772558400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250361_m_jpeg_1_1e021fbd-b900-469c-abee-3897ea87c9d0.jpg?v=1772558400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250362_m_jpeg_1_61a14e8a-2cad-48e4-81ab-8353afa22df5.jpg?v=1772558400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250363_m_jpeg_1_3ecce58e-3fef-4845-8156-fb9f0102ddf5.jpg?v=1772558400"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250355_m_jpeg_1_4f582885-d201-4756-abf1-dff7bab33544.jpg?v=1772558400",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/14-inch-macbook-pro-m5-pro-mjlw4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_1__MY-EN",
+        "id": 52760570921071,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250355_m_jpeg_1_4f582885-d201-4756-abf1-dff7bab33544.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250355_m_jpeg_1_4f582885-d201-4756-abf1-dff7bab33544.jpg?v=1772558400",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_2__MY-EN",
+        "id": 52760570953839,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250356_m_jpeg_1_04c0e5f4-b98e-430d-9660-5816fd4cc535.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250356_m_jpeg_1_04c0e5f4-b98e-430d-9660-5816fd4cc535.jpg?v=1772558400",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_3__MY-EN",
+        "id": 52760570986607,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250357_m_jpeg_1_0a843e78-c298-4d8b-8dad-1383cf2ae376.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250357_m_jpeg_1_0a843e78-c298-4d8b-8dad-1383cf2ae376.jpg?v=1772558400",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_4__MY-EN",
+        "id": 52760571019375,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250358_m_jpeg_1_3ca8aa73-1fe6-410f-ba58-a6400f192678.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250358_m_jpeg_1_3ca8aa73-1fe6-410f-ba58-a6400f192678.jpg?v=1772558400",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_5__MY-EN",
+        "id": 52760571052143,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250359_m_jpeg_1_85bc9475-4b1b-4fee-9b85-3afc5fac1628.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250359_m_jpeg_1_85bc9475-4b1b-4fee-9b85-3afc5fac1628.jpg?v=1772558400",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_6__MY-EN",
+        "id": 52760571084911,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250360_m_jpeg_1_44e391e4-3eee-4211-a8ae-1e7a2e1cc33a.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250360_m_jpeg_1_44e391e4-3eee-4211-a8ae-1e7a2e1cc33a.jpg?v=1772558400",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_7__MY-EN",
+        "id": 52760571117679,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250361_m_jpeg_1_1e021fbd-b900-469c-abee-3897ea87c9d0.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250361_m_jpeg_1_1e021fbd-b900-469c-abee-3897ea87c9d0.jpg?v=1772558400",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_8__MY-EN",
+        "id": 52760571150447,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250362_m_jpeg_1_61a14e8a-2cad-48e4-81ab-8353afa22df5.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250362_m_jpeg_1_61a14e8a-2cad-48e4-81ab-8353afa22df5.jpg?v=1772558400",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-in_M5_Pro_Space_Black_PDP_Image_Position_9__MY-EN",
+        "id": 52760571183215,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250363_m_jpeg_1_3ecce58e-3fef-4845-8156-fb9f0102ddf5.jpg?v=1772558400"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250363_m_jpeg_1_3ecce58e-3fef-4845-8156-fb9f0102ddf5.jpg?v=1772558400",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:26:02.446Z"
+}

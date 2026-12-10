@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640651268207,
+  "title": "MagSafe Charger (2m)",
+  "handle": "magsafe-charger-2m-mx6y3za-a",
+  "url": "https://www.machines.com.my/products/magsafe-charger-2m-mx6y3za-a",
+  "api_url": "https://www.machines.com.my/products/magsafe-charger-2m-mx6y3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Charger",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>The MagSafe Charger makes wireless charging a snap. The perfectly aligned magnets attach to your iPhone 12 or later. The MagSafe Charger provides faster wireless charging up to 25W when paired with a 30W power adapter. The MagSafe Charger is compatible with Qi2 and Qi charging, so it can be used to wirelessly charge your iPhone 8 or later, as well as AirPods models with a wireless charging case, as you would with any Qi2 or Qi-certified charger. Available in two cable lengths: 1 meter and 2 meters. The magnetic alignment experience only applies to iPhone 12, iPhone 13, iPhone 14, iPhone 15, and iPhone 16. Recommended: For faster wireless charging up to 25W — up to 50 percent battery in around 30 minutes for iPhone 16 and iPhone 16 Pro when paired with the 30W USB-C Power Adapter (sold separately). For fast wireless charging up to 15W for iPhone 12 or later with MagSafe when paired with the 20W USB-C Power Adapter (sold separately). For wireless charging up to 7.5W for iPhone 8 or later with Qi when paired with the 20W USB-C Power Adapter (sold separately).</p>",
+  "published_at": "2024-09-18T09:58:47+08:00",
+  "created_at": "2024-09-10T21:19:29+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 24900,
+  "price_min": 24900,
+  "price_max": 24900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550848979055,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MX6Y3ZA/A",
+      "price": 24900,
+      "compare_at_price": 24900,
+      "available": false,
+      "barcode": "195949590672",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_522c74dc-25f2-4303-9413-b7b42fcfdd0c.png?v=1726225200",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV1_d9d53329-a06e-4172-a1d2-b64b641d7838.png?v=1726225202",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV2_47298e7b-2d90-4942-8043-05ba61ca18ba.png?v=1726225204",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV3_1c84ecc7-07e2-4e1f-a703-a27301a6eebf.png?v=1726225206",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV4_a7d34df3-5a88-40d6-afe0-0cb13efe6ad4.png?v=1726225210",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV5_e28ae778-67b0-4749-aa58-76cb0172f902.png?v=1726225214"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_522c74dc-25f2-4303-9413-b7b42fcfdd0c.png?v=1726225200",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640651268207,
+    "title": "MagSafe Charger (2m)",
+    "handle": "magsafe-charger-2m-mx6y3za-a",
+    "description": "<p>The MagSafe Charger makes wireless charging a snap. The perfectly aligned magnets attach to your iPhone 12 or later. The MagSafe Charger provides faster wireless charging up to 25W when paired with a 30W power adapter. The MagSafe Charger is compatible with Qi2 and Qi charging, so it can be used to wirelessly charge your iPhone 8 or later, as well as AirPods models with a wireless charging case, as you would with any Qi2 or Qi-certified charger. Available in two cable lengths: 1 meter and 2 meters. The magnetic alignment experience only applies to iPhone 12, iPhone 13, iPhone 14, iPhone 15, and iPhone 16. Recommended: For faster wireless charging up to 25W — up to 50 percent battery in around 30 minutes for iPhone 16 and iPhone 16 Pro when paired with the 30W USB-C Power Adapter (sold separately). For fast wireless charging up to 15W for iPhone 12 or later with MagSafe when paired with the 20W USB-C Power Adapter (sold separately). For wireless charging up to 7.5W for iPhone 8 or later with Qi when paired with the 20W USB-C Power Adapter (sold separately).</p>",
+    "published_at": "2024-09-18T09:58:47+08:00",
+    "created_at": "2024-09-10T21:19:29+08:00",
+    "vendor": "Apple",
+    "type": "Charger",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 24900,
+    "price_min": 24900,
+    "price_max": 24900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550848979055,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MX6Y3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "MagSafe Charger (2m)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 24900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949590672",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_522c74dc-25f2-4303-9413-b7b42fcfdd0c.png?v=1726225200",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV1_d9d53329-a06e-4172-a1d2-b64b641d7838.png?v=1726225202",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV2_47298e7b-2d90-4942-8043-05ba61ca18ba.png?v=1726225204",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV3_1c84ecc7-07e2-4e1f-a703-a27301a6eebf.png?v=1726225206",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV4_a7d34df3-5a88-40d6-afe0-0cb13efe6ad4.png?v=1726225210",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV5_e28ae778-67b0-4749-aa58-76cb0172f902.png?v=1726225214"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_522c74dc-25f2-4303-9413-b7b42fcfdd0c.png?v=1726225200",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magsafe-charger-2m-mx6y3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099342176367,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_522c74dc-25f2-4303-9413-b7b42fcfdd0c.png?v=1726225200"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_522c74dc-25f2-4303-9413-b7b42fcfdd0c.png?v=1726225200",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099342209135,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV1_d9d53329-a06e-4172-a1d2-b64b641d7838.png?v=1726225202"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV1_d9d53329-a06e-4172-a1d2-b64b641d7838.png?v=1726225202",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099342241903,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1.334,
+          "height": 1499,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV2_47298e7b-2d90-4942-8043-05ba61ca18ba.png?v=1726225204"
+        },
+        "aspect_ratio": 1.334,
+        "height": 1499,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV2_47298e7b-2d90-4942-8043-05ba61ca18ba.png?v=1726225204",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 27099342274671,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV3_1c84ecc7-07e2-4e1f-a703-a27301a6eebf.png?v=1726225206"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV3_1c84ecc7-07e2-4e1f-a703-a27301a6eebf.png?v=1726225206",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099342307439,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV4_a7d34df3-5a88-40d6-afe0-0cb13efe6ad4.png?v=1726225210"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV4_a7d34df3-5a88-40d6-afe0-0cb13efe6ad4.png?v=1726225210",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099342340207,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV5_e28ae778-67b0-4749-aa58-76cb0172f902.png?v=1726225214"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magsafe-charger-2m_MX6Y3_AV5_e28ae778-67b0-4749-aa58-76cb0172f902.png?v=1726225214",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:51.314Z"
+}

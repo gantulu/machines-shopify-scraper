@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876388716655,
+  "title": "Apple Watch SE 3 GPS 40mm Midnight Aluminium Case with Midnight Sport Band - M/L",
+  "handle": "2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a",
+  "url": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a",
+  "api_url": "https://www.machines.com.my/products/2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Machines December DDS",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch SE 3 is packed with essentials like sleep score, Always-On display, Activity rings, and more. All for a great value.Apple Watch SE 3 is packed with health, fitness, connectivity, and safety essentials—all for a great value. Track your sleep score. Get richer health insights in the Vitals app. Stay active with a wide range of workouts. Save time with fast charging. See your info at a glance with the Always-On display. And still get all-day, 18-hour battery life.",
+  "published_at": "2025-09-11T01:31:44+08:00",
+  "created_at": "2025-09-10T10:15:34+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 89900,
+  "price_min": 89900,
+  "price_max": 89900,
+  "price_varies": false,
+  "compare_at_price": 104900,
+  "compare_at_price_min": 104900,
+  "compare_at_price_max": 104900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594675847279,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MEHC4X/A",
+      "price": 89900,
+      "compare_at_price": 104900,
+      "available": true,
+      "barcode": "195950608465",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080311_m_jpeg_1.jpg?v=1757470537",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080312_m_jpeg_1.jpg?v=1757470537",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080313_m_jpeg_1.jpg?v=1757470537",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080314_m_jpeg_1.jpg?v=1757470538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080315_m_jpeg_1.jpg?v=1757470538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080316_m_jpeg_1.jpg?v=1757470537",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080317_m_jpeg_1.jpg?v=1757470538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080318_m_jpeg_1.jpg?v=1757470537"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080311_m_jpeg_1.jpg?v=1757470537",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876388716655,
+    "title": "Apple Watch SE 3 GPS 40mm Midnight Aluminium Case with Midnight Sport Band - M/L",
+    "handle": "2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a",
+    "description": "Apple Watch SE 3 is packed with essentials like sleep score, Always-On display, Activity rings, and more. All for a great value.Apple Watch SE 3 is packed with health, fitness, connectivity, and safety essentials—all for a great value. Track your sleep score. Get richer health insights in the Vitals app. Stay active with a wide range of workouts. Save time with fast charging. See your info at a glance with the Always-On display. And still get all-day, 18-hour battery life.",
+    "published_at": "2025-09-11T01:31:44+08:00",
+    "created_at": "2025-09-10T10:15:34+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Machines December DDS",
+      "Product Exclusion"
+    ],
+    "price": 89900,
+    "price_min": 89900,
+    "price_max": 89900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 104900,
+    "compare_at_price_min": 104900,
+    "compare_at_price_max": 104900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594675847279,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MEHC4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch SE 3 GPS 40mm Midnight Aluminium Case with Midnight Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 89900,
+        "weight": 0,
+        "compare_at_price": 104900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950608465",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080311_m_jpeg_1.jpg?v=1757470537",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080312_m_jpeg_1.jpg?v=1757470537",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080313_m_jpeg_1.jpg?v=1757470537",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080314_m_jpeg_1.jpg?v=1757470538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080315_m_jpeg_1.jpg?v=1757470538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080316_m_jpeg_1.jpg?v=1757470537",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080317_m_jpeg_1.jpg?v=1757470538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080318_m_jpeg_1.jpg?v=1757470537"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080311_m_jpeg_1.jpg?v=1757470537",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-apple-watch-se-sport-band-3rd-generation-mehc4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__WWEN",
+        "id": 30555638038639,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080311_m_jpeg_1.jpg?v=1757470537"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080311_m_jpeg_1.jpg?v=1757470537",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_2__WWEN",
+        "id": 30555638104175,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080312_m_jpeg_1.jpg?v=1757470537"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080312_m_jpeg_1.jpg?v=1757470537",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_3__WWEN",
+        "id": 30555638169711,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080313_m_jpeg_1.jpg?v=1757470537"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080313_m_jpeg_1.jpg?v=1757470537",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_4__WWEN",
+        "id": 30555638202479,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080314_m_jpeg_1.jpg?v=1757470538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080314_m_jpeg_1.jpg?v=1757470538",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_5__WWEN",
+        "id": 30555638268015,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080315_m_jpeg_1.jpg?v=1757470538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080315_m_jpeg_1.jpg?v=1757470538",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_6__WWEN",
+        "id": 30555638300783,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080316_m_jpeg_1.jpg?v=1757470537"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080316_m_jpeg_1.jpg?v=1757470537",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_7__WWEN",
+        "id": 30555638333551,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080317_m_jpeg_1.jpg?v=1757470538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080317_m_jpeg_1.jpg?v=1757470538",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_40mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_9__WWEN",
+        "id": 30555638366319,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080318_m_jpeg_1.jpg?v=1757470537"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18080318_m_jpeg_1.jpg?v=1757470537",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:14:56.280Z"
+}

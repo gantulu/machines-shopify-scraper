@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196755329135,
+  "title": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 8‑core GPU, 256GB SSD - Pink",
+  "handle": "24-inch-imac-with-retina-4-5k-display-m3-mqrd3zp-a",
+  "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrd3zp-a",
+  "api_url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrd3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion",
+    "pwp-microsoft"
+  ],
+  "description": "<p>iMac. The world’s best all-in-one desktop computer, now supercharged by the M3 chip. With a stunning 24-inch display in an iconic design and best-in-class camera, mics and speakers. iMac is perfect for work and play.</p>",
+  "published_at": "2024-01-23T00:07:32+08:00",
+  "created_at": "2023-12-08T11:07:37+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 409900,
+  "price_min": 409900,
+  "price_max": 409900,
+  "price_varies": false,
+  "compare_at_price": 629900,
+  "compare_at_price_min": 629900,
+  "compare_at_price_max": 629900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41271022780527,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MQRD3ZP/A",
+      "price": 409900,
+      "compare_at_price": 629900,
+      "available": false,
+      "barcode": "194253778240",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_1__global.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_2__GBEN_97a58c66-e5e1-4629-9176-9ac7967002c6.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_3__GBEN_c89cb2ab-7200-4adc-86f7-b4c938cfd83c.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_4__GBEN_a0a851ff-1814-490c-acea-911093d1f3d1.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_5__GBEN_1b5f96a2-1902-4172-af1b-48a8d47df85b.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_6__GBEN_a59afa3b-3589-419c-aec8-784676d61091.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_7__GBEN_598e964f-3fc3-4746-adac-0570df9bb09a.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_8__GBEN_cc5d2982-4f72-43a1-8bbe-2d59c109a5f3.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_9__GBEN_5bf1b1df-c9e3-4e33-92ce-247b9cdda51c.jpg?v=1705411005",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQRD3ZP-A_pink_imac-24-pink-selection-hero-202310_SW_COLOR_a2545b92-d7eb-48f2-9c22-c5e72366dcf8.png?v=1705411005"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_1__global.jpg?v=1705411005",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196755329135,
+    "title": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 8‑core GPU, 256GB SSD - Pink",
+    "handle": "24-inch-imac-with-retina-4-5k-display-m3-mqrd3zp-a",
+    "description": "<p>iMac. The world’s best all-in-one desktop computer, now supercharged by the M3 chip. With a stunning 24-inch display in an iconic design and best-in-class camera, mics and speakers. iMac is perfect for work and play.</p>",
+    "published_at": "2024-01-23T00:07:32+08:00",
+    "created_at": "2023-12-08T11:07:37+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion",
+      "pwp-microsoft"
+    ],
+    "price": 409900,
+    "price_min": 409900,
+    "price_max": 409900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 629900,
+    "compare_at_price_min": 629900,
+    "compare_at_price_max": 629900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41271022780527,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MQRD3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 8‑core GPU, 256GB SSD - Pink",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 409900,
+        "weight": 0,
+        "compare_at_price": 629900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253778240",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_1__global.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_2__GBEN_97a58c66-e5e1-4629-9176-9ac7967002c6.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_3__GBEN_c89cb2ab-7200-4adc-86f7-b4c938cfd83c.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_4__GBEN_a0a851ff-1814-490c-acea-911093d1f3d1.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_5__GBEN_1b5f96a2-1902-4172-af1b-48a8d47df85b.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_6__GBEN_a59afa3b-3589-419c-aec8-784676d61091.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_7__GBEN_598e964f-3fc3-4746-adac-0570df9bb09a.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_8__GBEN_cc5d2982-4f72-43a1-8bbe-2d59c109a5f3.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_9__GBEN_5bf1b1df-c9e3-4e33-92ce-247b9cdda51c.jpg?v=1705411005",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQRD3ZP-A_pink_imac-24-pink-selection-hero-202310_SW_COLOR_a2545b92-d7eb-48f2-9c22-c5e72366dcf8.png?v=1705411005"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_1__global.jpg?v=1705411005",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/24-inch-imac-with-retina-4-5k-display-m3-mqrd3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555021365359,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_1__global.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_1__global.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555021398127,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_2__GBEN_97a58c66-e5e1-4629-9176-9ac7967002c6.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_2__GBEN_97a58c66-e5e1-4629-9176-9ac7967002c6.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555021430895,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_3__GBEN_c89cb2ab-7200-4adc-86f7-b4c938cfd83c.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_3__GBEN_c89cb2ab-7200-4adc-86f7-b4c938cfd83c.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555021463663,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_4__GBEN_a0a851ff-1814-490c-acea-911093d1f3d1.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_4__GBEN_a0a851ff-1814-490c-acea-911093d1f3d1.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555021496431,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_5__GBEN_1b5f96a2-1902-4172-af1b-48a8d47df85b.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_5__GBEN_1b5f96a2-1902-4172-af1b-48a8d47df85b.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555021529199,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_6__GBEN_a59afa3b-3589-419c-aec8-784676d61091.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_6__GBEN_a59afa3b-3589-419c-aec8-784676d61091.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555021561967,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_7__GBEN_598e964f-3fc3-4746-adac-0570df9bb09a.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_7__GBEN_598e964f-3fc3-4746-adac-0570df9bb09a.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555021594735,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_8__GBEN_cc5d2982-4f72-43a1-8bbe-2d59c109a5f3.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_8__GBEN_cc5d2982-4f72-43a1-8bbe-2d59c109a5f3.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555021627503,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_9__GBEN_5bf1b1df-c9e3-4e33-92ce-247b9cdda51c.jpg?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_2-ports_Pink_PDP_Image_Position_9__GBEN_5bf1b1df-c9e3-4e33-92ce-247b9cdda51c.jpg?v=1705411005",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555021332591,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 96,
+          "width": 96,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQRD3ZP-A_pink_imac-24-pink-selection-hero-202310_SW_COLOR_a2545b92-d7eb-48f2-9c22-c5e72366dcf8.png?v=1705411005"
+        },
+        "aspect_ratio": 1,
+        "height": 96,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQRD3ZP-A_pink_imac-24-pink-selection-hero-202310_SW_COLOR_a2545b92-d7eb-48f2-9c22-c5e72366dcf8.png?v=1705411005",
+        "width": 96
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:03:44.581Z"
+}

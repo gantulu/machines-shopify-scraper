@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196467888239,
+  "title": "iPhone 15 Pro Silicone Case with MagSafe - Light Pink",
+  "handle": "iphone-15-pro-silicone-case-with-magsafe-mt1f3fe-a",
+  "url": "https://www.machines.com.my/products/iphone-15-pro-silicone-case-with-magsafe-mt1f3fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-15-pro-silicone-case-with-magsafe-mt1f3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Designed by Apple to complement iPhone 15 Pro, the Silicone Case with MagSafe is a delightful way to protect your iPhone.</p>",
+  "published_at": "2024-01-23T00:18:55+08:00",
+  "created_at": "2023-12-07T23:36:16+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 23900,
+  "price_min": 23900,
+  "price_max": 23900,
+  "price_varies": false,
+  "compare_at_price": 23900,
+  "compare_at_price_min": 23900,
+  "compare_at_price_max": 23900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270489907311,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MT1F3FE/A",
+      "price": 23900,
+      "compare_at_price": 23900,
+      "available": false,
+      "barcode": "194253939856",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_c858efd0-cd27-4066-8b1d-9bc963450cac.png?v=1705481467",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV1.png?v=1705481467",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV2.png?v=1705481467",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV3.png?v=1705481467",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV4.png?v=1705481467",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV5.png?v=1705481467",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MT1F3FE-A_lightpink_MT1F3_SW_COLOR.png?v=1705481467"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_c858efd0-cd27-4066-8b1d-9bc963450cac.png?v=1705481467",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196467888239,
+    "title": "iPhone 15 Pro Silicone Case with MagSafe - Light Pink",
+    "handle": "iphone-15-pro-silicone-case-with-magsafe-mt1f3fe-a",
+    "description": "<p>Designed by Apple to complement iPhone 15 Pro, the Silicone Case with MagSafe is a delightful way to protect your iPhone.</p>",
+    "published_at": "2024-01-23T00:18:55+08:00",
+    "created_at": "2023-12-07T23:36:16+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 23900,
+    "price_min": 23900,
+    "price_max": 23900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 23900,
+    "compare_at_price_min": 23900,
+    "compare_at_price_max": 23900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270489907311,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MT1F3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 15 Pro Silicone Case with MagSafe - Light Pink",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 23900,
+        "weight": 0,
+        "compare_at_price": 23900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253939856",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_c858efd0-cd27-4066-8b1d-9bc963450cac.png?v=1705481467",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV1.png?v=1705481467",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV2.png?v=1705481467",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV3.png?v=1705481467",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV4.png?v=1705481467",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV5.png?v=1705481467",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MT1F3FE-A_lightpink_MT1F3_SW_COLOR.png?v=1705481467"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_c858efd0-cd27-4066-8b1d-9bc963450cac.png?v=1705481467",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-15-pro-silicone-case-with-magsafe-mt1f3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556112113775,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_c858efd0-cd27-4066-8b1d-9bc963450cac.png?v=1705481467"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_c858efd0-cd27-4066-8b1d-9bc963450cac.png?v=1705481467",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556112146543,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV1.png?v=1705481467"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV1.png?v=1705481467",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556112179311,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV2.png?v=1705481467"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV2.png?v=1705481467",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556112212079,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV3.png?v=1705481467"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV3.png?v=1705481467",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556112244847,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV4.png?v=1705481467"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV4.png?v=1705481467",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556112277615,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV5.png?v=1705481467"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-pro-silicone-case-with-magsafe-light-pink_MT1F3_AV5.png?v=1705481467",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556112081007,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT1F3FE-A_lightpink_MT1F3_SW_COLOR.png?v=1705481467"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT1F3FE-A_lightpink_MT1F3_SW_COLOR.png?v=1705481467",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25352856567919,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/bff370d41b6345468ce8e748c4d70dcd.thumbnail.0000000000.jpg?v=1701963454"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/bff370d41b6345468ce8e748c4d70dcd/bff370d41b6345468ce8e748c4d70dcd.SD-480p-1.2Mbps-21668277.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/bff370d41b6345468ce8e748c4d70dcd/bff370d41b6345468ce8e748c4d70dcd.HD-1080p-4.8Mbps-21668277.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/bff370d41b6345468ce8e748c4d70dcd/bff370d41b6345468ce8e748c4d70dcd.HD-720p-3.0Mbps-21668277.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/bff370d41b6345468ce8e748c4d70dcd/bff370d41b6345468ce8e748c4d70dcd.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:26.561Z"
+}

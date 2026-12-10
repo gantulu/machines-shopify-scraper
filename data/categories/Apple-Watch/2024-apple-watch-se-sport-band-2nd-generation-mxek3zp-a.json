@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640686362735,
+  "title": "Apple Watch SE GPS 44mm Midnight Aluminium Case with Midnight Sport Band - M/L",
+  "handle": "2024-apple-watch-se-sport-band-2nd-generation-mxek3zp-a",
+  "url": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxek3zp-a",
+  "api_url": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxek3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Essential features to help you stay connected, active, healthy, and safe.</p>",
+  "published_at": "2024-09-11T12:09:07+08:00",
+  "created_at": "2024-09-10T22:27:11+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 74900,
+  "price_min": 74900,
+  "price_max": 74900,
+  "price_varies": false,
+  "compare_at_price": 114900,
+  "compare_at_price_min": 114900,
+  "compare_at_price_max": 114900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550930047087,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXEK3ZP/A",
+      "price": 74900,
+      "compare_at_price": 114900,
+      "available": true,
+      "barcode": "195949644320",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__GBEN_35dc9a17-cc0f-47b1-9d63-29ec7b8d781e.jpg?v=1726226554",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_2__GBEN_a24cc1eb-f8ed-434f-b92c-a480d1d97f92.jpg?v=1726226556",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_3__GBEN_0a598cd2-f856-4872-ad28-e71f6ff33dcf.jpg?v=1726226558",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_4__GBEN_e33d11ff-097a-4f16-bbd8-c574bba75c13.jpg?v=1726226561",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_5__GBEN_607c7044-e6b8-40f2-851a-d3d812cf7b0f.jpg?v=1726226563",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_6__GBEN_3f124fa4-b781-46f7-a8bb-213f0ba80a7f.jpg?v=1726226565",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_7__GBEN_1c10980c-c4df-4304-9b66-54e431ed962c.jpg?v=1726226568",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MXEK3ZP-A_midnight_watch-case-40-aluminum-midnight-cell-se_SW_COLOR_6367dd1c-143a-4d07-8576-02a2f376519c.png?v=1726226570",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MXEK3ZP-A_midnight_40mm-midnight-sportband-s-m_MYJ53ref_SW_COLOR_cb5dcf4e-d654-4bf7-b92f-a37611108b40.png?v=1726226572"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__GBEN_35dc9a17-cc0f-47b1-9d63-29ec7b8d781e.jpg?v=1726226554",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640686362735,
+    "title": "Apple Watch SE GPS 44mm Midnight Aluminium Case with Midnight Sport Band - M/L",
+    "handle": "2024-apple-watch-se-sport-band-2nd-generation-mxek3zp-a",
+    "description": "<p>Essential features to help you stay connected, active, healthy, and safe.</p>",
+    "published_at": "2024-09-11T12:09:07+08:00",
+    "created_at": "2024-09-10T22:27:11+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 74900,
+    "price_min": 74900,
+    "price_max": 74900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 114900,
+    "compare_at_price_min": 114900,
+    "compare_at_price_max": 114900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550930047087,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXEK3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch SE GPS 44mm Midnight Aluminium Case with Midnight Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 74900,
+        "weight": 0,
+        "compare_at_price": 114900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949644320",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__GBEN_35dc9a17-cc0f-47b1-9d63-29ec7b8d781e.jpg?v=1726226554",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_2__GBEN_a24cc1eb-f8ed-434f-b92c-a480d1d97f92.jpg?v=1726226556",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_3__GBEN_0a598cd2-f856-4872-ad28-e71f6ff33dcf.jpg?v=1726226558",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_4__GBEN_e33d11ff-097a-4f16-bbd8-c574bba75c13.jpg?v=1726226561",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_5__GBEN_607c7044-e6b8-40f2-851a-d3d812cf7b0f.jpg?v=1726226563",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_6__GBEN_3f124fa4-b781-46f7-a8bb-213f0ba80a7f.jpg?v=1726226565",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_7__GBEN_1c10980c-c4df-4304-9b66-54e431ed962c.jpg?v=1726226568",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MXEK3ZP-A_midnight_watch-case-40-aluminum-midnight-cell-se_SW_COLOR_6367dd1c-143a-4d07-8576-02a2f376519c.png?v=1726226570",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MXEK3ZP-A_midnight_40mm-midnight-sportband-s-m_MYJ53ref_SW_COLOR_cb5dcf4e-d654-4bf7-b92f-a37611108b40.png?v=1726226572"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__GBEN_35dc9a17-cc0f-47b1-9d63-29ec7b8d781e.jpg?v=1726226554",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2024-apple-watch-se-sport-band-2nd-generation-mxek3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099390410863,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__GBEN_35dc9a17-cc0f-47b1-9d63-29ec7b8d781e.jpg?v=1726226554"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_1__GBEN_35dc9a17-cc0f-47b1-9d63-29ec7b8d781e.jpg?v=1726226554",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099390476399,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_2__GBEN_a24cc1eb-f8ed-434f-b92c-a480d1d97f92.jpg?v=1726226556"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_2__GBEN_a24cc1eb-f8ed-434f-b92c-a480d1d97f92.jpg?v=1726226556",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099390541935,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_3__GBEN_0a598cd2-f856-4872-ad28-e71f6ff33dcf.jpg?v=1726226558"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_3__GBEN_0a598cd2-f856-4872-ad28-e71f6ff33dcf.jpg?v=1726226558",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099390574703,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_4__GBEN_e33d11ff-097a-4f16-bbd8-c574bba75c13.jpg?v=1726226561"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_4__GBEN_e33d11ff-097a-4f16-bbd8-c574bba75c13.jpg?v=1726226561",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099390673007,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_5__GBEN_607c7044-e6b8-40f2-851a-d3d812cf7b0f.jpg?v=1726226563"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_5__GBEN_607c7044-e6b8-40f2-851a-d3d812cf7b0f.jpg?v=1726226563",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099390705775,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_6__GBEN_3f124fa4-b781-46f7-a8bb-213f0ba80a7f.jpg?v=1726226565"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_6__GBEN_3f124fa4-b781-46f7-a8bb-213f0ba80a7f.jpg?v=1726226565",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099390771311,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_7__GBEN_1c10980c-c4df-4304-9b66-54e431ed962c.jpg?v=1726226568"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Midnight_Aluminum_Sport_Band_Midnight_PDP_Image_Position_7__GBEN_1c10980c-c4df-4304-9b66-54e431ed962c.jpg?v=1726226568",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099390836847,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXEK3ZP-A_midnight_watch-case-40-aluminum-midnight-cell-se_SW_COLOR_6367dd1c-143a-4d07-8576-02a2f376519c.png?v=1726226570"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXEK3ZP-A_midnight_watch-case-40-aluminum-midnight-cell-se_SW_COLOR_6367dd1c-143a-4d07-8576-02a2f376519c.png?v=1726226570",
+        "width": 204
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099390869615,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXEK3ZP-A_midnight_40mm-midnight-sportband-s-m_MYJ53ref_SW_COLOR_cb5dcf4e-d654-4bf7-b92f-a37611108b40.png?v=1726226572"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXEK3ZP-A_midnight_40mm-midnight-sportband-s-m_MYJ53ref_SW_COLOR_cb5dcf4e-d654-4bf7-b92f-a37611108b40.png?v=1726226572",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:30.961Z"
+}

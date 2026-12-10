@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7192716804207,
+  "title": "iPhone 15 Pro Max 1TB Blue Titanium",
+  "handle": "iphone-15-pro-mu7k3zp-a",
+  "url": "https://www.machines.com.my/products/iphone-15-pro-mu7k3zp-a",
+  "api_url": "https://www.machines.com.my/products/iphone-15-pro-mu7k3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPhone 15 Pro Max. Forged in titanium and featuring the groundbreaking A17 Pro chip, a customisable Action button and the most powerful iPhone camera system ever.</p>",
+  "published_at": "2024-01-23T00:34:41+08:00",
+  "created_at": "2023-12-01T15:08:15+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 749900,
+  "price_min": 749900,
+  "price_max": 749900,
+  "price_varies": false,
+  "compare_at_price": 849900,
+  "compare_at_price_min": 849900,
+  "compare_at_price_max": 849900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41260021416047,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MU7K3ZP/A",
+      "price": 749900,
+      "compare_at_price": 849900,
+      "available": true,
+      "barcode": "195949050244",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1_alt__GBEN_4ed9b25f-965e-4908-9432-78ade4e21206.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-2__GBEN_15772831-930d-45cc-aa50-2b39bdb65a71.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-3__GBEN_140cdb4e-ecdd-4f57-8847-240dcd898cfb.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-4__GBEN_df8830b9-1bf8-4fce-8ac4-dd7eb65bf9ed.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-5__GBEN_14277955-ac38-4a43-ae5a-bc16513924ea.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Titanium_PDP_Image_Position-6__GBEN_f8c00550-6bf1-4404-83a1-57248b862c80.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Titanium_PDP_Image_Position-7__GBEN_461eb495-023c-4da1-81aa-5b19bcb02095.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-8__GBEN_dc5f5e3e-39ed-4e6b-a60a-f654c05de79a.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-9__GBEN_532a8e9a-a2b8-485a-b8d5-423df93dee43.jpg?v=1705481348",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MU7K3ZP-A_bluetitanium_iphone-15-pro-max-bluetitanium-select_SW_COLOR.png?v=1705481348"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25.jpg?v=1705481348",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7192716804207,
+    "title": "iPhone 15 Pro Max 1TB Blue Titanium",
+    "handle": "iphone-15-pro-mu7k3zp-a",
+    "description": "<p>iPhone 15 Pro Max. Forged in titanium and featuring the groundbreaking A17 Pro chip, a customisable Action button and the most powerful iPhone camera system ever.</p>",
+    "published_at": "2024-01-23T00:34:41+08:00",
+    "created_at": "2023-12-01T15:08:15+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 749900,
+    "price_min": 749900,
+    "price_max": 749900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 849900,
+    "compare_at_price_min": 849900,
+    "compare_at_price_max": 849900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41260021416047,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MU7K3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 15 Pro Max 1TB Blue Titanium",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 749900,
+        "weight": 0,
+        "compare_at_price": 849900,
+        "inventory_quantity": 14,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949050244",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1_alt__GBEN_4ed9b25f-965e-4908-9432-78ade4e21206.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-2__GBEN_15772831-930d-45cc-aa50-2b39bdb65a71.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-3__GBEN_140cdb4e-ecdd-4f57-8847-240dcd898cfb.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-4__GBEN_df8830b9-1bf8-4fce-8ac4-dd7eb65bf9ed.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-5__GBEN_14277955-ac38-4a43-ae5a-bc16513924ea.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Titanium_PDP_Image_Position-6__GBEN_f8c00550-6bf1-4404-83a1-57248b862c80.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Titanium_PDP_Image_Position-7__GBEN_461eb495-023c-4da1-81aa-5b19bcb02095.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-8__GBEN_dc5f5e3e-39ed-4e6b-a60a-f654c05de79a.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-9__GBEN_532a8e9a-a2b8-485a-b8d5-423df93dee43.jpg?v=1705481348",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MU7K3ZP-A_bluetitanium_iphone-15-pro-max-bluetitanium-select_SW_COLOR.png?v=1705481348"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25.jpg?v=1705481348",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-15-pro-mu7k3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555220824175,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555220856943,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1_alt__GBEN_4ed9b25f-965e-4908-9432-78ade4e21206.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1_alt__GBEN_4ed9b25f-965e-4908-9432-78ade4e21206.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555220889711,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-2__GBEN_15772831-930d-45cc-aa50-2b39bdb65a71.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-2__GBEN_15772831-930d-45cc-aa50-2b39bdb65a71.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555220922479,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-3__GBEN_140cdb4e-ecdd-4f57-8847-240dcd898cfb.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-3__GBEN_140cdb4e-ecdd-4f57-8847-240dcd898cfb.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555220955247,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-4__GBEN_df8830b9-1bf8-4fce-8ac4-dd7eb65bf9ed.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-4__GBEN_df8830b9-1bf8-4fce-8ac4-dd7eb65bf9ed.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555220988015,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-5__GBEN_14277955-ac38-4a43-ae5a-bc16513924ea.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-5__GBEN_14277955-ac38-4a43-ae5a-bc16513924ea.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555221020783,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Titanium_PDP_Image_Position-6__GBEN_f8c00550-6bf1-4404-83a1-57248b862c80.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Titanium_PDP_Image_Position-6__GBEN_f8c00550-6bf1-4404-83a1-57248b862c80.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555221053551,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Titanium_PDP_Image_Position-7__GBEN_461eb495-023c-4da1-81aa-5b19bcb02095.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Titanium_PDP_Image_Position-7__GBEN_461eb495-023c-4da1-81aa-5b19bcb02095.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555221086319,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-8__GBEN_dc5f5e3e-39ed-4e6b-a60a-f654c05de79a.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-8__GBEN_dc5f5e3e-39ed-4e6b-a60a-f654c05de79a.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555221119087,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-9__GBEN_532a8e9a-a2b8-485a-b8d5-423df93dee43.jpg?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-9__GBEN_532a8e9a-a2b8-485a-b8d5-423df93dee43.jpg?v=1705481348",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555220791407,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MU7K3ZP-A_bluetitanium_iphone-15-pro-max-bluetitanium-select_SW_COLOR.png?v=1705481348"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MU7K3ZP-A_bluetitanium_iphone-15-pro-max-bluetitanium-select_SW_COLOR.png?v=1705481348",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25331769180271,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/e3d6498fc3ff4fe792096693dc60a3d0.thumbnail.0000000000.jpg?v=1701414619"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 56000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/e3d6498fc3ff4fe792096693dc60a3d0/e3d6498fc3ff4fe792096693dc60a3d0.SD-480p-1.5Mbps-21405077.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/e3d6498fc3ff4fe792096693dc60a3d0/e3d6498fc3ff4fe792096693dc60a3d0.HD-1080p-7.2Mbps-21405077.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/e3d6498fc3ff4fe792096693dc60a3d0/e3d6498fc3ff4fe792096693dc60a3d0.HD-720p-4.5Mbps-21405077.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/e3d6498fc3ff4fe792096693dc60a3d0/e3d6498fc3ff4fe792096693dc60a3d0.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:00:33.697Z"
+}

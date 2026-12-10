@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196755984495,
+  "title": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 10‑core GPU, 256GB SSD - Blue",
+  "handle": "24-inch-imac-with-retina-4-5k-display-m3-mqrq3zp-a",
+  "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrq3zp-a",
+  "api_url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrq3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion",
+    "pwp-microsoft"
+  ],
+  "description": "<p>iMac. The world’s best all-in-one desktop computer, now supercharged by the M3 chip. With a stunning 24-inch display in an iconic design and best-in-class camera, mics and speakers. iMac is perfect for work and play.</p>",
+  "published_at": "2024-01-23T00:07:14+08:00",
+  "created_at": "2023-12-08T11:14:08+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 429900,
+  "price_min": 429900,
+  "price_max": 429900,
+  "price_varies": false,
+  "compare_at_price": 729900,
+  "compare_at_price_min": 729900,
+  "compare_at_price_max": 729900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41271026155631,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MQRQ3ZP/A",
+      "price": 429900,
+      "compare_at_price": 729900,
+      "available": true,
+      "barcode": "194253781363",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_1__GBEN_d3addf35-e722-4a28-a1d1-ec8cd0117fbb.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_2__GBEN_8c4dfc71-df5e-46ae-a040-e41335e30caf.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_3__GBEN_ff8e2613-1695-417b-87e1-8c54acb33d20.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_4__GBEN_43e02f6b-a2a8-4440-8593-36f62959d178.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_5__GBEN_8d7ebb89-c0f7-4495-9b71-508adecb65f6.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_6__GBEN_589e6815-d195-4aca-a458-a959e6bc00a3.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_7__GBEN_7db4319c-3dbb-4f4e-934f-1c3aae707a78.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_8__GBEN_5b9efc8c-7926-4438-bb4e-79ad3ce8f8a7.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_9__GBEN_cd3f6427-eff8-4474-9f0c-5aab6bdf170a.jpg?v=1705410559",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQRQ3ZP-A_blue_imac-24-blue-selection-hero-202310_SW_COLOR.png?v=1705410559"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_1__GBEN_d3addf35-e722-4a28-a1d1-ec8cd0117fbb.jpg?v=1705410559",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196755984495,
+    "title": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 10‑core GPU, 256GB SSD - Blue",
+    "handle": "24-inch-imac-with-retina-4-5k-display-m3-mqrq3zp-a",
+    "description": "<p>iMac. The world’s best all-in-one desktop computer, now supercharged by the M3 chip. With a stunning 24-inch display in an iconic design and best-in-class camera, mics and speakers. iMac is perfect for work and play.</p>",
+    "published_at": "2024-01-23T00:07:14+08:00",
+    "created_at": "2023-12-08T11:14:08+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion",
+      "pwp-microsoft"
+    ],
+    "price": 429900,
+    "price_min": 429900,
+    "price_max": 429900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 729900,
+    "compare_at_price_min": 729900,
+    "compare_at_price_max": 729900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41271026155631,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MQRQ3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 10‑core GPU, 256GB SSD - Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 429900,
+        "weight": 0,
+        "compare_at_price": 729900,
+        "inventory_quantity": 6,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253781363",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_1__GBEN_d3addf35-e722-4a28-a1d1-ec8cd0117fbb.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_2__GBEN_8c4dfc71-df5e-46ae-a040-e41335e30caf.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_3__GBEN_ff8e2613-1695-417b-87e1-8c54acb33d20.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_4__GBEN_43e02f6b-a2a8-4440-8593-36f62959d178.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_5__GBEN_8d7ebb89-c0f7-4495-9b71-508adecb65f6.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_6__GBEN_589e6815-d195-4aca-a458-a959e6bc00a3.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_7__GBEN_7db4319c-3dbb-4f4e-934f-1c3aae707a78.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_8__GBEN_5b9efc8c-7926-4438-bb4e-79ad3ce8f8a7.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_9__GBEN_cd3f6427-eff8-4474-9f0c-5aab6bdf170a.jpg?v=1705410559",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQRQ3ZP-A_blue_imac-24-blue-selection-hero-202310_SW_COLOR.png?v=1705410559"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_1__GBEN_d3addf35-e722-4a28-a1d1-ec8cd0117fbb.jpg?v=1705410559",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/24-inch-imac-with-retina-4-5k-display-m3-mqrq3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554981716079,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_1__GBEN_d3addf35-e722-4a28-a1d1-ec8cd0117fbb.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_1__GBEN_d3addf35-e722-4a28-a1d1-ec8cd0117fbb.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554981748847,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_2__GBEN_8c4dfc71-df5e-46ae-a040-e41335e30caf.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_2__GBEN_8c4dfc71-df5e-46ae-a040-e41335e30caf.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554981781615,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_3__GBEN_ff8e2613-1695-417b-87e1-8c54acb33d20.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_3__GBEN_ff8e2613-1695-417b-87e1-8c54acb33d20.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554981814383,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_4__GBEN_43e02f6b-a2a8-4440-8593-36f62959d178.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_4__GBEN_43e02f6b-a2a8-4440-8593-36f62959d178.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554981847151,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_5__GBEN_8d7ebb89-c0f7-4495-9b71-508adecb65f6.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_5__GBEN_8d7ebb89-c0f7-4495-9b71-508adecb65f6.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554981879919,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_6__GBEN_589e6815-d195-4aca-a458-a959e6bc00a3.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_6__GBEN_589e6815-d195-4aca-a458-a959e6bc00a3.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554981912687,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_7__GBEN_7db4319c-3dbb-4f4e-934f-1c3aae707a78.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_7__GBEN_7db4319c-3dbb-4f4e-934f-1c3aae707a78.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554981945455,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_8__GBEN_5b9efc8c-7926-4438-bb4e-79ad3ce8f8a7.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_8__GBEN_5b9efc8c-7926-4438-bb4e-79ad3ce8f8a7.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554981978223,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_9__GBEN_cd3f6427-eff8-4474-9f0c-5aab6bdf170a.jpg?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Blue_PDP_Image_Position_9__GBEN_cd3f6427-eff8-4474-9f0c-5aab6bdf170a.jpg?v=1705410559",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25554981683311,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 96,
+          "width": 96,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQRQ3ZP-A_blue_imac-24-blue-selection-hero-202310_SW_COLOR.png?v=1705410559"
+        },
+        "aspect_ratio": 1,
+        "height": 96,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQRQ3ZP-A_blue_imac-24-blue-selection-hero-202310_SW_COLOR.png?v=1705410559",
+        "width": 96
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:00.002Z"
+}

@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15601798676591,
+  "title": "HomePod mini 2 - Green",
+  "handle": "homepod-mini-2-mghl4zp-a",
+  "url": "https://www.machines.com.my/products/homepod-mini-2-mghl4zp-a",
+  "api_url": "https://www.machines.com.my/products/homepod-mini-2-mghl4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "HomePod",
+  "tags": [
+    "cansdd",
+    "HomePodMini2",
+    "Product Exclusion"
+  ],
+  "description": "HomePod mini 2 delivers surprisingly big, 360-degree sound in a compact design. Siri is your intelligent assistant that puts HomePod mini at the center of your home’s activities. Add more HomePod speakers for multiroom audio and Intercom. Pair two speakers for stereo sound or four speakers with Apple TV 4K for surround sound. Connect and control your smart home, privately and securely.",
+  "published_at": "2026-10-14T07:48:59+08:00",
+  "created_at": "2026-10-13T21:40:01+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 64900,
+  "price_min": 64900,
+  "price_max": 64900,
+  "price_varies": false,
+  "compare_at_price": 64900,
+  "compare_at_price_min": 64900,
+  "compare_at_price_max": 64900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 67750454198383,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGHL4ZP/A",
+      "price": 64900,
+      "compare_at_price": 64900,
+      "available": true,
+      "barcode": "195951263687",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22172999_m_jpeg_1.jpg?v=1791898805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173000_m_jpeg_1.jpg?v=1791898805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173001_m_jpeg_1.jpg?v=1791898805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173002_m_jpeg_1.jpg?v=1791898804",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173003_m_jpeg_1.jpg?v=1791898804",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173004_m_jpeg_1.jpg?v=1791898804",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173005_m_jpeg_1.jpg?v=1791898804",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173006_m_jpeg_1.jpg?v=1791898804",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173007_m_jpeg_1.jpg?v=1791898804"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22172999_m_jpeg_1.jpg?v=1791898805",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15601798676591,
+    "title": "HomePod mini 2 - Green",
+    "handle": "homepod-mini-2-mghl4zp-a",
+    "description": "HomePod mini 2 delivers surprisingly big, 360-degree sound in a compact design. Siri is your intelligent assistant that puts HomePod mini at the center of your home’s activities. Add more HomePod speakers for multiroom audio and Intercom. Pair two speakers for stereo sound or four speakers with Apple TV 4K for surround sound. Connect and control your smart home, privately and securely.",
+    "published_at": "2026-10-14T07:48:59+08:00",
+    "created_at": "2026-10-13T21:40:01+08:00",
+    "vendor": "Apple",
+    "type": "HomePod",
+    "tags": [
+      "cansdd",
+      "HomePodMini2",
+      "Product Exclusion"
+    ],
+    "price": 64900,
+    "price_min": 64900,
+    "price_max": 64900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 64900,
+    "compare_at_price_min": 64900,
+    "compare_at_price_max": 64900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 67750454198383,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGHL4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "HomePod mini 2 - Green",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 64900,
+        "weight": 0,
+        "compare_at_price": 64900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951263687",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22172999_m_jpeg_1.jpg?v=1791898805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173000_m_jpeg_1.jpg?v=1791898805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173001_m_jpeg_1.jpg?v=1791898805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173002_m_jpeg_1.jpg?v=1791898804",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173003_m_jpeg_1.jpg?v=1791898804",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173004_m_jpeg_1.jpg?v=1791898804",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173005_m_jpeg_1.jpg?v=1791898804",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173006_m_jpeg_1.jpg?v=1791898804",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173007_m_jpeg_1.jpg?v=1791898804"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22172999_m_jpeg_1.jpg?v=1791898805",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/homepod-mini-2-mghl4zp-a",
+    "media": [
+      {
+        "alt": "IMG-22172999",
+        "id": 55929833554031,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22172999_m_jpeg_1.jpg?v=1791898805"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22172999_m_jpeg_1.jpg?v=1791898805",
+        "width": 4000
+      },
+      {
+        "alt": "IMG-22173000",
+        "id": 55929833586799,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173000_m_jpeg_1.jpg?v=1791898805"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173000_m_jpeg_1.jpg?v=1791898805",
+        "width": 4000
+      },
+      {
+        "alt": "IMG-22173001",
+        "id": 55929833619567,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173001_m_jpeg_1.jpg?v=1791898805"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173001_m_jpeg_1.jpg?v=1791898805",
+        "width": 4000
+      },
+      {
+        "alt": "IMG-22173002",
+        "id": 55929833652335,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173002_m_jpeg_1.jpg?v=1791898804"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173002_m_jpeg_1.jpg?v=1791898804",
+        "width": 4000
+      },
+      {
+        "alt": "IMG-22173003",
+        "id": 55929833685103,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173003_m_jpeg_1.jpg?v=1791898804"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173003_m_jpeg_1.jpg?v=1791898804",
+        "width": 4000
+      },
+      {
+        "alt": "IMG-22173004",
+        "id": 55929833717871,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173004_m_jpeg_1.jpg?v=1791898804"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173004_m_jpeg_1.jpg?v=1791898804",
+        "width": 4000
+      },
+      {
+        "alt": "IMG-22173005",
+        "id": 55929833750639,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173005_m_jpeg_1.jpg?v=1791898804"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173005_m_jpeg_1.jpg?v=1791898804",
+        "width": 4000
+      },
+      {
+        "alt": "IMG-22173006",
+        "id": 55929833783407,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173006_m_jpeg_1.jpg?v=1791898804"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173006_m_jpeg_1.jpg?v=1791898804",
+        "width": 4000
+      },
+      {
+        "alt": "IMG-22173007",
+        "id": 55929833816175,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173007_m_jpeg_1.jpg?v=1791898804"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22173007_m_jpeg_1.jpg?v=1791898804",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 57532038021231,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/f3c2e5a9eeec46de914b39c1475e22e1.thumbnail.0000000000.jpg?v=1796889295"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 35000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/f3c2e5a9eeec46de914b39c1475e22e1/f3c2e5a9eeec46de914b39c1475e22e1.SD-480p-1.5Mbps-104631510.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/f3c2e5a9eeec46de914b39c1475e22e1/f3c2e5a9eeec46de914b39c1475e22e1.HD-1080p-7.2Mbps-104631510.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/f3c2e5a9eeec46de914b39c1475e22e1/f3c2e5a9eeec46de914b39c1475e22e1.HD-720p-4.5Mbps-104631510.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/f3c2e5a9eeec46de914b39c1475e22e1/f3c2e5a9eeec46de914b39c1475e22e1.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:59.569Z"
+}

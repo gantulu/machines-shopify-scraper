@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15556915986543,
+  "title": "Beats 360 Cushion Kit - Black UltraPlush Cushions for Ear Cups and Headband",
+  "handle": "beats-360-cushion-kit-black-ultraplush-cushions-for-ear-cups-and-headband",
+  "url": "https://www.machines.com.my/products/beats-360-cushion-kit-black-ultraplush-cushions-for-ear-cups-and-headband",
+  "api_url": "https://www.machines.com.my/products/beats-360-cushion-kit-black-ultraplush-cushions-for-ear-cups-and-headband.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-28T11:57:00+08:00",
+  "created_at": "2026-09-28T09:24:22+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 19900,
+  "price_min": 19900,
+  "price_max": 19900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 67587935993967,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MLH84PA/A",
+      "price": 19900,
+      "compare_at_price": 19900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-a.jpg?v=1790563463",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-b.jpg?v=1790563463",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-c.jpg?v=1790563463",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-d.jpg?v=1790563463",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-e.jpg?v=1790563463",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-f.jpg?v=1790563463"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-a.jpg?v=1790563463",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15556915986543,
+    "title": "Beats 360 Cushion Kit - Black UltraPlush Cushions for Ear Cups and Headband",
+    "handle": "beats-360-cushion-kit-black-ultraplush-cushions-for-ear-cups-and-headband",
+    "description": "",
+    "published_at": "2026-09-28T11:57:00+08:00",
+    "created_at": "2026-09-28T09:24:22+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 19900,
+    "price_min": 19900,
+    "price_max": 19900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 67587935993967,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MLH84PA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Beats 360 Cushion Kit - Black UltraPlush Cushions for Ear Cups and Headband",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 19900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-a.jpg?v=1790563463",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-b.jpg?v=1790563463",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-c.jpg?v=1790563463",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-d.jpg?v=1790563463",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-e.jpg?v=1790563463",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-f.jpg?v=1790563463"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-a.jpg?v=1790563463",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beats-360-cushion-kit-black-ultraplush-cushions-for-ear-cups-and-headband",
+    "media": [
+      {
+        "alt": null,
+        "id": 55708248965231,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-a.jpg?v=1790563463"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-a.jpg?v=1790563463",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55708248997999,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-b.jpg?v=1790563463"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-b.jpg?v=1790563463",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55708249030767,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-c.jpg?v=1790563463"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-c.jpg?v=1790563463",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55708249063535,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-d.jpg?v=1790563463"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-d.jpg?v=1790563463",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55708249096303,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-e.jpg?v=1790563463"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-e.jpg?v=1790563463",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55708249129071,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-f.jpg?v=1790563463"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MJ9Y4-f.jpg?v=1790563463",
+        "width": 2000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:49.268Z"
+}

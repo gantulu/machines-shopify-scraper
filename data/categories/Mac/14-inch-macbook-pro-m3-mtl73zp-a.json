@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196756344943,
+  "title": "14-inch MacBook Pro: Apple M3 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Space Grey",
+  "handle": "14-inch-macbook-pro-m3-mtl73zp-a",
+  "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-mtl73zp-a",
+  "api_url": "https://www.machines.com.my/products/14-inch-macbook-pro-m3-mtl73zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>The 14-inch MacBook Pro blasts forward with M3, an incredibly advanced chip that brings serious speed and capability. With best-in-class battery life — up to 22 hours — and a beautiful Liquid Retina XDR display, it’s a pro laptop without equal.</p>",
+  "published_at": "2024-01-23T00:07:07+08:00",
+  "created_at": "2023-12-08T11:16:46+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 469900,
+  "price_min": 469900,
+  "price_max": 469900,
+  "price_varies": false,
+  "compare_at_price": 749900,
+  "compare_at_price_min": 749900,
+  "compare_at_price_max": 749900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41271027859567,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MTL73ZP/A",
+      "price": 469900,
+      "compare_at_price": 749900,
+      "available": false,
+      "barcode": "195949099113",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_854be6b2-c1ef-4f82-91ef-065d0d92e7e7.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_2__GBEN_96d93fad-684a-42f6-b4fc-a6c786d0b877.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_3__GBEN_afa6d836-a338-466a-8ab7-d6d89e7bf470.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_4__GBEN_12835110-09fb-4411-9496-b3f156245792.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_5__GBEN_6be43584-5a0d-4291-9737-1dbf020c57bf.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_6__GBEN_8296a9e0-24c0-41c5-b2af-0e7694370207.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_7__GBEN_bf1e95f5-5848-452d-8c4f-bbdd6cc916ca.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_8__GBEN_93bde834-305d-42a2-8cc0-275782bbaf4f.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_9__GBEN_2665cf7c-cb80-4b82-9425-6f162d7ff6d1.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_10__GBEN_86238399-aac4-43dc-9630-9c63445ba300.jpg?v=1705410350",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTL73ZP-A_spacegrey_mbp-14-spacegray-cto-hero-202310_SW_COLOR.png?v=1705410350"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_854be6b2-c1ef-4f82-91ef-065d0d92e7e7.jpg?v=1705410350",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196756344943,
+    "title": "14-inch MacBook Pro: Apple M3 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Space Grey",
+    "handle": "14-inch-macbook-pro-m3-mtl73zp-a",
+    "description": "<p>The 14-inch MacBook Pro blasts forward with M3, an incredibly advanced chip that brings serious speed and capability. With best-in-class battery life — up to 22 hours — and a beautiful Liquid Retina XDR display, it’s a pro laptop without equal.</p>",
+    "published_at": "2024-01-23T00:07:07+08:00",
+    "created_at": "2023-12-08T11:16:46+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 469900,
+    "price_min": 469900,
+    "price_max": 469900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 749900,
+    "compare_at_price_min": 749900,
+    "compare_at_price_max": 749900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41271027859567,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MTL73ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "14-inch MacBook Pro: Apple M3 chip with 8‑core CPU and 10‑core GPU, 512GB SSD - Space Grey",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 469900,
+        "weight": 0,
+        "compare_at_price": 749900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949099113",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_854be6b2-c1ef-4f82-91ef-065d0d92e7e7.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_2__GBEN_96d93fad-684a-42f6-b4fc-a6c786d0b877.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_3__GBEN_afa6d836-a338-466a-8ab7-d6d89e7bf470.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_4__GBEN_12835110-09fb-4411-9496-b3f156245792.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_5__GBEN_6be43584-5a0d-4291-9737-1dbf020c57bf.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_6__GBEN_8296a9e0-24c0-41c5-b2af-0e7694370207.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_7__GBEN_bf1e95f5-5848-452d-8c4f-bbdd6cc916ca.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_8__GBEN_93bde834-305d-42a2-8cc0-275782bbaf4f.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_9__GBEN_2665cf7c-cb80-4b82-9425-6f162d7ff6d1.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_10__GBEN_86238399-aac4-43dc-9630-9c63445ba300.jpg?v=1705410350",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTL73ZP-A_spacegrey_mbp-14-spacegray-cto-hero-202310_SW_COLOR.png?v=1705410350"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_854be6b2-c1ef-4f82-91ef-065d0d92e7e7.jpg?v=1705410350",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/14-inch-macbook-pro-m3-mtl73zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554962907247,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_854be6b2-c1ef-4f82-91ef-065d0d92e7e7.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_1__GBEN_854be6b2-c1ef-4f82-91ef-065d0d92e7e7.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554962940015,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_2__GBEN_96d93fad-684a-42f6-b4fc-a6c786d0b877.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_2__GBEN_96d93fad-684a-42f6-b4fc-a6c786d0b877.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554962972783,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_3__GBEN_afa6d836-a338-466a-8ab7-d6d89e7bf470.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_3__GBEN_afa6d836-a338-466a-8ab7-d6d89e7bf470.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554963005551,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_4__GBEN_12835110-09fb-4411-9496-b3f156245792.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_4__GBEN_12835110-09fb-4411-9496-b3f156245792.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554963038319,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_5__GBEN_6be43584-5a0d-4291-9737-1dbf020c57bf.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_5__GBEN_6be43584-5a0d-4291-9737-1dbf020c57bf.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554963071087,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_6__GBEN_8296a9e0-24c0-41c5-b2af-0e7694370207.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_6__GBEN_8296a9e0-24c0-41c5-b2af-0e7694370207.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554963103855,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_7__GBEN_bf1e95f5-5848-452d-8c4f-bbdd6cc916ca.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_7__GBEN_bf1e95f5-5848-452d-8c4f-bbdd6cc916ca.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554963136623,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_8__GBEN_93bde834-305d-42a2-8cc0-275782bbaf4f.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_8__GBEN_93bde834-305d-42a2-8cc0-275782bbaf4f.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554963169391,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_9__GBEN_2665cf7c-cb80-4b82-9425-6f162d7ff6d1.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_9__GBEN_2665cf7c-cb80-4b82-9425-6f162d7ff6d1.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554963202159,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_10__GBEN_86238399-aac4-43dc-9630-9c63445ba300.jpg?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Macbook_Pro_M3_Space_Gray_PDP_Image_Position_10__GBEN_86238399-aac4-43dc-9630-9c63445ba300.jpg?v=1705410350",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25554962874479,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 96,
+          "width": 96,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTL73ZP-A_spacegrey_mbp-14-spacegray-cto-hero-202310_SW_COLOR.png?v=1705410350"
+        },
+        "aspect_ratio": 1,
+        "height": 96,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTL73ZP-A_spacegrey_mbp-14-spacegray-cto-hero-202310_SW_COLOR.png?v=1705410350",
+        "width": 96
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:07.666Z"
+}

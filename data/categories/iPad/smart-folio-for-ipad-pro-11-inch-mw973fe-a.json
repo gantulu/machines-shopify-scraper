@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7446033563759,
+  "title": "Smart Folio for iPad Pro 11-inch (M4) - White",
+  "handle": "smart-folio-for-ipad-pro-11-inch-mw973fe-a",
+  "url": "https://www.machines.com.my/products/smart-folio-for-ipad-pro-11-inch-mw973fe-a",
+  "api_url": "https://www.machines.com.my/products/smart-folio-for-ipad-pro-11-inch-mw973fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Smart Folio",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>The Smart Folio for iPad Pro is thin and light, and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing or making FaceTime calls.</p>",
+  "published_at": "2024-05-09T08:05:13+08:00",
+  "created_at": "2024-05-08T10:57:15+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 34900,
+  "price_min": 34900,
+  "price_max": 34900,
+  "price_varies": false,
+  "compare_at_price": 34900,
+  "compare_at_price_min": 34900,
+  "compare_at_price_max": 34900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41982994776175,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MW973FE/A",
+      "price": 34900,
+      "compare_at_price": 34900,
+      "available": true,
+      "barcode": "195949438639",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_4d61b7e6-eea4-498b-8e2a-36d86a2d86f6.jpg?v=1716468032",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_AV1_3559b32b-6bda-45d2-8fe9-072934ca89ab.jpg?v=1716468035",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MW973FE-A_white_MW973_SW_COLOR_75ca1e43-9a6a-4715-b30d-4978c82bcf0a.png?v=1716468037"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_4d61b7e6-eea4-498b-8e2a-36d86a2d86f6.jpg?v=1716468032",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7446033563759,
+    "title": "Smart Folio for iPad Pro 11-inch (M4) - White",
+    "handle": "smart-folio-for-ipad-pro-11-inch-mw973fe-a",
+    "description": "<p>The Smart Folio for iPad Pro is thin and light, and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing or making FaceTime calls.</p>",
+    "published_at": "2024-05-09T08:05:13+08:00",
+    "created_at": "2024-05-08T10:57:15+08:00",
+    "vendor": "Apple",
+    "type": "Smart Folio",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 34900,
+    "price_min": 34900,
+    "price_max": 34900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 34900,
+    "compare_at_price_min": 34900,
+    "compare_at_price_max": 34900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41982994776175,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MW973FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Smart Folio for iPad Pro 11-inch (M4) - White",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 34900,
+        "weight": 0,
+        "compare_at_price": 34900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949438639",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_4d61b7e6-eea4-498b-8e2a-36d86a2d86f6.jpg?v=1716468032",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_AV1_3559b32b-6bda-45d2-8fe9-072934ca89ab.jpg?v=1716468035",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MW973FE-A_white_MW973_SW_COLOR_75ca1e43-9a6a-4715-b30d-4978c82bcf0a.png?v=1716468037"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_4d61b7e6-eea4-498b-8e2a-36d86a2d86f6.jpg?v=1716468032",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/smart-folio-for-ipad-pro-11-inch-mw973fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26465650573423,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_4d61b7e6-eea4-498b-8e2a-36d86a2d86f6.jpg?v=1716468032"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_4d61b7e6-eea4-498b-8e2a-36d86a2d86f6.jpg?v=1716468032",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465650671727,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_AV1_3559b32b-6bda-45d2-8fe9-072934ca89ab.jpg?v=1716468035"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-pro-11-inch-m4-white_MW973_AV1_3559b32b-6bda-45d2-8fe9-072934ca89ab.jpg?v=1716468035",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 26465650802799,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MW973FE-A_white_MW973_SW_COLOR_75ca1e43-9a6a-4715-b30d-4978c82bcf0a.png?v=1716468037"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MW973FE-A_white_MW973_SW_COLOR_75ca1e43-9a6a-4715-b30d-4978c82bcf0a.png?v=1716468037",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:06:10.199Z"
+}

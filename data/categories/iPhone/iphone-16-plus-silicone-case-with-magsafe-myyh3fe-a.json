@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640666079343,
+  "title": "iPhone 16 Plus Silicone Case with MagSafe - Lake Green",
+  "handle": "iphone-16-plus-silicone-case-with-magsafe-myyh3fe-a",
+  "url": "https://www.machines.com.my/products/iphone-16-plus-silicone-case-with-magsafe-myyh3fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-16-plus-silicone-case-with-magsafe-myyh3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Designed by Apple to complement iPhone 16 Plus, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16 Plus, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+  "published_at": "2024-09-11T10:25:21+08:00",
+  "created_at": "2024-09-10T21:35:25+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 20900,
+  "price_min": 20900,
+  "price_max": 20900,
+  "price_varies": false,
+  "compare_at_price": 20900,
+  "compare_at_price_min": 20900,
+  "compare_at_price_max": 20900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550879289455,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MYYH3FE/A",
+      "price": 20900,
+      "compare_at_price": 20900,
+      "available": false,
+      "barcode": "195949885235",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_a8d4d499-73a9-416d-8152-a2e0e022082f.png?v=1726224052",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV1_8976fc8d-a35b-4cd4-89a8-942f1952859e.png?v=1726224058",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV2_c4f26cd4-28c9-48a6-9d44-cc309de9f24c.png?v=1726224064",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV3_4a8d4c98-2208-482d-b1eb-272e00207598.png?v=1726224070",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MYYH3FE-A_lakegreen_iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_SW_COLOR_03d36d27-51ca-4c55-9009-5d802b47692a.png?v=1726224072"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_a8d4d499-73a9-416d-8152-a2e0e022082f.png?v=1726224052",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640666079343,
+    "title": "iPhone 16 Plus Silicone Case with MagSafe - Lake Green",
+    "handle": "iphone-16-plus-silicone-case-with-magsafe-myyh3fe-a",
+    "description": "<p>Designed by Apple to complement iPhone 16 Plus, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16 Plus, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+    "published_at": "2024-09-11T10:25:21+08:00",
+    "created_at": "2024-09-10T21:35:25+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 20900,
+    "price_min": 20900,
+    "price_max": 20900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 20900,
+    "compare_at_price_min": 20900,
+    "compare_at_price_max": 20900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550879289455,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MYYH3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 16 Plus Silicone Case with MagSafe - Lake Green",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 20900,
+        "weight": 0,
+        "compare_at_price": 20900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949885235",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_a8d4d499-73a9-416d-8152-a2e0e022082f.png?v=1726224052",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV1_8976fc8d-a35b-4cd4-89a8-942f1952859e.png?v=1726224058",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV2_c4f26cd4-28c9-48a6-9d44-cc309de9f24c.png?v=1726224064",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV3_4a8d4c98-2208-482d-b1eb-272e00207598.png?v=1726224070",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MYYH3FE-A_lakegreen_iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_SW_COLOR_03d36d27-51ca-4c55-9009-5d802b47692a.png?v=1726224072"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_a8d4d499-73a9-416d-8152-a2e0e022082f.png?v=1726224052",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-16-plus-silicone-case-with-magsafe-myyh3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099289387119,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_a8d4d499-73a9-416d-8152-a2e0e022082f.png?v=1726224052"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_a8d4d499-73a9-416d-8152-a2e0e022082f.png?v=1726224052",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099289682031,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV1_8976fc8d-a35b-4cd4-89a8-942f1952859e.png?v=1726224058"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV1_8976fc8d-a35b-4cd4-89a8-942f1952859e.png?v=1726224058",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099290075247,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV2_c4f26cd4-28c9-48a6-9d44-cc309de9f24c.png?v=1726224064"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV2_c4f26cd4-28c9-48a6-9d44-cc309de9f24c.png?v=1726224064",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099290140783,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV3_4a8d4c98-2208-482d-b1eb-272e00207598.png?v=1726224070"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_AV3_4a8d4c98-2208-482d-b1eb-272e00207598.png?v=1726224070",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099290304623,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYYH3FE-A_lakegreen_iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_SW_COLOR_03d36d27-51ca-4c55-9009-5d802b47692a.png?v=1726224072"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYYH3FE-A_lakegreen_iphone-16-plus-silicone-case-with-magsafe-lake-green_MYYH3_SW_COLOR_03d36d27-51ca-4c55-9009-5d802b47692a.png?v=1726224072",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 27099290533999,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/6a8279d5bda842b4aeff5f624062290d.thumbnail.0000000000.jpg?v=1726224110"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/6a8279d5bda842b4aeff5f624062290d/6a8279d5bda842b4aeff5f624062290d.SD-480p-1.5Mbps-34725825.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/6a8279d5bda842b4aeff5f624062290d/6a8279d5bda842b4aeff5f624062290d.HD-1080p-7.2Mbps-34725825.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/6a8279d5bda842b4aeff5f624062290d/6a8279d5bda842b4aeff5f624062290d.HD-720p-4.5Mbps-34725825.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/6a8279d5bda842b4aeff5f624062290d/6a8279d5bda842b4aeff5f624062290d.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:23.296Z"
+}

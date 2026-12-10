@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15666730958959,
+  "title": "14-inch MacBook Pro with PROLED XDR Display: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 1TB SSD - Silver",
+  "handle": "14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2g4zp-a",
+  "url": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2g4zp-a",
+  "api_url": "https://www.machines.com.my/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2g4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "MacBookProPROLED",
+    "Product Exclusion"
+  ],
+  "description": "<p><meta charset=\"utf-8\">The 14-inch MacBook Pro in Silver brings powerful performance and spectacular visuals together. Equipped with the Apple M5 Pro chip, 15-core CPU, 16-core GPU and 1TB SSD, it’s built for professional and creative workflows. Its PROLED XDR Display delivers stunning brightness, contrast and colour, while Touch lets you interact directly onscreen.</p>",
+  "published_at": "2026-10-29T02:07:29+08:00",
+  "created_at": "2026-10-29T01:29:11+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 1199900,
+  "price_min": 1199900,
+  "price_max": 1199900,
+  "price_varies": false,
+  "compare_at_price": 1199900,
+  "compare_at_price_min": 1199900,
+  "compare_at_price_max": 1199900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68044966461551,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJ2G4ZP/A",
+      "price": 1199900,
+      "compare_at_price": 1199900,
+      "available": false,
+      "barcode": "195951195544",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d.jpg?v=1793208553",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335094_m_jpeg_1_e4a4636c-674b-4e65-b359-993d14f5b281.jpg?v=1793208553",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335095_m_jpeg_1_4145d938-e714-4469-b3c1-524d54385a91.jpg?v=1793208554",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335096_m_jpeg_1_12d47a56-19dd-4f40-8ddd-feee4b89c577.jpg?v=1793208554",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335097_m_jpeg_1_7ac7241b-d031-41db-b14f-385cf3883433.jpg?v=1793208553",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335098_m_jpeg_1_f751dfe1-b048-44a4-855c-c5e9b55b6e6d.jpg?v=1793208555",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335099_m_jpeg_1_4df9c6f1-b822-4383-ab20-89a88eee6a6f.jpg?v=1793208554",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335100_m_jpeg_1_998704f7-d271-480c-8d86-bf0fc8df45a6.jpg?v=1793208553",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335101_m_jpeg_1_b075847f-fdda-4722-8f8f-72eed3498444.jpg?v=1793208554"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d.jpg?v=1793208553",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15666730958959,
+    "title": "14-inch MacBook Pro with PROLED XDR Display: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 1TB SSD - Silver",
+    "handle": "14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2g4zp-a",
+    "description": "<p><meta charset=\"utf-8\">The 14-inch MacBook Pro in Silver brings powerful performance and spectacular visuals together. Equipped with the Apple M5 Pro chip, 15-core CPU, 16-core GPU and 1TB SSD, it’s built for professional and creative workflows. Its PROLED XDR Display delivers stunning brightness, contrast and colour, while Touch lets you interact directly onscreen.</p>",
+    "published_at": "2026-10-29T02:07:29+08:00",
+    "created_at": "2026-10-29T01:29:11+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "MacBookProPROLED",
+      "Product Exclusion"
+    ],
+    "price": 1199900,
+    "price_min": 1199900,
+    "price_max": 1199900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 1199900,
+    "compare_at_price_min": 1199900,
+    "compare_at_price_max": 1199900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68044966461551,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJ2G4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "14-inch MacBook Pro with PROLED XDR Display: Apple M5 Pro chip with 15-core CPU and 16-core GPU, 1TB SSD - Silver",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1199900,
+        "weight": 0,
+        "compare_at_price": 1199900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951195544",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d.jpg?v=1793208553",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335094_m_jpeg_1_e4a4636c-674b-4e65-b359-993d14f5b281.jpg?v=1793208553",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335095_m_jpeg_1_4145d938-e714-4469-b3c1-524d54385a91.jpg?v=1793208554",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335096_m_jpeg_1_12d47a56-19dd-4f40-8ddd-feee4b89c577.jpg?v=1793208554",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335097_m_jpeg_1_7ac7241b-d031-41db-b14f-385cf3883433.jpg?v=1793208553",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335098_m_jpeg_1_f751dfe1-b048-44a4-855c-c5e9b55b6e6d.jpg?v=1793208555",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335099_m_jpeg_1_4df9c6f1-b822-4383-ab20-89a88eee6a6f.jpg?v=1793208554",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335100_m_jpeg_1_998704f7-d271-480c-8d86-bf0fc8df45a6.jpg?v=1793208553",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335101_m_jpeg_1_b075847f-fdda-4722-8f8f-72eed3498444.jpg?v=1793208554"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d.jpg?v=1793208553",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2g4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_1__MY-EN",
+        "id": 56294182813807,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d.jpg?v=1793208553"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335093_m_jpeg_1_7b574778-0a8d-4a7c-8c3b-4f6249c88e5d.jpg?v=1793208553",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_2__MY-EN",
+        "id": 56294182846575,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335094_m_jpeg_1_e4a4636c-674b-4e65-b359-993d14f5b281.jpg?v=1793208553"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335094_m_jpeg_1_e4a4636c-674b-4e65-b359-993d14f5b281.jpg?v=1793208553",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_3__MY-EN",
+        "id": 56294182879343,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335095_m_jpeg_1_4145d938-e714-4469-b3c1-524d54385a91.jpg?v=1793208554"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335095_m_jpeg_1_4145d938-e714-4469-b3c1-524d54385a91.jpg?v=1793208554",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_4__MY-EN",
+        "id": 56294182912111,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335096_m_jpeg_1_12d47a56-19dd-4f40-8ddd-feee4b89c577.jpg?v=1793208554"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335096_m_jpeg_1_12d47a56-19dd-4f40-8ddd-feee4b89c577.jpg?v=1793208554",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_5__MY-EN",
+        "id": 56294182944879,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335097_m_jpeg_1_7ac7241b-d031-41db-b14f-385cf3883433.jpg?v=1793208553"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335097_m_jpeg_1_7ac7241b-d031-41db-b14f-385cf3883433.jpg?v=1793208553",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_6__MY-EN",
+        "id": 56294182977647,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335098_m_jpeg_1_f751dfe1-b048-44a4-855c-c5e9b55b6e6d.jpg?v=1793208555"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335098_m_jpeg_1_f751dfe1-b048-44a4-855c-c5e9b55b6e6d.jpg?v=1793208555",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_7__MY-EN",
+        "id": 56294183010415,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335099_m_jpeg_1_4df9c6f1-b822-4383-ab20-89a88eee6a6f.jpg?v=1793208554"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335099_m_jpeg_1_4df9c6f1-b822-4383-ab20-89a88eee6a6f.jpg?v=1793208554",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_8__MY-EN",
+        "id": 56294183043183,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335100_m_jpeg_1_998704f7-d271-480c-8d86-bf0fc8df45a6.jpg?v=1793208553"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335100_m_jpeg_1_998704f7-d271-480c-8d86-bf0fc8df45a6.jpg?v=1793208553",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_14-in_M5_Pro_Silver_PDP_Image_Position_9__MY-EN",
+        "id": 56294183075951,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335101_m_jpeg_1_b075847f-fdda-4722-8f8f-72eed3498444.jpg?v=1793208554"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335101_m_jpeg_1_b075847f-fdda-4722-8f8f-72eed3498444.jpg?v=1793208554",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 56294184681583,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/c83d1cbe9c804d2fb64ec2af45519899.thumbnail.0000000000.jpg?v=1793208603"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 52000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c83d1cbe9c804d2fb64ec2af45519899/c83d1cbe9c804d2fb64ec2af45519899.SD-480p-1.5Mbps-99216414.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c83d1cbe9c804d2fb64ec2af45519899/c83d1cbe9c804d2fb64ec2af45519899.HD-1080p-7.2Mbps-99216414.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c83d1cbe9c804d2fb64ec2af45519899/c83d1cbe9c804d2fb64ec2af45519899.HD-720p-4.5Mbps-99216414.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/c83d1cbe9c804d2fb64ec2af45519899/c83d1cbe9c804d2fb64ec2af45519899.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:39:34.762Z"
+}

@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7746222784623,
+  "title": "iPhone 16e Silicone Case – Winter Blue",
+  "handle": "iphone-16e-silicone-case-md3q4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-16e-silicone-case-md3q4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-16e-silicone-case-md3q4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Designed by Apple to complement iPhone 16e, the Silicone Case is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+  "published_at": "2025-02-20T11:10:33+08:00",
+  "created_at": "2025-02-20T03:03:42+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 16900,
+  "price_min": 16900,
+  "price_max": 16900,
+  "price_varies": false,
+  "compare_at_price": 16900,
+  "compare_at_price_min": 16900,
+  "compare_at_price_max": 16900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42837659517039,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MD3Q4FE/A",
+      "price": 16900,
+      "compare_at_price": 16900,
+      "available": false,
+      "barcode": "195950217292",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/ab4fe081-bb55-50b2-9122-0fe489a5dc65_m_jpg_1.jpg?v=1739991824",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/6e308187-e681-5d5e-b23e-40d96129e668_m_jpg_1.jpg?v=1739991824",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/77b93fc0-ab93-5f95-ba9b-cda5b17edb90_m_jpg_1.jpg?v=1739991824"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/ab4fe081-bb55-50b2-9122-0fe489a5dc65_m_jpg_1.jpg?v=1739991824",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7746222784623,
+    "title": "iPhone 16e Silicone Case – Winter Blue",
+    "handle": "iphone-16e-silicone-case-md3q4fe-a",
+    "description": "<p>Designed by Apple to complement iPhone 16e, the Silicone Case is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+    "published_at": "2025-02-20T11:10:33+08:00",
+    "created_at": "2025-02-20T03:03:42+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 16900,
+    "price_min": 16900,
+    "price_max": 16900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 16900,
+    "compare_at_price_min": 16900,
+    "compare_at_price_max": 16900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42837659517039,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MD3Q4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 16e Silicone Case – Winter Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 16900,
+        "weight": 0,
+        "compare_at_price": 16900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950217292",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/ab4fe081-bb55-50b2-9122-0fe489a5dc65_m_jpg_1.jpg?v=1739991824",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/6e308187-e681-5d5e-b23e-40d96129e668_m_jpg_1.jpg?v=1739991824",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/77b93fc0-ab93-5f95-ba9b-cda5b17edb90_m_jpg_1.jpg?v=1739991824"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/ab4fe081-bb55-50b2-9122-0fe489a5dc65_m_jpg_1.jpg?v=1739991824",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-16e-silicone-case-md3q4fe-a",
+    "media": [
+      {
+        "alt": "iphone-16e-silicone-case-winter-blue_MD3Q4",
+        "id": 28493386776687,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/ab4fe081-bb55-50b2-9122-0fe489a5dc65_m_jpg_1.jpg?v=1739991824"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/ab4fe081-bb55-50b2-9122-0fe489a5dc65_m_jpg_1.jpg?v=1739991824",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-16e-silicone-case-winter-blue_MD3Q4_AV1",
+        "id": 28493386809455,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/6e308187-e681-5d5e-b23e-40d96129e668_m_jpg_1.jpg?v=1739991824"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/6e308187-e681-5d5e-b23e-40d96129e668_m_jpg_1.jpg?v=1739991824",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-16e-silicone-case-winter-blue_MD3Q4_AV2",
+        "id": 28493386842223,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/77b93fc0-ab93-5f95-ba9b-cda5b17edb90_m_jpg_1.jpg?v=1739991824"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/77b93fc0-ab93-5f95-ba9b-cda5b17edb90_m_jpg_1.jpg?v=1739991824",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:27.445Z"
+}

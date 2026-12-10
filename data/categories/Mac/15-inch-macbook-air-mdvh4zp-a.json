@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14914929393775,
+  "title": "15-inch MacBook Air: Apple M5 chip with 10-core CPU and 10-core GPU, 512GB SSD - Midnight",
+  "handle": "15-inch-macbook-air-mdvh4zp-a",
+  "url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvh4zp-a",
+  "api_url": "https://www.machines.com.my/products/15-inch-macbook-air-mdvh4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Machines December DDS",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-03-05T13:53:25+08:00",
+  "created_at": "2026-03-04T01:20:17+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 579900,
+  "price_min": 579900,
+  "price_max": 579900,
+  "price_varies": false,
+  "compare_at_price": 629900,
+  "compare_at_price_min": 629900,
+  "compare_at_price_max": 629900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52761801228399,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MDVH4ZP/A",
+      "price": 579900,
+      "compare_at_price": 629900,
+      "available": true,
+      "barcode": "195950697292",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08.jpg?v=1772558419",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250147_m_jpeg_1_ad0fdbe7-c1c9-42bd-a184-3591e43237cb.jpg?v=1772558419",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250148_m_jpeg_1_2aa0a5f0-6db7-4f86-a64f-a9f5986481e6.jpg?v=1772558419",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250149_m_jpeg_1_88aecd3c-8580-467c-80eb-a9249231dbf8.jpg?v=1772558419",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250150_m_jpeg_1_701b4187-ac39-47d1-8314-c8d64144dfe2.jpg?v=1772558419",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250151_m_jpeg_1_bac4b065-48e2-443d-9099-450caf02e609.jpg?v=1772558419",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250152_m_jpeg_1_7c10f4e6-521a-44dd-87bd-41c86d9a0ec8.jpg?v=1772558419",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250153_m_jpeg_1_b4d61e19-3bb9-47b5-aefb-a6b2f75ebc60.jpg?v=1772558419",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250154_m_jpeg_1_337ce1f9-823f-4f40-a405-fb26452d8260.jpg?v=1772558419"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08.jpg?v=1772558419",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14914929393775,
+    "title": "15-inch MacBook Air: Apple M5 chip with 10-core CPU and 10-core GPU, 512GB SSD - Midnight",
+    "handle": "15-inch-macbook-air-mdvh4zp-a",
+    "description": null,
+    "published_at": "2026-03-05T13:53:25+08:00",
+    "created_at": "2026-03-04T01:20:17+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Machines December DDS",
+      "Product Exclusion"
+    ],
+    "price": 579900,
+    "price_min": 579900,
+    "price_max": 579900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 629900,
+    "compare_at_price_min": 629900,
+    "compare_at_price_max": 629900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52761801228399,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MDVH4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "15-inch MacBook Air: Apple M5 chip with 10-core CPU and 10-core GPU, 512GB SSD - Midnight",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 579900,
+        "weight": 0,
+        "compare_at_price": 629900,
+        "inventory_quantity": 10,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950697292",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08.jpg?v=1772558419",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250147_m_jpeg_1_ad0fdbe7-c1c9-42bd-a184-3591e43237cb.jpg?v=1772558419",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250148_m_jpeg_1_2aa0a5f0-6db7-4f86-a64f-a9f5986481e6.jpg?v=1772558419",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250149_m_jpeg_1_88aecd3c-8580-467c-80eb-a9249231dbf8.jpg?v=1772558419",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250150_m_jpeg_1_701b4187-ac39-47d1-8314-c8d64144dfe2.jpg?v=1772558419",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250151_m_jpeg_1_bac4b065-48e2-443d-9099-450caf02e609.jpg?v=1772558419",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250152_m_jpeg_1_7c10f4e6-521a-44dd-87bd-41c86d9a0ec8.jpg?v=1772558419",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250153_m_jpeg_1_b4d61e19-3bb9-47b5-aefb-a6b2f75ebc60.jpg?v=1772558419",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250154_m_jpeg_1_337ce1f9-823f-4f40-a405-fb26452d8260.jpg?v=1772558419"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08.jpg?v=1772558419",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/15-inch-macbook-air-mdvh4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_1__MY-EN",
+        "id": 52760576884847,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250146_m_jpeg_1_79935822-6f0b-4b1e-936a-bc151a0c0d08.jpg?v=1772558419",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_2__MY-EN",
+        "id": 52760576917615,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250147_m_jpeg_1_ad0fdbe7-c1c9-42bd-a184-3591e43237cb.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250147_m_jpeg_1_ad0fdbe7-c1c9-42bd-a184-3591e43237cb.jpg?v=1772558419",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_3__MY-EN",
+        "id": 52760576950383,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250148_m_jpeg_1_2aa0a5f0-6db7-4f86-a64f-a9f5986481e6.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250148_m_jpeg_1_2aa0a5f0-6db7-4f86-a64f-a9f5986481e6.jpg?v=1772558419",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_4__MY-EN",
+        "id": 52760576983151,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250149_m_jpeg_1_88aecd3c-8580-467c-80eb-a9249231dbf8.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250149_m_jpeg_1_88aecd3c-8580-467c-80eb-a9249231dbf8.jpg?v=1772558419",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_5__MY-EN",
+        "id": 52760577015919,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250150_m_jpeg_1_701b4187-ac39-47d1-8314-c8d64144dfe2.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250150_m_jpeg_1_701b4187-ac39-47d1-8314-c8d64144dfe2.jpg?v=1772558419",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_6__MY-EN",
+        "id": 52760577048687,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250151_m_jpeg_1_bac4b065-48e2-443d-9099-450caf02e609.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250151_m_jpeg_1_bac4b065-48e2-443d-9099-450caf02e609.jpg?v=1772558419",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_7__MY-EN",
+        "id": 52760577081455,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250152_m_jpeg_1_7c10f4e6-521a-44dd-87bd-41c86d9a0ec8.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250152_m_jpeg_1_7c10f4e6-521a-44dd-87bd-41c86d9a0ec8.jpg?v=1772558419",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_8__MY-EN",
+        "id": 52760577114223,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250153_m_jpeg_1_b4d61e19-3bb9-47b5-aefb-a6b2f75ebc60.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250153_m_jpeg_1_b4d61e19-3bb9-47b5-aefb-a6b2f75ebc60.jpg?v=1772558419",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_15-in_M5_Midnight_PDP_Image_Position_9__MY-EN",
+        "id": 52760577146991,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250154_m_jpeg_1_337ce1f9-823f-4f40-a405-fb26452d8260.jpg?v=1772558419"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250154_m_jpeg_1_337ce1f9-823f-4f40-a405-fb26452d8260.jpg?v=1772558419",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:26:20.340Z"
+}

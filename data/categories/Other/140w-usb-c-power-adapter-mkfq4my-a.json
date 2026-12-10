@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15666724798575,
+  "title": "140W USB-C Power Adapter",
+  "handle": "140w-usb-c-power-adapter-mkfq4my-a",
+  "url": "https://www.machines.com.my/products/140w-usb-c-power-adapter-mkfq4my-a",
+  "api_url": "https://www.machines.com.my/products/140w-usb-c-power-adapter-mkfq4my-a.js",
+  "vendor": "Apple",
+  "product_type": "Power Adapter",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "The 140W USB-C Power Adapter offers quick, efficient charging at home, in the office or on the go. It’s compatible with numerous USB-C devices and charging cables. Apple recommends pairing it with a 16-inch MacBook Pro (2021 or later) using a USB-C to MagSafe 3 Cable or USB‑C Charge Cable to take advantage of fast charging, for up to a 50 per cent charge in around 30 minutes.* Charging cable sold separately.",
+  "published_at": "2026-10-30T09:51:22+08:00",
+  "created_at": "2026-10-29T01:27:49+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 39900,
+  "price_min": 39900,
+  "price_max": 39900,
+  "price_varies": false,
+  "compare_at_price": 39900,
+  "compare_at_price_min": 39900,
+  "compare_at_price_max": 39900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68044958826607,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKFQ4MY/A",
+      "price": 39900,
+      "compare_at_price": 39900,
+      "available": false,
+      "barcode": "195951395685",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320690_m_jpeg_1.jpg?v=1793208472",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320689_m_jpeg_1.jpg?v=1793208471",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-102416_d___resized_4000_4000_png_0.png?v=1793208472"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320690_m_jpeg_1.jpg?v=1793208472",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15666724798575,
+    "title": "140W USB-C Power Adapter",
+    "handle": "140w-usb-c-power-adapter-mkfq4my-a",
+    "description": "The 140W USB-C Power Adapter offers quick, efficient charging at home, in the office or on the go. It’s compatible with numerous USB-C devices and charging cables. Apple recommends pairing it with a 16-inch MacBook Pro (2021 or later) using a USB-C to MagSafe 3 Cable or USB‑C Charge Cable to take advantage of fast charging, for up to a 50 per cent charge in around 30 minutes.* Charging cable sold separately.",
+    "published_at": "2026-10-30T09:51:22+08:00",
+    "created_at": "2026-10-29T01:27:49+08:00",
+    "vendor": "Apple",
+    "type": "Power Adapter",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 39900,
+    "price_min": 39900,
+    "price_max": 39900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 39900,
+    "compare_at_price_min": 39900,
+    "compare_at_price_max": 39900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68044958826607,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKFQ4MY/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "140W USB-C Power Adapter",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 39900,
+        "weight": 0,
+        "compare_at_price": 39900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951395685",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320690_m_jpeg_1.jpg?v=1793208472",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320689_m_jpeg_1.jpg?v=1793208471",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-102416_d___resized_4000_4000_png_0.png?v=1793208472"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320690_m_jpeg_1.jpg?v=1793208472",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/140w-usb-c-power-adapter-mkfq4my-a",
+    "media": [
+      {
+        "alt": "140w-power-adapter_MKFQ4_GEO_GB",
+        "id": 56294147063919,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320690_m_jpeg_1.jpg?v=1793208472"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320690_m_jpeg_1.jpg?v=1793208472",
+        "width": 4000
+      },
+      {
+        "alt": "140w-power-adapter_MKFQ4_AV1_GEO_GB",
+        "id": 56294147096687,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320689_m_jpeg_1.jpg?v=1793208471"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320689_m_jpeg_1.jpg?v=1793208471",
+        "width": 4000
+      },
+      {
+        "alt": "MLYU3_AV2_GEO_GB",
+        "id": 56294147129455,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 0.974,
+          "height": 4000,
+          "width": 3897,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-102416_d___resized_4000_4000_png_0.png?v=1793208472"
+        },
+        "aspect_ratio": 0.974,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-102416_d___resized_4000_4000_png_0.png?v=1793208472",
+        "width": 3897
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:39:23.183Z"
+}

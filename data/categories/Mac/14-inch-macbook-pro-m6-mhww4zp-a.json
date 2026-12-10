@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15659797479535,
+  "title": "14-inch MacBook Pro: Apple M6 chip with 12-core CPU and 12-core GPU, 1TB SSD - Silver",
+  "handle": "14-inch-macbook-pro-m6-mhww4zp-a",
+  "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhww4zp-a",
+  "api_url": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhww4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "MacBookProM6",
+    "Product Exclusion"
+  ],
+  "description": "<p><meta charset=\"utf-8\">Discover incredible performance with the 14-inch MacBook Pro in Silver. Powered by the Apple M6 chip with a 12-core CPU and 12-core GPU, it combines 1TB of ultrafast SSD storage with powerful on-device AI, all-day battery life and a breathtaking Liquid Retina XDR display.</p>",
+  "published_at": "2026-10-27T21:58:15+08:00",
+  "created_at": "2026-10-27T21:24:10+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 829900,
+  "price_min": 829900,
+  "price_max": 829900,
+  "price_varies": false,
+  "compare_at_price": 829900,
+  "compare_at_price_min": 829900,
+  "compare_at_price_max": 829900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68027229339759,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHWW4ZP/A",
+      "price": 829900,
+      "compare_at_price": 829900,
+      "available": true,
+      "barcode": "195951081915",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335685_m_jpeg_1.jpg?v=1793107452",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335686_m_jpeg_1.jpg?v=1793107452",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335687_m_jpeg_1.jpg?v=1793107452",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335688_m_jpeg_1.jpg?v=1793107453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335689_m_jpeg_1.jpg?v=1793107452",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335690_m_jpeg_1.jpg?v=1793107453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335691_m_jpeg_1.jpg?v=1793107453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335692_m_jpeg_1.jpg?v=1793107452",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335693_m_jpeg_1.jpg?v=1793107452"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335685_m_jpeg_1.jpg?v=1793107452",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15659797479535,
+    "title": "14-inch MacBook Pro: Apple M6 chip with 12-core CPU and 12-core GPU, 1TB SSD - Silver",
+    "handle": "14-inch-macbook-pro-m6-mhww4zp-a",
+    "description": "<p><meta charset=\"utf-8\">Discover incredible performance with the 14-inch MacBook Pro in Silver. Powered by the Apple M6 chip with a 12-core CPU and 12-core GPU, it combines 1TB of ultrafast SSD storage with powerful on-device AI, all-day battery life and a breathtaking Liquid Retina XDR display.</p>",
+    "published_at": "2026-10-27T21:58:15+08:00",
+    "created_at": "2026-10-27T21:24:10+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "MacBookProM6",
+      "Product Exclusion"
+    ],
+    "price": 829900,
+    "price_min": 829900,
+    "price_max": 829900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 829900,
+    "compare_at_price_min": 829900,
+    "compare_at_price_max": 829900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68027229339759,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHWW4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "14-inch MacBook Pro: Apple M6 chip with 12-core CPU and 12-core GPU, 1TB SSD - Silver",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 829900,
+        "weight": 0,
+        "compare_at_price": 829900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951081915",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335685_m_jpeg_1.jpg?v=1793107452",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335686_m_jpeg_1.jpg?v=1793107452",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335687_m_jpeg_1.jpg?v=1793107452",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335688_m_jpeg_1.jpg?v=1793107453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335689_m_jpeg_1.jpg?v=1793107452",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335690_m_jpeg_1.jpg?v=1793107453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335691_m_jpeg_1.jpg?v=1793107453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335692_m_jpeg_1.jpg?v=1793107452",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335693_m_jpeg_1.jpg?v=1793107452"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335685_m_jpeg_1.jpg?v=1793107452",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/14-inch-macbook-pro-m6-mhww4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_1__en-MY",
+        "id": 56264022425711,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335685_m_jpeg_1.jpg?v=1793107452"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335685_m_jpeg_1.jpg?v=1793107452",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_2__en-MY",
+        "id": 56264022458479,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335686_m_jpeg_1.jpg?v=1793107452"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335686_m_jpeg_1.jpg?v=1793107452",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_3__en-MY",
+        "id": 56264022491247,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335687_m_jpeg_1.jpg?v=1793107452"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335687_m_jpeg_1.jpg?v=1793107452",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_4__en-MY",
+        "id": 56264022524015,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335688_m_jpeg_1.jpg?v=1793107453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335688_m_jpeg_1.jpg?v=1793107453",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_5__en-MY",
+        "id": 56264022556783,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335689_m_jpeg_1.jpg?v=1793107452"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335689_m_jpeg_1.jpg?v=1793107452",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_6__en-MY",
+        "id": 56264022589551,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335690_m_jpeg_1.jpg?v=1793107453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335690_m_jpeg_1.jpg?v=1793107453",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_7__en-MY",
+        "id": 56264022622319,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335691_m_jpeg_1.jpg?v=1793107453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335691_m_jpeg_1.jpg?v=1793107453",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_8__en-MY",
+        "id": 56264022655087,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335692_m_jpeg_1.jpg?v=1793107452"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335692_m_jpeg_1.jpg?v=1793107452",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Silver_PDP_Image_Position_9__en-MY",
+        "id": 56264022687855,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335693_m_jpeg_1.jpg?v=1793107452"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335693_m_jpeg_1.jpg?v=1793107452",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 56264024588399,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/d52ba330d29d48f7a3f1b9e75bb26793.thumbnail.0000000000.jpg?v=1793107508"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 43000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d52ba330d29d48f7a3f1b9e75bb26793/d52ba330d29d48f7a3f1b9e75bb26793.SD-480p-1.5Mbps-99058666.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d52ba330d29d48f7a3f1b9e75bb26793/d52ba330d29d48f7a3f1b9e75bb26793.HD-1080p-7.2Mbps-99058666.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d52ba330d29d48f7a3f1b9e75bb26793/d52ba330d29d48f7a3f1b9e75bb26793.HD-720p-4.5Mbps-99058666.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/d52ba330d29d48f7a3f1b9e75bb26793/d52ba330d29d48f7a3f1b9e75bb26793.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:38:50.961Z"
+}

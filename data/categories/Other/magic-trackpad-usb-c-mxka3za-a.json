@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7680586088559,
+  "title": "Magic Trackpad - Black Multi-Touch Surface",
+  "handle": "magic-trackpad-usb-c-mxka3za-a",
+  "url": "https://www.machines.com.my/products/magic-trackpad-usb-c-mxka3za-a",
+  "api_url": "https://www.machines.com.my/products/magic-trackpad-usb-c-mxka3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Magic Trackpad",
+  "tags": [
+    "8.8 DDS Voucher",
+    "campaign voucher",
+    "cansdd"
+  ],
+  "description": "<p>Magic Trackpad is wireless and rechargeable, and it includes the full range of Multi-Touch gestures and Force Touch technology. Sensors underneath the trackpad surface detect subtle differences in the amount of pressure you apply, bringing more functionality to your fingertips and enabling a deeper connection to your content. It features a large edge-to-edge glass surface area, making scrolling and swiping through your favourite content more productive and comfortable than ever. Magic Trackpad pairs automatically with your Mac, so you can get to work straightaway. The rechargeable battery will power it for about a month or more between charges. It includes a woven USB‑C Charge Cable that lets you pair and charge by connecting to a USB‑C port on your Mac.</p>",
+  "published_at": "2025-05-13T15:50:50+08:00",
+  "created_at": "2024-10-31T03:46:47+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 59900,
+  "price_min": 59900,
+  "price_max": 59900,
+  "price_varies": false,
+  "compare_at_price": 59900,
+  "compare_at_price_min": 59900,
+  "compare_at_price_max": 59900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42640183918703,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXKA3ZA/A",
+      "price": 59900,
+      "compare_at_price": 59900,
+      "available": true,
+      "barcode": "195949654497",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-trackpad-black-multi-touch-surface_MXKA3.jpg?v=1730317609",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MXKA3ZA-A_blackmulti-touchsurface_MXKA3_SW_COLOR.png?v=1730317611"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-trackpad-black-multi-touch-surface_MXKA3.jpg?v=1730317609",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7680586088559,
+    "title": "Magic Trackpad - Black Multi-Touch Surface",
+    "handle": "magic-trackpad-usb-c-mxka3za-a",
+    "description": "<p>Magic Trackpad is wireless and rechargeable, and it includes the full range of Multi-Touch gestures and Force Touch technology. Sensors underneath the trackpad surface detect subtle differences in the amount of pressure you apply, bringing more functionality to your fingertips and enabling a deeper connection to your content. It features a large edge-to-edge glass surface area, making scrolling and swiping through your favourite content more productive and comfortable than ever. Magic Trackpad pairs automatically with your Mac, so you can get to work straightaway. The rechargeable battery will power it for about a month or more between charges. It includes a woven USB‑C Charge Cable that lets you pair and charge by connecting to a USB‑C port on your Mac.</p>",
+    "published_at": "2025-05-13T15:50:50+08:00",
+    "created_at": "2024-10-31T03:46:47+08:00",
+    "vendor": "Apple",
+    "type": "Magic Trackpad",
+    "tags": [
+      "8.8 DDS Voucher",
+      "campaign voucher",
+      "cansdd"
+    ],
+    "price": 59900,
+    "price_min": 59900,
+    "price_max": 59900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 59900,
+    "compare_at_price_min": 59900,
+    "compare_at_price_max": 59900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42640183918703,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXKA3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Magic Trackpad - Black Multi-Touch Surface",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 59900,
+        "weight": 0,
+        "compare_at_price": 59900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949654497",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-trackpad-black-multi-touch-surface_MXKA3.jpg?v=1730317609",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MXKA3ZA-A_blackmulti-touchsurface_MXKA3_SW_COLOR.png?v=1730317611"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-trackpad-black-multi-touch-surface_MXKA3.jpg?v=1730317609",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magic-trackpad-usb-c-mxka3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27356841902191,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-trackpad-black-multi-touch-surface_MXKA3.jpg?v=1730317609"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-trackpad-black-multi-touch-surface_MXKA3.jpg?v=1730317609",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27356842262639,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXKA3ZA-A_blackmulti-touchsurface_MXKA3_SW_COLOR.png?v=1730317611"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXKA3ZA-A_blackmulti-touchsurface_MXKA3_SW_COLOR.png?v=1730317611",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:06.927Z"
+}

@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511109763183,
+  "title": "iPhone 18 Pro Max TechWoven Case with MagSafe – Black",
+  "handle": "iphone-18-pro-max-techwoven-case-with-magsafe-mkdt4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-18-pro-max-techwoven-case-with-magsafe-mkdt4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-18-pro-max-techwoven-case-with-magsafe-mkdt4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "Designed by Apple, the TechWoven Case with MagSafe offers beautiful personalisation and protection for your iPhone 18 Pro Max. This case is made from a custom technical woven fabric, made from 100 per cent recycled polyester. Multiple coloured yarns are woven together on a Jacquard loom, creating a dimensional texture with a rich depth of colour. The sides of the case are coated with lightly textured TPU for a better grip. The refined anodised aluminium buttons provide precise and responsive feedback. Featuring two connection points, this case can securely attach to the Wrist Strap or Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. With built-in magnets that align perfectly with iPhone 18 Pro Max, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2 25W or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+  "published_at": "2026-09-10T07:06:30+08:00",
+  "created_at": "2026-09-10T03:50:32+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 20900,
+  "price_min": 20900,
+  "price_max": 20900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260407631983,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKDT4FE/A",
+      "price": 20900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195951381831",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320026_m_jpeg_1.jpg?v=1788983435",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320023_m_jpeg_1.jpg?v=1788983434",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320024_m_jpeg_1.jpg?v=1788983435",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320025_m_jpeg_1.jpg?v=1788983435"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320026_m_jpeg_1.jpg?v=1788983435",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511109763183,
+    "title": "iPhone 18 Pro Max TechWoven Case with MagSafe – Black",
+    "handle": "iphone-18-pro-max-techwoven-case-with-magsafe-mkdt4fe-a",
+    "description": "Designed by Apple, the TechWoven Case with MagSafe offers beautiful personalisation and protection for your iPhone 18 Pro Max. This case is made from a custom technical woven fabric, made from 100 per cent recycled polyester. Multiple coloured yarns are woven together on a Jacquard loom, creating a dimensional texture with a rich depth of colour. The sides of the case are coated with lightly textured TPU for a better grip. The refined anodised aluminium buttons provide precise and responsive feedback. Featuring two connection points, this case can securely attach to the Wrist Strap or Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. With built-in magnets that align perfectly with iPhone 18 Pro Max, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2 25W or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+    "published_at": "2026-09-10T07:06:30+08:00",
+    "created_at": "2026-09-10T03:50:32+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 20900,
+    "price_min": 20900,
+    "price_max": 20900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260407631983,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKDT4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 18 Pro Max TechWoven Case with MagSafe – Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 20900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951381831",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320026_m_jpeg_1.jpg?v=1788983435",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320023_m_jpeg_1.jpg?v=1788983434",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320024_m_jpeg_1.jpg?v=1788983435",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320025_m_jpeg_1.jpg?v=1788983435"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320026_m_jpeg_1.jpg?v=1788983435",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-18-pro-max-techwoven-case-with-magsafe-mkdt4fe-a",
+    "media": [
+      {
+        "alt": "iphone-18-pro-max-techwoven-case-with-magsafe--black_MKDT4",
+        "id": 55506254823535,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320026_m_jpeg_1.jpg?v=1788983435"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320026_m_jpeg_1.jpg?v=1788983435",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-max-techwoven-case-with-magsafe--black_MKDT4_AV1",
+        "id": 55506254856303,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320023_m_jpeg_1.jpg?v=1788983434"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320023_m_jpeg_1.jpg?v=1788983434",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-max-techwoven-case-with-magsafe--black_MKDT4_AV2",
+        "id": 55506254889071,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320024_m_jpeg_1.jpg?v=1788983435"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320024_m_jpeg_1.jpg?v=1788983435",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-max-techwoven-case-with-magsafe--black_MKDT4_AV3",
+        "id": 55506254921839,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320025_m_jpeg_1.jpg?v=1788983435"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320025_m_jpeg_1.jpg?v=1788983435",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:33:36.012Z"
+}

@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511111467119,
+  "title": "iPhone 18 Pro 2TB Glacier",
+  "handle": "iphone-18-pro-mjt64x-a",
+  "url": "https://www.machines.com.my/products/iphone-18-pro-mjt64x-a",
+  "api_url": "https://www.machines.com.my/products/iphone-18-pro-mjt64x-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "iP18P",
+    "iPhone-18-Pro",
+    "npisdd",
+    "Product Exclusion"
+  ],
+  "description": "iPhone 18 Pro. 6.3-inch ProMotion display, 48MP Fusion Main camera with variable aperture, big leap in battery life and A20 Pro chip.",
+  "published_at": "2026-09-10T04:24:09+08:00",
+  "created_at": "2026-09-10T03:52:15+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 1149900,
+  "price_min": 1149900,
+  "price_max": 1149900,
+  "price_varies": false,
+  "compare_at_price": 1149900,
+  "compare_at_price_min": 1149900,
+  "compare_at_price_max": 1149900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260410876015,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJT64X/A",
+      "price": 1149900,
+      "compare_at_price": 1149900,
+      "available": true,
+      "barcode": "195951417417",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443981_m_jpeg_1.jpg?v=1788983538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443982_m_jpeg_1.jpg?v=1788983539",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443983_m_jpeg_1.jpg?v=1788983538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443984_m_jpeg_1.jpg?v=1788983538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443985_m_jpeg_1.jpg?v=1788983538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443986_m_jpeg_1.jpg?v=1788983539",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443987_m_jpeg_1.jpg?v=1788983538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443988_m_jpeg_1.jpg?v=1788983538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443989_m_jpeg_1.jpg?v=1788983538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443990_m_jpeg_1.jpg?v=1788983538",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443991_m_jpeg_1.jpg?v=1788983538"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443981_m_jpeg_1.jpg?v=1788983538",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511111467119,
+    "title": "iPhone 18 Pro 2TB Glacier",
+    "handle": "iphone-18-pro-mjt64x-a",
+    "description": "iPhone 18 Pro. 6.3-inch ProMotion display, 48MP Fusion Main camera with variable aperture, big leap in battery life and A20 Pro chip.",
+    "published_at": "2026-09-10T04:24:09+08:00",
+    "created_at": "2026-09-10T03:52:15+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "iP18P",
+      "iPhone-18-Pro",
+      "npisdd",
+      "Product Exclusion"
+    ],
+    "price": 1149900,
+    "price_min": 1149900,
+    "price_max": 1149900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 1149900,
+    "compare_at_price_min": 1149900,
+    "compare_at_price_max": 1149900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260410876015,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJT64X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 18 Pro 2TB Glacier",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1149900,
+        "weight": 0,
+        "compare_at_price": 1149900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951417417",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443981_m_jpeg_1.jpg?v=1788983538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443982_m_jpeg_1.jpg?v=1788983539",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443983_m_jpeg_1.jpg?v=1788983538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443984_m_jpeg_1.jpg?v=1788983538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443985_m_jpeg_1.jpg?v=1788983538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443986_m_jpeg_1.jpg?v=1788983539",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443987_m_jpeg_1.jpg?v=1788983538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443988_m_jpeg_1.jpg?v=1788983538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443989_m_jpeg_1.jpg?v=1788983538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443990_m_jpeg_1.jpg?v=1788983538",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443991_m_jpeg_1.jpg?v=1788983538"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443981_m_jpeg_1.jpg?v=1788983538",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-18-pro-mjt64x-a",
+    "media": [
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_1__en-MY",
+        "id": 55506268422255,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443981_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443981_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_1b__en-MY",
+        "id": 55506268455023,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443982_m_jpeg_1.jpg?v=1788983539"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443982_m_jpeg_1.jpg?v=1788983539",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_2__en-MY",
+        "id": 55506268487791,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443983_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443983_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_3__en-MY",
+        "id": 55506268520559,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443984_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443984_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_4__en-MY",
+        "id": 55506268553327,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443985_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443985_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_5__en-MY",
+        "id": 55506268586095,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443986_m_jpeg_1.jpg?v=1788983539"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443986_m_jpeg_1.jpg?v=1788983539",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_6__en-MY",
+        "id": 55506268618863,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443987_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443987_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_7__en-MY",
+        "id": 55506268651631,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443988_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443988_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_8__en-MY",
+        "id": 55506268684399,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443989_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443989_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_9__en-MY",
+        "id": 55506268717167,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443990_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443990_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Glacier_PDP_Image_Position_10__en-MY",
+        "id": 55506268749935,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443991_m_jpeg_1.jpg?v=1788983538"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443991_m_jpeg_1.jpg?v=1788983538",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55543201136751,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/708e1c970961406aa27ac61c7febeaaa.thumbnail.0000000000.jpg?v=1789272727"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 45000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.SD-480p-1.5Mbps-94251482.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.HD-1080p-7.2Mbps-94251482.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.HD-720p-4.5Mbps-94251482.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:33:59.160Z"
+}

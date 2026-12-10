@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511121854575,
+  "title": "AirTag FineWoven Key Ring – Burgundy",
+  "handle": "airtag-finewoven-key-ring-mkg04fe-a",
+  "url": "https://www.machines.com.my/products/airtag-finewoven-key-ring-mkg04fe-a",
+  "api_url": "https://www.machines.com.my/products/airtag-finewoven-key-ring-mkg04fe-a.js",
+  "vendor": "Apple",
+  "product_type": "AirTag Key Ring",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "The FineWoven key ring is thoughtfully crafted from innovative materials. The stainless steel is as striking as it is strong, while the durable micro-twill has a suede-like feel and is made from 68 per cent post-consumer recycled content, significantly reducing carbon emissions compared to leather. And it fits snugly over your AirTag, so you never have to worry about it falling out. AirTag is sold separately.",
+  "published_at": "2026-09-10T07:59:38+08:00",
+  "created_at": "2026-09-10T04:00:40+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 17900,
+  "compare_at_price_min": 17900,
+  "compare_at_price_max": 17900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260436861039,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKG04FE/A",
+      "price": 15900,
+      "compare_at_price": 17900,
+      "available": true,
+      "barcode": "195951382234",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355203_m_jpeg_1.jpg?v=1788984043",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355202_m_jpeg_1.jpg?v=1788984043"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355203_m_jpeg_1.jpg?v=1788984043",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511121854575,
+    "title": "AirTag FineWoven Key Ring – Burgundy",
+    "handle": "airtag-finewoven-key-ring-mkg04fe-a",
+    "description": "The FineWoven key ring is thoughtfully crafted from innovative materials. The stainless steel is as striking as it is strong, while the durable micro-twill has a suede-like feel and is made from 68 per cent post-consumer recycled content, significantly reducing carbon emissions compared to leather. And it fits snugly over your AirTag, so you never have to worry about it falling out. AirTag is sold separately.",
+    "published_at": "2026-09-10T07:59:38+08:00",
+    "created_at": "2026-09-10T04:00:40+08:00",
+    "vendor": "Apple",
+    "type": "AirTag Key Ring",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 17900,
+    "compare_at_price_min": 17900,
+    "compare_at_price_max": 17900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260436861039,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKG04FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirTag FineWoven Key Ring – Burgundy",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 17900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951382234",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355203_m_jpeg_1.jpg?v=1788984043",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355202_m_jpeg_1.jpg?v=1788984043"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355203_m_jpeg_1.jpg?v=1788984043",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airtag-finewoven-key-ring-mkg04fe-a",
+    "media": [
+      {
+        "alt": "airtag-finewoven-key-ring--burgundy_MKG04",
+        "id": 55506330124399,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355203_m_jpeg_1.jpg?v=1788984043"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355203_m_jpeg_1.jpg?v=1788984043",
+        "width": 4000
+      },
+      {
+        "alt": "airtag-finewoven-key-ring--burgundy_MKG04_AV1",
+        "id": 55506330157167,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355202_m_jpeg_1.jpg?v=1788984043"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21355202_m_jpeg_1.jpg?v=1788984043",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:36:54.082Z"
+}

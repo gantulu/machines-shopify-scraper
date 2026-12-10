@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7221556871279,
+  "title": "AppleCare+ for iPad 10.2 inch (2 year plan)",
+  "handle": "applecare-for-ipad-10-2-inch-2-year-plan",
+  "url": "https://www.machines.com.my/products/applecare-for-ipad-10-2-inch-2-year-plan",
+  "api_url": "https://www.machines.com.my/products/applecare-for-ipad-10-2-inch-2-year-plan.js",
+  "vendor": "Apple QA",
+  "product_type": "AppleCare",
+  "tags": [
+    "apple_care",
+    "apple_care_care+",
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion",
+    "spo-disabled",
+    "spo-notify-me-disable"
+  ],
+  "description": "<!---->",
+  "published_at": "2025-03-19T10:57:50+08:00",
+  "created_at": "2024-01-24T15:57:45+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 32900,
+  "price_min": 32900,
+  "price_max": 32900,
+  "price_varies": false,
+  "compare_at_price": 32900,
+  "compare_at_price_min": 32900,
+  "compare_at_price_max": 32900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41378551824495,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "S8398ZX/A",
+      "price": 32900,
+      "compare_at_price": 32900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 18,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": false,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_8ff81307-bf90-44ba-acef-7d6dd7425b6d.png?v=1742352959"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_8ff81307-bf90-44ba-acef-7d6dd7425b6d.png?v=1742352959",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7221556871279,
+    "title": "AppleCare+ for iPad 10.2 inch (2 year plan)",
+    "handle": "applecare-for-ipad-10-2-inch-2-year-plan",
+    "description": "<!---->",
+    "published_at": "2025-03-19T10:57:50+08:00",
+    "created_at": "2024-01-24T15:57:45+08:00",
+    "vendor": "Apple QA",
+    "type": "AppleCare",
+    "tags": [
+      "apple_care",
+      "apple_care_care+",
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion",
+      "spo-disabled",
+      "spo-notify-me-disable"
+    ],
+    "price": 32900,
+    "price_min": 32900,
+    "price_max": 32900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 32900,
+    "compare_at_price_min": 32900,
+    "compare_at_price_max": 32900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41378551824495,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "S8398ZX/A",
+        "requires_shipping": false,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AppleCare+ for iPad 10.2 inch (2 year plan)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 32900,
+        "weight": 18,
+        "compare_at_price": 32900,
+        "inventory_quantity": 30,
+        "inventory_management": null,
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_8ff81307-bf90-44ba-acef-7d6dd7425b6d.png?v=1742352959"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_8ff81307-bf90-44ba-acef-7d6dd7425b6d.png?v=1742352959",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/applecare-for-ipad-10-2-inch-2-year-plan",
+    "media": [
+      {
+        "alt": null,
+        "id": 25586722537583,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 110,
+          "width": 110,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_8ff81307-bf90-44ba-acef-7d6dd7425b6d.png?v=1742352959"
+        },
+        "aspect_ratio": 1,
+        "height": 110,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_8ff81307-bf90-44ba-acef-7d6dd7425b6d.png?v=1742352959",
+        "width": 110
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:43.356Z"
+}

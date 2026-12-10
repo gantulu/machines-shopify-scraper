@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14916595089519,
+  "title": "13-inch MacBook Neo: Apple A18 Pro chip with 6‑core CPU and 5‑core GPU, Magic Keyboard, 256GB SSD - Silver",
+  "handle": "13-inch-macbook-neo-mhfa4zp-a",
+  "url": "https://www.machines.com.my/products/13-inch-macbook-neo-mhfa4zp-a",
+  "api_url": "https://www.machines.com.my/products/13-inch-macbook-neo-mhfa4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-03-05T11:21:17+08:00",
+  "created_at": "2026-03-04T23:19:14+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 299900,
+  "price_min": 299900,
+  "price_max": 299900,
+  "price_varies": false,
+  "compare_at_price": 299900,
+  "compare_at_price_min": 299900,
+  "compare_at_price_max": 299900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52764622127215,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHFA4ZP/A",
+      "price": 299900,
+      "compare_at_price": 299900,
+      "available": true,
+      "barcode": "195950851076",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298227_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298229_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298231_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298233_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298235_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298237_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298239_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298241_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298243_m_jpeg_1.jpg?v=1772637557",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298245_m_jpeg_1.jpg?v=1772637557"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298227_m_jpeg_1.jpg?v=1772637557",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14916595089519,
+    "title": "13-inch MacBook Neo: Apple A18 Pro chip with 6‑core CPU and 5‑core GPU, Magic Keyboard, 256GB SSD - Silver",
+    "handle": "13-inch-macbook-neo-mhfa4zp-a",
+    "description": null,
+    "published_at": "2026-03-05T11:21:17+08:00",
+    "created_at": "2026-03-04T23:19:14+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 299900,
+    "price_min": 299900,
+    "price_max": 299900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 299900,
+    "compare_at_price_min": 299900,
+    "compare_at_price_max": 299900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52764622127215,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHFA4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "13-inch MacBook Neo: Apple A18 Pro chip with 6‑core CPU and 5‑core GPU, Magic Keyboard, 256GB SSD - Silver",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 299900,
+        "weight": 0,
+        "compare_at_price": 299900,
+        "inventory_quantity": 22,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950851076",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298227_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298229_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298231_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298233_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298235_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298237_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298239_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298241_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298243_m_jpeg_1.jpg?v=1772637557",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298245_m_jpeg_1.jpg?v=1772637557"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298227_m_jpeg_1.jpg?v=1772637557",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/13-inch-macbook-neo-mhfa4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_1__MY-EN",
+        "id": 52770190884975,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298227_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298227_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_2__MY-EN",
+        "id": 52770190917743,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298229_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298229_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_3__MY-EN",
+        "id": 52770190950511,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298231_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298231_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_4__MY-EN",
+        "id": 52770190983279,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298233_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298233_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_5__MY-EN",
+        "id": 52770191016047,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298235_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298235_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_6__MY-EN",
+        "id": 52770191048815,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298237_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298237_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_7__MY-EN",
+        "id": 52770191081583,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298239_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298239_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_8__MY-EN",
+        "id": 52770191114351,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298241_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298241_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_9__MY-EN",
+        "id": 52770191147119,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298243_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298243_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_13-in_A18_Pro_Silver_PDP_Image_Position_10__MY-EN",
+        "id": 52770191179887,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298245_m_jpeg_1.jpg?v=1772637557"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19298245_m_jpeg_1.jpg?v=1772637557",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 52770191573103,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/d2150829ca56470b9b89d5c439b9b859.thumbnail.0000000000.jpg?v=1772637615"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 57000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d2150829ca56470b9b89d5c439b9b859/d2150829ca56470b9b89d5c439b9b859.SD-480p-1.5Mbps-77136794.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d2150829ca56470b9b89d5c439b9b859/d2150829ca56470b9b89d5c439b9b859.HD-1080p-7.2Mbps-77136794.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d2150829ca56470b9b89d5c439b9b859/d2150829ca56470b9b89d5c439b9b859.HD-720p-4.5Mbps-77136794.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/d2150829ca56470b9b89d5c439b9b859/d2150829ca56470b9b89d5c439b9b859.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:26:38.328Z"
+}

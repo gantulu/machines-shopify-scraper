@@ -1,0 +1,327 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640654086255,
+  "title": "AirPods 4",
+  "handle": "airpods-4-mxp63za-a",
+  "url": "https://www.machines.com.my/products/airpods-4-mxp63za-a",
+  "api_url": "https://www.machines.com.my/products/airpods-4-mxp63za-a.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>AirPods 4 — a totally transformed audio experience with Voice Isolation Siri Interactions and Personalised Spatial Audio. Featuring an updated fit for all-day comfort.</p>",
+  "published_at": "2024-09-11T14:28:07+08:00",
+  "created_at": "2024-09-10T21:22:38+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 50900,
+  "price_min": 50900,
+  "price_max": 50900,
+  "price_varies": false,
+  "compare_at_price": 50900,
+  "compare_at_price_min": 50900,
+  "compare_at_price_max": 50900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550852583535,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXP63ZA/A",
+      "price": 50900,
+      "compare_at_price": 50900,
+      "available": true,
+      "barcode": "195949688577",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371.jpg?v=1726225305",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_2__GBEN_3c8c669a-61d8-4d25-be3e-f9d3b27a83ab.jpg?v=1726225308",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_3__GBEN_ede7e09c-599e-4980-b2f1-ed0a70d7c0c6.jpg?v=1726225310",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_4__GBEN_ea3c955e-7e49-4fcd-986e-f9dd1b2271f6.jpg?v=1726225312",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_5__GBEN_8efc63e0-9c92-4c30-a498-e7c35cad6d58.jpg?v=1726225315",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_6__GBEN_742999cd-be48-43ae-9b5c-6c0853e1bb67.jpg?v=1726225317",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_7__GBEN_56f22cd9-784f-40ec-a6ee-3e791bfa2ee8.jpg?v=1726225320",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_8__GBEN_bc6879c0-cbc2-4c60-9f61-08d392a72122.jpg?v=1726225322"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371.jpg?v=1726225305",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640654086255,
+    "title": "AirPods 4",
+    "handle": "airpods-4-mxp63za-a",
+    "description": "<p>AirPods 4 — a totally transformed audio experience with Voice Isolation Siri Interactions and Personalised Spatial Audio. Featuring an updated fit for all-day comfort.</p>",
+    "published_at": "2024-09-11T14:28:07+08:00",
+    "created_at": "2024-09-10T21:22:38+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 50900,
+    "price_min": 50900,
+    "price_max": 50900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 50900,
+    "compare_at_price_min": 50900,
+    "compare_at_price_max": 50900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550852583535,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXP63ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirPods 4",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 50900,
+        "weight": 0,
+        "compare_at_price": 50900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949688577",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371.jpg?v=1726225305",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_2__GBEN_3c8c669a-61d8-4d25-be3e-f9d3b27a83ab.jpg?v=1726225308",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_3__GBEN_ede7e09c-599e-4980-b2f1-ed0a70d7c0c6.jpg?v=1726225310",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_4__GBEN_ea3c955e-7e49-4fcd-986e-f9dd1b2271f6.jpg?v=1726225312",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_5__GBEN_8efc63e0-9c92-4c30-a498-e7c35cad6d58.jpg?v=1726225315",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_6__GBEN_742999cd-be48-43ae-9b5c-6c0853e1bb67.jpg?v=1726225317",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_7__GBEN_56f22cd9-784f-40ec-a6ee-3e791bfa2ee8.jpg?v=1726225320",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_8__GBEN_bc6879c0-cbc2-4c60-9f61-08d392a72122.jpg?v=1726225322"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371.jpg?v=1726225305",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-4-mxp63za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099345944687,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371.jpg?v=1726225305"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_1__GBEN_be1bf073-9938-4fa9-b796-91ab0a500371.jpg?v=1726225305",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346010223,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_2__GBEN_3c8c669a-61d8-4d25-be3e-f9d3b27a83ab.jpg?v=1726225308"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_2__GBEN_3c8c669a-61d8-4d25-be3e-f9d3b27a83ab.jpg?v=1726225308",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346042991,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_3__GBEN_ede7e09c-599e-4980-b2f1-ed0a70d7c0c6.jpg?v=1726225310"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_3__GBEN_ede7e09c-599e-4980-b2f1-ed0a70d7c0c6.jpg?v=1726225310",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346206831,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_4__GBEN_ea3c955e-7e49-4fcd-986e-f9dd1b2271f6.jpg?v=1726225312"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_4__GBEN_ea3c955e-7e49-4fcd-986e-f9dd1b2271f6.jpg?v=1726225312",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346239599,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_5__GBEN_8efc63e0-9c92-4c30-a498-e7c35cad6d58.jpg?v=1726225315"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_5__GBEN_8efc63e0-9c92-4c30-a498-e7c35cad6d58.jpg?v=1726225315",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346272367,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_6__GBEN_742999cd-be48-43ae-9b5c-6c0853e1bb67.jpg?v=1726225317"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_6__GBEN_742999cd-be48-43ae-9b5c-6c0853e1bb67.jpg?v=1726225317",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346337903,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_7__GBEN_56f22cd9-784f-40ec-a6ee-3e791bfa2ee8.jpg?v=1726225320"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_7__GBEN_56f22cd9-784f-40ec-a6ee-3e791bfa2ee8.jpg?v=1726225320",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346370671,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_8__GBEN_bc6879c0-cbc2-4c60-9f61-08d392a72122.jpg?v=1726225322"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_PDP_Image_Position_8__GBEN_bc6879c0-cbc2-4c60-9f61-08d392a72122.jpg?v=1726225322",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346763887,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/e18675a261c141cdb54ae21eb733ce54.thumbnail.0000000000.jpg?v=1726225382"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 38000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/e18675a261c141cdb54ae21eb733ce54/e18675a261c141cdb54ae21eb733ce54.SD-480p-1.5Mbps-34726855.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/e18675a261c141cdb54ae21eb733ce54/e18675a261c141cdb54ae21eb733ce54.HD-1080p-7.2Mbps-34726855.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/e18675a261c141cdb54ae21eb733ce54/e18675a261c141cdb54ae21eb733ce54.HD-720p-4.5Mbps-34726855.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/e18675a261c141cdb54ae21eb733ce54/e18675a261c141cdb54ae21eb733ce54.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:58.972Z"
+}

@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14912274858095,
+  "title": "13-inch iPad Air Wi-Fi + Cellular 512GB - Purple (M4)",
+  "handle": "13-inch-ipad-air-m4-mh9q4zp-a",
+  "url": "https://www.machines.com.my/products/13-inch-ipad-air-m4-mh9q4zp-a",
+  "api_url": "https://www.machines.com.my/products/13-inch-ipad-air-m4-mh9q4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Machines December DDS",
+    "Product Exclusion"
+  ],
+  "description": "The 13-inch iPad Air. Now supercharged by the Apple M4 chip. It features a stunning Liquid Retina display, a 12MP Center Stage front camera for great video calls, iPadOS, and blazing-fast Wi-Fi 7 and 5G. And it works with Apple Pencil Pro, Magic Keyboard for iPad Air and more, so you can multitask, study, work, play and create with ease.",
+  "published_at": "2026-03-03T11:53:23+08:00",
+  "created_at": "2026-03-03T02:34:11+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 579900,
+  "price_min": 579900,
+  "price_max": 579900,
+  "price_varies": false,
+  "compare_at_price": 639900,
+  "compare_at_price_min": 639900,
+  "compare_at_price_max": 639900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52756566179951,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MH9Q4ZP/A",
+      "price": 579900,
+      "compare_at_price": 639900,
+      "available": false,
+      "barcode": "195950787641",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241518_m_jpeg_1_41faf005-ee04-4da9-a763-de52520f33d2.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241520_m_jpeg_1_cd6299f9-138b-4201-bd85-a59abb742018.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241521_m_jpeg_1_61caafc3-d0b6-47f9-8b88-dfce8ac13090.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241522_m_jpeg_1_c40a72e4-28ce-4340-a0e6-1cf872918bb7.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241523_m_jpeg_1_7b1b907e-2cde-4fb2-9f1a-fd08b05573c2.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241524_m_jpeg_1_aa554f23-9171-45dd-aed4-f0cc04c429b4.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241525_m_jpeg_1_9d7c46dc-fde6-411d-be9e-b4acc376faca.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241526_m_jpeg_1_4e5ba4f4-df60-4d01-b9b7-70fe22bdd0f5.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241529_m_jpeg_1_cda50156-05d0-4049-94da-7c6a2cf6acb3.jpg?v=1772476453",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241531_m_jpeg_1_427f5c52-2035-4904-aea8-e5e032efd81b.jpg?v=1772476453"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241518_m_jpeg_1_41faf005-ee04-4da9-a763-de52520f33d2.jpg?v=1772476453",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14912274858095,
+    "title": "13-inch iPad Air Wi-Fi + Cellular 512GB - Purple (M4)",
+    "handle": "13-inch-ipad-air-m4-mh9q4zp-a",
+    "description": "The 13-inch iPad Air. Now supercharged by the Apple M4 chip. It features a stunning Liquid Retina display, a 12MP Center Stage front camera for great video calls, iPadOS, and blazing-fast Wi-Fi 7 and 5G. And it works with Apple Pencil Pro, Magic Keyboard for iPad Air and more, so you can multitask, study, work, play and create with ease.",
+    "published_at": "2026-03-03T11:53:23+08:00",
+    "created_at": "2026-03-03T02:34:11+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Machines December DDS",
+      "Product Exclusion"
+    ],
+    "price": 579900,
+    "price_min": 579900,
+    "price_max": 579900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 639900,
+    "compare_at_price_min": 639900,
+    "compare_at_price_max": 639900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52756566179951,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MH9Q4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "13-inch iPad Air Wi-Fi + Cellular 512GB - Purple (M4)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 579900,
+        "weight": 0,
+        "compare_at_price": 639900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950787641",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241518_m_jpeg_1_41faf005-ee04-4da9-a763-de52520f33d2.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241520_m_jpeg_1_cd6299f9-138b-4201-bd85-a59abb742018.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241521_m_jpeg_1_61caafc3-d0b6-47f9-8b88-dfce8ac13090.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241522_m_jpeg_1_c40a72e4-28ce-4340-a0e6-1cf872918bb7.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241523_m_jpeg_1_7b1b907e-2cde-4fb2-9f1a-fd08b05573c2.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241524_m_jpeg_1_aa554f23-9171-45dd-aed4-f0cc04c429b4.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241525_m_jpeg_1_9d7c46dc-fde6-411d-be9e-b4acc376faca.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241526_m_jpeg_1_4e5ba4f4-df60-4d01-b9b7-70fe22bdd0f5.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241529_m_jpeg_1_cda50156-05d0-4049-94da-7c6a2cf6acb3.jpg?v=1772476453",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241531_m_jpeg_1_427f5c52-2035-4904-aea8-e5e032efd81b.jpg?v=1772476453"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241518_m_jpeg_1_41faf005-ee04-4da9-a763-de52520f33d2.jpg?v=1772476453",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/13-inch-ipad-air-m4-mh9q4zp-a",
+    "media": [
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_1__MY-EN",
+        "id": 52744699740271,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241518_m_jpeg_1_41faf005-ee04-4da9-a763-de52520f33d2.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241518_m_jpeg_1_41faf005-ee04-4da9-a763-de52520f33d2.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_2__MY-EN",
+        "id": 52744699773039,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241520_m_jpeg_1_cd6299f9-138b-4201-bd85-a59abb742018.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241520_m_jpeg_1_cd6299f9-138b-4201-bd85-a59abb742018.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_3__MY-EN",
+        "id": 52744699805807,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241521_m_jpeg_1_61caafc3-d0b6-47f9-8b88-dfce8ac13090.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241521_m_jpeg_1_61caafc3-d0b6-47f9-8b88-dfce8ac13090.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_4__MY-EN",
+        "id": 52744699838575,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241522_m_jpeg_1_c40a72e4-28ce-4340-a0e6-1cf872918bb7.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241522_m_jpeg_1_c40a72e4-28ce-4340-a0e6-1cf872918bb7.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_5__MY-EN",
+        "id": 52744699871343,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241523_m_jpeg_1_7b1b907e-2cde-4fb2-9f1a-fd08b05573c2.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241523_m_jpeg_1_7b1b907e-2cde-4fb2-9f1a-fd08b05573c2.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_6__MY-EN",
+        "id": 52744699904111,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241524_m_jpeg_1_aa554f23-9171-45dd-aed4-f0cc04c429b4.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241524_m_jpeg_1_aa554f23-9171-45dd-aed4-f0cc04c429b4.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_7__MY-EN",
+        "id": 52744699936879,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241525_m_jpeg_1_9d7c46dc-fde6-411d-be9e-b4acc376faca.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241525_m_jpeg_1_9d7c46dc-fde6-411d-be9e-b4acc376faca.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_8__MY-EN",
+        "id": 52744699969647,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241526_m_jpeg_1_4e5ba4f4-df60-4d01-b9b7-70fe22bdd0f5.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241526_m_jpeg_1_4e5ba4f4-df60-4d01-b9b7-70fe22bdd0f5.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_9__MY-EN",
+        "id": 52744700002415,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241529_m_jpeg_1_cda50156-05d0-4049-94da-7c6a2cf6acb3.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241529_m_jpeg_1_cda50156-05d0-4049-94da-7c6a2cf6acb3.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_13-in_M4_Cellular_Purple_PDP_Image_Position_10__MY-EN",
+        "id": 52744700035183,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241531_m_jpeg_1_427f5c52-2035-4904-aea8-e5e032efd81b.jpg?v=1772476453"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241531_m_jpeg_1_427f5c52-2035-4904-aea8-e5e032efd81b.jpg?v=1772476453",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 52744700657775,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/0635598e07a64495a833bf8fe2554fdb.thumbnail.0000000000.jpg?v=1772476498"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 43000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/0635598e07a64495a833bf8fe2554fdb/0635598e07a64495a833bf8fe2554fdb.SD-480p-1.5Mbps-76977937.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/0635598e07a64495a833bf8fe2554fdb/0635598e07a64495a833bf8fe2554fdb.HD-1080p-7.2Mbps-76977937.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/0635598e07a64495a833bf8fe2554fdb/0635598e07a64495a833bf8fe2554fdb.HD-720p-4.5Mbps-76977937.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/0635598e07a64495a833bf8fe2554fdb/0635598e07a64495a833bf8fe2554fdb.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:24:24.791Z"
+}

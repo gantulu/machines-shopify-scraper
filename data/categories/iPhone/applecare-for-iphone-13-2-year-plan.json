@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7221557493871,
+  "title": "AppleCare+ for iPhone 13 (2 year plan)",
+  "handle": "applecare-for-iphone-13-2-year-plan",
+  "url": "https://www.machines.com.my/products/applecare-for-iphone-13-2-year-plan",
+  "api_url": "https://www.machines.com.my/products/applecare-for-iphone-13-2-year-plan.js",
+  "vendor": "Apple QA",
+  "product_type": "AppleCare",
+  "tags": [
+    "apple_care",
+    "apple_care_care+",
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion",
+    "spo-cs-disabled",
+    "spo-default",
+    "spo-disabled",
+    "spo-notify-me-disable"
+  ],
+  "description": "<!---->",
+  "published_at": "2025-03-19T10:57:51+08:00",
+  "created_at": "2024-01-24T15:58:03+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 84900,
+  "price_min": 84900,
+  "price_max": 84900,
+  "price_varies": false,
+  "compare_at_price": 84900,
+  "compare_at_price_min": 84900,
+  "compare_at_price_max": 84900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41378553430127,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "SCMQ2ZX/A",
+      "price": 84900,
+      "compare_at_price": 84900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 25,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": false,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_5f3da0f4-a03d-481e-a7f7-39c40fd35672.png?v=1742352955"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_5f3da0f4-a03d-481e-a7f7-39c40fd35672.png?v=1742352955",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7221557493871,
+    "title": "AppleCare+ for iPhone 13 (2 year plan)",
+    "handle": "applecare-for-iphone-13-2-year-plan",
+    "description": "<!---->",
+    "published_at": "2025-03-19T10:57:51+08:00",
+    "created_at": "2024-01-24T15:58:03+08:00",
+    "vendor": "Apple QA",
+    "type": "AppleCare",
+    "tags": [
+      "apple_care",
+      "apple_care_care+",
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion",
+      "spo-cs-disabled",
+      "spo-default",
+      "spo-disabled",
+      "spo-notify-me-disable"
+    ],
+    "price": 84900,
+    "price_min": 84900,
+    "price_max": 84900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 84900,
+    "compare_at_price_min": 84900,
+    "compare_at_price_max": 84900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41378553430127,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "SCMQ2ZX/A",
+        "requires_shipping": false,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AppleCare+ for iPhone 13 (2 year plan)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 84900,
+        "weight": 25,
+        "compare_at_price": 84900,
+        "inventory_quantity": -232,
+        "inventory_management": null,
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_5f3da0f4-a03d-481e-a7f7-39c40fd35672.png?v=1742352955"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_5f3da0f4-a03d-481e-a7f7-39c40fd35672.png?v=1742352955",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/applecare-for-iphone-13-2-year-plan",
+    "media": [
+      {
+        "alt": null,
+        "id": 25586724503663,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 110,
+          "width": 110,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_5f3da0f4-a03d-481e-a7f7-39c40fd35672.png?v=1742352955"
+        },
+        "aspect_ratio": 1,
+        "height": 110,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_5f3da0f4-a03d-481e-a7f7-39c40fd35672.png?v=1742352955",
+        "width": 110
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:52.299Z"
+}

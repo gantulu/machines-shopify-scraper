@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7547456913519,
+  "title": "Beats Solo Buds - True Wireless Earbuds (Arctic Purple)",
+  "handle": "beats-solo-buds-true-wireless-earbuds-arctic-purple",
+  "url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-arctic-purple",
+  "api_url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-arctic-purple.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "3PP-Campaign",
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<ul>\n<li>More than a little powerful</li>\n<li>Designed for music first</li>\n<li>Custom dual-layer drivers</li>\n<li>Laser-cut venting</li>\n<li>Four ear tip sizes</li>\n<li>Battery all day</li>\n<li>iOS and Android friendly</li>\n<li>Clear calls and Class 1 Bluetooth®</li>\n</ul>\n<!---->",
+  "published_at": "2024-06-25T15:17:31+08:00",
+  "created_at": "2024-06-25T15:17:32+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 34900,
+  "price_min": 34900,
+  "price_max": 34900,
+  "price_varies": false,
+  "compare_at_price": 34900,
+  "compare_at_price_min": 34900,
+  "compare_at_price_max": 34900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42211004776559,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MUVX3ZP/A",
+      "price": 34900,
+      "compare_at_price": 34900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle01_v074.jpg?v=1719823540",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle02_v058.jpg?v=1719823540",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle03_v063.jpg?v=1719823540",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle04_v042.jpg?v=1719823540",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle05_v066.jpg?v=1719823540",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle06_v046.jpg?v=1719823540",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle07_v051.jpg?v=1719823540"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle01_v074.jpg?v=1719823540",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7547456913519,
+    "title": "Beats Solo Buds - True Wireless Earbuds (Arctic Purple)",
+    "handle": "beats-solo-buds-true-wireless-earbuds-arctic-purple",
+    "description": "<ul>\n<li>More than a little powerful</li>\n<li>Designed for music first</li>\n<li>Custom dual-layer drivers</li>\n<li>Laser-cut venting</li>\n<li>Four ear tip sizes</li>\n<li>Battery all day</li>\n<li>iOS and Android friendly</li>\n<li>Clear calls and Class 1 Bluetooth®</li>\n</ul>\n<!---->",
+    "published_at": "2024-06-25T15:17:31+08:00",
+    "created_at": "2024-06-25T15:17:32+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "3PP-Campaign",
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 34900,
+    "price_min": 34900,
+    "price_max": 34900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 34900,
+    "compare_at_price_min": 34900,
+    "compare_at_price_max": 34900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42211004776559,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MUVX3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Beats Solo Buds - True Wireless Earbuds (Arctic Purple)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 34900,
+        "weight": 0,
+        "compare_at_price": 34900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle01_v074.jpg?v=1719823540",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle02_v058.jpg?v=1719823540",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle03_v063.jpg?v=1719823540",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle04_v042.jpg?v=1719823540",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle05_v066.jpg?v=1719823540",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle06_v046.jpg?v=1719823540",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle07_v051.jpg?v=1719823540"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle01_v074.jpg?v=1719823540",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beats-solo-buds-true-wireless-earbuds-arctic-purple",
+    "media": [
+      {
+        "alt": null,
+        "id": 26740203913327,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle01_v074.jpg?v=1719823540"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle01_v074.jpg?v=1719823540",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740203880559,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle02_v058.jpg?v=1719823540"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle02_v058.jpg?v=1719823540",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740203847791,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle03_v063.jpg?v=1719823540"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle03_v063.jpg?v=1719823540",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740203815023,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle04_v042.jpg?v=1719823540"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle04_v042.jpg?v=1719823540",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740203782255,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle05_v066.jpg?v=1719823540"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle05_v066.jpg?v=1719823540",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740203749487,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle06_v046.jpg?v=1719823540"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle06_v046.jpg?v=1719823540",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740203716719,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle07_v051.jpg?v=1719823540"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-IRIS-RGB-Angle07_v051.jpg?v=1719823540",
+        "width": 4250
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:20.606Z"
+}

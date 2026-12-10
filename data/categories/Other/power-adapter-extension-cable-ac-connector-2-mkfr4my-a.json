@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15667518537839,
+  "title": "Power Adapter Extension Cable (AC Connector 2)",
+  "handle": "power-adapter-extension-cable-ac-connector-2-mkfr4my-a",
+  "url": "https://www.machines.com.my/products/power-adapter-extension-cable-ac-connector-2-mkfr4my-a",
+  "api_url": "https://www.machines.com.my/products/power-adapter-extension-cable-ac-connector-2-mkfr4my-a.js",
+  "vendor": "Apple",
+  "product_type": "Cable",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<div class=\"para-list as-pdp-lastparalist\">\n<p>The 1.8-metre Power Adapter Extension Cable is an AC extension lead that provides extra length for your Apple power adapter.</p>\n</div>\n<div class=\"para-list as-pdp-lastparalist\">\n<p>AC Connector 1 is compatible with:<br><a href=\"https://www.machines.com.my/products/35w-dual-usb-c-port-power-adapter-mw2k3my-a\">35W Dual Port Power Adapter</a><br><a href=\"https://www.apple.com/my/shop/product/mw2l3\" style=\"display: none;\">96W Power Adapter</a></p>\n</div>\n<div class=\"para-list as-pdp-lastparalist\">\n<p>AC Connector 2 is compatible with:<br><a href=\"https://www.machines.com.my/products/70w-usb-c-power-adapter-mxn53my-a\">70W Power Adapter</a><br><a href=\"https://www.apple.com/my/shop/product/mkfq4\" style=\"display:none;\">140W Power Adapter</a></p>\n</div>",
+  "published_at": "2026-10-30T09:51:06+08:00",
+  "created_at": "2026-10-29T04:12:24+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 11900,
+  "price_min": 11900,
+  "price_max": 11900,
+  "price_varies": false,
+  "compare_at_price": 11900,
+  "compare_at_price_min": 11900,
+  "compare_at_price_max": 11900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68047234203759,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKFR4MY/A",
+      "price": 11900,
+      "compare_at_price": 11900,
+      "available": true,
+      "barcode": "195951389486",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320259_m_jpeg_1.jpg?v=1793218346"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320259_m_jpeg_1.jpg?v=1793218346",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15667518537839,
+    "title": "Power Adapter Extension Cable (AC Connector 2)",
+    "handle": "power-adapter-extension-cable-ac-connector-2-mkfr4my-a",
+    "description": "<div class=\"para-list as-pdp-lastparalist\">\n<p>The 1.8-metre Power Adapter Extension Cable is an AC extension lead that provides extra length for your Apple power adapter.</p>\n</div>\n<div class=\"para-list as-pdp-lastparalist\">\n<p>AC Connector 1 is compatible with:<br><a href=\"https://www.machines.com.my/products/35w-dual-usb-c-port-power-adapter-mw2k3my-a\">35W Dual Port Power Adapter</a><br><a href=\"https://www.apple.com/my/shop/product/mw2l3\" style=\"display: none;\">96W Power Adapter</a></p>\n</div>\n<div class=\"para-list as-pdp-lastparalist\">\n<p>AC Connector 2 is compatible with:<br><a href=\"https://www.machines.com.my/products/70w-usb-c-power-adapter-mxn53my-a\">70W Power Adapter</a><br><a href=\"https://www.apple.com/my/shop/product/mkfq4\" style=\"display:none;\">140W Power Adapter</a></p>\n</div>",
+    "published_at": "2026-10-30T09:51:06+08:00",
+    "created_at": "2026-10-29T04:12:24+08:00",
+    "vendor": "Apple",
+    "type": "Cable",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 11900,
+    "price_min": 11900,
+    "price_max": 11900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 11900,
+    "compare_at_price_min": 11900,
+    "compare_at_price_max": 11900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68047234203759,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKFR4MY/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Power Adapter Extension Cable (AC Connector 2)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 11900,
+        "weight": 0,
+        "compare_at_price": 11900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951389486",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320259_m_jpeg_1.jpg?v=1793218346"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320259_m_jpeg_1.jpg?v=1793218346",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/power-adapter-extension-cable-ac-connector-2-mkfr4my-a",
+    "media": [
+      {
+        "alt": "power-adapter-extension-cable-ac-connector-2_MKFR4",
+        "id": 56296342618223,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320259_m_jpeg_1.jpg?v=1793218346"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320259_m_jpeg_1.jpg?v=1793218346",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:39:41.165Z"
+}

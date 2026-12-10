@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511097442415,
+  "title": "Apple Watch Series 12 GPS + Cellular 42mm Natural Titanium Case with Navy Blue Sport Band - M/L",
+  "handle": "apple-watch-series-12-sport-band-mjgg4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjgg4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-12-sport-band-mjgg4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW122026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T05:12:09+08:00",
+  "created_at": "2026-09-10T03:39:11+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 299900,
+  "price_min": 299900,
+  "price_max": 299900,
+  "price_varies": false,
+  "compare_at_price": 329900,
+  "compare_at_price_min": 329900,
+  "compare_at_price_max": 329900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260372439151,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJGG4X/A",
+      "price": 299900,
+      "compare_at_price": 329900,
+      "available": true,
+      "barcode": "195951233338",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470055_m_jpeg_1_93399b07-cf64-4aea-a051-e23e9cb6da07.jpg?v=1788982754",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470056_m_jpeg_1_1e30fa79-b2a5-4620-9e27-8581a801422c.jpg?v=1788982754",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470057_m_jpeg_1_080faabd-42ad-4189-b205-eccb9f5ba42f.jpg?v=1788982754",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470058_m_jpeg_1_b5817c70-ea43-403b-bbf9-65b66b1a85d5.jpg?v=1788982754",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470059_m_jpeg_1_f6180d79-a576-4bfe-a091-a72c18b7c44e.jpg?v=1788982754",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470060_m_jpeg_1_a8c85f0d-17a8-4126-9b3e-67ad3b8de494.jpg?v=1788982754",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470061_m_jpeg_1_9a434dd8-1e6a-4837-bea3-b166a41f9eda.jpg?v=1788982754",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470062_m_jpeg_1_bb10e51a-d313-4e71-80dc-b67552ddef32.jpg?v=1788982755"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470055_m_jpeg_1_93399b07-cf64-4aea-a051-e23e9cb6da07.jpg?v=1788982754",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511097442415,
+    "title": "Apple Watch Series 12 GPS + Cellular 42mm Natural Titanium Case with Navy Blue Sport Band - M/L",
+    "handle": "apple-watch-series-12-sport-band-mjgg4x-a",
+    "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T05:12:09+08:00",
+    "created_at": "2026-09-10T03:39:11+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW122026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 299900,
+    "price_min": 299900,
+    "price_max": 299900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 329900,
+    "compare_at_price_min": 329900,
+    "compare_at_price_max": 329900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260372439151,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJGG4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 12 GPS + Cellular 42mm Natural Titanium Case with Navy Blue Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 299900,
+        "weight": 0,
+        "compare_at_price": 329900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951233338",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470055_m_jpeg_1_93399b07-cf64-4aea-a051-e23e9cb6da07.jpg?v=1788982754",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470056_m_jpeg_1_1e30fa79-b2a5-4620-9e27-8581a801422c.jpg?v=1788982754",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470057_m_jpeg_1_080faabd-42ad-4189-b205-eccb9f5ba42f.jpg?v=1788982754",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470058_m_jpeg_1_b5817c70-ea43-403b-bbf9-65b66b1a85d5.jpg?v=1788982754",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470059_m_jpeg_1_f6180d79-a576-4bfe-a091-a72c18b7c44e.jpg?v=1788982754",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470060_m_jpeg_1_a8c85f0d-17a8-4126-9b3e-67ad3b8de494.jpg?v=1788982754",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470061_m_jpeg_1_9a434dd8-1e6a-4837-bea3-b166a41f9eda.jpg?v=1788982754",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470062_m_jpeg_1_bb10e51a-d313-4e71-80dc-b67552ddef32.jpg?v=1788982755"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470055_m_jpeg_1_93399b07-cf64-4aea-a051-e23e9cb6da07.jpg?v=1788982754",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-12-sport-band-mjgg4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Natural_Titanium_Sport_Band_Navy_Blue_PDP_Image_Position_1__en-MY",
+        "id": 55506179162223,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470055_m_jpeg_1_93399b07-cf64-4aea-a051-e23e9cb6da07.jpg?v=1788982754"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470055_m_jpeg_1_93399b07-cf64-4aea-a051-e23e9cb6da07.jpg?v=1788982754",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Natural_Titanium_Sport_Band_Navy_Blue_PDP_Image_Position_2__en-MY",
+        "id": 55506179194991,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470056_m_jpeg_1_1e30fa79-b2a5-4620-9e27-8581a801422c.jpg?v=1788982754"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470056_m_jpeg_1_1e30fa79-b2a5-4620-9e27-8581a801422c.jpg?v=1788982754",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Natural_Titanium_Sport_Band_Navy_Blue_PDP_Image_Position_3__en-MY",
+        "id": 55506179227759,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470057_m_jpeg_1_080faabd-42ad-4189-b205-eccb9f5ba42f.jpg?v=1788982754"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470057_m_jpeg_1_080faabd-42ad-4189-b205-eccb9f5ba42f.jpg?v=1788982754",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Natural_Titanium_Sport_Band_Navy_Blue_PDP_Image_Position_4__en-MY",
+        "id": 55506179260527,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470058_m_jpeg_1_b5817c70-ea43-403b-bbf9-65b66b1a85d5.jpg?v=1788982754"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470058_m_jpeg_1_b5817c70-ea43-403b-bbf9-65b66b1a85d5.jpg?v=1788982754",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Natural_Titanium_Sport_Band_Navy_Blue_PDP_Image_Position_5__en-MY",
+        "id": 55506179293295,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470059_m_jpeg_1_f6180d79-a576-4bfe-a091-a72c18b7c44e.jpg?v=1788982754"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470059_m_jpeg_1_f6180d79-a576-4bfe-a091-a72c18b7c44e.jpg?v=1788982754",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Natural_Titanium_Sport_Band_Navy_Blue_PDP_Image_Position_6__en-MY",
+        "id": 55506179326063,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470060_m_jpeg_1_a8c85f0d-17a8-4126-9b3e-67ad3b8de494.jpg?v=1788982754"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470060_m_jpeg_1_a8c85f0d-17a8-4126-9b3e-67ad3b8de494.jpg?v=1788982754",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Natural_Titanium_Sport_Band_Navy_Blue_PDP_Image_Position_7__en-MY",
+        "id": 55506179358831,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470061_m_jpeg_1_9a434dd8-1e6a-4837-bea3-b166a41f9eda.jpg?v=1788982754"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470061_m_jpeg_1_9a434dd8-1e6a-4837-bea3-b166a41f9eda.jpg?v=1788982754",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_plus_Cellular_Natural_Titanium_Sport_Band_Navy_Blue_PDP_Image_Position_8__en-MY",
+        "id": 55506179391599,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470062_m_jpeg_1_bb10e51a-d313-4e71-80dc-b67552ddef32.jpg?v=1788982755"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21470062_m_jpeg_1_bb10e51a-d313-4e71-80dc-b67552ddef32.jpg?v=1788982755",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:30:24.716Z"
+}

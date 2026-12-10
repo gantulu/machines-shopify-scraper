@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876390027375,
+  "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natural Titanium Case with Anchor Blue Ocean Band",
+  "handle": "apple-watch-ultra-3-ocean-band-mewh4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-ultra-3-ocean-band-mewh4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-ultra-3-ocean-band-mewh4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Ultra 3 now features multiday battery life and the largest, brightest display in an Apple Watch. It also delivers advanced metrics, Custom Workouts, dual-frequency GPS, and invaluable health insights like high or low heart rate notifications and sleep score. It’s not called Ultra for nothing.",
+  "published_at": "2025-09-11T08:05:23+08:00",
+  "created_at": "2025-09-10T10:16:09+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 299900,
+  "price_min": 299900,
+  "price_max": 299900,
+  "price_varies": false,
+  "compare_at_price": 319900,
+  "compare_at_price_min": 319900,
+  "compare_at_price_max": 319900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594678927471,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MEWH4X/A",
+      "price": 299900,
+      "compare_at_price": 319900,
+      "available": true,
+      "barcode": "195950608861",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081352_m_jpeg_1.jpg?v=1757470572",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081353_m_jpeg_1.jpg?v=1757470571",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081354_m_jpeg_1.jpg?v=1757470571",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081355_m_jpeg_1.jpg?v=1757470571",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081356_m_jpeg_1.jpg?v=1757470571",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081357_m_jpeg_1.jpg?v=1757470571",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081358_m_jpeg_1.jpg?v=1757470572"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081352_m_jpeg_1.jpg?v=1757470572",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876390027375,
+    "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natural Titanium Case with Anchor Blue Ocean Band",
+    "handle": "apple-watch-ultra-3-ocean-band-mewh4x-a",
+    "description": "Apple Watch Ultra 3 now features multiday battery life and the largest, brightest display in an Apple Watch. It also delivers advanced metrics, Custom Workouts, dual-frequency GPS, and invaluable health insights like high or low heart rate notifications and sleep score. It’s not called Ultra for nothing.",
+    "published_at": "2025-09-11T08:05:23+08:00",
+    "created_at": "2025-09-10T10:16:09+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 299900,
+    "price_min": 299900,
+    "price_max": 299900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 319900,
+    "compare_at_price_min": 319900,
+    "compare_at_price_max": 319900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594678927471,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MEWH4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Ultra 3 GPS + Cellular 49mm Natural Titanium Case with Anchor Blue Ocean Band",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 299900,
+        "weight": 0,
+        "compare_at_price": 319900,
+        "inventory_quantity": 26,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950608861",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081352_m_jpeg_1.jpg?v=1757470572",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081353_m_jpeg_1.jpg?v=1757470571",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081354_m_jpeg_1.jpg?v=1757470571",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081355_m_jpeg_1.jpg?v=1757470571",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081356_m_jpeg_1.jpg?v=1757470571",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081357_m_jpeg_1.jpg?v=1757470571",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081358_m_jpeg_1.jpg?v=1757470572"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081352_m_jpeg_1.jpg?v=1757470572",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-ultra-3-ocean-band-mewh4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Ocean_Band_Anchor_Blue_PDP_Image_Position_1__WWEN",
+        "id": 30555654488175,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081352_m_jpeg_1.jpg?v=1757470572"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081352_m_jpeg_1.jpg?v=1757470572",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Ocean_Band_Anchor_Blue_PDP_Image_Position_2__WWEN",
+        "id": 30555654520943,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081353_m_jpeg_1.jpg?v=1757470571"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081353_m_jpeg_1.jpg?v=1757470571",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Ocean_Band_Anchor_Blue_PDP_Image_Position_3__WWEN",
+        "id": 30555654553711,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081354_m_jpeg_1.jpg?v=1757470571"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081354_m_jpeg_1.jpg?v=1757470571",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Ocean_Band_Anchor_Blue_PDP_Image_Position_5__WWEN",
+        "id": 30555654586479,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081355_m_jpeg_1.jpg?v=1757470571"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081355_m_jpeg_1.jpg?v=1757470571",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Ocean_Band_Anchor_Blue_PDP_Image_Position_6__WWEN",
+        "id": 30555654619247,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081356_m_jpeg_1.jpg?v=1757470571"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081356_m_jpeg_1.jpg?v=1757470571",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Ocean_Band_Anchor_Blue_PDP_Image_Position_8__WWEN",
+        "id": 30555654652015,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081357_m_jpeg_1.jpg?v=1757470571"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081357_m_jpeg_1.jpg?v=1757470571",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Natural_Titanium_Ocean_Band_Anchor_Blue_PDP_Image_Position_9__WWEN",
+        "id": 30555654684783,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081358_m_jpeg_1.jpg?v=1757470572"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081358_m_jpeg_1.jpg?v=1757470572",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:15:37.224Z"
+}

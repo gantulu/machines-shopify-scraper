@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7716162666607,
+  "title": "AmazingThing Radix Full Glass for iPad 10.9\" 10th Gen (2022) (Clear)",
+  "handle": "amazingthing-radix-full-glass-for-ipad-10-9-10th-gen-2022-clear",
+  "url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-ipad-10-9-10th-gen-2022-clear",
+  "api_url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-ipad-10-9-10th-gen-2022-clear.js",
+  "vendor": "AmazingThing",
+  "product_type": "Screen Protector",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p><meta charset=\"utf-8\"><strong><span class=\"heading text-base-xl font-medium leading-none flex items-center gap-2d5 md:gap-3\">Features<br><meta charset=\"utf-8\"></span></strong></p>\n<ul class=\"\">\n<li class=\"\">9H hardness rated Tempered Glass screen protector with Rounded edges for a Safe, comfortable fit</li>\n<li class=\"\">4 feet Drop Proof Test protection from drops and scratches.</li>\n<li class=\"\">Maintains True color tones of native screen with blue light resistance to protect eyes.</li>\n<li class=\"\">Touch screen sensitivity and HD clarity provides iP@d original feeling, precise precision and high sensitivity.</li>\n<li class=\"\">Oleophobic coating with better fingerprint resistance</li>\n<li class=\"\">100% original &amp; genuine from Amazingthing</li>\n<li class=\"\" data-spm-anchor-id=\"a2o4k.pdp_revamp.product_detail.i0.23bb2488z8xbNl\">Forexengineer Store - Authorized partner for Amazingthing in Malaysia - Purchased with Confidence!</li>\n</ul>\n<p><strong><span class=\"heading text-base-xl font-medium leading-none flex items-center gap-2d5 md:gap-3\"><br></span></strong></p>",
+  "published_at": "2025-01-07T09:54:25+08:00",
+  "created_at": "2025-01-07T09:51:37+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 12900,
+  "price_min": 12900,
+  "price_max": 12900,
+  "price_varies": false,
+  "compare_at_price": 12900,
+  "compare_at_price_min": 12900,
+  "compare_at_price_max": 12900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42750719066223,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4892878076821",
+      "price": 12900,
+      "compare_at_price": 12900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_2.png?v=1736212363",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_3.png?v=1736212364",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_1.png?v=1736212365"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_2.png?v=1736212363",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7716162666607,
+    "title": "AmazingThing Radix Full Glass for iPad 10.9\" 10th Gen (2022) (Clear)",
+    "handle": "amazingthing-radix-full-glass-for-ipad-10-9-10th-gen-2022-clear",
+    "description": "<p><meta charset=\"utf-8\"><strong><span class=\"heading text-base-xl font-medium leading-none flex items-center gap-2d5 md:gap-3\">Features<br><meta charset=\"utf-8\"></span></strong></p>\n<ul class=\"\">\n<li class=\"\">9H hardness rated Tempered Glass screen protector with Rounded edges for a Safe, comfortable fit</li>\n<li class=\"\">4 feet Drop Proof Test protection from drops and scratches.</li>\n<li class=\"\">Maintains True color tones of native screen with blue light resistance to protect eyes.</li>\n<li class=\"\">Touch screen sensitivity and HD clarity provides iP@d original feeling, precise precision and high sensitivity.</li>\n<li class=\"\">Oleophobic coating with better fingerprint resistance</li>\n<li class=\"\">100% original &amp; genuine from Amazingthing</li>\n<li class=\"\" data-spm-anchor-id=\"a2o4k.pdp_revamp.product_detail.i0.23bb2488z8xbNl\">Forexengineer Store - Authorized partner for Amazingthing in Malaysia - Purchased with Confidence!</li>\n</ul>\n<p><strong><span class=\"heading text-base-xl font-medium leading-none flex items-center gap-2d5 md:gap-3\"><br></span></strong></p>",
+    "published_at": "2025-01-07T09:54:25+08:00",
+    "created_at": "2025-01-07T09:51:37+08:00",
+    "vendor": "AmazingThing",
+    "type": "Screen Protector",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 12900,
+    "price_min": 12900,
+    "price_max": 12900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 12900,
+    "compare_at_price_min": 12900,
+    "compare_at_price_max": 12900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42750719066223,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4892878076821",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AmazingThing Radix Full Glass for iPad 10.9\" 10th Gen (2022) (Clear)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 12900,
+        "weight": 0,
+        "compare_at_price": 12900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_2.png?v=1736212363",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_3.png?v=1736212364",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_1.png?v=1736212365"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_2.png?v=1736212363",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/amazingthing-radix-full-glass-for-ipad-10-9-10th-gen-2022-clear",
+    "media": [
+      {
+        "alt": null,
+        "id": 27918606794863,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1024,
+          "width": 1024,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_2.png?v=1736212363"
+        },
+        "aspect_ratio": 1,
+        "height": 1024,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_2.png?v=1736212363",
+        "width": 1024
+      },
+      {
+        "alt": null,
+        "id": 27918606827631,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1024,
+          "width": 1024,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_3.png?v=1736212364"
+        },
+        "aspect_ratio": 1,
+        "height": 1024,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_3.png?v=1736212364",
+        "width": 1024
+      },
+      {
+        "alt": null,
+        "id": 27918606893167,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1024,
+          "width": 1024,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_1.png?v=1736212365"
+        },
+        "aspect_ratio": 1,
+        "height": 1024,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_10_Gen_-_1.png?v=1736212365",
+        "width": 1024
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:12.074Z"
+}

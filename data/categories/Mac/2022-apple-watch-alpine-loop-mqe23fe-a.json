@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7195549794415,
+  "title": "49mm Green Alpine Loop - Small",
+  "handle": "2022-apple-watch-alpine-loop-mqe23fe-a",
+  "url": "https://www.machines.com.my/products/2022-apple-watch-alpine-loop-mqe23fe-a",
+  "api_url": "https://www.machines.com.my/products/2022-apple-watch-alpine-loop-mqe23fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "MACAWB80",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>The rugged Alpine Loop is made from two textile layers woven together into one continuous piece without stitching. High-strength yarns reinforce the top loops, and the corrosion-resistant titanium G-hook slides easily into the loops for secure fit. This strap is carbon neutral. The Alpine Loop contains 43% recycled content by weight, 100% of manufacturing electricity is covered by clean energy, and 50% or more of all carbon-neutral Apple Watch products are shipped without aeroplanes.</p>",
+  "published_at": "2024-01-23T00:34:01+08:00",
+  "created_at": "2023-12-07T13:41:19+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41269116272751,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MQE23FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": true,
+      "barcode": "194253418863",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_f538a31e-5743-4ee2-87bf-65eba5b09d3f.png?v=1705443459",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_AV1.png?v=1705443459",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_AV2.png?v=1705443459",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23FE-A_green_MQE23ref_SW_COLOR.png?v=1705443460"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_f538a31e-5743-4ee2-87bf-65eba5b09d3f.png?v=1705443459",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7195549794415,
+    "title": "49mm Green Alpine Loop - Small",
+    "handle": "2022-apple-watch-alpine-loop-mqe23fe-a",
+    "description": "<p>The rugged Alpine Loop is made from two textile layers woven together into one continuous piece without stitching. High-strength yarns reinforce the top loops, and the corrosion-resistant titanium G-hook slides easily into the loops for secure fit. This strap is carbon neutral. The Alpine Loop contains 43% recycled content by weight, 100% of manufacturing electricity is covered by clean energy, and 50% or more of all carbon-neutral Apple Watch products are shipped without aeroplanes.</p>",
+    "published_at": "2024-01-23T00:34:01+08:00",
+    "created_at": "2023-12-07T13:41:19+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "MACAWB80",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41269116272751,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MQE23FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "49mm Green Alpine Loop - Small",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253418863",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_f538a31e-5743-4ee2-87bf-65eba5b09d3f.png?v=1705443459",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_AV1.png?v=1705443459",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_AV2.png?v=1705443459",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23FE-A_green_MQE23ref_SW_COLOR.png?v=1705443460"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_f538a31e-5743-4ee2-87bf-65eba5b09d3f.png?v=1705443459",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2022-apple-watch-alpine-loop-mqe23fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556897431663,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_f538a31e-5743-4ee2-87bf-65eba5b09d3f.png?v=1705443459"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_f538a31e-5743-4ee2-87bf-65eba5b09d3f.png?v=1705443459",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556897464431,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_AV1.png?v=1705443459"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_AV1.png?v=1705443459",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556897497199,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_AV2.png?v=1705443459"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQE23ref_AV2.png?v=1705443459",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556897398895,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQE23FE-A_green_MQE23ref_SW_COLOR.png?v=1705443460"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQE23FE-A_green_MQE23ref_SW_COLOR.png?v=1705443460",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:00:50.442Z"
+}

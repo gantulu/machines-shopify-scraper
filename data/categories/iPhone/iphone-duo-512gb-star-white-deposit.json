@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511373086831,
+  "title": "iPhone Duo 512GB Star White - Deposit",
+  "handle": "iphone-duo-512gb-star-white-deposit",
+  "url": "https://www.machines.com.my/products/iphone-duo-512gb-star-white-deposit",
+  "api_url": "https://www.machines.com.my/products/iphone-duo-512gb-star-white-deposit.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "iPhoneDuo",
+    "noindex",
+    "Product Exclusion"
+  ],
+  "description": "iPhone Duo. Largest iPhone display ever. In a thin, foldable design. Durable titanium frame. Unique iOS experiences. 48MP Dual Fusion camera system. A20 Pro chip.",
+  "published_at": "2026-10-15T09:28:07+08:00",
+  "created_at": "2026-09-10T07:44:15+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 30000,
+  "price_min": 30000,
+  "price_max": 30000,
+  "price_varies": false,
+  "compare_at_price": 30000,
+  "compare_at_price_min": 30000,
+  "compare_at_price_max": 30000,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54261443788911,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "POMK2F4X/A",
+      "price": 30000,
+      "compare_at_price": 30000,
+      "available": false,
+      "barcode": "195951406428",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444156_m_jpeg_1_bf99dffc-800d-43aa-b60e-74c4efcfa0a3.jpg?v=1788983071",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444157_m_jpeg_1_c98bab35-213b-4c38-880b-fd3c8486faa2.jpg?v=1788983070",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444158_m_jpeg_1_bde68a8b-e45c-4573-bb2c-94cbdf163ed6.jpg?v=1788983071",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444159_m_jpeg_1_fb72abf6-cef6-40d5-8285-157a235ffe45.jpg?v=1788983071",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444160_m_jpeg_1_fb6b072d-fc49-40f7-b12b-baa499d684ce.jpg?v=1788983070",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444161_m_jpeg_1_ff91a50e-491f-4db8-af71-6c5ccbb73c32.jpg?v=1788983070",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444162_m_jpeg_1_bbad9051-ac67-4511-86a9-c9abba0d2c44.jpg?v=1788983070",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444163_m_jpeg_1_7bf11651-515b-40fc-ad4f-16a8a37846c4.jpg?v=1788983070",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444164_m_jpeg_1_24575593-9636-450e-b9f5-820d200b4428.jpg?v=1788983071"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444156_m_jpeg_1_bf99dffc-800d-43aa-b60e-74c4efcfa0a3.jpg?v=1788983071",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511373086831,
+    "title": "iPhone Duo 512GB Star White - Deposit",
+    "handle": "iphone-duo-512gb-star-white-deposit",
+    "description": "iPhone Duo. Largest iPhone display ever. In a thin, foldable design. Durable titanium frame. Unique iOS experiences. 48MP Dual Fusion camera system. A20 Pro chip.",
+    "published_at": "2026-10-15T09:28:07+08:00",
+    "created_at": "2026-09-10T07:44:15+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "iPhoneDuo",
+      "noindex",
+      "Product Exclusion"
+    ],
+    "price": 30000,
+    "price_min": 30000,
+    "price_max": 30000,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 30000,
+    "compare_at_price_min": 30000,
+    "compare_at_price_max": 30000,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54261443788911,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "POMK2F4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone Duo 512GB Star White - Deposit",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 30000,
+        "weight": 0,
+        "compare_at_price": 30000,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951406428",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444156_m_jpeg_1_bf99dffc-800d-43aa-b60e-74c4efcfa0a3.jpg?v=1788983071",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444157_m_jpeg_1_c98bab35-213b-4c38-880b-fd3c8486faa2.jpg?v=1788983070",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444158_m_jpeg_1_bde68a8b-e45c-4573-bb2c-94cbdf163ed6.jpg?v=1788983071",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444159_m_jpeg_1_fb72abf6-cef6-40d5-8285-157a235ffe45.jpg?v=1788983071",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444160_m_jpeg_1_fb6b072d-fc49-40f7-b12b-baa499d684ce.jpg?v=1788983070",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444161_m_jpeg_1_ff91a50e-491f-4db8-af71-6c5ccbb73c32.jpg?v=1788983070",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444162_m_jpeg_1_bbad9051-ac67-4511-86a9-c9abba0d2c44.jpg?v=1788983070",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444163_m_jpeg_1_7bf11651-515b-40fc-ad4f-16a8a37846c4.jpg?v=1788983070",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444164_m_jpeg_1_24575593-9636-450e-b9f5-820d200b4428.jpg?v=1788983071"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444156_m_jpeg_1_bf99dffc-800d-43aa-b60e-74c4efcfa0a3.jpg?v=1788983071",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-duo-512gb-star-white-deposit",
+    "media": [
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_1__en-MY",
+        "id": 55506211766383,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444156_m_jpeg_1_bf99dffc-800d-43aa-b60e-74c4efcfa0a3.jpg?v=1788983071"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444156_m_jpeg_1_bf99dffc-800d-43aa-b60e-74c4efcfa0a3.jpg?v=1788983071",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_2__en-MY",
+        "id": 55506211799151,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444157_m_jpeg_1_c98bab35-213b-4c38-880b-fd3c8486faa2.jpg?v=1788983070"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444157_m_jpeg_1_c98bab35-213b-4c38-880b-fd3c8486faa2.jpg?v=1788983070",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_3__en-MY",
+        "id": 55506211831919,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444158_m_jpeg_1_bde68a8b-e45c-4573-bb2c-94cbdf163ed6.jpg?v=1788983071"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444158_m_jpeg_1_bde68a8b-e45c-4573-bb2c-94cbdf163ed6.jpg?v=1788983071",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_4__en-MY",
+        "id": 55506211864687,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444159_m_jpeg_1_fb72abf6-cef6-40d5-8285-157a235ffe45.jpg?v=1788983071"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444159_m_jpeg_1_fb72abf6-cef6-40d5-8285-157a235ffe45.jpg?v=1788983071",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_5__en-MY",
+        "id": 55506211897455,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444160_m_jpeg_1_fb6b072d-fc49-40f7-b12b-baa499d684ce.jpg?v=1788983070"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444160_m_jpeg_1_fb6b072d-fc49-40f7-b12b-baa499d684ce.jpg?v=1788983070",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_6__en-MY",
+        "id": 55506211930223,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444161_m_jpeg_1_ff91a50e-491f-4db8-af71-6c5ccbb73c32.jpg?v=1788983070"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444161_m_jpeg_1_ff91a50e-491f-4db8-af71-6c5ccbb73c32.jpg?v=1788983070",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_7__en-MY",
+        "id": 55506211962991,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444162_m_jpeg_1_bbad9051-ac67-4511-86a9-c9abba0d2c44.jpg?v=1788983070"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444162_m_jpeg_1_bbad9051-ac67-4511-86a9-c9abba0d2c44.jpg?v=1788983070",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_8__en-MY",
+        "id": 55506211995759,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444163_m_jpeg_1_7bf11651-515b-40fc-ad4f-16a8a37846c4.jpg?v=1788983070"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444163_m_jpeg_1_7bf11651-515b-40fc-ad4f-16a8a37846c4.jpg?v=1788983070",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Star_White_PDP_Image_Position_9__en-MY",
+        "id": 55506212028527,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444164_m_jpeg_1_24575593-9636-450e-b9f5-820d200b4428.jpg?v=1788983071"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444164_m_jpeg_1_24575593-9636-450e-b9f5-820d200b4428.jpg?v=1788983071",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:35.138Z"
+}

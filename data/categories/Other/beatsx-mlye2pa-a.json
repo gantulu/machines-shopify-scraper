@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196496920687,
+  "title": "BeatsX Earphones - Black",
+  "handle": "beatsx-mlye2pa-a",
+  "url": "https://www.machines.com.my/products/beatsx-mlye2pa-a",
+  "api_url": "https://www.machines.com.my/products/beatsx-mlye2pa-a.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Connect via Class 1 Bluetooth with your device for wireless listening. Up to 8 hours of battery life for when you’re on the go. With Fast Fuel, a 5-minute charge gives you 2 hours of playback when battery is low.</p>",
+  "published_at": "2024-01-23T00:13:14+08:00",
+  "created_at": "2023-12-08T03:16:53+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 31900,
+  "price_min": 31900,
+  "price_max": 31900,
+  "price_varies": false,
+  "compare_at_price": 31900,
+  "compare_at_price_min": 31900,
+  "compare_at_price_max": 31900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270579789935,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MLYE2PA/A",
+      "price": 31900,
+      "compare_at_price": 31900,
+      "available": false,
+      "barcode": "190198114815",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52.png?v=1705409854",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV1.png?v=1705409854",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV2.png?v=1705409854",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV3.png?v=1705409854",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV4.png?v=1705409854",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV5.png?v=1705409854",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV6.png?v=1705409854",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MLYE2PA-A_black_MTH52_SW_COLOR.png?v=1705409854"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52.png?v=1705409854",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196496920687,
+    "title": "BeatsX Earphones - Black",
+    "handle": "beatsx-mlye2pa-a",
+    "description": "<p>Connect via Class 1 Bluetooth with your device for wireless listening. Up to 8 hours of battery life for when you’re on the go. With Fast Fuel, a 5-minute charge gives you 2 hours of playback when battery is low.</p>",
+    "published_at": "2024-01-23T00:13:14+08:00",
+    "created_at": "2023-12-08T03:16:53+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 31900,
+    "price_min": 31900,
+    "price_max": 31900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 31900,
+    "compare_at_price_min": 31900,
+    "compare_at_price_max": 31900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270579789935,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MLYE2PA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "BeatsX Earphones - Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 31900,
+        "weight": 0,
+        "compare_at_price": 31900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "190198114815",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52.png?v=1705409854",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV1.png?v=1705409854",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV2.png?v=1705409854",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV3.png?v=1705409854",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV4.png?v=1705409854",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV5.png?v=1705409854",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV6.png?v=1705409854",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MLYE2PA-A_black_MTH52_SW_COLOR.png?v=1705409854"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MTH52.png?v=1705409854",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beatsx-mlye2pa-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554924994671,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 0.922,
+          "height": 2538,
+          "width": 2339,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52.png?v=1705409854"
+        },
+        "aspect_ratio": 0.922,
+        "height": 2538,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52.png?v=1705409854",
+        "width": 2339
+      },
+      {
+        "alt": null,
+        "id": 25554925027439,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1.074,
+          "height": 2568,
+          "width": 2759,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV1.png?v=1705409854"
+        },
+        "aspect_ratio": 1.074,
+        "height": 2568,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV1.png?v=1705409854",
+        "width": 2759
+      },
+      {
+        "alt": null,
+        "id": 25554925060207,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 0.922,
+          "height": 2538,
+          "width": 2339,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV2.png?v=1705409854"
+        },
+        "aspect_ratio": 0.922,
+        "height": 2538,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV2.png?v=1705409854",
+        "width": 2339
+      },
+      {
+        "alt": null,
+        "id": 25554925092975,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 0.385,
+          "height": 2000,
+          "width": 769,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV3.png?v=1705409854"
+        },
+        "aspect_ratio": 0.385,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV3.png?v=1705409854",
+        "width": 769
+      },
+      {
+        "alt": null,
+        "id": 25554925125743,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 0.728,
+          "height": 2479,
+          "width": 1804,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV4.png?v=1705409854"
+        },
+        "aspect_ratio": 0.728,
+        "height": 2479,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV4.png?v=1705409854",
+        "width": 1804
+      },
+      {
+        "alt": null,
+        "id": 25554925158511,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 0.464,
+          "height": 3067,
+          "width": 1422,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV5.png?v=1705409854"
+        },
+        "aspect_ratio": 0.464,
+        "height": 3067,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV5.png?v=1705409854",
+        "width": 1422
+      },
+      {
+        "alt": null,
+        "id": 25554925191279,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 0.102,
+          "height": 2879,
+          "width": 293,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV6.png?v=1705409854"
+        },
+        "aspect_ratio": 0.102,
+        "height": 2879,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MTH52_AV6.png?v=1705409854",
+        "width": 293
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25554924961903,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLYE2PA-A_black_MTH52_SW_COLOR.png?v=1705409854"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLYE2PA-A_black_MTH52_SW_COLOR.png?v=1705409854",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:55.908Z"
+}

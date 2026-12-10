@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876362600559,
+  "title": "iPhone Air 512GB Cloud White",
+  "handle": "iphone-air-512gb-cloud-white",
+  "url": "https://www.machines.com.my/products/iphone-air-512gb-cloud-white",
+  "api_url": "https://www.machines.com.my/products/iphone-air-512gb-cloud-white.js",
+  "vendor": "Machines",
+  "product_type": "iPhone 17",
+  "tags": [
+    "cansdd",
+    "IPAir",
+    "Product Exclusion"
+  ],
+  "description": "<div>\n<div>\n<span>iPhone Air. The thinnest iPhone ever. 6.5-inch display, </span><span>durable Ceramic Shield front and back, A19 Pro chip, 48MP Fusion camera system and Center Stage front camera.</span>\n</div>\n</div>",
+  "published_at": "2025-09-10T08:16:58+08:00",
+  "created_at": "2025-09-10T07:22:02+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 469900,
+  "price_min": 469900,
+  "price_max": 469900,
+  "price_varies": false,
+  "compare_at_price": 629900,
+  "compare_at_price_min": 629900,
+  "compare_at_price_max": 629900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594500833391,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MG2T4X/A",
+      "price": 469900,
+      "compare_at_price": 629900,
+      "available": false,
+      "barcode": "195950623642",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_1_Cloud_White_Colour__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_2_Cloud_White_Colour__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757461963",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757461963"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_1_Cloud_White_Colour__MY-EN.jpg?v=1757461963",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876362600559,
+    "title": "iPhone Air 512GB Cloud White",
+    "handle": "iphone-air-512gb-cloud-white",
+    "description": "<div>\n<div>\n<span>iPhone Air. The thinnest iPhone ever. 6.5-inch display, </span><span>durable Ceramic Shield front and back, A19 Pro chip, 48MP Fusion camera system and Center Stage front camera.</span>\n</div>\n</div>",
+    "published_at": "2025-09-10T08:16:58+08:00",
+    "created_at": "2025-09-10T07:22:02+08:00",
+    "vendor": "Machines",
+    "type": "iPhone 17",
+    "tags": [
+      "cansdd",
+      "IPAir",
+      "Product Exclusion"
+    ],
+    "price": 469900,
+    "price_min": 469900,
+    "price_max": 469900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 629900,
+    "compare_at_price_min": 629900,
+    "compare_at_price_max": 629900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594500833391,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MG2T4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone Air 512GB Cloud White",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 469900,
+        "weight": 0,
+        "compare_at_price": 629900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950623642",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_1_Cloud_White_Colour__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_2_Cloud_White_Colour__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757461963",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757461963"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_1_Cloud_White_Colour__MY-EN.jpg?v=1757461963",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-air-512gb-cloud-white",
+    "media": [
+      {
+        "alt": null,
+        "id": 30554067042415,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_1_Cloud_White_Colour__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_1_Cloud_White_Colour__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067075183,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_2_Cloud_White_Colour__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_2_Cloud_White_Colour__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067107951,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067140719,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067173487,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067206255,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067239023,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067271791,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067304559,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554067337327,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757461963"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Cloud_White_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757461963",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:14:16.558Z"
+}

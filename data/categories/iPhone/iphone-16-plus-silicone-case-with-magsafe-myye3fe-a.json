@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640664178799,
+  "title": "iPhone 16 Plus Silicone Case with MagSafe - Fuchsia",
+  "handle": "iphone-16-plus-silicone-case-with-magsafe-myye3fe-a",
+  "url": "https://www.machines.com.my/products/iphone-16-plus-silicone-case-with-magsafe-myye3fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-16-plus-silicone-case-with-magsafe-myye3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Designed by Apple to complement iPhone 16 Plus, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16 Plus, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+  "published_at": "2024-09-11T10:25:16+08:00",
+  "created_at": "2024-09-10T21:32:10+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 20900,
+  "price_min": 20900,
+  "price_max": 20900,
+  "price_varies": false,
+  "compare_at_price": 20900,
+  "compare_at_price_min": 20900,
+  "compare_at_price_max": 20900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550873423983,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MYYE3FE/A",
+      "price": 20900,
+      "compare_at_price": 20900,
+      "available": false,
+      "barcode": "195949885174",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_5eba8152-8fad-4904-bb2d-12c30603ef78.png?v=1726224016",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV1_40f4f3c0-a979-458f-8cc1-f89570c17dc7.png?v=1726224022",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV2_fa1b357a-395c-431a-b8fb-813687658c48.png?v=1726224028",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV3_6b65ca2e-cafd-432b-a7a6-e608f335d499.png?v=1726224034",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MYYE3FE-A_fuchsia_iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_SW_COLOR_42158588-6fd2-4131-a3c4-0025850409bb.png?v=1726224036"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_5eba8152-8fad-4904-bb2d-12c30603ef78.png?v=1726224016",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640664178799,
+    "title": "iPhone 16 Plus Silicone Case with MagSafe - Fuchsia",
+    "handle": "iphone-16-plus-silicone-case-with-magsafe-myye3fe-a",
+    "description": "<p>Designed by Apple to complement iPhone 16 Plus, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16 Plus, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+    "published_at": "2024-09-11T10:25:16+08:00",
+    "created_at": "2024-09-10T21:32:10+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 20900,
+    "price_min": 20900,
+    "price_max": 20900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 20900,
+    "compare_at_price_min": 20900,
+    "compare_at_price_max": 20900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550873423983,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MYYE3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 16 Plus Silicone Case with MagSafe - Fuchsia",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 20900,
+        "weight": 0,
+        "compare_at_price": 20900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949885174",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_5eba8152-8fad-4904-bb2d-12c30603ef78.png?v=1726224016",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV1_40f4f3c0-a979-458f-8cc1-f89570c17dc7.png?v=1726224022",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV2_fa1b357a-395c-431a-b8fb-813687658c48.png?v=1726224028",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV3_6b65ca2e-cafd-432b-a7a6-e608f335d499.png?v=1726224034",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MYYE3FE-A_fuchsia_iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_SW_COLOR_42158588-6fd2-4131-a3c4-0025850409bb.png?v=1726224036"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_5eba8152-8fad-4904-bb2d-12c30603ef78.png?v=1726224016",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-16-plus-silicone-case-with-magsafe-myye3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099287978095,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_5eba8152-8fad-4904-bb2d-12c30603ef78.png?v=1726224016"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_5eba8152-8fad-4904-bb2d-12c30603ef78.png?v=1726224016",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099288535151,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV1_40f4f3c0-a979-458f-8cc1-f89570c17dc7.png?v=1726224022"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV1_40f4f3c0-a979-458f-8cc1-f89570c17dc7.png?v=1726224022",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099288928367,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV2_fa1b357a-395c-431a-b8fb-813687658c48.png?v=1726224028"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV2_fa1b357a-395c-431a-b8fb-813687658c48.png?v=1726224028",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099289157743,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV3_6b65ca2e-cafd-432b-a7a6-e608f335d499.png?v=1726224034"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_AV3_6b65ca2e-cafd-432b-a7a6-e608f335d499.png?v=1726224034",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099289190511,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYYE3FE-A_fuchsia_iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_SW_COLOR_42158588-6fd2-4131-a3c4-0025850409bb.png?v=1726224036"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYYE3FE-A_fuchsia_iphone-16-plus-silicone-case-with-magsafe-fuchsia_MYYE3_SW_COLOR_42158588-6fd2-4131-a3c4-0025850409bb.png?v=1726224036",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 27099289354351,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/42256a5692c941f989085de0a764bb70.thumbnail.0000000000.jpg?v=1726224075"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/42256a5692c941f989085de0a764bb70/42256a5692c941f989085de0a764bb70.SD-480p-1.5Mbps-34725793.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/42256a5692c941f989085de0a764bb70/42256a5692c941f989085de0a764bb70.HD-1080p-7.2Mbps-34725793.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/42256a5692c941f989085de0a764bb70/42256a5692c941f989085de0a764bb70.HD-720p-4.5Mbps-34725793.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/42256a5692c941f989085de0a764bb70/42256a5692c941f989085de0a764bb70.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:20.743Z"
+}

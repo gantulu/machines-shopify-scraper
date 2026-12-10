@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7446062071919,
+  "title": "13-inch iPad Air Wi-Fi + Cellular 1TB - Starlight (M2)",
+  "handle": "13-inch-ipad-air-m2-mv763zp-a",
+  "url": "https://www.machines.com.my/products/13-inch-ipad-air-m2-mv763zp-a",
+  "api_url": "https://www.machines.com.my/products/13-inch-ipad-air-m2-mv763zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Now available in a 13-inch model, iPad Air is supercharged by the incredibly fast Apple M2 chip. It features a stunning Liquid Retina display, a new landscape camera perfect for FaceTime and video calls, and superfast Wi-Fi 6E and 5G. And it works with the new Apple Pencil Pro and Magic Keyboard, so you can multitask, study, work, play and create from anywhere.</p>",
+  "published_at": "2024-05-09T08:03:16+08:00",
+  "created_at": "2024-05-08T12:22:10+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 549900,
+  "price_min": 549900,
+  "price_max": 549900,
+  "price_varies": false,
+  "compare_at_price": 639900,
+  "compare_at_price_min": 639900,
+  "compare_at_price_max": 639900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41983282643055,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MV763ZP/A",
+      "price": 549900,
+      "compare_at_price": 639900,
+      "available": true,
+      "barcode": "195949269943",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1a__GBEN_c37de744-c3b9-431b-b9e0-87b5611dc186.jpg?v=1716472316",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1b__GBEN_b87863ca-0bcb-4a27-b7d7-3064b7716706.jpg?v=1716472320",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_2__GBEN_7bc0dc14-a3ef-46f4-9765-64e976fda9c7.jpg?v=1716472323",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_3__GBEN_2ea43633-fdf8-4891-a2bf-8dbae40bf383.jpg?v=1716472326",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_4__GBEN_2039b78a-62a2-483d-b788-27446c77ca9c.jpg?v=1716472330",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_5__GBEN_16fc92e6-c917-47f3-8f46-5c4fe352966c.jpg?v=1716472335",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_6__GBEN_16484b69-d479-4ce9-b358-6b1f11b5ee52.jpg?v=1716472340",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_7__GBEN_5b11fd96-406a-49a4-b5a4-f3b7082bc3b9.jpg?v=1716472343",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_8__GBEN_634ea55f-de45-4635-bc2f-99d75e75aa37.jpg?v=1716472346",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_9__GBEN_5f77f663-8dbe-4d6f-ac9d-d4ac40d004e1.jpg?v=1716472349",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MV763ZP-A_starlight_ipad-air-select-13in-cell-starlight-202405_SW_COLOR_54ce4407-433e-4bca-9337-ab731d421c28.png?v=1716472351"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1a__GBEN_c37de744-c3b9-431b-b9e0-87b5611dc186.jpg?v=1716472316",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7446062071919,
+    "title": "13-inch iPad Air Wi-Fi + Cellular 1TB - Starlight (M2)",
+    "handle": "13-inch-ipad-air-m2-mv763zp-a",
+    "description": "<p>Now available in a 13-inch model, iPad Air is supercharged by the incredibly fast Apple M2 chip. It features a stunning Liquid Retina display, a new landscape camera perfect for FaceTime and video calls, and superfast Wi-Fi 6E and 5G. And it works with the new Apple Pencil Pro and Magic Keyboard, so you can multitask, study, work, play and create from anywhere.</p>",
+    "published_at": "2024-05-09T08:03:16+08:00",
+    "created_at": "2024-05-08T12:22:10+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 549900,
+    "price_min": 549900,
+    "price_max": 549900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 639900,
+    "compare_at_price_min": 639900,
+    "compare_at_price_max": 639900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41983282643055,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MV763ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "13-inch iPad Air Wi-Fi + Cellular 1TB - Starlight (M2)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 549900,
+        "weight": 0,
+        "compare_at_price": 639900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949269943",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1a__GBEN_c37de744-c3b9-431b-b9e0-87b5611dc186.jpg?v=1716472316",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1b__GBEN_b87863ca-0bcb-4a27-b7d7-3064b7716706.jpg?v=1716472320",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_2__GBEN_7bc0dc14-a3ef-46f4-9765-64e976fda9c7.jpg?v=1716472323",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_3__GBEN_2ea43633-fdf8-4891-a2bf-8dbae40bf383.jpg?v=1716472326",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_4__GBEN_2039b78a-62a2-483d-b788-27446c77ca9c.jpg?v=1716472330",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_5__GBEN_16fc92e6-c917-47f3-8f46-5c4fe352966c.jpg?v=1716472335",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_6__GBEN_16484b69-d479-4ce9-b358-6b1f11b5ee52.jpg?v=1716472340",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_7__GBEN_5b11fd96-406a-49a4-b5a4-f3b7082bc3b9.jpg?v=1716472343",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_8__GBEN_634ea55f-de45-4635-bc2f-99d75e75aa37.jpg?v=1716472346",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_9__GBEN_5f77f663-8dbe-4d6f-ac9d-d4ac40d004e1.jpg?v=1716472349",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MV763ZP-A_starlight_ipad-air-select-13in-cell-starlight-202405_SW_COLOR_54ce4407-433e-4bca-9337-ab731d421c28.png?v=1716472351"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1a__GBEN_c37de744-c3b9-431b-b9e0-87b5611dc186.jpg?v=1716472316",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/13-inch-ipad-air-m2-mv763zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26466009153647,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1a__GBEN_c37de744-c3b9-431b-b9e0-87b5611dc186.jpg?v=1716472316"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1a__GBEN_c37de744-c3b9-431b-b9e0-87b5611dc186.jpg?v=1716472316",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466009284719,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1b__GBEN_b87863ca-0bcb-4a27-b7d7-3064b7716706.jpg?v=1716472320"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_1b__GBEN_b87863ca-0bcb-4a27-b7d7-3064b7716706.jpg?v=1716472320",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466009645167,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_2__GBEN_7bc0dc14-a3ef-46f4-9765-64e976fda9c7.jpg?v=1716472323"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_2__GBEN_7bc0dc14-a3ef-46f4-9765-64e976fda9c7.jpg?v=1716472323",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466009743471,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_3__GBEN_2ea43633-fdf8-4891-a2bf-8dbae40bf383.jpg?v=1716472326"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_3__GBEN_2ea43633-fdf8-4891-a2bf-8dbae40bf383.jpg?v=1716472326",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466009874543,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_4__GBEN_2039b78a-62a2-483d-b788-27446c77ca9c.jpg?v=1716472330"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_4__GBEN_2039b78a-62a2-483d-b788-27446c77ca9c.jpg?v=1716472330",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466010529903,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_5__GBEN_16fc92e6-c917-47f3-8f46-5c4fe352966c.jpg?v=1716472335"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_5__GBEN_16fc92e6-c917-47f3-8f46-5c4fe352966c.jpg?v=1716472335",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466010792047,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_6__GBEN_16484b69-d479-4ce9-b358-6b1f11b5ee52.jpg?v=1716472340"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_6__GBEN_16484b69-d479-4ce9-b358-6b1f11b5ee52.jpg?v=1716472340",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466010923119,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_7__GBEN_5b11fd96-406a-49a4-b5a4-f3b7082bc3b9.jpg?v=1716472343"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_7__GBEN_5b11fd96-406a-49a4-b5a4-f3b7082bc3b9.jpg?v=1716472343",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466011283567,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_8__GBEN_634ea55f-de45-4635-bc2f-99d75e75aa37.jpg?v=1716472346"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_8__GBEN_634ea55f-de45-4635-bc2f-99d75e75aa37.jpg?v=1716472346",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466011644015,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_9__GBEN_5f77f663-8dbe-4d6f-ac9d-d4ac40d004e1.jpg?v=1716472349"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13_M2_Cellular_Starlight_PDP_Image_Position_9__GBEN_5f77f663-8dbe-4d6f-ac9d-d4ac40d004e1.jpg?v=1716472349",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 26466011742319,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 208,
+          "width": 208,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MV763ZP-A_starlight_ipad-air-select-13in-cell-starlight-202405_SW_COLOR_54ce4407-433e-4bca-9337-ab731d421c28.png?v=1716472351"
+        },
+        "aspect_ratio": 1,
+        "height": 208,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MV763ZP-A_starlight_ipad-air-select-13in-cell-starlight-202405_SW_COLOR_54ce4407-433e-4bca-9337-ab731d421c28.png?v=1716472351",
+        "width": 208
+      },
+      {
+        "alt": null,
+        "id": 26466012201071,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/c20deeb578a14775893839774d7fb3a8.thumbnail.0000000000.jpg?v=1716472402"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 43000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c20deeb578a14775893839774d7fb3a8/c20deeb578a14775893839774d7fb3a8.SD-480p-1.5Mbps-29516920.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c20deeb578a14775893839774d7fb3a8/c20deeb578a14775893839774d7fb3a8.HD-1080p-7.2Mbps-29516920.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/c20deeb578a14775893839774d7fb3a8/c20deeb578a14775893839774d7fb3a8.HD-720p-4.5Mbps-29516920.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/c20deeb578a14775893839774d7fb3a8/c20deeb578a14775893839774d7fb3a8.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:05.281Z"
+}

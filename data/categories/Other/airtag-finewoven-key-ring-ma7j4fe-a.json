@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640657297519,
+  "title": "AirTag FineWoven Key Ring - Dark Green",
+  "handle": "airtag-finewoven-key-ring-ma7j4fe-a",
+  "url": "https://www.machines.com.my/products/airtag-finewoven-key-ring-ma7j4fe-a",
+  "api_url": "https://www.machines.com.my/products/airtag-finewoven-key-ring-ma7j4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "AirTag",
+  "tags": [
+    "cansdd"
+  ],
+  "description": "<p>The FineWoven key ring is thoughtfully crafted from innovative materials. The stainless steel is as striking as it is strong, while the durable micro-twill has a suede-like feel and is made from 68 per cent post-consumer recycled content, significantly reducing carbon emissions compared to leather. And it fits snugly over your AirTag, so you never have to worry about it falling out. AirTag is sold separately.</p>",
+  "published_at": "2026-01-29T08:29:52+08:00",
+  "created_at": "2024-09-10T21:25:40+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 17900,
+  "compare_at_price_min": 17900,
+  "compare_at_price_max": 17900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550857302127,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MA7J4FE/A",
+      "price": 15900,
+      "compare_at_price": 17900,
+      "available": true,
+      "barcode": "195949885594",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_7d7394ee-2d29-4407-942e-7353ccd17c01.png?v=1726225704",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_AV1_a4d92596-ed10-451c-8cd0-80ba9782fa5a.png?v=1726225709",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MA7J4FE-A_darkgreen_airtag-finewoven-key-ring-dark-green_MA7J4_SW_COLOR_4dc6f0cd-ff4b-4748-9d8d-52c92b223397.png?v=1726225711"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_7d7394ee-2d29-4407-942e-7353ccd17c01.png?v=1726225704",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640657297519,
+    "title": "AirTag FineWoven Key Ring - Dark Green",
+    "handle": "airtag-finewoven-key-ring-ma7j4fe-a",
+    "description": "<p>The FineWoven key ring is thoughtfully crafted from innovative materials. The stainless steel is as striking as it is strong, while the durable micro-twill has a suede-like feel and is made from 68 per cent post-consumer recycled content, significantly reducing carbon emissions compared to leather. And it fits snugly over your AirTag, so you never have to worry about it falling out. AirTag is sold separately.</p>",
+    "published_at": "2026-01-29T08:29:52+08:00",
+    "created_at": "2024-09-10T21:25:40+08:00",
+    "vendor": "Apple",
+    "type": "AirTag",
+    "tags": [
+      "cansdd"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 17900,
+    "compare_at_price_min": 17900,
+    "compare_at_price_max": 17900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550857302127,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MA7J4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirTag FineWoven Key Ring - Dark Green",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 17900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949885594",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_7d7394ee-2d29-4407-942e-7353ccd17c01.png?v=1726225704",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_AV1_a4d92596-ed10-451c-8cd0-80ba9782fa5a.png?v=1726225709",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MA7J4FE-A_darkgreen_airtag-finewoven-key-ring-dark-green_MA7J4_SW_COLOR_4dc6f0cd-ff4b-4748-9d8d-52c92b223397.png?v=1726225711"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_7d7394ee-2d29-4407-942e-7353ccd17c01.png?v=1726225704",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airtag-finewoven-key-ring-ma7j4fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099360231535,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_7d7394ee-2d29-4407-942e-7353ccd17c01.png?v=1726225704"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_7d7394ee-2d29-4407-942e-7353ccd17c01.png?v=1726225704",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099360460911,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_AV1_a4d92596-ed10-451c-8cd0-80ba9782fa5a.png?v=1726225709"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/airtag-finewoven-key-ring-dark-green_MA7J4_AV1_a4d92596-ed10-451c-8cd0-80ba9782fa5a.png?v=1726225709",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099360493679,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MA7J4FE-A_darkgreen_airtag-finewoven-key-ring-dark-green_MA7J4_SW_COLOR_4dc6f0cd-ff4b-4748-9d8d-52c92b223397.png?v=1726225711"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MA7J4FE-A_darkgreen_airtag-finewoven-key-ring-dark-green_MA7J4_SW_COLOR_4dc6f0cd-ff4b-4748-9d8d-52c92b223397.png?v=1726225711",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 27099360723055,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/9bb593c3c21d4b5da865bcbd86948edd.thumbnail.0000000000.jpg?v=1726225756"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 51000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9bb593c3c21d4b5da865bcbd86948edd/9bb593c3c21d4b5da865bcbd86948edd.SD-480p-0.9Mbps-34727204.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9bb593c3c21d4b5da865bcbd86948edd/9bb593c3c21d4b5da865bcbd86948edd.HD-1080p-2.5Mbps-34727204.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9bb593c3c21d4b5da865bcbd86948edd/9bb593c3c21d4b5da865bcbd86948edd.HD-720p-1.6Mbps-34727204.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/9bb593c3c21d4b5da865bcbd86948edd/9bb593c3c21d4b5da865bcbd86948edd.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:09.192Z"
+}

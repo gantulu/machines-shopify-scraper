@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511103373423,
+  "title": "Wrist Strap – Black",
+  "handle": "wrist-strap-mkfa4fe-a",
+  "url": "https://www.machines.com.my/products/wrist-strap-mkfa4fe-a",
+  "api_url": "https://www.machines.com.my/products/wrist-strap-mkfa4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Wrist Strap",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "The Wrist Strap is designed to attach to selected Apple iPhone cases and AirPods Pro for a convenient and hands-free way to carry these products. Beautifully crafted from 100 per cent recycled PET yarns, the strap is comfortable to wear on your wrist all day. Embedded flexible magnets keep the strap neatly aligned. Compatible iPhone 18 Pro and iPhone 18 Pro Max cases: TechWoven Case with MagSafe Silicone Case with MagSafe Clear Case with MagSafe Compatible iPhone Air cases: iPhone Air Bumper iPhone Air Case with MagSafe Compatible iPhone 17 cases: Silicone Case with MagSafe Compatible iPhone 17e cases: Silicone Case with MagSafe Compatible AirPods Pro case: AirPods Pro 2 or later Length: 391 mm (15.4 inches)",
+  "published_at": "2026-09-10T07:17:30+08:00",
+  "created_at": "2026-09-10T03:45:14+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 12900,
+  "price_min": 12900,
+  "price_max": 12900,
+  "price_varies": false,
+  "compare_at_price": 12900,
+  "compare_at_price_min": 12900,
+  "compare_at_price_max": 12900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260387020911,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKFA4FE/A",
+      "price": 12900,
+      "compare_at_price": 12900,
+      "available": true,
+      "barcode": "195951382043",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320152_m_jpeg_1.jpg?v=1788983116",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320149_m_jpeg_1.jpg?v=1788983116",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320150_m_jpeg_1.jpg?v=1788983116",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320151_m_jpeg_1.jpg?v=1788983116"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320152_m_jpeg_1.jpg?v=1788983116",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511103373423,
+    "title": "Wrist Strap – Black",
+    "handle": "wrist-strap-mkfa4fe-a",
+    "description": "The Wrist Strap is designed to attach to selected Apple iPhone cases and AirPods Pro for a convenient and hands-free way to carry these products. Beautifully crafted from 100 per cent recycled PET yarns, the strap is comfortable to wear on your wrist all day. Embedded flexible magnets keep the strap neatly aligned. Compatible iPhone 18 Pro and iPhone 18 Pro Max cases: TechWoven Case with MagSafe Silicone Case with MagSafe Clear Case with MagSafe Compatible iPhone Air cases: iPhone Air Bumper iPhone Air Case with MagSafe Compatible iPhone 17 cases: Silicone Case with MagSafe Compatible iPhone 17e cases: Silicone Case with MagSafe Compatible AirPods Pro case: AirPods Pro 2 or later Length: 391 mm (15.4 inches)",
+    "published_at": "2026-09-10T07:17:30+08:00",
+    "created_at": "2026-09-10T03:45:14+08:00",
+    "vendor": "Apple",
+    "type": "Wrist Strap",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 12900,
+    "price_min": 12900,
+    "price_max": 12900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 12900,
+    "compare_at_price_min": 12900,
+    "compare_at_price_max": 12900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260387020911,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKFA4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Wrist Strap – Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 12900,
+        "weight": 0,
+        "compare_at_price": 12900,
+        "inventory_quantity": 12,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951382043",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320152_m_jpeg_1.jpg?v=1788983116",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320149_m_jpeg_1.jpg?v=1788983116",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320150_m_jpeg_1.jpg?v=1788983116",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320151_m_jpeg_1.jpg?v=1788983116"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320152_m_jpeg_1.jpg?v=1788983116",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/wrist-strap-mkfa4fe-a",
+    "media": [
+      {
+        "alt": "wrist-strap-black_MKFA4",
+        "id": 55506217992303,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320152_m_jpeg_1.jpg?v=1788983116"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320152_m_jpeg_1.jpg?v=1788983116",
+        "width": 4000
+      },
+      {
+        "alt": "wrist-strap-black_MKFA4_AV1",
+        "id": 55506218025071,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320149_m_jpeg_1.jpg?v=1788983116"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320149_m_jpeg_1.jpg?v=1788983116",
+        "width": 4000
+      },
+      {
+        "alt": "wrist-strap-black_MKFA4_AV2",
+        "id": 55506218057839,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320150_m_jpeg_1.jpg?v=1788983116"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320150_m_jpeg_1.jpg?v=1788983116",
+        "width": 4000
+      },
+      {
+        "alt": "wrist-strap-black_MKFA4_AV3",
+        "id": 55506218090607,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320151_m_jpeg_1.jpg?v=1788983116"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320151_m_jpeg_1.jpg?v=1788983116",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:32:11.228Z"
+}

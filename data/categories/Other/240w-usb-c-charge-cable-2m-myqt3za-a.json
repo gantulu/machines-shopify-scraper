@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7617014988911,
+  "title": "240W USB-C Charge Cable (2m)",
+  "handle": "240w-usb-c-charge-cable-2m-myqt3za-a",
+  "url": "https://www.machines.com.my/products/240w-usb-c-charge-cable-2m-myqt3za-a",
+  "api_url": "https://www.machines.com.my/products/240w-usb-c-charge-cable-2m-myqt3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Cable",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>This 2-metre charging cable is made with a woven design — with USB-C connectors on both ends — and is ideal for charging, syncing and transferring data between USB-C devices. It supports charging of up to 240 watts and transfers data at USB 2 rates. Pair the USB-C Charge Cable with a compatible USB-C power adapter to conveniently charge your devices from a power point and take advantage of fast-charging capabilities. USB-C power adapters sold separately.</p>",
+  "published_at": "2024-10-29T08:41:33+08:00",
+  "created_at": "2024-08-08T01:23:43+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 12900,
+  "price_min": 12900,
+  "price_max": 12900,
+  "price_varies": false,
+  "compare_at_price": 12900,
+  "compare_at_price_min": 12900,
+  "compare_at_price_max": 12900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42490856636527,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MYQT3ZA/A",
+      "price": 12900,
+      "compare_at_price": 12900,
+      "available": true,
+      "barcode": "195949775376",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3.png?v=1723051426",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3_AV1.png?v=1723051428"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3.png?v=1723051426",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7617014988911,
+    "title": "240W USB-C Charge Cable (2m)",
+    "handle": "240w-usb-c-charge-cable-2m-myqt3za-a",
+    "description": "<p>This 2-metre charging cable is made with a woven design — with USB-C connectors on both ends — and is ideal for charging, syncing and transferring data between USB-C devices. It supports charging of up to 240 watts and transfers data at USB 2 rates. Pair the USB-C Charge Cable with a compatible USB-C power adapter to conveniently charge your devices from a power point and take advantage of fast-charging capabilities. USB-C power adapters sold separately.</p>",
+    "published_at": "2024-10-29T08:41:33+08:00",
+    "created_at": "2024-08-08T01:23:43+08:00",
+    "vendor": "Apple",
+    "type": "Cable",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 12900,
+    "price_min": 12900,
+    "price_max": 12900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 12900,
+    "compare_at_price_min": 12900,
+    "compare_at_price_max": 12900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42490856636527,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MYQT3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "240W USB-C Charge Cable (2m)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 12900,
+        "weight": 0,
+        "compare_at_price": 12900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949775376",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3.png?v=1723051426",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3_AV1.png?v=1723051428"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3.png?v=1723051426",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/240w-usb-c-charge-cable-2m-myqt3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26950063554671,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3.png?v=1723051426"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3.png?v=1723051426",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26950063620207,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3_AV1.png?v=1723051428"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/240w-usb-c-charge-cable-2-m_MU2G3_AV1.png?v=1723051428",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:30.825Z"
+}

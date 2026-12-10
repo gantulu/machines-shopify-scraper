@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7680525434991,
+  "title": "24-inch iMac with Retina 4.5K display: Apple M4 chip with 8-core CPU and 8‑core GPU, 256GB SSD - Blue",
+  "handle": "24-inch-imac-with-retina-4-5k-display-m4-mwuf3zp-a",
+  "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuf3zp-a",
+  "api_url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m4-mwuf3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "Product Exclusion",
+    "pwp-microsoft"
+  ],
+  "description": "<p>iMac. The ultimate all-in-one desktop. Supercharged by the M4 chip, browsing and multitasking across apps feels snappier. With a stunning 24-inch 4.5K Retina display in an iconic design and advanced camera, mics, and speakers. iMac is brilliant for work and play.</p>",
+  "published_at": "2024-11-01T09:09:47+08:00",
+  "created_at": "2024-10-31T02:24:38+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 589900,
+  "price_min": 589900,
+  "price_max": 589900,
+  "price_varies": false,
+  "compare_at_price": 589900,
+  "compare_at_price_min": 589900,
+  "compare_at_price_max": 589900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42640046489711,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MWUF3ZP/A",
+      "price": 589900,
+      "compare_at_price": 589900,
+      "available": false,
+      "barcode": "195949593062",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_1__WWEN.jpg?v=1730312681",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_2__WWEN.jpg?v=1730312685",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_3__WWEN.jpg?v=1730312687",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_4__WWEN.jpg?v=1730312689",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_5__WWEN.jpg?v=1730312691",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_6__WWEN.jpg?v=1730312693",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_7__WWEN.jpg?v=1730312695",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_8__WWEN.jpg?v=1730312698",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_9__WWEN.jpg?v=1730312700",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MWUF3ZP-A_blue_imac-blue-selection-hero-202410_SW_COLOR.png?v=1730312703"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_1__WWEN.jpg?v=1730312681",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7680525434991,
+    "title": "24-inch iMac with Retina 4.5K display: Apple M4 chip with 8-core CPU and 8‑core GPU, 256GB SSD - Blue",
+    "handle": "24-inch-imac-with-retina-4-5k-display-m4-mwuf3zp-a",
+    "description": "<p>iMac. The ultimate all-in-one desktop. Supercharged by the M4 chip, browsing and multitasking across apps feels snappier. With a stunning 24-inch 4.5K Retina display in an iconic design and advanced camera, mics, and speakers. iMac is brilliant for work and play.</p>",
+    "published_at": "2024-11-01T09:09:47+08:00",
+    "created_at": "2024-10-31T02:24:38+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "Product Exclusion",
+      "pwp-microsoft"
+    ],
+    "price": 589900,
+    "price_min": 589900,
+    "price_max": 589900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 589900,
+    "compare_at_price_min": 589900,
+    "compare_at_price_max": 589900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42640046489711,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MWUF3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "24-inch iMac with Retina 4.5K display: Apple M4 chip with 8-core CPU and 8‑core GPU, 256GB SSD - Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 589900,
+        "weight": 0,
+        "compare_at_price": 589900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949593062",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_1__WWEN.jpg?v=1730312681",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_2__WWEN.jpg?v=1730312685",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_3__WWEN.jpg?v=1730312687",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_4__WWEN.jpg?v=1730312689",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_5__WWEN.jpg?v=1730312691",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_6__WWEN.jpg?v=1730312693",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_7__WWEN.jpg?v=1730312695",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_8__WWEN.jpg?v=1730312698",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_9__WWEN.jpg?v=1730312700",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MWUF3ZP-A_blue_imac-blue-selection-hero-202410_SW_COLOR.png?v=1730312703"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_1__WWEN.jpg?v=1730312681",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/24-inch-imac-with-retina-4-5k-display-m4-mwuf3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27356546564207,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_1__WWEN.jpg?v=1730312681"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_1__WWEN.jpg?v=1730312681",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356546695279,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_2__WWEN.jpg?v=1730312685"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_2__WWEN.jpg?v=1730312685",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356546990191,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_3__WWEN.jpg?v=1730312687"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_3__WWEN.jpg?v=1730312687",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356547088495,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_4__WWEN.jpg?v=1730312689"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_4__WWEN.jpg?v=1730312689",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356547186799,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_5__WWEN.jpg?v=1730312691"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_5__WWEN.jpg?v=1730312691",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356547317871,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_6__WWEN.jpg?v=1730312693"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_6__WWEN.jpg?v=1730312693",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356547383407,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_7__WWEN.jpg?v=1730312695"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_7__WWEN.jpg?v=1730312695",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356547547247,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_8__WWEN.jpg?v=1730312698"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_8__WWEN.jpg?v=1730312698",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27356547645551,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_9__WWEN.jpg?v=1730312700"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iMac_M4_Chip_2-port_24-in_Blue_PDP_Image_Position_9__WWEN.jpg?v=1730312700",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27356547776623,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 64,
+          "width": 64,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWUF3ZP-A_blue_imac-blue-selection-hero-202410_SW_COLOR.png?v=1730312703"
+        },
+        "aspect_ratio": 1,
+        "height": 64,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWUF3ZP-A_blue_imac-blue-selection-hero-202410_SW_COLOR.png?v=1730312703",
+        "width": 64
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:09:47.660Z"
+}

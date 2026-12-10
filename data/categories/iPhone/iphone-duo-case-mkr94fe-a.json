@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511119233135,
+  "title": "iPhone Duo Case - Sand",
+  "handle": "iphone-duo-case-mkr94fe-a",
+  "url": "https://www.machines.com.my/products/iphone-duo-case-mkr94fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-duo-case-mkr94fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "With built-in magnets that align perfectly with iPhone Duo, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your device and snap on a MagSafe charger, or set it on a Qi2 25W or Qi-certified charger.",
+  "published_at": "2026-09-10T07:29:23+08:00",
+  "created_at": "2026-09-10T03:59:10+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 31900,
+  "price_min": 31900,
+  "price_max": 31900,
+  "price_varies": false,
+  "compare_at_price": 31900,
+  "compare_at_price_min": 31900,
+  "compare_at_price_max": 31900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260432797807,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKR94FE/A",
+      "price": 31900,
+      "compare_at_price": 31900,
+      "available": true,
+      "barcode": "195951382395",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359110_m_jpeg_1.jpg?v=1788983953",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359109_m_jpeg_1.jpg?v=1788983952",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359108_m_jpeg_1.jpg?v=1788983953",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359107_m_jpeg_1.jpg?v=1788983953",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359106_m_jpeg_1.jpg?v=1788983953"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359110_m_jpeg_1.jpg?v=1788983953",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511119233135,
+    "title": "iPhone Duo Case - Sand",
+    "handle": "iphone-duo-case-mkr94fe-a",
+    "description": "With built-in magnets that align perfectly with iPhone Duo, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your device and snap on a MagSafe charger, or set it on a Qi2 25W or Qi-certified charger.",
+    "published_at": "2026-09-10T07:29:23+08:00",
+    "created_at": "2026-09-10T03:59:10+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 31900,
+    "price_min": 31900,
+    "price_max": 31900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 31900,
+    "compare_at_price_min": 31900,
+    "compare_at_price_max": 31900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260432797807,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKR94FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone Duo Case - Sand",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 31900,
+        "weight": 0,
+        "compare_at_price": 31900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951382395",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359110_m_jpeg_1.jpg?v=1788983953",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359109_m_jpeg_1.jpg?v=1788983952",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359108_m_jpeg_1.jpg?v=1788983953",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359107_m_jpeg_1.jpg?v=1788983953",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359106_m_jpeg_1.jpg?v=1788983953"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359110_m_jpeg_1.jpg?v=1788983953",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-duo-case-mkr94fe-a",
+    "media": [
+      {
+        "alt": "iphone-duo-case-sand_MKR94",
+        "id": 55506320359535,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359110_m_jpeg_1.jpg?v=1788983953"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359110_m_jpeg_1.jpg?v=1788983953",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-duo-case-sand_MKR94_AV1",
+        "id": 55506320392303,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359109_m_jpeg_1.jpg?v=1788983952"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359109_m_jpeg_1.jpg?v=1788983952",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-duo-case-sand_MKR94_AV2_GEO_US",
+        "id": 55506320425071,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359108_m_jpeg_1.jpg?v=1788983953"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359108_m_jpeg_1.jpg?v=1788983953",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-duo-case-sand_MKR94_AV3",
+        "id": 55506320457839,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359107_m_jpeg_1.jpg?v=1788983953"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359107_m_jpeg_1.jpg?v=1788983953",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-duo-case-sand_MKR94_AV4",
+        "id": 55506320490607,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359106_m_jpeg_1.jpg?v=1788983953"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359106_m_jpeg_1.jpg?v=1788983953",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:36:29.663Z"
+}

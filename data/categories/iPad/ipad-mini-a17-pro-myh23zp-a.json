@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7662223655023,
+  "title": "iPad mini Wi-Fi 512GB - Starlight (A17 Pro)",
+  "handle": "ipad-mini-a17-pro-myh23zp-a",
+  "url": "https://www.machines.com.my/products/ipad-mini-a17-pro-myh23zp-a",
+  "api_url": "https://www.machines.com.my/products/ipad-mini-a17-pro-myh23zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPad mini is incredibly portable and powerful, featuring the ultrafast A17 Pro chip, an 8.3-inch Liquid Retina display, plus superfast Wi-Fi 6E. And it works with Apple Pencil Pro, so you can study, work, play, and create from anywhere.</p>",
+  "published_at": "2024-10-16T11:35:23+08:00",
+  "created_at": "2024-10-16T00:31:13+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 399900,
+  "price_min": 399900,
+  "price_max": 399900,
+  "price_varies": false,
+  "compare_at_price": 399900,
+  "compare_at_price_min": 399900,
+  "compare_at_price_max": 399900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42604793430127,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MYH23ZP/A",
+      "price": 399900,
+      "compare_at_price": 399900,
+      "available": true,
+      "barcode": "195949752421",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_1_WiFi__WWEN_a3c747bc-522c-4d08-9044-aa61a0605625.jpg?v=1729009877",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_2_WiFi__WWEN_734b254b-1981-4fee-81ba-4763f023dc23.jpg?v=1729009879",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_3_WiFi__WWEN_e5ca968d-d5c9-497c-993d-6d8068fcc8d1.jpg?v=1729009882",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_4_WiFi__WWEN_19db931d-664c-43f9-84a5-e8748002942f.jpg?v=1729009885",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_5_WiFi__WWEN_dc31a42f-a00b-403c-bcc7-3f07f2f8f49f.jpg?v=1729009888",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_6_WiFi__WWEN_93a31f75-e0da-4a46-9dbc-350de31a8752.jpg?v=1729009890",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_7_WiFi__WWEN_72548c0a-c36e-481f-9a59-a43cfd2051ee.jpg?v=1729009893",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_8_WiFi__WWEN_e4429c83-f5f2-404f-a3c1-d2383403f148.jpg?v=1729009896",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_9_WiFi__WWEN_fc72651b-c639-473b-88f7-29cedb7f0d8b.jpg?v=1729009898",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_10_ALT_WiFi__WWEN_13a76630-215f-49c3-8c8e-517d57b38727.jpg?v=1729009902",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MYH23ZP-A_starlight_ipad-mini-select-cell-starlight-202109_SW_COLOR.png?v=1729009904"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_1_WiFi__WWEN_a3c747bc-522c-4d08-9044-aa61a0605625.jpg?v=1729009877",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7662223655023,
+    "title": "iPad mini Wi-Fi 512GB - Starlight (A17 Pro)",
+    "handle": "ipad-mini-a17-pro-myh23zp-a",
+    "description": "<p>iPad mini is incredibly portable and powerful, featuring the ultrafast A17 Pro chip, an 8.3-inch Liquid Retina display, plus superfast Wi-Fi 6E. And it works with Apple Pencil Pro, so you can study, work, play, and create from anywhere.</p>",
+    "published_at": "2024-10-16T11:35:23+08:00",
+    "created_at": "2024-10-16T00:31:13+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 399900,
+    "price_min": 399900,
+    "price_max": 399900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 399900,
+    "compare_at_price_min": 399900,
+    "compare_at_price_max": 399900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42604793430127,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MYH23ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPad mini Wi-Fi 512GB - Starlight (A17 Pro)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 399900,
+        "weight": 0,
+        "compare_at_price": 399900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949752421",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_1_WiFi__WWEN_a3c747bc-522c-4d08-9044-aa61a0605625.jpg?v=1729009877",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_2_WiFi__WWEN_734b254b-1981-4fee-81ba-4763f023dc23.jpg?v=1729009879",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_3_WiFi__WWEN_e5ca968d-d5c9-497c-993d-6d8068fcc8d1.jpg?v=1729009882",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_4_WiFi__WWEN_19db931d-664c-43f9-84a5-e8748002942f.jpg?v=1729009885",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_5_WiFi__WWEN_dc31a42f-a00b-403c-bcc7-3f07f2f8f49f.jpg?v=1729009888",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_6_WiFi__WWEN_93a31f75-e0da-4a46-9dbc-350de31a8752.jpg?v=1729009890",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_7_WiFi__WWEN_72548c0a-c36e-481f-9a59-a43cfd2051ee.jpg?v=1729009893",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_8_WiFi__WWEN_e4429c83-f5f2-404f-a3c1-d2383403f148.jpg?v=1729009896",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_9_WiFi__WWEN_fc72651b-c639-473b-88f7-29cedb7f0d8b.jpg?v=1729009898",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_10_ALT_WiFi__WWEN_13a76630-215f-49c3-8c8e-517d57b38727.jpg?v=1729009902",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MYH23ZP-A_starlight_ipad-mini-select-cell-starlight-202109_SW_COLOR.png?v=1729009904"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_1_WiFi__WWEN_a3c747bc-522c-4d08-9044-aa61a0605625.jpg?v=1729009877",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/ipad-mini-a17-pro-myh23zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27300678238319,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_1_WiFi__WWEN_a3c747bc-522c-4d08-9044-aa61a0605625.jpg?v=1729009877"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_1_WiFi__WWEN_a3c747bc-522c-4d08-9044-aa61a0605625.jpg?v=1729009877",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300678598767,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_2_WiFi__WWEN_734b254b-1981-4fee-81ba-4763f023dc23.jpg?v=1729009879"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_2_WiFi__WWEN_734b254b-1981-4fee-81ba-4763f023dc23.jpg?v=1729009879",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300679385199,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_3_WiFi__WWEN_e5ca968d-d5c9-497c-993d-6d8068fcc8d1.jpg?v=1729009882"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_3_WiFi__WWEN_e5ca968d-d5c9-497c-993d-6d8068fcc8d1.jpg?v=1729009882",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300680499311,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_4_WiFi__WWEN_19db931d-664c-43f9-84a5-e8748002942f.jpg?v=1729009885"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_4_WiFi__WWEN_19db931d-664c-43f9-84a5-e8748002942f.jpg?v=1729009885",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300681580655,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_5_WiFi__WWEN_dc31a42f-a00b-403c-bcc7-3f07f2f8f49f.jpg?v=1729009888"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_5_WiFi__WWEN_dc31a42f-a00b-403c-bcc7-3f07f2f8f49f.jpg?v=1729009888",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300682465391,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_6_WiFi__WWEN_93a31f75-e0da-4a46-9dbc-350de31a8752.jpg?v=1729009890"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_6_WiFi__WWEN_93a31f75-e0da-4a46-9dbc-350de31a8752.jpg?v=1729009890",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300683481199,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_7_WiFi__WWEN_72548c0a-c36e-481f-9a59-a43cfd2051ee.jpg?v=1729009893"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_7_WiFi__WWEN_72548c0a-c36e-481f-9a59-a43cfd2051ee.jpg?v=1729009893",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300684398703,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_8_WiFi__WWEN_e4429c83-f5f2-404f-a3c1-d2383403f148.jpg?v=1729009896"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_8_WiFi__WWEN_e4429c83-f5f2-404f-a3c1-d2383403f148.jpg?v=1729009896",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300685119599,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_9_WiFi__WWEN_fc72651b-c639-473b-88f7-29cedb7f0d8b.jpg?v=1729009898"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_9_WiFi__WWEN_fc72651b-c639-473b-88f7-29cedb7f0d8b.jpg?v=1729009898",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27300685938799,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_10_ALT_WiFi__WWEN_13a76630-215f-49c3-8c8e-517d57b38727.jpg?v=1729009902"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_mini_Starlight_PDP_Image_Position_10_ALT_WiFi__WWEN_13a76630-215f-49c3-8c8e-517d57b38727.jpg?v=1729009902",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27300686856303,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYH23ZP-A_starlight_ipad-mini-select-cell-starlight-202109_SW_COLOR.png?v=1729009904"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYH23ZP-A_starlight_ipad-mini-select-cell-starlight-202109_SW_COLOR.png?v=1729009904",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:09:09.319Z"
+}

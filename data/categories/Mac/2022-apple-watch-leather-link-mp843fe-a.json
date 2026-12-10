@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7195550417007,
+  "title": "41mm Ink Leather Link - M/L",
+  "handle": "2022-apple-watch-leather-link-mp843fe-a",
+  "url": "https://www.machines.com.my/products/2022-apple-watch-leather-link-mp843fe-a",
+  "api_url": "https://www.machines.com.my/products/2022-apple-watch-leather-link-mp843fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "MACAWB80",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>The Leather Link features handcrafted Roux Granada leather made in France. The strap elegantly wraps around the wrist and magically attaches with flexible moulded magnets that gently flex to help maintain a secure, comfortable fit throughout the day.</p>",
+  "published_at": "2024-01-23T00:33:50+08:00",
+  "created_at": "2023-12-07T13:48:12+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41269117812847,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MP843FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": false,
+      "barcode": "194253286783",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_cb93812d-82ff-4949-adea-e612e7ddcc1d.png?v=1705443278",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_AV1_18d292e7-fb93-45a7-8b31-79bee2b6ce8b.png?v=1705443278",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_AV2_d4aa4846-6ba8-49e8-9ace-04db957621ee.png?v=1705443278",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MP843FE-A_ink_MP833ref_SW_COLOR.png?v=1705443278"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_cb93812d-82ff-4949-adea-e612e7ddcc1d.png?v=1705443278",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7195550417007,
+    "title": "41mm Ink Leather Link - M/L",
+    "handle": "2022-apple-watch-leather-link-mp843fe-a",
+    "description": "<p>The Leather Link features handcrafted Roux Granada leather made in France. The strap elegantly wraps around the wrist and magically attaches with flexible moulded magnets that gently flex to help maintain a secure, comfortable fit throughout the day.</p>",
+    "published_at": "2024-01-23T00:33:50+08:00",
+    "created_at": "2023-12-07T13:48:12+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "MACAWB80",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41269117812847,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MP843FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "41mm Ink Leather Link - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253286783",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_cb93812d-82ff-4949-adea-e612e7ddcc1d.png?v=1705443278",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_AV1_18d292e7-fb93-45a7-8b31-79bee2b6ce8b.png?v=1705443278",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_AV2_d4aa4846-6ba8-49e8-9ace-04db957621ee.png?v=1705443278",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MP843FE-A_ink_MP833ref_SW_COLOR.png?v=1705443278"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_cb93812d-82ff-4949-adea-e612e7ddcc1d.png?v=1705443278",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2022-apple-watch-leather-link-mp843fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556886356079,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_cb93812d-82ff-4949-adea-e612e7ddcc1d.png?v=1705443278"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_cb93812d-82ff-4949-adea-e612e7ddcc1d.png?v=1705443278",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556886388847,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_AV1_18d292e7-fb93-45a7-8b31-79bee2b6ce8b.png?v=1705443278"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_AV1_18d292e7-fb93-45a7-8b31-79bee2b6ce8b.png?v=1705443278",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556886421615,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_AV2_d4aa4846-6ba8-49e8-9ace-04db957621ee.png?v=1705443278"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MP833ref_AV2_d4aa4846-6ba8-49e8-9ace-04db957621ee.png?v=1705443278",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556886323311,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MP843FE-A_ink_MP833ref_SW_COLOR.png?v=1705443278"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MP843FE-A_ink_MP833ref_SW_COLOR.png?v=1705443278",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:00:55.637Z"
+}

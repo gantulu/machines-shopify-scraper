@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7874303361135,
+  "title": "PanzerGlass UWF Glass for iPhone 17 (Clear)",
+  "handle": "panzerglass-screen-protector-w-black-frame-iphone-17-iphone-16-pro-ultra-wide-fit-w-fastfit-in-a-box",
+  "url": "https://www.machines.com.my/products/panzerglass-screen-protector-w-black-frame-iphone-17-iphone-16-pro-ultra-wide-fit-w-fastfit-in-a-box",
+  "api_url": "https://www.machines.com.my/products/panzerglass-screen-protector-w-black-frame-iphone-17-iphone-16-pro-ultra-wide-fit-w-fastfit-in-a-box.js",
+  "vendor": "PanzerGlass",
+  "product_type": "Screen Protector",
+  "tags": [
+    "cansdd",
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2025-12-18T15:40:10+08:00",
+  "created_at": "2025-09-08T17:23:56+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 15900,
+  "compare_at_price_min": 15900,
+  "compare_at_price_max": 15900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43589451153519,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "5715685026676",
+      "price": 15900,
+      "compare_at_price": 15900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_01.jpg?v=1758203284",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_02.jpg?v=1758203284",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_03.jpg?v=1758203283",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_04.jpg?v=1758203283",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_05.jpg?v=1758203284"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_01.jpg?v=1758203284",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7874303361135,
+    "title": "PanzerGlass UWF Glass for iPhone 17 (Clear)",
+    "handle": "panzerglass-screen-protector-w-black-frame-iphone-17-iphone-16-pro-ultra-wide-fit-w-fastfit-in-a-box",
+    "description": "",
+    "published_at": "2025-12-18T15:40:10+08:00",
+    "created_at": "2025-09-08T17:23:56+08:00",
+    "vendor": "PanzerGlass",
+    "type": "Screen Protector",
+    "tags": [
+      "cansdd",
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 15900,
+    "compare_at_price_min": 15900,
+    "compare_at_price_max": 15900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43589451153519,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "5715685026676",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "PanzerGlass UWF Glass for iPhone 17 (Clear)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 15900,
+        "inventory_quantity": 5,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_01.jpg?v=1758203284",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_02.jpg?v=1758203284",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_03.jpg?v=1758203283",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_04.jpg?v=1758203283",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_05.jpg?v=1758203284"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/pg48418_01.jpg?v=1758203284",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/panzerglass-screen-protector-w-black-frame-iphone-17-iphone-16-pro-ultra-wide-fit-w-fastfit-in-a-box",
+    "media": [
+      {
+        "alt": null,
+        "id": 30622934564975,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_01.jpg?v=1758203284"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_01.jpg?v=1758203284",
+        "width": 1200
+      },
+      {
+        "alt": null,
+        "id": 30622934630511,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_02.jpg?v=1758203284"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_02.jpg?v=1758203284",
+        "width": 1200
+      },
+      {
+        "alt": null,
+        "id": 30622934499439,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_03.jpg?v=1758203283"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_03.jpg?v=1758203283",
+        "width": 1200
+      },
+      {
+        "alt": null,
+        "id": 30622934466671,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_04.jpg?v=1758203283"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_04.jpg?v=1758203283",
+        "width": 1200
+      },
+      {
+        "alt": null,
+        "id": 30622934597743,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_05.jpg?v=1758203284"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/pg48418_05.jpg?v=1758203284",
+        "width": 1200
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:13:31.683Z"
+}

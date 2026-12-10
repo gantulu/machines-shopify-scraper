@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876362731631,
+  "title": "iPhone Air 1TB Space Black",
+  "handle": "machines-iphone-air-1tb-space-black",
+  "url": "https://www.machines.com.my/products/machines-iphone-air-1tb-space-black",
+  "api_url": "https://www.machines.com.my/products/machines-iphone-air-1tb-space-black.js",
+  "vendor": "Machines",
+  "product_type": "iPhone 17",
+  "tags": [
+    "cansdd",
+    "IPAir",
+    "Product Exclusion"
+  ],
+  "description": "<div>\n<div>\n<span>iPhone Air. The thinnest iPhone ever. 6.5-inch display, </span><span>durable Ceramic Shield front and back, A19 Pro chip, 48MP Fusion camera system and Center Stage front camera.</span>\n</div>\n</div>",
+  "published_at": "2025-09-10T08:16:57+08:00",
+  "created_at": "2025-09-10T07:22:05+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 669900,
+  "price_min": 669900,
+  "price_max": 669900,
+  "price_varies": false,
+  "compare_at_price": 829900,
+  "compare_at_price_min": 829900,
+  "compare_at_price_max": 829900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594501062767,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MG2W4X/A",
+      "price": 669900,
+      "compare_at_price": 829900,
+      "available": false,
+      "barcode": "195950624243",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_2_Space_Black_Colour__MY-EN.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757461747",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757461747"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1.jpg?v=1757461747",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876362731631,
+    "title": "iPhone Air 1TB Space Black",
+    "handle": "machines-iphone-air-1tb-space-black",
+    "description": "<div>\n<div>\n<span>iPhone Air. The thinnest iPhone ever. 6.5-inch display, </span><span>durable Ceramic Shield front and back, A19 Pro chip, 48MP Fusion camera system and Center Stage front camera.</span>\n</div>\n</div>",
+    "published_at": "2025-09-10T08:16:57+08:00",
+    "created_at": "2025-09-10T07:22:05+08:00",
+    "vendor": "Machines",
+    "type": "iPhone 17",
+    "tags": [
+      "cansdd",
+      "IPAir",
+      "Product Exclusion"
+    ],
+    "price": 669900,
+    "price_min": 669900,
+    "price_max": 669900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 829900,
+    "compare_at_price_min": 829900,
+    "compare_at_price_max": 829900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594501062767,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MG2W4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone Air 1TB Space Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 669900,
+        "weight": 0,
+        "compare_at_price": 829900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950624243",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_2_Space_Black_Colour__MY-EN.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757461747",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757461747"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1.jpg?v=1757461747",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/machines-iphone-air-1tb-space-black",
+    "media": [
+      {
+        "alt": null,
+        "id": 30553998098543,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_1_Space_Black_Colour__MY-EN_13e08d70-9272-4881-bf28-f6e99f07f8c1.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998131311,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_2_Space_Black_Colour__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_2_Space_Black_Colour__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998164079,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998196847,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998229615,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998262383,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998295151,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998327919,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998360687,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30553998393455,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757461747"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Space_Black_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757461747",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:14:20.403Z"
+}

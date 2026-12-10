@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876362535023,
+  "title": "iPhone Air 256GB Sky Blue",
+  "handle": "iphone-air-256gb-sky-blue",
+  "url": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue",
+  "api_url": "https://www.machines.com.my/products/iphone-air-256gb-sky-blue.js",
+  "vendor": "Machines",
+  "product_type": "iPhone 17",
+  "tags": [
+    "cansdd",
+    "IPAir",
+    "Product Exclusion"
+  ],
+  "description": "<div>\n<div>\n<span>iPhone Air. The thinnest iPhone ever. 6.5-inch display, </span><span>durable Ceramic Shield front and back, A19 Pro chip, 48MP Fusion camera system and Center Stage front camera.</span>\n</div>\n</div>",
+  "published_at": "2025-09-10T08:17:00+08:00",
+  "created_at": "2025-09-10T07:22:00+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 369900,
+  "price_min": 369900,
+  "price_max": 369900,
+  "price_varies": false,
+  "compare_at_price": 529900,
+  "compare_at_price_min": 529900,
+  "compare_at_price_max": 529900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594500767855,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MG2P4X/A",
+      "price": 369900,
+      "compare_at_price": 529900,
+      "available": true,
+      "barcode": "195950623246",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_1_Sky_Blue_Colour__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_2_Sky_Blue_Colour__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757462492",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757462492"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_1_Sky_Blue_Colour__MY-EN.jpg?v=1757462492",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876362535023,
+    "title": "iPhone Air 256GB Sky Blue",
+    "handle": "iphone-air-256gb-sky-blue",
+    "description": "<div>\n<div>\n<span>iPhone Air. The thinnest iPhone ever. 6.5-inch display, </span><span>durable Ceramic Shield front and back, A19 Pro chip, 48MP Fusion camera system and Center Stage front camera.</span>\n</div>\n</div>",
+    "published_at": "2025-09-10T08:17:00+08:00",
+    "created_at": "2025-09-10T07:22:00+08:00",
+    "vendor": "Machines",
+    "type": "iPhone 17",
+    "tags": [
+      "cansdd",
+      "IPAir",
+      "Product Exclusion"
+    ],
+    "price": 369900,
+    "price_min": 369900,
+    "price_max": 369900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 529900,
+    "compare_at_price_min": 529900,
+    "compare_at_price_max": 529900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594500767855,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MG2P4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone Air 256GB Sky Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 369900,
+        "weight": 0,
+        "compare_at_price": 529900,
+        "inventory_quantity": 14,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950623246",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_1_Sky_Blue_Colour__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_2_Sky_Blue_Colour__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757462492",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757462492"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_1_Sky_Blue_Colour__MY-EN.jpg?v=1757462492",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-air-256gb-sky-blue",
+    "media": [
+      {
+        "alt": null,
+        "id": 30554157187183,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_1_Sky_Blue_Colour__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_1_Sky_Blue_Colour__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157219951,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_2_Sky_Blue_Colour__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_2_Sky_Blue_Colour__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157252719,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_3_Design__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157285487,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_4_Design_Detail__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157318255,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_5_Feature_Story__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157351023,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_6_Features_and_Specs__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157383791,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_7_Colours__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157416559,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157449327,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_9_Accessory_Detail__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30554157482095,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757462492"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_Air_Sky_Blue_PDP_Image_Position_10_Accessory_Battery__MY-EN.jpg?v=1757462492",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:14:14.018Z"
+}

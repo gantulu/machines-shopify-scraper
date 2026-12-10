@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7874293203055,
+  "title": "ZAGG-Glass Elite Edge Anti-Glare iPhone 17 Pro - Matte",
+  "handle": "zagg-glass-elite-edge-ag-ip17-pro-matte",
+  "url": "https://www.machines.com.my/products/zagg-glass-elite-edge-ag-ip17-pro-matte",
+  "api_url": "https://www.machines.com.my/products/zagg-glass-elite-edge-ag-ip17-pro-matte.js",
+  "vendor": "ZAGG",
+  "product_type": "Screen Protector",
+  "tags": [
+    "cansdd",
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2025-09-19T09:42:20+08:00",
+  "created_at": "2025-09-08T17:08:30+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43589434441839,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "840390363381",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-1.png?v=1757670469",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-6.png?v=1758378377",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-2.png?v=1758378377",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-3.png?v=1758378377",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-4.png?v=1758378377",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-5.png?v=1758378377"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-1.png?v=1757670469",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7874293203055,
+    "title": "ZAGG-Glass Elite Edge Anti-Glare iPhone 17 Pro - Matte",
+    "handle": "zagg-glass-elite-edge-ag-ip17-pro-matte",
+    "description": "",
+    "published_at": "2025-09-19T09:42:20+08:00",
+    "created_at": "2025-09-08T17:08:30+08:00",
+    "vendor": "ZAGG",
+    "type": "Screen Protector",
+    "tags": [
+      "cansdd",
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43589434441839,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "840390363381",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "ZAGG-Glass Elite Edge Anti-Glare iPhone 17 Pro - Matte",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-1.png?v=1757670469",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-6.png?v=1758378377",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-2.png?v=1758378377",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-3.png?v=1758378377",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-4.png?v=1758378377",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-5.png?v=1758378377"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-1.png?v=1757670469",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/zagg-glass-elite-edge-ag-ip17-pro-matte",
+    "media": [
+      {
+        "alt": null,
+        "id": 30577609277551,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 0.759,
+          "height": 3951,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-1.png?v=1757670469"
+        },
+        "aspect_ratio": 0.759,
+        "height": 3951,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-1.png?v=1757670469",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577609244783,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-6.png?v=1758378377"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-6.png?v=1758378377",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577609375855,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-2.png?v=1758378377"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-2.png?v=1758378377",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577609343087,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-3.png?v=1758378377"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-3.png?v=1758378377",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577609212015,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-4.png?v=1758378377"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-4.png?v=1758378377",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577609310319,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-5.png?v=1758378377"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/100119406-ZAGG-GlassEliteEdgeAG-Apple-Basin-PLT-FG-APAC-pdt-5.png?v=1758378377",
+        "width": 3000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:13:13.732Z"
+}

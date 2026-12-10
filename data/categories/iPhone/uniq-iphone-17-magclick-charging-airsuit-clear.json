@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7874278817903,
+  "title": "UNIQ iPhone 17 MagClick Charging AirSuit - Clear",
+  "handle": "uniq-iphone-17-magclick-charging-airsuit-clear",
+  "url": "https://www.machines.com.my/products/uniq-iphone-17-magclick-charging-airsuit-clear",
+  "api_url": "https://www.machines.com.my/products/uniq-iphone-17-magclick-charging-airsuit-clear.js",
+  "vendor": "UNIQ",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "<p>UNIQ AirSuit is a slim protective case for iPhone 17, made from durable polycarbonate (PC) with a scratch-resistant finish. At just 1.3mm, it protects everyday without adding bulk.</p>\n<ul>\n<li>Built-in haptic camera button for precise control</li>\n<li>Full-frame back cover that protects the camera lenses</li>\n<li>Scratch-resistant, anti-yellowing finish to keep the case looking clear</li>\n<li>Ultra-light, slim 1.3mm profile</li>\n<li>MagClick™ compatible for wireless charging and accessory pairing</li>\n</ul>",
+  "published_at": "2025-09-10T10:11:17+08:00",
+  "created_at": "2025-09-08T16:20:40+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 7900,
+  "price_min": 7900,
+  "price_max": 7900,
+  "price_varies": false,
+  "compare_at_price": 7900,
+  "compare_at_price_min": 7900,
+  "compare_at_price_max": 7900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43589396365423,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "8886463693803",
+      "price": 7900,
+      "compare_at_price": 7900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-05.jpg?v=1757387866",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-01.jpg?v=1757387866",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-02.jpg?v=1757387866",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-03.jpg?v=1757387866",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-04.jpg?v=1757387866"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-05.jpg?v=1757387866",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7874278817903,
+    "title": "UNIQ iPhone 17 MagClick Charging AirSuit - Clear",
+    "handle": "uniq-iphone-17-magclick-charging-airsuit-clear",
+    "description": "<p>UNIQ AirSuit is a slim protective case for iPhone 17, made from durable polycarbonate (PC) with a scratch-resistant finish. At just 1.3mm, it protects everyday without adding bulk.</p>\n<ul>\n<li>Built-in haptic camera button for precise control</li>\n<li>Full-frame back cover that protects the camera lenses</li>\n<li>Scratch-resistant, anti-yellowing finish to keep the case looking clear</li>\n<li>Ultra-light, slim 1.3mm profile</li>\n<li>MagClick™ compatible for wireless charging and accessory pairing</li>\n</ul>",
+    "published_at": "2025-09-10T10:11:17+08:00",
+    "created_at": "2025-09-08T16:20:40+08:00",
+    "vendor": "UNIQ",
+    "type": "Cases",
+    "tags": [
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 7900,
+    "price_min": 7900,
+    "price_max": 7900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 7900,
+    "compare_at_price_min": 7900,
+    "compare_at_price_max": 7900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43589396365423,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "8886463693803",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "UNIQ iPhone 17 MagClick Charging AirSuit - Clear",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 7900,
+        "weight": 0,
+        "compare_at_price": 7900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-05.jpg?v=1757387866",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-01.jpg?v=1757387866",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-02.jpg?v=1757387866",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-03.jpg?v=1757387866",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-04.jpg?v=1757387866"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-05.jpg?v=1757387866",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/uniq-iphone-17-magclick-charging-airsuit-clear",
+    "media": [
+      {
+        "alt": null,
+        "id": 30523524677743,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-05.jpg?v=1757387866"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-05.jpg?v=1757387866",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30523524546671,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-01.jpg?v=1757387866"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-01.jpg?v=1757387866",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30523524579439,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-02.jpg?v=1757387866"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-02.jpg?v=1757387866",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30523524612207,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-03.jpg?v=1757387866"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-03.jpg?v=1757387866",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30523524644975,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-04.jpg?v=1757387866"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ-AirSuit-ip17-Clear-04.jpg?v=1757387866",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:12:54.525Z"
+}

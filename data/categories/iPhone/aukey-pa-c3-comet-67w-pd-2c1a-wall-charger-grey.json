@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15505146347631,
+  "title": "Aukey PA-C3 Comet 67W PD 2C1A Wall Charger - Grey",
+  "handle": "aukey-pa-c3-comet-67w-pd-2c1a-wall-charger-grey",
+  "url": "https://www.machines.com.my/products/aukey-pa-c3-comet-67w-pd-2c1a-wall-charger-grey",
+  "api_url": "https://www.machines.com.my/products/aukey-pa-c3-comet-67w-pd-2c1a-wall-charger-grey.js",
+  "vendor": "Aukey",
+  "product_type": "Charger",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:19+08:00",
+  "created_at": "2026-09-07T23:12:58+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 17900,
+  "price_min": 17900,
+  "price_max": 17900,
+  "price_varies": false,
+  "compare_at_price": 17900,
+  "compare_at_price_min": 17900,
+  "compare_at_price_max": 17900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54244884611183,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "689323789252",
+      "price": 17900,
+      "compare_at_price": 17900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/PA-C3.jpg?v=1788940313",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/PA-C3-1.jpg?v=1788940313",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/PA-C3-2.jpg?v=1788940313"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/PA-C3.jpg?v=1788940313",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15505146347631,
+    "title": "Aukey PA-C3 Comet 67W PD 2C1A Wall Charger - Grey",
+    "handle": "aukey-pa-c3-comet-67w-pd-2c1a-wall-charger-grey",
+    "description": "",
+    "published_at": "2026-09-18T10:53:19+08:00",
+    "created_at": "2026-09-07T23:12:58+08:00",
+    "vendor": "Aukey",
+    "type": "Charger",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 17900,
+    "price_min": 17900,
+    "price_max": 17900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 17900,
+    "compare_at_price_min": 17900,
+    "compare_at_price_max": 17900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54244884611183,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "689323789252",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Aukey PA-C3 Comet 67W PD 2C1A Wall Charger - Grey",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 17900,
+        "weight": 0,
+        "compare_at_price": 17900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/PA-C3.jpg?v=1788940313",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/PA-C3-1.jpg?v=1788940313",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/PA-C3-2.jpg?v=1788940313"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/PA-C3.jpg?v=1788940313",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/aukey-pa-c3-comet-67w-pd-2c1a-wall-charger-grey",
+    "media": [
+      {
+        "alt": null,
+        "id": 55494944194671,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1.465,
+          "height": 737,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/PA-C3.jpg?v=1788940313"
+        },
+        "aspect_ratio": 1.465,
+        "height": 737,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/PA-C3.jpg?v=1788940313",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 55494944227439,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 0.8,
+          "height": 1350,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/PA-C3-1.jpg?v=1788940313"
+        },
+        "aspect_ratio": 0.8,
+        "height": 1350,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/PA-C3-1.jpg?v=1788940313",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 55494944260207,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 0.8,
+          "height": 1350,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/PA-C3-2.jpg?v=1788940313"
+        },
+        "aspect_ratio": 0.8,
+        "height": 1350,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/PA-C3-2.jpg?v=1788940313",
+        "width": 1080
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:56.804Z"
+}

@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640666570863,
+  "title": "iPhone 16 Pro Silicone Case with MagSafe - Fuchsia",
+  "handle": "iphone-16-pro-silicone-case-with-magsafe-myyn3fe-a",
+  "url": "https://www.machines.com.my/products/iphone-16-pro-silicone-case-with-magsafe-myyn3fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-16-pro-silicone-case-with-magsafe-myyn3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Designed by Apple to complement iPhone 16 Pro, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+  "published_at": "2024-09-11T10:25:32+08:00",
+  "created_at": "2024-09-10T21:37:53+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 23900,
+  "price_min": 23900,
+  "price_max": 23900,
+  "price_varies": false,
+  "compare_at_price": 23900,
+  "compare_at_price_min": 23900,
+  "compare_at_price_max": 23900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550879977583,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MYYN3FE/A",
+      "price": 23900,
+      "compare_at_price": 23900,
+      "available": false,
+      "barcode": "195949885334",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_18719a3b-44af-4286-ae42-3379b5415157.png?v=1726224723",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV1_6fa5edcc-3ea3-478a-a135-e29444f1dd84.png?v=1726224726",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV2_354a19db-3c26-4d46-bbde-b289de7b1520.png?v=1726224729",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV3_a70cd1ba-9627-4db4-b492-fe8f543ed8ca.png?v=1726224732",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MYYN3FE-A_fuchsia_iphone16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_SW_COLOR_b2ab900a-37ca-488f-a87e-3fdcedcc6aca.png?v=1726224734"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_18719a3b-44af-4286-ae42-3379b5415157.png?v=1726224723",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640666570863,
+    "title": "iPhone 16 Pro Silicone Case with MagSafe - Fuchsia",
+    "handle": "iphone-16-pro-silicone-case-with-magsafe-myyn3fe-a",
+    "description": "<p>Designed by Apple to complement iPhone 16 Pro, the Silicone Case with MagSafe is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control. It features a sapphire crystal, coupled to a conductive layer to communicate finger movements to the Camera Control. With built-in magnets that align perfectly with iPhone 16 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.</p>",
+    "published_at": "2024-09-11T10:25:32+08:00",
+    "created_at": "2024-09-10T21:37:53+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 23900,
+    "price_min": 23900,
+    "price_max": 23900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 23900,
+    "compare_at_price_min": 23900,
+    "compare_at_price_max": 23900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550879977583,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MYYN3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 16 Pro Silicone Case with MagSafe - Fuchsia",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 23900,
+        "weight": 0,
+        "compare_at_price": 23900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949885334",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_18719a3b-44af-4286-ae42-3379b5415157.png?v=1726224723",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV1_6fa5edcc-3ea3-478a-a135-e29444f1dd84.png?v=1726224726",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV2_354a19db-3c26-4d46-bbde-b289de7b1520.png?v=1726224729",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV3_a70cd1ba-9627-4db4-b492-fe8f543ed8ca.png?v=1726224732",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MYYN3FE-A_fuchsia_iphone16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_SW_COLOR_b2ab900a-37ca-488f-a87e-3fdcedcc6aca.png?v=1726224734"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_18719a3b-44af-4286-ae42-3379b5415157.png?v=1726224723",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-16-pro-silicone-case-with-magsafe-myyn3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099318878319,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_18719a3b-44af-4286-ae42-3379b5415157.png?v=1726224723"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_18719a3b-44af-4286-ae42-3379b5415157.png?v=1726224723",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099319173231,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV1_6fa5edcc-3ea3-478a-a135-e29444f1dd84.png?v=1726224726"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV1_6fa5edcc-3ea3-478a-a135-e29444f1dd84.png?v=1726224726",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099319533679,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV2_354a19db-3c26-4d46-bbde-b289de7b1520.png?v=1726224729"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV2_354a19db-3c26-4d46-bbde-b289de7b1520.png?v=1726224729",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099319795823,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV3_a70cd1ba-9627-4db4-b492-fe8f543ed8ca.png?v=1726224732"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_AV3_a70cd1ba-9627-4db4-b492-fe8f543ed8ca.png?v=1726224732",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099319894127,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYYN3FE-A_fuchsia_iphone16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_SW_COLOR_b2ab900a-37ca-488f-a87e-3fdcedcc6aca.png?v=1726224734"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MYYN3FE-A_fuchsia_iphone16-pro-silicone-case-with-magsafe-fuchsia_MYYN3_SW_COLOR_b2ab900a-37ca-488f-a87e-3fdcedcc6aca.png?v=1726224734",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 27099320451183,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/21c07b096f5644c8abcfb9b97cc9580d.thumbnail.0000000000.jpg?v=1726224773"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/21c07b096f5644c8abcfb9b97cc9580d/21c07b096f5644c8abcfb9b97cc9580d.SD-480p-1.5Mbps-34726304.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/21c07b096f5644c8abcfb9b97cc9580d/21c07b096f5644c8abcfb9b97cc9580d.HD-1080p-7.2Mbps-34726304.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/21c07b096f5644c8abcfb9b97cc9580d/21c07b096f5644c8abcfb9b97cc9580d.HD-720p-4.5Mbps-34726304.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/21c07b096f5644c8abcfb9b97cc9580d/21c07b096f5644c8abcfb9b97cc9580d.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:25.841Z"
+}

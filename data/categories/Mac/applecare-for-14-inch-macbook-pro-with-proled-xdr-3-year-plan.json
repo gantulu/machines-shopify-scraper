@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15668671348847,
+  "title": "AppleCare+ for 14-inch MacBook Pro with PROLED XDR (3 year plan)",
+  "handle": "applecare-for-14-inch-macbook-pro-with-proled-xdr-3-year-plan",
+  "url": "https://www.machines.com.my/products/applecare-for-14-inch-macbook-pro-with-proled-xdr-3-year-plan",
+  "api_url": "https://www.machines.com.my/products/applecare-for-14-inch-macbook-pro-with-proled-xdr-3-year-plan.js",
+  "vendor": "Apple QA",
+  "product_type": "AppleCare",
+  "tags": [
+    "apple_care",
+    "apple_care_care+",
+    "cansdd",
+    "Product Exclusion",
+    "spo-cs-disabled",
+    "spo-default",
+    "spo-disabled",
+    "spo-notify-me-disable"
+  ],
+  "description": "<!---->",
+  "published_at": "2026-10-29T09:07:11+08:00",
+  "created_at": "2026-10-29T09:06:50+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 199900,
+  "price_min": 199900,
+  "price_max": 199900,
+  "price_varies": false,
+  "compare_at_price": 199900,
+  "compare_at_price_min": 199900,
+  "compare_at_price_max": 199900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68051160268911,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "SGLX3ZX/A",
+      "price": 199900,
+      "compare_at_price": 199900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 14,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": false,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_7cc77de1-d587-49a9-aea3-b3fb6ddde5e8.png?v=1742352962"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_7cc77de1-d587-49a9-aea3-b3fb6ddde5e8.png?v=1742352962",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15668671348847,
+    "title": "AppleCare+ for 14-inch MacBook Pro with PROLED XDR (3 year plan)",
+    "handle": "applecare-for-14-inch-macbook-pro-with-proled-xdr-3-year-plan",
+    "description": "<!---->",
+    "published_at": "2026-10-29T09:07:11+08:00",
+    "created_at": "2026-10-29T09:06:50+08:00",
+    "vendor": "Apple QA",
+    "type": "AppleCare",
+    "tags": [
+      "apple_care",
+      "apple_care_care+",
+      "cansdd",
+      "Product Exclusion",
+      "spo-cs-disabled",
+      "spo-default",
+      "spo-disabled",
+      "spo-notify-me-disable"
+    ],
+    "price": 199900,
+    "price_min": 199900,
+    "price_max": 199900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 199900,
+    "compare_at_price_min": 199900,
+    "compare_at_price_max": 199900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68051160268911,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "SGLX3ZX/A",
+        "requires_shipping": false,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AppleCare+ for 14-inch MacBook Pro with PROLED XDR (3 year plan)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 199900,
+        "weight": 14,
+        "compare_at_price": 199900,
+        "inventory_quantity": -6,
+        "inventory_management": null,
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_7cc77de1-d587-49a9-aea3-b3fb6ddde5e8.png?v=1742352962"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_7cc77de1-d587-49a9-aea3-b3fb6ddde5e8.png?v=1742352962",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/applecare-for-14-inch-macbook-pro-with-proled-xdr-3-year-plan",
+    "media": [
+      {
+        "alt": null,
+        "id": 25586721423471,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 110,
+          "width": 110,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_7cc77de1-d587-49a9-aea3-b3fb6ddde5e8.png?v=1742352962"
+        },
+        "aspect_ratio": 1,
+        "height": 110,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/applecare_plus_icon__cqfj0er7b3o2_large_7cc77de1-d587-49a9-aea3-b3fb6ddde5e8.png?v=1742352962",
+        "width": 110
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:39:42.444Z"
+}

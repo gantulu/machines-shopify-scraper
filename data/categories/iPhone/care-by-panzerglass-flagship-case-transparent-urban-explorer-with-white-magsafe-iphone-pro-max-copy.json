@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7879604371567,
+  "title": "CARE by PanzerGlass® Flagship Case Urban Explorer Star Lit with White MagSafe iPhone 17 Pro",
+  "handle": "care-by-panzerglass-flagship-case-transparent-urban-explorer-with-white-magsafe-iphone-pro-max-copy",
+  "url": "https://www.machines.com.my/products/care-by-panzerglass-flagship-case-transparent-urban-explorer-with-white-magsafe-iphone-pro-max-copy",
+  "api_url": "https://www.machines.com.my/products/care-by-panzerglass-flagship-case-transparent-urban-explorer-with-white-magsafe-iphone-pro-max-copy.js",
+  "vendor": "PanzerGlass",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2025-09-19T09:42:16+08:00",
+  "created_at": "2025-09-15T00:35:09+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43605620621423,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "5715685026935",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_01_jpg.webp?v=1758185670",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_04_jpg.webp?v=1758269806",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_02_jpg.webp?v=1758270186",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_03_jpg.webp?v=1758270186",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_05_jpg.webp?v=1758270186"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_01_jpg.webp?v=1758185670",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7879604371567,
+    "title": "CARE by PanzerGlass® Flagship Case Urban Explorer Star Lit with White MagSafe iPhone 17 Pro",
+    "handle": "care-by-panzerglass-flagship-case-transparent-urban-explorer-with-white-magsafe-iphone-pro-max-copy",
+    "description": "",
+    "published_at": "2025-09-19T09:42:16+08:00",
+    "created_at": "2025-09-15T00:35:09+08:00",
+    "vendor": "PanzerGlass",
+    "type": "Cases",
+    "tags": [
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43605620621423,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "5715685026935",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "CARE by PanzerGlass® Flagship Case Urban Explorer Star Lit with White MagSafe iPhone 17 Pro",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_01_jpg.webp?v=1758185670",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_04_jpg.webp?v=1758269806",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_02_jpg.webp?v=1758270186",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_03_jpg.webp?v=1758270186",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_05_jpg.webp?v=1758270186"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/cr19546_01_jpg.webp?v=1758185670",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/care-by-panzerglass-flagship-case-transparent-urban-explorer-with-white-magsafe-iphone-pro-max-copy",
+    "media": [
+      {
+        "alt": null,
+        "id": 30620970549359,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 890,
+          "width": 890,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_01_jpg.webp?v=1758185670"
+        },
+        "aspect_ratio": 1,
+        "height": 890,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_01_jpg.webp?v=1758185670",
+        "width": 890
+      },
+      {
+        "alt": null,
+        "id": 30620970614895,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_04_jpg.webp?v=1758269806"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_04_jpg.webp?v=1758269806",
+        "width": 970
+      },
+      {
+        "alt": null,
+        "id": 30620970647663,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_02_jpg.webp?v=1758270186"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_02_jpg.webp?v=1758270186",
+        "width": 970
+      },
+      {
+        "alt": null,
+        "id": 30620970582127,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_03_jpg.webp?v=1758270186"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_03_jpg.webp?v=1758270186",
+        "width": 970
+      },
+      {
+        "alt": null,
+        "id": 30620970680431,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_05_jpg.webp?v=1758270186"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr19546_05_jpg.webp?v=1758270186",
+        "width": 970
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:21:16.793Z"
+}

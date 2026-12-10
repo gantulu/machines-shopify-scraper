@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7879604732015,
+  "title": "CARE by PanzerGlass® Flagship Case Urban Explorer Smokey with Black MagSafe iPhone 17 Pro Max",
+  "handle": "care-by-panzerglass-flagship-case-urban-explorer-smokey-with-black-magsafe-iphone-17-pro-max",
+  "url": "https://www.machines.com.my/products/care-by-panzerglass-flagship-case-urban-explorer-smokey-with-black-magsafe-iphone-17-pro-max",
+  "api_url": "https://www.machines.com.my/products/care-by-panzerglass-flagship-case-urban-explorer-smokey-with-black-magsafe-iphone-17-pro-max.js",
+  "vendor": "PanzerGlass",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2025-09-19T09:42:15+08:00",
+  "created_at": "2025-09-15T00:42:50+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43605621538927,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "5715685026980",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_01_jpg.webp?v=1758184442",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_04_jpg.webp?v=1758269685",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_02_jpg.webp?v=1758270143",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_03_jpg.webp?v=1758270143",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_05_jpg.webp?v=1758270143"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_01_jpg.webp?v=1758184442",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7879604732015,
+    "title": "CARE by PanzerGlass® Flagship Case Urban Explorer Smokey with Black MagSafe iPhone 17 Pro Max",
+    "handle": "care-by-panzerglass-flagship-case-urban-explorer-smokey-with-black-magsafe-iphone-17-pro-max",
+    "description": "",
+    "published_at": "2025-09-19T09:42:15+08:00",
+    "created_at": "2025-09-15T00:42:50+08:00",
+    "vendor": "PanzerGlass",
+    "type": "Cases",
+    "tags": [
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43605621538927,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "5715685026980",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "CARE by PanzerGlass® Flagship Case Urban Explorer Smokey with Black MagSafe iPhone 17 Pro Max",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_01_jpg.webp?v=1758184442",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_04_jpg.webp?v=1758269685",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_02_jpg.webp?v=1758270143",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_03_jpg.webp?v=1758270143",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_05_jpg.webp?v=1758270143"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/cr57780_01_jpg.webp?v=1758184442",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/care-by-panzerglass-flagship-case-urban-explorer-smokey-with-black-magsafe-iphone-17-pro-max",
+    "media": [
+      {
+        "alt": null,
+        "id": 30620802187375,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_01_jpg.webp?v=1758184442"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_01_jpg.webp?v=1758184442",
+        "width": 970
+      },
+      {
+        "alt": null,
+        "id": 30620802121839,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_04_jpg.webp?v=1758269685"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_04_jpg.webp?v=1758269685",
+        "width": 970
+      },
+      {
+        "alt": null,
+        "id": 30620802220143,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_02_jpg.webp?v=1758270143"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_02_jpg.webp?v=1758270143",
+        "width": 970
+      },
+      {
+        "alt": null,
+        "id": 30620802154607,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_03_jpg.webp?v=1758270143"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_03_jpg.webp?v=1758270143",
+        "width": 970
+      },
+      {
+        "alt": null,
+        "id": 30620802252911,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 970,
+          "width": 970,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_05_jpg.webp?v=1758270143"
+        },
+        "aspect_ratio": 1,
+        "height": 970,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr57780_05_jpg.webp?v=1758270143",
+        "width": 970
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:21:20.678Z"
+}

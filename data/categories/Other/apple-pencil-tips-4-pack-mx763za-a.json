@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7700387463279,
+  "title": "Apple Pencil Tips - 4 pack",
+  "handle": "apple-pencil-tips-4-pack-mx763za-a",
+  "url": "https://www.machines.com.my/products/apple-pencil-tips-4-pack-mx763za-a",
+  "api_url": "https://www.machines.com.my/products/apple-pencil-tips-4-pack-mx763za-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Pencil",
+  "tags": [
+    "cansdd"
+  ],
+  "description": "<p>Keep extra tips for your Apple Pencil at the ready. Compatible with both 1st and 2nd Generation models. Made by Apple.</p>",
+  "published_at": "2025-10-13T15:06:53+08:00",
+  "created_at": "2024-12-04T01:53:25+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 8900,
+  "price_min": 8900,
+  "price_max": 8900,
+  "price_varies": false,
+  "compare_at_price": 8900,
+  "compare_at_price_min": 8900,
+  "compare_at_price_max": 8900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42698161815663,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MX763ZA/A",
+      "price": 8900,
+      "compare_at_price": 8900,
+      "available": true,
+      "barcode": "195949775444",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MLUN2.png?v=1733248406"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MLUN2.png?v=1733248406",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7700387463279,
+    "title": "Apple Pencil Tips - 4 pack",
+    "handle": "apple-pencil-tips-4-pack-mx763za-a",
+    "description": "<p>Keep extra tips for your Apple Pencil at the ready. Compatible with both 1st and 2nd Generation models. Made by Apple.</p>",
+    "published_at": "2025-10-13T15:06:53+08:00",
+    "created_at": "2024-12-04T01:53:25+08:00",
+    "vendor": "Apple",
+    "type": "Apple Pencil",
+    "tags": [
+      "cansdd"
+    ],
+    "price": 8900,
+    "price_min": 8900,
+    "price_max": 8900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 8900,
+    "compare_at_price_min": 8900,
+    "compare_at_price_max": 8900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42698161815663,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MX763ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Pencil Tips - 4 pack",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 8900,
+        "weight": 0,
+        "compare_at_price": 8900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949775444",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MLUN2.png?v=1733248406"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MLUN2.png?v=1733248406",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-pencil-tips-4-pack-mx763za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27650740945007,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1.6,
+          "height": 1500,
+          "width": 2400,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MLUN2.png?v=1733248406"
+        },
+        "aspect_ratio": 1.6,
+        "height": 1500,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MLUN2.png?v=1733248406",
+        "width": 2400
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:09.500Z"
+}

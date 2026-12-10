@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876388618351,
+  "title": "Apple Watch Series 11 GPS + Cellular 46mm Natural Titanium Case with Natural Milanese Loop - M/L",
+  "handle": "apple-watch-series-11-milanese-loop-mfd04x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mfd04x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-11-milanese-loop-mfd04x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 11 brings you invaluable health insights including high or low heart rate notifications and sleep score. Boost your fitness with advanced metrics for all your workouts. Get up to 24 hours of battery life.",
+  "published_at": "2025-09-11T00:51:34+08:00",
+  "created_at": "2025-09-10T10:15:33+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 299900,
+  "price_min": 299900,
+  "price_max": 299900,
+  "price_varies": false,
+  "compare_at_price": 329900,
+  "compare_at_price_min": 329900,
+  "compare_at_price_max": 329900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594675683439,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MFD04X/A",
+      "price": 299900,
+      "compare_at_price": 329900,
+      "available": true,
+      "barcode": "195950618846",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079963_m_jpeg_1.jpg?v=1757470536",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079964_m_jpeg_1.jpg?v=1757470535",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_42mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_3__MY-EN.jpg?v=1758092161",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079966_m_jpeg_1.jpg?v=1758092161",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079967_m_jpeg_1.jpg?v=1758092161",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079968_m_jpeg_1.jpg?v=1758092161",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079969_m_jpeg_1.jpg?v=1758092161",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079970_m_jpeg_1.jpg?v=1758092161"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079963_m_jpeg_1.jpg?v=1757470536",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876388618351,
+    "title": "Apple Watch Series 11 GPS + Cellular 46mm Natural Titanium Case with Natural Milanese Loop - M/L",
+    "handle": "apple-watch-series-11-milanese-loop-mfd04x-a",
+    "description": "Apple Watch Series 11 brings you invaluable health insights including high or low heart rate notifications and sleep score. Boost your fitness with advanced metrics for all your workouts. Get up to 24 hours of battery life.",
+    "published_at": "2025-09-11T00:51:34+08:00",
+    "created_at": "2025-09-10T10:15:33+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 299900,
+    "price_min": 299900,
+    "price_max": 299900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 329900,
+    "compare_at_price_min": 329900,
+    "compare_at_price_max": 329900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594675683439,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MFD04X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 11 GPS + Cellular 46mm Natural Titanium Case with Natural Milanese Loop - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 299900,
+        "weight": 0,
+        "compare_at_price": 329900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950618846",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079963_m_jpeg_1.jpg?v=1757470536",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079964_m_jpeg_1.jpg?v=1757470535",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_42mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_3__MY-EN.jpg?v=1758092161",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079966_m_jpeg_1.jpg?v=1758092161",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079967_m_jpeg_1.jpg?v=1758092161",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079968_m_jpeg_1.jpg?v=1758092161",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079969_m_jpeg_1.jpg?v=1758092161",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079970_m_jpeg_1.jpg?v=1758092161"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079963_m_jpeg_1.jpg?v=1757470536",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-11-milanese-loop-mfd04x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_1__WWEN",
+        "id": 30555636826223,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079963_m_jpeg_1.jpg?v=1757470536"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079963_m_jpeg_1.jpg?v=1757470536",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_2__WWEN",
+        "id": 30555636858991,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079964_m_jpeg_1.jpg?v=1757470535"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079964_m_jpeg_1.jpg?v=1757470535",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30608774004847,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_42mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_3__MY-EN.jpg?v=1758092161"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_42mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_3__MY-EN.jpg?v=1758092161",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_4__WWEN",
+        "id": 30555636924527,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079966_m_jpeg_1.jpg?v=1758092161"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079966_m_jpeg_1.jpg?v=1758092161",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_5__WWEN",
+        "id": 30555636957295,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079967_m_jpeg_1.jpg?v=1758092161"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079967_m_jpeg_1.jpg?v=1758092161",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_6__WWEN",
+        "id": 30555637022831,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079968_m_jpeg_1.jpg?v=1758092161"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079968_m_jpeg_1.jpg?v=1758092161",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_7__WWEN",
+        "id": 30555637088367,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079969_m_jpeg_1.jpg?v=1758092161"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079969_m_jpeg_1.jpg?v=1758092161",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_9__WWEN",
+        "id": 30555637153903,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079970_m_jpeg_1.jpg?v=1758092161"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079970_m_jpeg_1.jpg?v=1758092161",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:14:53.700Z"
+}

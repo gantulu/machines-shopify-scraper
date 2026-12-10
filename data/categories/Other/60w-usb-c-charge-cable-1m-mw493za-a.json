@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7617003454575,
+  "title": "60W USB-C Charge Cable (1m)",
+  "handle": "60w-usb-c-charge-cable-1m-mw493za-a",
+  "url": "https://www.machines.com.my/products/60w-usb-c-charge-cable-1m-mw493za-a",
+  "api_url": "https://www.machines.com.my/products/60w-usb-c-charge-cable-1m-mw493za-a.js",
+  "vendor": "Apple",
+  "product_type": "Cable",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>This 1-metre charge cable is made with a woven design — with USB-C connectors on both ends — and is ideal for charging, syncing and transferring data between USB-C devices. Pair the USB-C Woven Charge Cable with a compatible USB-C power adapter to conveniently charge your devices from a power point and take advantage of fast-charging capabilities. USB-C power adapters sold separately.</p>",
+  "published_at": "2024-11-04T14:21:33+08:00",
+  "created_at": "2024-08-08T01:13:23+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42490842939503,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MW493ZA/A",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": true,
+      "barcode": "195949371882",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3.jpg?v=1723050805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3_AV1.jpg?v=1723050807"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3.jpg?v=1723050805",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7617003454575,
+    "title": "60W USB-C Charge Cable (1m)",
+    "handle": "60w-usb-c-charge-cable-1m-mw493za-a",
+    "description": "<p>This 1-metre charge cable is made with a woven design — with USB-C connectors on both ends — and is ideal for charging, syncing and transferring data between USB-C devices. Pair the USB-C Woven Charge Cable with a compatible USB-C power adapter to conveniently charge your devices from a power point and take advantage of fast-charging capabilities. USB-C power adapters sold separately.</p>",
+    "published_at": "2024-11-04T14:21:33+08:00",
+    "created_at": "2024-08-08T01:13:23+08:00",
+    "vendor": "Apple",
+    "type": "Cable",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42490842939503,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MW493ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "60W USB-C Charge Cable (1m)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949371882",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3.jpg?v=1723050805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3_AV1.jpg?v=1723050807"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3.jpg?v=1723050805",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/60w-usb-c-charge-cable-1m-mw493za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26950028165231,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3.jpg?v=1723050805"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3.jpg?v=1723050805",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 26950028263535,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3_AV1.jpg?v=1723050807"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MQKJ3_AV1.jpg?v=1723050807",
+        "width": 1000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:27.002Z"
+}

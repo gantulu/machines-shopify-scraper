@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640393515119,
+  "title": "iPhone 16 128GB Black",
+  "handle": "iphone-16-128gb-black",
+  "url": "https://www.machines.com.my/products/iphone-16-128gb-black",
+  "api_url": "https://www.machines.com.my/products/iphone-16-128gb-black.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p dir=\"ltr\"><span>iPhone 16. Introducing Camera Control. 48MP Fusion camera. Five vibrant colours. And the A18 chip.</span></p>\n<p> </p>",
+  "published_at": "2024-09-10T17:00:47+08:00",
+  "created_at": "2024-09-10T15:14:02+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 379900,
+  "price_min": 379900,
+  "price_max": 379900,
+  "price_varies": false,
+  "compare_at_price": 379900,
+  "compare_at_price_min": 379900,
+  "compare_at_price_max": 379900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550487842927,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MYE73ZP/A",
+      "price": 379900,
+      "compare_at_price": 379900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6.jpg?v=1725953831",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_2_Design__MY-EN_b7e23f18-c1f3-4fb7-9fa7-eb56b46554f9.jpg?v=1743043211",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_3_Design_Detail_Top__MY-EN.jpg?v=1743043211",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_4_Design_Detail_Bottom__MY-EN.jpg?v=1743043211",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_5_Colours__MY-EN.jpg?v=1743043211",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_6_Feature_Story__MY-EN.jpg?v=1743043211",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_7_Features_and_Specs__MY-EN.jpg?v=1743043211",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_9_Accessory__MY-EN.jpg?v=1743043211",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1743043211"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6.jpg?v=1725953831",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640393515119,
+    "title": "iPhone 16 128GB Black",
+    "handle": "iphone-16-128gb-black",
+    "description": "<p dir=\"ltr\"><span>iPhone 16. Introducing Camera Control. 48MP Fusion camera. Five vibrant colours. And the A18 chip.</span></p>\n<p> </p>",
+    "published_at": "2024-09-10T17:00:47+08:00",
+    "created_at": "2024-09-10T15:14:02+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 379900,
+    "price_min": 379900,
+    "price_max": 379900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 379900,
+    "compare_at_price_min": 379900,
+    "compare_at_price_max": 379900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550487842927,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MYE73ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 16 128GB Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 379900,
+        "weight": 0,
+        "compare_at_price": 379900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6.jpg?v=1725953831",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_2_Design__MY-EN_b7e23f18-c1f3-4fb7-9fa7-eb56b46554f9.jpg?v=1743043211",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_3_Design_Detail_Top__MY-EN.jpg?v=1743043211",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_4_Design_Detail_Bottom__MY-EN.jpg?v=1743043211",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_5_Colours__MY-EN.jpg?v=1743043211",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_6_Feature_Story__MY-EN.jpg?v=1743043211",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_7_Features_and_Specs__MY-EN.jpg?v=1743043211",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_9_Accessory__MY-EN.jpg?v=1743043211",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1743043211"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6.jpg?v=1725953831",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-16-128gb-black",
+    "media": [
+      {
+        "alt": null,
+        "id": 27085785956463,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6.jpg?v=1725953831"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_1a_Black_Colour__MY-EN_ed8912ff-74b1-48ea-ab01-b4203c079dd6.jpg?v=1725953831",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27095666622575,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_2_Design__MY-EN_b7e23f18-c1f3-4fb7-9fa7-eb56b46554f9.jpg?v=1743043211"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_2_Design__MY-EN_b7e23f18-c1f3-4fb7-9fa7-eb56b46554f9.jpg?v=1743043211",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27085786579055,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_3_Design_Detail_Top__MY-EN.jpg?v=1743043211"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_3_Design_Detail_Top__MY-EN.jpg?v=1743043211",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27085786546287,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_4_Design_Detail_Bottom__MY-EN.jpg?v=1743043211"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_4_Design_Detail_Bottom__MY-EN.jpg?v=1743043211",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27085786447983,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_5_Colours__MY-EN.jpg?v=1743043211"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_5_Colours__MY-EN.jpg?v=1743043211",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27085786480751,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_6_Feature_Story__MY-EN.jpg?v=1743043211"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_6_Feature_Story__MY-EN.jpg?v=1743043211",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27085786513519,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_7_Features_and_Specs__MY-EN.jpg?v=1743043211"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_7_Features_and_Specs__MY-EN.jpg?v=1743043211",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27085786415215,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_9_Accessory__MY-EN.jpg?v=1743043211"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_9_Accessory__MY-EN.jpg?v=1743043211",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27085786382447,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1743043211"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16_Black_PDP_Image_Position_8_USB-C_Charge_Cable__MY-EN.jpg?v=1743043211",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27183218589807,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/5cb1ddb0980945278cb7c32ce01f7226.thumbnail.0000000000.jpg?v=1727746228"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 45000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/5cb1ddb0980945278cb7c32ce01f7226/5cb1ddb0980945278cb7c32ce01f7226.SD-480p-1.5Mbps-35629925.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/5cb1ddb0980945278cb7c32ce01f7226/5cb1ddb0980945278cb7c32ce01f7226.HD-1080p-7.2Mbps-35629925.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/5cb1ddb0980945278cb7c32ce01f7226/5cb1ddb0980945278cb7c32ce01f7226.HD-720p-4.5Mbps-35629925.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/5cb1ddb0980945278cb7c32ce01f7226/5cb1ddb0980945278cb7c32ce01f7226.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:32.105Z"
+}

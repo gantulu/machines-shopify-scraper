@@ -1,0 +1,385 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7446036709487,
+  "title": "13-inch iPad Pro Wi-Fi 2TB Standard Glass - Silver (M4)",
+  "handle": "13-inch-ipad-pro-m4-mvx93zp-a",
+  "url": "https://www.machines.com.my/products/13-inch-ipad-pro-m4-mvx93zp-a",
+  "api_url": "https://www.machines.com.my/products/13-inch-ipad-pro-m4-mvx93zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "DG 2025",
+    "Product Exclusion",
+    "Q425DG"
+  ],
+  "description": "<p>The new iPad Pro is impossibly thin, featuring outrageous performance with the Apple M4 chip, a breakthrough Ultra Retina XDR display and superfast Wi-Fi 6E. Along with Apple Pencil Pro and Magic Keyboard, it brings endless versatility, creativity and productivity to your fingertips.</p>",
+  "published_at": "2024-05-09T08:05:03+08:00",
+  "created_at": "2024-05-08T11:07:28+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 924900,
+  "price_min": 924900,
+  "price_max": 924900,
+  "price_varies": false,
+  "compare_at_price": 984900,
+  "compare_at_price_min": 984900,
+  "compare_at_price_max": 984900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41983022858351,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MVX93ZP/A",
+      "price": 924900,
+      "compare_at_price": 984900,
+      "available": true,
+      "barcode": "195949240669",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1a__GBEN.jpg?v=1716467317",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1b__GBEN.jpg?v=1716467319",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_2__GBEN.jpg?v=1716467322",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_3__GBEN.jpg?v=1716467325",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_4__GBEN.jpg?v=1716467328",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_5__GBEN.jpg?v=1716467331",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_6__GBEN.jpg?v=1716467334",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_7__GBEN.jpg?v=1716467337",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_8__GBEN.jpg?v=1716467340",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_9__GBEN.jpg?v=1716467342",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MVX93ZP-A_silver_ipad-pro-13-select-wifi-silver-202405_SW_COLOR_08602a2b-9618-4520-b649-57ab47a777c2.png?v=1716467344"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1a__GBEN.jpg?v=1716467317",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7446036709487,
+    "title": "13-inch iPad Pro Wi-Fi 2TB Standard Glass - Silver (M4)",
+    "handle": "13-inch-ipad-pro-m4-mvx93zp-a",
+    "description": "<p>The new iPad Pro is impossibly thin, featuring outrageous performance with the Apple M4 chip, a breakthrough Ultra Retina XDR display and superfast Wi-Fi 6E. Along with Apple Pencil Pro and Magic Keyboard, it brings endless versatility, creativity and productivity to your fingertips.</p>",
+    "published_at": "2024-05-09T08:05:03+08:00",
+    "created_at": "2024-05-08T11:07:28+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "DG 2025",
+      "Product Exclusion",
+      "Q425DG"
+    ],
+    "price": 924900,
+    "price_min": 924900,
+    "price_max": 924900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 984900,
+    "compare_at_price_min": 984900,
+    "compare_at_price_max": 984900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41983022858351,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MVX93ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "13-inch iPad Pro Wi-Fi 2TB Standard Glass - Silver (M4)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 924900,
+        "weight": 0,
+        "compare_at_price": 984900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949240669",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1a__GBEN.jpg?v=1716467317",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1b__GBEN.jpg?v=1716467319",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_2__GBEN.jpg?v=1716467322",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_3__GBEN.jpg?v=1716467325",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_4__GBEN.jpg?v=1716467328",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_5__GBEN.jpg?v=1716467331",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_6__GBEN.jpg?v=1716467334",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_7__GBEN.jpg?v=1716467337",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_8__GBEN.jpg?v=1716467340",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_9__GBEN.jpg?v=1716467342",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MVX93ZP-A_silver_ipad-pro-13-select-wifi-silver-202405_SW_COLOR_08602a2b-9618-4520-b649-57ab47a777c2.png?v=1716467344"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1a__GBEN.jpg?v=1716467317",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/13-inch-ipad-pro-m4-mvx93zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26465583169647,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1a__GBEN.jpg?v=1716467317"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1a__GBEN.jpg?v=1716467317",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465583267951,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1b__GBEN.jpg?v=1716467319"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_1b__GBEN.jpg?v=1716467319",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465584480367,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_2__GBEN.jpg?v=1716467322"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_2__GBEN.jpg?v=1716467322",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465584775279,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_3__GBEN.jpg?v=1716467325"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_3__GBEN.jpg?v=1716467325",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465585234031,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_4__GBEN.jpg?v=1716467328"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_4__GBEN.jpg?v=1716467328",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465585856623,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_5__GBEN.jpg?v=1716467331"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_5__GBEN.jpg?v=1716467331",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465586020463,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_6__GBEN.jpg?v=1716467334"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_6__GBEN.jpg?v=1716467334",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465586151535,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_7__GBEN.jpg?v=1716467337"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_7__GBEN.jpg?v=1716467337",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465586479215,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_8__GBEN.jpg?v=1716467340"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_8__GBEN.jpg?v=1716467340",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465586872431,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_9__GBEN.jpg?v=1716467342"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_WiFi_Silver_PDP_Image_Position_9__GBEN.jpg?v=1716467342",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 26465586937967,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MVX93ZP-A_silver_ipad-pro-13-select-wifi-silver-202405_SW_COLOR_08602a2b-9618-4520-b649-57ab47a777c2.png?v=1716467344"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MVX93ZP-A_silver_ipad-pro-13-select-wifi-silver-202405_SW_COLOR_08602a2b-9618-4520-b649-57ab47a777c2.png?v=1716467344",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 26465587757167,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/90a236dbff3c4983ace7beaadb8b6ddb.thumbnail.0000000000.jpg?v=1716467400"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 52000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/90a236dbff3c4983ace7beaadb8b6ddb/90a236dbff3c4983ace7beaadb8b6ddb.SD-480p-1.5Mbps-29512496.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/90a236dbff3c4983ace7beaadb8b6ddb/90a236dbff3c4983ace7beaadb8b6ddb.HD-1080p-7.2Mbps-29512496.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/90a236dbff3c4983ace7beaadb8b6ddb/90a236dbff3c4983ace7beaadb8b6ddb.HD-720p-4.5Mbps-29512496.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/90a236dbff3c4983ace7beaadb8b6ddb/90a236dbff3c4983ace7beaadb8b6ddb.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:06:17.863Z"
+}

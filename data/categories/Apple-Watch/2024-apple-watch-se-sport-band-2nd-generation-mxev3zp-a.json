@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640687837295,
+  "title": "Apple Watch SE GPS 44mm Starlight Aluminium Case with Starlight Sport Band - M/L",
+  "handle": "2024-apple-watch-se-sport-band-2nd-generation-mxev3zp-a",
+  "url": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxev3zp-a",
+  "api_url": "https://www.machines.com.my/products/2024-apple-watch-se-sport-band-2nd-generation-mxev3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Essential features to help you stay connected, active, healthy, and safe.</p>",
+  "published_at": "2024-09-11T12:09:06+08:00",
+  "created_at": "2024-09-10T22:29:23+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 74900,
+  "price_min": 74900,
+  "price_max": 74900,
+  "price_varies": false,
+  "compare_at_price": 114900,
+  "compare_at_price_min": 114900,
+  "compare_at_price_max": 114900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550932635759,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXEV3ZP/A",
+      "price": 74900,
+      "compare_at_price": 114900,
+      "available": true,
+      "barcode": "195949645945",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_1__GBEN_5a17b9d2-192e-4306-bad9-93b1ad48f4cc.jpg?v=1726226714",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_2__GBEN_47cf33e1-a1f3-4cdc-baef-0d9d5fa1e1c9.jpg?v=1726226716",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_3__GBEN_c3f8848b-649a-48b3-bbe6-3bdc0395b79e.jpg?v=1726226718",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_4__GBEN_66efb57b-82c4-4a57-a99e-5efdd233394f.jpg?v=1726226720",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_5__GBEN_c704e0b7-7a14-4855-955e-89f88e7b59a1.jpg?v=1726226722",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_6__GBEN_7a404ddc-8d0c-48d4-a09f-4e89a60dab6a.jpg?v=1726226724",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_7__GBEN_a808d97a-cc56-476b-8d11-9eca3821fce4.jpg?v=1726226726",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MXEV3ZP-A_starlight_watch-case-40-aluminum-starlight-cell-se_SW_COLOR_c10d9377-c02b-43d2-bd26-6ef85a705287.png?v=1726226729",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MXEV3ZP-A_starlight_40mm-starlight-sportband-s-m_MYJ33ref_SW_COLOR_e0eeb54e-9874-4c48-82d3-7599aa0e5b92.png?v=1726226731"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_1__GBEN_5a17b9d2-192e-4306-bad9-93b1ad48f4cc.jpg?v=1726226714",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640687837295,
+    "title": "Apple Watch SE GPS 44mm Starlight Aluminium Case with Starlight Sport Band - M/L",
+    "handle": "2024-apple-watch-se-sport-band-2nd-generation-mxev3zp-a",
+    "description": "<p>Essential features to help you stay connected, active, healthy, and safe.</p>",
+    "published_at": "2024-09-11T12:09:06+08:00",
+    "created_at": "2024-09-10T22:29:23+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 74900,
+    "price_min": 74900,
+    "price_max": 74900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 114900,
+    "compare_at_price_min": 114900,
+    "compare_at_price_max": 114900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550932635759,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXEV3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch SE GPS 44mm Starlight Aluminium Case with Starlight Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 74900,
+        "weight": 0,
+        "compare_at_price": 114900,
+        "inventory_quantity": 5,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949645945",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_1__GBEN_5a17b9d2-192e-4306-bad9-93b1ad48f4cc.jpg?v=1726226714",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_2__GBEN_47cf33e1-a1f3-4cdc-baef-0d9d5fa1e1c9.jpg?v=1726226716",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_3__GBEN_c3f8848b-649a-48b3-bbe6-3bdc0395b79e.jpg?v=1726226718",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_4__GBEN_66efb57b-82c4-4a57-a99e-5efdd233394f.jpg?v=1726226720",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_5__GBEN_c704e0b7-7a14-4855-955e-89f88e7b59a1.jpg?v=1726226722",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_6__GBEN_7a404ddc-8d0c-48d4-a09f-4e89a60dab6a.jpg?v=1726226724",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_7__GBEN_a808d97a-cc56-476b-8d11-9eca3821fce4.jpg?v=1726226726",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MXEV3ZP-A_starlight_watch-case-40-aluminum-starlight-cell-se_SW_COLOR_c10d9377-c02b-43d2-bd26-6ef85a705287.png?v=1726226729",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MXEV3ZP-A_starlight_40mm-starlight-sportband-s-m_MYJ33ref_SW_COLOR_e0eeb54e-9874-4c48-82d3-7599aa0e5b92.png?v=1726226731"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_1__GBEN_5a17b9d2-192e-4306-bad9-93b1ad48f4cc.jpg?v=1726226714",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2024-apple-watch-se-sport-band-2nd-generation-mxev3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099395326063,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_1__GBEN_5a17b9d2-192e-4306-bad9-93b1ad48f4cc.jpg?v=1726226714"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_1__GBEN_5a17b9d2-192e-4306-bad9-93b1ad48f4cc.jpg?v=1726226714",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099395653743,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_2__GBEN_47cf33e1-a1f3-4cdc-baef-0d9d5fa1e1c9.jpg?v=1726226716"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_2__GBEN_47cf33e1-a1f3-4cdc-baef-0d9d5fa1e1c9.jpg?v=1726226716",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099395719279,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_3__GBEN_c3f8848b-649a-48b3-bbe6-3bdc0395b79e.jpg?v=1726226718"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_3__GBEN_c3f8848b-649a-48b3-bbe6-3bdc0395b79e.jpg?v=1726226718",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099395784815,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_4__GBEN_66efb57b-82c4-4a57-a99e-5efdd233394f.jpg?v=1726226720"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_4__GBEN_66efb57b-82c4-4a57-a99e-5efdd233394f.jpg?v=1726226720",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099395850351,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_5__GBEN_c704e0b7-7a14-4855-955e-89f88e7b59a1.jpg?v=1726226722"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_5__GBEN_c704e0b7-7a14-4855-955e-89f88e7b59a1.jpg?v=1726226722",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099395915887,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_6__GBEN_7a404ddc-8d0c-48d4-a09f-4e89a60dab6a.jpg?v=1726226724"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_6__GBEN_7a404ddc-8d0c-48d4-a09f-4e89a60dab6a.jpg?v=1726226724",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099395981423,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_7__GBEN_a808d97a-cc56-476b-8d11-9eca3821fce4.jpg?v=1726226726"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_SE_44mm_GPS_Starlight_Aluminum_Sport_Band_Starlight_PDP_Image_Position_7__GBEN_a808d97a-cc56-476b-8d11-9eca3821fce4.jpg?v=1726226726",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099396374639,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXEV3ZP-A_starlight_watch-case-40-aluminum-starlight-cell-se_SW_COLOR_c10d9377-c02b-43d2-bd26-6ef85a705287.png?v=1726226729"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXEV3ZP-A_starlight_watch-case-40-aluminum-starlight-cell-se_SW_COLOR_c10d9377-c02b-43d2-bd26-6ef85a705287.png?v=1726226729",
+        "width": 204
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099396440175,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXEV3ZP-A_starlight_40mm-starlight-sportband-s-m_MYJ33ref_SW_COLOR_e0eeb54e-9874-4c48-82d3-7599aa0e5b92.png?v=1726226731"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MXEV3ZP-A_starlight_40mm-starlight-sportband-s-m_MYJ33ref_SW_COLOR_e0eeb54e-9874-4c48-82d3-7599aa0e5b92.png?v=1726226731",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:33.542Z"
+}

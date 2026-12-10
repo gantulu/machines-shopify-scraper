@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196756017263,
+  "title": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 10‑core GPU, 256GB SSD - Silver",
+  "handle": "24-inch-imac-with-retina-4-5k-display-m3-mqrj3zp-a",
+  "url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrj3zp-a",
+  "api_url": "https://www.machines.com.my/products/24-inch-imac-with-retina-4-5k-display-m3-mqrj3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion",
+    "pwp-microsoft"
+  ],
+  "description": "<p>iMac. The world’s best all-in-one desktop computer, now supercharged by the M3 chip. With a stunning 24-inch display in an iconic design and best-in-class camera, mics and speakers. iMac is perfect for work and play.</p>",
+  "published_at": "2024-01-23T00:07:12+08:00",
+  "created_at": "2023-12-08T11:14:35+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 429900,
+  "price_min": 429900,
+  "price_max": 429900,
+  "price_varies": false,
+  "compare_at_price": 729900,
+  "compare_at_price_min": 729900,
+  "compare_at_price_max": 729900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41271026319471,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MQRJ3ZP/A",
+      "price": 429900,
+      "compare_at_price": 729900,
+      "available": false,
+      "barcode": "194253778721",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_1__GBEN_9807cb24-3f8f-4d3c-95e6-fbd48d5986a5.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_2__GBEN_a549e6bb-2a9b-4650-ab03-18a1cc6ef509.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_3__GBEN_6947dc00-5473-43ae-b17a-6be1b942f916.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_4__GBEN_7cfa0b79-f9d7-4722-9da8-1d8adb633238.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_5__GBEN_0ea7daad-598a-4626-b384-b45ba716c8f1.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_6__GBEN_4b38f549-4678-42c0-b049-213786199a26.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_7__GBEN_89150990-aca3-4773-a4d2-80f9895bc146.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_8__GBEN_a915c985-9e9c-40e5-9dae-8d8310adcb03.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_9__GBEN_f4ae436e-4af3-402d-8a9e-447f8d996579.jpg?v=1705410532",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQRJ3ZP-A_silver_imac-24-silver-selection-hero-202310_SW_COLOR.png?v=1705410532"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_1__GBEN_9807cb24-3f8f-4d3c-95e6-fbd48d5986a5.jpg?v=1705410532",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196756017263,
+    "title": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 10‑core GPU, 256GB SSD - Silver",
+    "handle": "24-inch-imac-with-retina-4-5k-display-m3-mqrj3zp-a",
+    "description": "<p>iMac. The world’s best all-in-one desktop computer, now supercharged by the M3 chip. With a stunning 24-inch display in an iconic design and best-in-class camera, mics and speakers. iMac is perfect for work and play.</p>",
+    "published_at": "2024-01-23T00:07:12+08:00",
+    "created_at": "2023-12-08T11:14:35+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion",
+      "pwp-microsoft"
+    ],
+    "price": 429900,
+    "price_min": 429900,
+    "price_max": 429900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 729900,
+    "compare_at_price_min": 729900,
+    "compare_at_price_max": 729900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41271026319471,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MQRJ3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "24-inch iMac with Retina 4.5K display: Apple M3 chip with 8‑core CPU and 10‑core GPU, 256GB SSD - Silver",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 429900,
+        "weight": 0,
+        "compare_at_price": 729900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253778721",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_1__GBEN_9807cb24-3f8f-4d3c-95e6-fbd48d5986a5.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_2__GBEN_a549e6bb-2a9b-4650-ab03-18a1cc6ef509.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_3__GBEN_6947dc00-5473-43ae-b17a-6be1b942f916.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_4__GBEN_7cfa0b79-f9d7-4722-9da8-1d8adb633238.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_5__GBEN_0ea7daad-598a-4626-b384-b45ba716c8f1.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_6__GBEN_4b38f549-4678-42c0-b049-213786199a26.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_7__GBEN_89150990-aca3-4773-a4d2-80f9895bc146.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_8__GBEN_a915c985-9e9c-40e5-9dae-8d8310adcb03.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_9__GBEN_f4ae436e-4af3-402d-8a9e-447f8d996579.jpg?v=1705410532",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQRJ3ZP-A_silver_imac-24-silver-selection-hero-202310_SW_COLOR.png?v=1705410532"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_1__GBEN_9807cb24-3f8f-4d3c-95e6-fbd48d5986a5.jpg?v=1705410532",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/24-inch-imac-with-retina-4-5k-display-m3-mqrj3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554978898031,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_1__GBEN_9807cb24-3f8f-4d3c-95e6-fbd48d5986a5.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_1__GBEN_9807cb24-3f8f-4d3c-95e6-fbd48d5986a5.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554978930799,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_2__GBEN_a549e6bb-2a9b-4650-ab03-18a1cc6ef509.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_2__GBEN_a549e6bb-2a9b-4650-ab03-18a1cc6ef509.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554978963567,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_3__GBEN_6947dc00-5473-43ae-b17a-6be1b942f916.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_3__GBEN_6947dc00-5473-43ae-b17a-6be1b942f916.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554978996335,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_4__GBEN_7cfa0b79-f9d7-4722-9da8-1d8adb633238.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_4__GBEN_7cfa0b79-f9d7-4722-9da8-1d8adb633238.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554979029103,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_5__GBEN_0ea7daad-598a-4626-b384-b45ba716c8f1.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_5__GBEN_0ea7daad-598a-4626-b384-b45ba716c8f1.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554979061871,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_6__GBEN_4b38f549-4678-42c0-b049-213786199a26.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_6__GBEN_4b38f549-4678-42c0-b049-213786199a26.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554979094639,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_7__GBEN_89150990-aca3-4773-a4d2-80f9895bc146.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_7__GBEN_89150990-aca3-4773-a4d2-80f9895bc146.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554979127407,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_8__GBEN_a915c985-9e9c-40e5-9dae-8d8310adcb03.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_8__GBEN_a915c985-9e9c-40e5-9dae-8d8310adcb03.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25554979160175,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_9__GBEN_f4ae436e-4af3-402d-8a9e-447f8d996579.jpg?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iMac_M3_4-ports_Silver_PDP_Image_Position_9__GBEN_f4ae436e-4af3-402d-8a9e-447f8d996579.jpg?v=1705410532",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25554978865263,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 96,
+          "width": 96,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQRJ3ZP-A_silver_imac-24-silver-selection-hero-202310_SW_COLOR.png?v=1705410532"
+        },
+        "aspect_ratio": 1,
+        "height": 96,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQRJ3ZP-A_silver_imac-24-silver-selection-hero-202310_SW_COLOR.png?v=1705410532",
+        "width": 96
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:01.277Z"
+}

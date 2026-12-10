@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7796436795503,
+  "title": "EarPods (USB-C)",
+  "handle": "earpods-usb-c-copy",
+  "url": "https://www.machines.com.my/products/earpods-usb-c-copy",
+  "api_url": "https://www.machines.com.my/products/earpods-usb-c-copy.js",
+  "vendor": "Apple",
+  "product_type": "Audio",
+  "tags": [
+    "3PP-Campaign",
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.</p>",
+  "published_at": "2025-05-20T11:22:23+08:00",
+  "created_at": "2025-05-20T11:16:39+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43008031129711,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MYQY3ZA/A",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_3396c10d-2071-49a9-9fa7-45767b03b3b3.png?v=1705435295",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV1.png?v=1705435295",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV2.png?v=1705435295",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV3.png?v=1705435295",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV4.png?v=1705435295",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV5.png?v=1705435295"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_3396c10d-2071-49a9-9fa7-45767b03b3b3.png?v=1705435295",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7796436795503,
+    "title": "EarPods (USB-C)",
+    "handle": "earpods-usb-c-copy",
+    "description": "<p>Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.</p>",
+    "published_at": "2025-05-20T11:22:23+08:00",
+    "created_at": "2025-05-20T11:16:39+08:00",
+    "vendor": "Apple",
+    "type": "Audio",
+    "tags": [
+      "3PP-Campaign",
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43008031129711,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MYQY3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "EarPods (USB-C)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_3396c10d-2071-49a9-9fa7-45767b03b3b3.png?v=1705435295",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV1.png?v=1705435295",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV2.png?v=1705435295",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV3.png?v=1705435295",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV4.png?v=1705435295",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV5.png?v=1705435295"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_3396c10d-2071-49a9-9fa7-45767b03b3b3.png?v=1705435295",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/earpods-usb-c-copy",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556160643183,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_3396c10d-2071-49a9-9fa7-45767b03b3b3.png?v=1705435295"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_3396c10d-2071-49a9-9fa7-45767b03b3b3.png?v=1705435295",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556160675951,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV1.png?v=1705435295"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV1.png?v=1705435295",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556160708719,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV2.png?v=1705435295"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV2.png?v=1705435295",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556160741487,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV3.png?v=1705435295"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV3.png?v=1705435295",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556160774255,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV4.png?v=1705435295"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV4.png?v=1705435295",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556160807023,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV5.png?v=1705435295"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/earpods-usb-c_MTJY3_AV5.png?v=1705435295",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:12:35.401Z"
+}

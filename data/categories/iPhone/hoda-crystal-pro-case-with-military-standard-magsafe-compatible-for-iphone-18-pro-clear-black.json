@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15505218502767,
+  "title": "Hoda Crystal Pro Case with Military Standard MagSafe Compatible for iPhone 18 Pro (Clear Black)",
+  "handle": "hoda-crystal-pro-case-with-military-standard-magsafe-compatible-for-iphone-18-pro-clear-black",
+  "url": "https://www.machines.com.my/products/hoda-crystal-pro-case-with-military-standard-magsafe-compatible-for-iphone-18-pro-clear-black",
+  "api_url": "https://www.machines.com.my/products/hoda-crystal-pro-case-with-military-standard-magsafe-compatible-for-iphone-18-pro-clear-black.js",
+  "vendor": "HODA",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:29+08:00",
+  "created_at": "2026-09-07T23:47:18+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 11900,
+  "price_min": 11900,
+  "price_max": 11900,
+  "price_varies": false,
+  "compare_at_price": 11900,
+  "compare_at_price_min": 11900,
+  "compare_at_price_max": 11900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54245383241839,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4711743122329",
+      "price": 11900,
+      "compare_at_price": 11900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Hoda-Crystal-Pro-Case-Clear-Black.jpg?v=1788942127"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Hoda-Crystal-Pro-Case-Clear-Black.jpg?v=1788942127",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15505218502767,
+    "title": "Hoda Crystal Pro Case with Military Standard MagSafe Compatible for iPhone 18 Pro (Clear Black)",
+    "handle": "hoda-crystal-pro-case-with-military-standard-magsafe-compatible-for-iphone-18-pro-clear-black",
+    "description": "",
+    "published_at": "2026-09-18T10:53:29+08:00",
+    "created_at": "2026-09-07T23:47:18+08:00",
+    "vendor": "HODA",
+    "type": "Cases",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 11900,
+    "price_min": 11900,
+    "price_max": 11900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 11900,
+    "compare_at_price_min": 11900,
+    "compare_at_price_max": 11900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54245383241839,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4711743122329",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Hoda Crystal Pro Case with Military Standard MagSafe Compatible for iPhone 18 Pro (Clear Black)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 11900,
+        "weight": 0,
+        "compare_at_price": 11900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Hoda-Crystal-Pro-Case-Clear-Black.jpg?v=1788942127"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Hoda-Crystal-Pro-Case-Clear-Black.jpg?v=1788942127",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/hoda-crystal-pro-case-with-military-standard-magsafe-compatible-for-iphone-18-pro-clear-black",
+    "media": [
+      {
+        "alt": null,
+        "id": 55495413858415,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1.251,
+          "height": 737,
+          "width": 922,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Hoda-Crystal-Pro-Case-Clear-Black.jpg?v=1788942127"
+        },
+        "aspect_ratio": 1.251,
+        "height": 737,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Hoda-Crystal-Pro-Case-Clear-Black.jpg?v=1788942127",
+        "width": 922
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:28:08.364Z"
+}

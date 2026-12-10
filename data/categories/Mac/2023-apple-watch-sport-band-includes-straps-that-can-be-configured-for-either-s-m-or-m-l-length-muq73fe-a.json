@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196370010223,
+  "title": "44mm Black Unity Sport Band - S/M",
+  "handle": "2023-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-muq73fe-a",
+  "url": "https://www.machines.com.my/products/2023-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-muq73fe-a",
+  "api_url": "https://www.machines.com.my/products/2023-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-muq73fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "MACAWB40",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Made from a custom high-performance fluoroelastomer, the Sport Band is durable and strong, yet surprisingly soft. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. An innovative pin-and-tuck closure ensures a clean fit.</p>",
+  "published_at": "2024-01-23T00:22:23+08:00",
+  "created_at": "2023-12-07T21:52:15+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 19900,
+  "price_min": 19900,
+  "price_max": 19900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270178283631,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MUQ73FE/A",
+      "price": 19900,
+      "compare_at_price": 19900,
+      "available": false,
+      "barcode": "195949082290",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3.png?v=1705437443",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3_AV1.png?v=1705437443",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3_AV2.png?v=1705437443",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MUQ73FE-A_blackunity_MJ4W3_SW_COLOR.png?v=1705437443"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3.png?v=1705437443",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196370010223,
+    "title": "44mm Black Unity Sport Band - S/M",
+    "handle": "2023-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-muq73fe-a",
+    "description": "<p>Made from a custom high-performance fluoroelastomer, the Sport Band is durable and strong, yet surprisingly soft. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. An innovative pin-and-tuck closure ensures a clean fit.</p>",
+    "published_at": "2024-01-23T00:22:23+08:00",
+    "created_at": "2023-12-07T21:52:15+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "MACAWB40",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 19900,
+    "price_min": 19900,
+    "price_max": 19900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270178283631,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MUQ73FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "44mm Black Unity Sport Band - S/M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 19900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949082290",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3.png?v=1705437443",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3_AV1.png?v=1705437443",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3_AV2.png?v=1705437443",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MUQ73FE-A_blackunity_MJ4W3_SW_COLOR.png?v=1705437443"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3.png?v=1705437443",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2023-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-muq73fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556270252143,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3.png?v=1705437443"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3.png?v=1705437443",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556270284911,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3_AV1.png?v=1705437443"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3_AV1.png?v=1705437443",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556270317679,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3_AV2.png?v=1705437443"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/44mm-black-unity-sport-band-s-m_MJ4W3_AV2.png?v=1705437443",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556270219375,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 0.99,
+          "height": 202,
+          "width": 200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MUQ73FE-A_blackunity_MJ4W3_SW_COLOR.png?v=1705437443"
+        },
+        "aspect_ratio": 0.99,
+        "height": 202,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MUQ73FE-A_blackunity_MJ4W3_SW_COLOR.png?v=1705437443",
+        "width": 200
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:01:48.192Z"
+}

@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511101112431,
+  "title": "Apple Watch SE 3 GPS + Cellular 44mm Midnight Aluminium Case with Navy Blue Sport Band - M/L",
+  "handle": "2026-apple-watch-se-sport-band-3rd-generation-mjlt4x-a",
+  "url": "https://www.machines.com.my/products/2026-apple-watch-se-sport-band-3rd-generation-mjlt4x-a",
+  "api_url": "https://www.machines.com.my/products/2026-apple-watch-se-sport-band-3rd-generation-mjlt4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AWSE32026",
+    "cansdd",
+    "Machines December DDS",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch SE 3 is packed with health, fitness, connectivity and safety essentials — all for a great value. Get advanced health tracking, including sleep score and advanced cycle tracking. Meet Siri AI, your wearable AI assistant. Track your daily Move, Exercise and Stand goals with Activity rings. And enjoy all-day, 18-hour battery life.",
+  "published_at": "2026-09-10T06:46:30+08:00",
+  "created_at": "2026-09-10T03:43:29+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 129900,
+  "price_min": 129900,
+  "price_max": 129900,
+  "price_varies": false,
+  "compare_at_price": 144900,
+  "compare_at_price_min": 144900,
+  "compare_at_price_max": 144900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260381909103,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJLT4X/A",
+      "price": 129900,
+      "compare_at_price": 144900,
+      "available": true,
+      "barcode": "195951261652",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457256_m_jpeg_1_1813dfe3-95fa-45e2-b6e4-33642d4a50c3.jpg?v=1788983013",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457257_m_jpeg_1_88b6305b-83b2-4909-a6b7-4fa21d1b0212.jpg?v=1788983012",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457258_m_jpeg_1_caf00cc1-b70c-47d0-bf9a-efef1bd97bb5.jpg?v=1788983012",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457259_m_jpeg_1_32de6d68-13fa-40ca-ab9e-612fc7e0a35e.jpg?v=1788983012",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457260_m_jpeg_1_84eab074-3c58-48d2-9bd2-a7b24a14b9f3.jpg?v=1788983012",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457261_m_jpeg_1_5573ff93-bcd9-4f1a-a91f-d574126c7911.jpg?v=1788983012",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457262_m_jpeg_1_8cae13c6-5db9-427c-b8b2-0be8e8837133.jpg?v=1788983012",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457263_m_jpeg_1_5aff85cb-7a52-48cf-a295-6c45110df67b.jpg?v=1788983012"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457256_m_jpeg_1_1813dfe3-95fa-45e2-b6e4-33642d4a50c3.jpg?v=1788983013",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511101112431,
+    "title": "Apple Watch SE 3 GPS + Cellular 44mm Midnight Aluminium Case with Navy Blue Sport Band - M/L",
+    "handle": "2026-apple-watch-se-sport-band-3rd-generation-mjlt4x-a",
+    "description": "Apple Watch SE 3 is packed with health, fitness, connectivity and safety essentials — all for a great value. Get advanced health tracking, including sleep score and advanced cycle tracking. Meet Siri AI, your wearable AI assistant. Track your daily Move, Exercise and Stand goals with Activity rings. And enjoy all-day, 18-hour battery life.",
+    "published_at": "2026-09-10T06:46:30+08:00",
+    "created_at": "2026-09-10T03:43:29+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AWSE32026",
+      "cansdd",
+      "Machines December DDS",
+      "Product Exclusion"
+    ],
+    "price": 129900,
+    "price_min": 129900,
+    "price_max": 129900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 144900,
+    "compare_at_price_min": 144900,
+    "compare_at_price_max": 144900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260381909103,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJLT4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch SE 3 GPS + Cellular 44mm Midnight Aluminium Case with Navy Blue Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 129900,
+        "weight": 0,
+        "compare_at_price": 144900,
+        "inventory_quantity": 10,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951261652",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457256_m_jpeg_1_1813dfe3-95fa-45e2-b6e4-33642d4a50c3.jpg?v=1788983013",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457257_m_jpeg_1_88b6305b-83b2-4909-a6b7-4fa21d1b0212.jpg?v=1788983012",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457258_m_jpeg_1_caf00cc1-b70c-47d0-bf9a-efef1bd97bb5.jpg?v=1788983012",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457259_m_jpeg_1_32de6d68-13fa-40ca-ab9e-612fc7e0a35e.jpg?v=1788983012",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457260_m_jpeg_1_84eab074-3c58-48d2-9bd2-a7b24a14b9f3.jpg?v=1788983012",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457261_m_jpeg_1_5573ff93-bcd9-4f1a-a91f-d574126c7911.jpg?v=1788983012",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457262_m_jpeg_1_8cae13c6-5db9-427c-b8b2-0be8e8837133.jpg?v=1788983012",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457263_m_jpeg_1_5aff85cb-7a52-48cf-a295-6c45110df67b.jpg?v=1788983012"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457256_m_jpeg_1_1813dfe3-95fa-45e2-b6e4-33642d4a50c3.jpg?v=1788983013",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2026-apple-watch-se-sport-band-3rd-generation-mjlt4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_SE_3_44mm_GPS_plus_Cellular_Midnight_Aluminum_Sport_Band_Navy_Blue_PDP_Image_Position_1__en-MY",
+        "id": 55506205900911,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457256_m_jpeg_1_1813dfe3-95fa-45e2-b6e4-33642d4a50c3.jpg?v=1788983013"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457256_m_jpeg_1_1813dfe3-95fa-45e2-b6e4-33642d4a50c3.jpg?v=1788983013",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_44mm_GPS_plus_Cellular_Midnight_Aluminum_Sport_Band_Navy_Blue_PDP_Image_Position_2__en-MY",
+        "id": 55506205933679,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457257_m_jpeg_1_88b6305b-83b2-4909-a6b7-4fa21d1b0212.jpg?v=1788983012"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457257_m_jpeg_1_88b6305b-83b2-4909-a6b7-4fa21d1b0212.jpg?v=1788983012",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_44mm_GPS_plus_Cellular_Midnight_Aluminum_Sport_Band_Navy_Blue_PDP_Image_Position_3__en-MY",
+        "id": 55506205966447,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457258_m_jpeg_1_caf00cc1-b70c-47d0-bf9a-efef1bd97bb5.jpg?v=1788983012"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457258_m_jpeg_1_caf00cc1-b70c-47d0-bf9a-efef1bd97bb5.jpg?v=1788983012",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_44mm_GPS_plus_Cellular_Midnight_Aluminum_Sport_Band_Navy_Blue_PDP_Image_Position_4__en-MY",
+        "id": 55506205999215,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457259_m_jpeg_1_32de6d68-13fa-40ca-ab9e-612fc7e0a35e.jpg?v=1788983012"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457259_m_jpeg_1_32de6d68-13fa-40ca-ab9e-612fc7e0a35e.jpg?v=1788983012",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_44mm_GPS_plus_Cellular_Midnight_Aluminum_Sport_Band_Navy_Blue_PDP_Image_Position_5__en-MY",
+        "id": 55506206031983,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457260_m_jpeg_1_84eab074-3c58-48d2-9bd2-a7b24a14b9f3.jpg?v=1788983012"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457260_m_jpeg_1_84eab074-3c58-48d2-9bd2-a7b24a14b9f3.jpg?v=1788983012",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_44mm_GPS_plus_Cellular_Midnight_Aluminum_Sport_Band_Navy_Blue_PDP_Image_Position_6__en-MY",
+        "id": 55506206064751,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457261_m_jpeg_1_5573ff93-bcd9-4f1a-a91f-d574126c7911.jpg?v=1788983012"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457261_m_jpeg_1_5573ff93-bcd9-4f1a-a91f-d574126c7911.jpg?v=1788983012",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_44mm_GPS_plus_Cellular_Midnight_Aluminum_Sport_Band_Navy_Blue_PDP_Image_Position_7__en-MY",
+        "id": 55506206097519,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457262_m_jpeg_1_8cae13c6-5db9-427c-b8b2-0be8e8837133.jpg?v=1788983012"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457262_m_jpeg_1_8cae13c6-5db9-427c-b8b2-0be8e8837133.jpg?v=1788983012",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_SE_3_44mm_GPS_plus_Cellular_Midnight_Aluminum_Sport_Band_Navy_Blue_PDP_Image_Position_8__en-MY",
+        "id": 55506206130287,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457263_m_jpeg_1_5aff85cb-7a52-48cf-a295-6c45110df67b.jpg?v=1788983012"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457263_m_jpeg_1_5aff85cb-7a52-48cf-a295-6c45110df67b.jpg?v=1788983012",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:31:35.249Z"
+}

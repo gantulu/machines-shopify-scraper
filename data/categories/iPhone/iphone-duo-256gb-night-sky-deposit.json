@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511375183983,
+  "title": "iPhone Duo 256GB Night Sky - Deposit",
+  "handle": "iphone-duo-256gb-night-sky-deposit",
+  "url": "https://www.machines.com.my/products/iphone-duo-256gb-night-sky-deposit",
+  "api_url": "https://www.machines.com.my/products/iphone-duo-256gb-night-sky-deposit.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "iPhoneDuo",
+    "noindex",
+    "Product Exclusion"
+  ],
+  "description": "iPhone Duo. Largest iPhone display ever. In a thin, foldable design. Durable titanium frame. Unique iOS experiences. 48MP Dual Fusion camera system. A20 Pro chip.",
+  "published_at": "2026-10-15T09:28:14+08:00",
+  "created_at": "2026-09-10T07:47:38+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 30000,
+  "price_min": 30000,
+  "price_max": 30000,
+  "price_varies": false,
+  "compare_at_price": 30000,
+  "compare_at_price_min": 30000,
+  "compare_at_price_max": 30000,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54261481472111,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "POMK2E4X/A",
+      "price": 30000,
+      "compare_at_price": 30000,
+      "available": false,
+      "barcode": "195951406244",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_607786e5-19f1-4930-b525-a22aaa554c5b.jpg?v=1788982829",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444166_m_jpeg_1_b953c306-c5fc-4741-83bd-28488d4fb413.jpg?v=1788982830",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444167_m_jpeg_1_0a351a06-fdf0-4eb1-86a6-725fc5be67ab.jpg?v=1788982829",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444168_m_jpeg_1_5c71aa5b-1501-4ef3-b841-c42c0f0dd465.jpg?v=1788982829",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444169_m_jpeg_1_8327a5bd-5455-4627-8a02-dfbc87c76ec6.jpg?v=1788982829",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444170_m_jpeg_1_dfa6f9b0-c6da-4624-bdef-bad60a5e8ea0.jpg?v=1788982829",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444171_m_jpeg_1_fd30d62e-354f-4695-903e-1c09466e1de4.jpg?v=1788982829",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444172_m_jpeg_1_d485e490-8e0d-4a57-97b2-ea49d0929f68.jpg?v=1788982829",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444173_m_jpeg_1_a4102f4d-e266-4322-a87e-7a022b1e8241.jpg?v=1788982829"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_607786e5-19f1-4930-b525-a22aaa554c5b.jpg?v=1788982829",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511375183983,
+    "title": "iPhone Duo 256GB Night Sky - Deposit",
+    "handle": "iphone-duo-256gb-night-sky-deposit",
+    "description": "iPhone Duo. Largest iPhone display ever. In a thin, foldable design. Durable titanium frame. Unique iOS experiences. 48MP Dual Fusion camera system. A20 Pro chip.",
+    "published_at": "2026-10-15T09:28:14+08:00",
+    "created_at": "2026-09-10T07:47:38+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "iPhoneDuo",
+      "noindex",
+      "Product Exclusion"
+    ],
+    "price": 30000,
+    "price_min": 30000,
+    "price_max": 30000,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 30000,
+    "compare_at_price_min": 30000,
+    "compare_at_price_max": 30000,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54261481472111,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "POMK2E4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone Duo 256GB Night Sky - Deposit",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 30000,
+        "weight": 0,
+        "compare_at_price": 30000,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951406244",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_607786e5-19f1-4930-b525-a22aaa554c5b.jpg?v=1788982829",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444166_m_jpeg_1_b953c306-c5fc-4741-83bd-28488d4fb413.jpg?v=1788982830",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444167_m_jpeg_1_0a351a06-fdf0-4eb1-86a6-725fc5be67ab.jpg?v=1788982829",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444168_m_jpeg_1_5c71aa5b-1501-4ef3-b841-c42c0f0dd465.jpg?v=1788982829",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444169_m_jpeg_1_8327a5bd-5455-4627-8a02-dfbc87c76ec6.jpg?v=1788982829",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444170_m_jpeg_1_dfa6f9b0-c6da-4624-bdef-bad60a5e8ea0.jpg?v=1788982829",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444171_m_jpeg_1_fd30d62e-354f-4695-903e-1c09466e1de4.jpg?v=1788982829",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444172_m_jpeg_1_d485e490-8e0d-4a57-97b2-ea49d0929f68.jpg?v=1788982829",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444173_m_jpeg_1_a4102f4d-e266-4322-a87e-7a022b1e8241.jpg?v=1788982829"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_607786e5-19f1-4930-b525-a22aaa554c5b.jpg?v=1788982829",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-duo-256gb-night-sky-deposit",
+    "media": [
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_1__en-MY",
+        "id": 55506187386991,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_607786e5-19f1-4930-b525-a22aaa554c5b.jpg?v=1788982829"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_607786e5-19f1-4930-b525-a22aaa554c5b.jpg?v=1788982829",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_2__en-MY",
+        "id": 55506187419759,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444166_m_jpeg_1_b953c306-c5fc-4741-83bd-28488d4fb413.jpg?v=1788982830"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444166_m_jpeg_1_b953c306-c5fc-4741-83bd-28488d4fb413.jpg?v=1788982830",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_3__en-MY",
+        "id": 55506187452527,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444167_m_jpeg_1_0a351a06-fdf0-4eb1-86a6-725fc5be67ab.jpg?v=1788982829"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444167_m_jpeg_1_0a351a06-fdf0-4eb1-86a6-725fc5be67ab.jpg?v=1788982829",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_4__en-MY",
+        "id": 55506187485295,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444168_m_jpeg_1_5c71aa5b-1501-4ef3-b841-c42c0f0dd465.jpg?v=1788982829"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444168_m_jpeg_1_5c71aa5b-1501-4ef3-b841-c42c0f0dd465.jpg?v=1788982829",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_5__en-MY",
+        "id": 55506187518063,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444169_m_jpeg_1_8327a5bd-5455-4627-8a02-dfbc87c76ec6.jpg?v=1788982829"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444169_m_jpeg_1_8327a5bd-5455-4627-8a02-dfbc87c76ec6.jpg?v=1788982829",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_6__en-MY",
+        "id": 55506187550831,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444170_m_jpeg_1_dfa6f9b0-c6da-4624-bdef-bad60a5e8ea0.jpg?v=1788982829"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444170_m_jpeg_1_dfa6f9b0-c6da-4624-bdef-bad60a5e8ea0.jpg?v=1788982829",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_7__en-MY",
+        "id": 55506187583599,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444171_m_jpeg_1_fd30d62e-354f-4695-903e-1c09466e1de4.jpg?v=1788982829"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444171_m_jpeg_1_fd30d62e-354f-4695-903e-1c09466e1de4.jpg?v=1788982829",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_8__en-MY",
+        "id": 55506187616367,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444172_m_jpeg_1_d485e490-8e0d-4a57-97b2-ea49d0929f68.jpg?v=1788982829"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444172_m_jpeg_1_d485e490-8e0d-4a57-97b2-ea49d0929f68.jpg?v=1788982829",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_9__en-MY",
+        "id": 55506187649135,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444173_m_jpeg_1_a4102f4d-e266-4322-a87e-7a022b1e8241.jpg?v=1788982829"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444173_m_jpeg_1_a4102f4d-e266-4322-a87e-7a022b1e8241.jpg?v=1788982829",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:40.257Z"
+}

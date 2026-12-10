@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876398415983,
+  "title": "iPhone 17 Silicone Case with MagSafe - Black",
+  "handle": "iphone-17-silicone-case-with-magsafe-mgf14fe-a",
+  "url": "https://www.machines.com.my/products/iphone-17-silicone-case-with-magsafe-mgf14fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-17-silicone-case-with-magsafe-mgf14fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "iPhone 17 Accessories",
+    "iPhone 17 Silicone Case",
+    "iPhone Case RM20 Off",
+    "Product Exclusion"
+  ],
+  "description": "Designed by Apple to complement iPhone 17, the Silicone Case with MagSafe is a delightful way to protect your iPhone. And it securely attaches to the Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. Made with a 45 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control to recognise precise finger movements like clicks and slides. With built-in magnets that align perfectly with iPhone 17, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2.2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+  "published_at": "2025-09-11T10:26:46+08:00",
+  "created_at": "2025-09-10T10:25:23+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 18900,
+  "price_min": 18900,
+  "price_max": 18900,
+  "price_varies": false,
+  "compare_at_price": 20900,
+  "compare_at_price_min": 20900,
+  "compare_at_price_max": 20900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594702192751,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGF14FE/A",
+      "price": 18900,
+      "compare_at_price": 20900,
+      "available": true,
+      "barcode": "195950663662",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899415_m_jpeg_1.jpg?v=1757471125",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899409_m_jpeg_1.jpg?v=1757471125",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899410_m_jpeg_1.jpg?v=1757471125",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899411_m_jpeg_1.jpg?v=1757471125",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899412_m_jpeg_1.jpg?v=1757471125",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899413_m_jpeg_1.jpg?v=1757471125"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899415_m_jpeg_1.jpg?v=1757471125",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876398415983,
+    "title": "iPhone 17 Silicone Case with MagSafe - Black",
+    "handle": "iphone-17-silicone-case-with-magsafe-mgf14fe-a",
+    "description": "Designed by Apple to complement iPhone 17, the Silicone Case with MagSafe is a delightful way to protect your iPhone. And it securely attaches to the Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. Made with a 45 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. This case works seamlessly with Camera Control to recognise precise finger movements like clicks and slides. With built-in magnets that align perfectly with iPhone 17, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2.2- or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+    "published_at": "2025-09-11T10:26:46+08:00",
+    "created_at": "2025-09-10T10:25:23+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "iPhone 17 Accessories",
+      "iPhone 17 Silicone Case",
+      "iPhone Case RM20 Off",
+      "Product Exclusion"
+    ],
+    "price": 18900,
+    "price_min": 18900,
+    "price_max": 18900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 20900,
+    "compare_at_price_min": 20900,
+    "compare_at_price_max": 20900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594702192751,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGF14FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 17 Silicone Case with MagSafe - Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 18900,
+        "weight": 0,
+        "compare_at_price": 20900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950663662",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899415_m_jpeg_1.jpg?v=1757471125",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899409_m_jpeg_1.jpg?v=1757471125",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899410_m_jpeg_1.jpg?v=1757471125",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899411_m_jpeg_1.jpg?v=1757471125",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899412_m_jpeg_1.jpg?v=1757471125",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899413_m_jpeg_1.jpg?v=1757471125"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899415_m_jpeg_1.jpg?v=1757471125",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-17-silicone-case-with-magsafe-mgf14fe-a",
+    "media": [
+      {
+        "alt": "iphone-17-silicone-case-with-magsafe-black_MGF14",
+        "id": 30555787231343,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899415_m_jpeg_1.jpg?v=1757471125"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899415_m_jpeg_1.jpg?v=1757471125",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-silicone-case-with-magsafe-black_MGF14_AV1",
+        "id": 30555787264111,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899409_m_jpeg_1.jpg?v=1757471125"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899409_m_jpeg_1.jpg?v=1757471125",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-silicone-case-with-magsafe-black_MGF14_AV2",
+        "id": 30555787296879,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899410_m_jpeg_1.jpg?v=1757471125"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899410_m_jpeg_1.jpg?v=1757471125",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-silicone-case-with-magsafe-black_MGF14_AV3",
+        "id": 30555787329647,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899411_m_jpeg_1.jpg?v=1757471125"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899411_m_jpeg_1.jpg?v=1757471125",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-silicone-case-with-magsafe-black_MGF14_AV4",
+        "id": 30555787362415,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899412_m_jpeg_1.jpg?v=1757471125"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899412_m_jpeg_1.jpg?v=1757471125",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-17-silicone-case-with-magsafe-black_MGF14_AV5",
+        "id": 30555787395183,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899413_m_jpeg_1.jpg?v=1757471125"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899413_m_jpeg_1.jpg?v=1757471125",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30555788247151,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/9a915a195e234fd49e86bee87f379b2d.thumbnail.0000000000.jpg?v=1757471144"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9a915a195e234fd49e86bee87f379b2d/9a915a195e234fd49e86bee87f379b2d.SD-480p-1.2Mbps-57146327.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9a915a195e234fd49e86bee87f379b2d/9a915a195e234fd49e86bee87f379b2d.HD-1080p-4.8Mbps-57146327.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9a915a195e234fd49e86bee87f379b2d/9a915a195e234fd49e86bee87f379b2d.HD-720p-3.0Mbps-57146327.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/9a915a195e234fd49e86bee87f379b2d/9a915a195e234fd49e86bee87f379b2d.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:19:31.775Z"
+}

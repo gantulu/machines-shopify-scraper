@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15480732352623,
+  "title": "Polishing Cloth",
+  "handle": "polishing-cloth-mlh74za-a",
+  "url": "https://www.machines.com.my/products/polishing-cloth-mlh74za-a",
+  "api_url": "https://www.machines.com.my/products/polishing-cloth-mlh74za-a.js",
+  "vendor": "Apple",
+  "product_type": "Others",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Made with soft, non-abrasive material, the Polishing Cloth cleans any Apple display, including nano-texture glass, safely and effectively.",
+  "published_at": "2026-11-03T09:43:38+08:00",
+  "created_at": "2026-08-25T23:30:45+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 3900,
+  "price_min": 3900,
+  "price_max": 3900,
+  "price_varies": false,
+  "compare_at_price": 3900,
+  "compare_at_price_min": 3900,
+  "compare_at_price_max": 3900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54129859592303,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MLH74ZA/A",
+      "price": 3900,
+      "compare_at_price": 3900,
+      "available": false,
+      "barcode": "195951489391",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955372_m_jpeg_1.jpg?v=1787671848",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955371_m_jpeg_1.jpg?v=1787671848"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955372_m_jpeg_1.jpg?v=1787671848",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15480732352623,
+    "title": "Polishing Cloth",
+    "handle": "polishing-cloth-mlh74za-a",
+    "description": "Made with soft, non-abrasive material, the Polishing Cloth cleans any Apple display, including nano-texture glass, safely and effectively.",
+    "published_at": "2026-11-03T09:43:38+08:00",
+    "created_at": "2026-08-25T23:30:45+08:00",
+    "vendor": "Apple",
+    "type": "Others",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 3900,
+    "price_min": 3900,
+    "price_max": 3900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 3900,
+    "compare_at_price_min": 3900,
+    "compare_at_price_max": 3900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54129859592303,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MLH74ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Polishing Cloth",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 3900,
+        "weight": 0,
+        "compare_at_price": 3900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951489391",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955372_m_jpeg_1.jpg?v=1787671848",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955371_m_jpeg_1.jpg?v=1787671848"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955372_m_jpeg_1.jpg?v=1787671848",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/polishing-cloth-mlh74za-a",
+    "media": [
+      {
+        "alt": "polishing-cloth_MLH74",
+        "id": 55280147562607,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955372_m_jpeg_1.jpg?v=1787671848"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955372_m_jpeg_1.jpg?v=1787671848",
+        "width": 4000
+      },
+      {
+        "alt": "polishing-cloth_MLH74_AV1",
+        "id": 55280147595375,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955371_m_jpeg_1.jpg?v=1787671848"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-20955371_m_jpeg_1.jpg?v=1787671848",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:18.236Z"
+}

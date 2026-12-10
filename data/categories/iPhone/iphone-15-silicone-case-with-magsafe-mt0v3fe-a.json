@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196466643055,
+  "title": "iPhone 15 Silicone Case with MagSafe - Guava",
+  "handle": "iphone-15-silicone-case-with-magsafe-mt0v3fe-a",
+  "url": "https://www.machines.com.my/products/iphone-15-silicone-case-with-magsafe-mt0v3fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-15-silicone-case-with-magsafe-mt0v3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Designed by Apple to complement iPhone 15, the Silicone Case with MagSafe is a delightful way to protect your iPhone.</p>",
+  "published_at": "2024-01-23T00:19:23+08:00",
+  "created_at": "2023-12-07T23:22:00+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 23900,
+  "price_min": 23900,
+  "price_max": 23900,
+  "price_varies": false,
+  "compare_at_price": 23900,
+  "compare_at_price_min": 23900,
+  "compare_at_price_max": 23900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270485319791,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MT0V3FE/A",
+      "price": 23900,
+      "compare_at_price": 23900,
+      "available": false,
+      "barcode": "194253939405",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_273d3589-fde5-425e-9f2d-34822a7ff529.png?v=1705481491",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV1.png?v=1705481491",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV2.png?v=1705481491",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV3.png?v=1705481491",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV4.png?v=1705481491",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV5.png?v=1705481491",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV6.png?v=1705481491",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MT0V3FE-A_guava_MT0V3_SW_COLOR.png?v=1705481491"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_273d3589-fde5-425e-9f2d-34822a7ff529.png?v=1705481491",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196466643055,
+    "title": "iPhone 15 Silicone Case with MagSafe - Guava",
+    "handle": "iphone-15-silicone-case-with-magsafe-mt0v3fe-a",
+    "description": "<p>Designed by Apple to complement iPhone 15, the Silicone Case with MagSafe is a delightful way to protect your iPhone.</p>",
+    "published_at": "2024-01-23T00:19:23+08:00",
+    "created_at": "2023-12-07T23:22:00+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 23900,
+    "price_min": 23900,
+    "price_max": 23900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 23900,
+    "compare_at_price_min": 23900,
+    "compare_at_price_max": 23900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270485319791,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MT0V3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 15 Silicone Case with MagSafe - Guava",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 23900,
+        "weight": 0,
+        "compare_at_price": 23900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253939405",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_273d3589-fde5-425e-9f2d-34822a7ff529.png?v=1705481491",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV1.png?v=1705481491",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV2.png?v=1705481491",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV3.png?v=1705481491",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV4.png?v=1705481491",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV5.png?v=1705481491",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV6.png?v=1705481491",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MT0V3FE-A_guava_MT0V3_SW_COLOR.png?v=1705481491"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_273d3589-fde5-425e-9f2d-34822a7ff529.png?v=1705481491",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-15-silicone-case-with-magsafe-mt0v3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556122533999,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_273d3589-fde5-425e-9f2d-34822a7ff529.png?v=1705481491"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_273d3589-fde5-425e-9f2d-34822a7ff529.png?v=1705481491",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556122566767,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV1.png?v=1705481491"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV1.png?v=1705481491",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556122599535,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV2.png?v=1705481491"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV2.png?v=1705481491",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556122632303,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV3.png?v=1705481491"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV3.png?v=1705481491",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556122665071,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV4.png?v=1705481491"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV4.png?v=1705481491",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556122697839,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV5.png?v=1705481491"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV5.png?v=1705481491",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556122730607,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV6.png?v=1705481491"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iphone-15-silicone-case-with-magsafe-guava_MT0V3_AV6.png?v=1705481491",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556122501231,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT0V3FE-A_guava_MT0V3_SW_COLOR.png?v=1705481491"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT0V3FE-A_guava_MT0V3_SW_COLOR.png?v=1705481491",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25352805384303,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/254f1ca5449b4ead93b58238fe5e3ce9.thumbnail.0000000000.jpg?v=1701962603"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 19370,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/254f1ca5449b4ead93b58238fe5e3ce9/254f1ca5449b4ead93b58238fe5e3ce9.SD-480p-1.2Mbps-21667753.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/254f1ca5449b4ead93b58238fe5e3ce9/254f1ca5449b4ead93b58238fe5e3ce9.HD-1080p-4.8Mbps-21667753.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/254f1ca5449b4ead93b58238fe5e3ce9/254f1ca5449b4ead93b58238fe5e3ce9.HD-720p-3.0Mbps-21667753.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/254f1ca5449b4ead93b58238fe5e3ce9/254f1ca5449b4ead93b58238fe5e3ce9.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:25.284Z"
+}

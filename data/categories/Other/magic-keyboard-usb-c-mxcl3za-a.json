@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7680580714607,
+  "title": "Magic Keyboard (USB-C)",
+  "handle": "magic-keyboard-usb-c-mxcl3za-a",
+  "url": "https://www.machines.com.my/products/magic-keyboard-usb-c-mxcl3za-a",
+  "api_url": "https://www.machines.com.my/products/magic-keyboard-usb-c-mxcl3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Magic Keyboard",
+  "tags": [
+    "cansdd"
+  ],
+  "description": "<p>Magic Keyboard delivers a remarkably comfortable and precise typing experience. It’s also wireless and rechargeable, with an incredibly long-lasting internal battery that’ll power your keyboard for about a month or more between charges. It pairs automatically with your Mac, so you can get to work straightaway. It features a USB-C port and includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac.</p>",
+  "published_at": "2026-06-25T09:22:14+08:00",
+  "created_at": "2024-10-31T03:43:57+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 39900,
+  "price_min": 39900,
+  "price_max": 39900,
+  "price_varies": false,
+  "compare_at_price": 39900,
+  "compare_at_price_min": 39900,
+  "compare_at_price_max": 39900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42640170680431,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXCL3ZA/A",
+      "price": 39900,
+      "compare_at_price": 39900,
+      "available": true,
+      "barcode": "195949634758",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard_MXCL3.jpg?v=1730317440"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard_MXCL3.jpg?v=1730317440",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7680580714607,
+    "title": "Magic Keyboard (USB-C)",
+    "handle": "magic-keyboard-usb-c-mxcl3za-a",
+    "description": "<p>Magic Keyboard delivers a remarkably comfortable and precise typing experience. It’s also wireless and rechargeable, with an incredibly long-lasting internal battery that’ll power your keyboard for about a month or more between charges. It pairs automatically with your Mac, so you can get to work straightaway. It features a USB-C port and includes a woven USB-C Charge Cable that lets you pair and charge by connecting to a USB-C port on your Mac.</p>",
+    "published_at": "2026-06-25T09:22:14+08:00",
+    "created_at": "2024-10-31T03:43:57+08:00",
+    "vendor": "Apple",
+    "type": "Magic Keyboard",
+    "tags": [
+      "cansdd"
+    ],
+    "price": 39900,
+    "price_min": 39900,
+    "price_max": 39900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 39900,
+    "compare_at_price_min": 39900,
+    "compare_at_price_max": 39900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42640170680431,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXCL3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Magic Keyboard (USB-C)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 39900,
+        "weight": 0,
+        "compare_at_price": 39900,
+        "inventory_quantity": 6,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949634758",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard_MXCL3.jpg?v=1730317440"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard_MXCL3.jpg?v=1730317440",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magic-keyboard-usb-c-mxcl3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27356819161199,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard_MXCL3.jpg?v=1730317440"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard_MXCL3.jpg?v=1730317440",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:09:59.180Z"
+}

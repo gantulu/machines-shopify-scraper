@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196520939631,
+  "title": "iPhone 14 256GB Blue",
+  "handle": "iphone-14-mpwp3zp-a",
+  "url": "https://www.machines.com.my/products/iphone-14-mpwp3zp-a",
+  "api_url": "https://www.machines.com.my/products/iphone-14-mpwp3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPhone 14. With the most impressive dual-camera system on iPhone. Capture stunning photos in low light and bright light. Get peace of mind with vital safety features.</p>",
+  "published_at": "2024-01-23T00:09:35+08:00",
+  "created_at": "2023-12-08T06:23:12+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 289900,
+  "price_min": 289900,
+  "price_max": 289900,
+  "price_varies": false,
+  "compare_at_price": 289900,
+  "compare_at_price_min": 289900,
+  "compare_at_price_max": 289900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270722134127,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MPWP3ZP/A",
+      "price": 289900,
+      "compare_at_price": 289900,
+      "available": false,
+      "barcode": "194253411239",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1A__WWEN.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1B__WWEN_fde3c227-0cda-4f87-9580-efa92949e296.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-2__WWEN_54443d51-dce0-4fd7-b0e5-a84f01d5ab1d.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-3__WWEN_04a7ece2-1c8e-41a3-9ec2-5949641db355.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__GBEN_003980bc-8395-4317-8e9b-c2e317c05f78.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__GBEN_be9c1735-b5ef-4d9c-aa7a-2383197d92ec.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__GBEN_b43a9b61-2270-432f-ae6d-75debec377b3.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__GBEN_fe6fdb96-dace-484c-929f-39382417013e.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-8__WWEN_85241c0e-e893-4455-afe8-bda19cb3d161.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-9__WWEN_84fe005f-411b-4980-ae73-7cc7951d0cd9.jpg?v=1705598583",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MPWP3ZP-A_blue_iphone-14-blue-select-202209_SW_COLOR.png?v=1705598583"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1A__WWEN.jpg?v=1705598583",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196520939631,
+    "title": "iPhone 14 256GB Blue",
+    "handle": "iphone-14-mpwp3zp-a",
+    "description": "<p>iPhone 14. With the most impressive dual-camera system on iPhone. Capture stunning photos in low light and bright light. Get peace of mind with vital safety features.</p>",
+    "published_at": "2024-01-23T00:09:35+08:00",
+    "created_at": "2023-12-08T06:23:12+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 289900,
+    "price_min": 289900,
+    "price_max": 289900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 289900,
+    "compare_at_price_min": 289900,
+    "compare_at_price_max": 289900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270722134127,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MPWP3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 14 256GB Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 289900,
+        "weight": 0,
+        "compare_at_price": 289900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253411239",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1A__WWEN.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1B__WWEN_fde3c227-0cda-4f87-9580-efa92949e296.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-2__WWEN_54443d51-dce0-4fd7-b0e5-a84f01d5ab1d.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-3__WWEN_04a7ece2-1c8e-41a3-9ec2-5949641db355.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__GBEN_003980bc-8395-4317-8e9b-c2e317c05f78.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__GBEN_be9c1735-b5ef-4d9c-aa7a-2383197d92ec.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__GBEN_b43a9b61-2270-432f-ae6d-75debec377b3.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__GBEN_fe6fdb96-dace-484c-929f-39382417013e.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-8__WWEN_85241c0e-e893-4455-afe8-bda19cb3d161.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-9__WWEN_84fe005f-411b-4980-ae73-7cc7951d0cd9.jpg?v=1705598583",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MPWP3ZP-A_blue_iphone-14-blue-select-202209_SW_COLOR.png?v=1705598583"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1A__WWEN.jpg?v=1705598583",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-14-mpwp3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555759104111,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1A__WWEN.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1A__WWEN.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759136879,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1B__WWEN_fde3c227-0cda-4f87-9580-efa92949e296.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-1B__WWEN_fde3c227-0cda-4f87-9580-efa92949e296.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759169647,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-2__WWEN_54443d51-dce0-4fd7-b0e5-a84f01d5ab1d.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-2__WWEN_54443d51-dce0-4fd7-b0e5-a84f01d5ab1d.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759202415,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-3__WWEN_04a7ece2-1c8e-41a3-9ec2-5949641db355.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-3__WWEN_04a7ece2-1c8e-41a3-9ec2-5949641db355.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759235183,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__GBEN_003980bc-8395-4317-8e9b-c2e317c05f78.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__GBEN_003980bc-8395-4317-8e9b-c2e317c05f78.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759267951,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__GBEN_be9c1735-b5ef-4d9c-aa7a-2383197d92ec.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__GBEN_be9c1735-b5ef-4d9c-aa7a-2383197d92ec.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759300719,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__GBEN_b43a9b61-2270-432f-ae6d-75debec377b3.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__GBEN_b43a9b61-2270-432f-ae6d-75debec377b3.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759333487,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__GBEN_fe6fdb96-dace-484c-929f-39382417013e.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__GBEN_fe6fdb96-dace-484c-929f-39382417013e.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759366255,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-8__WWEN_85241c0e-e893-4455-afe8-bda19cb3d161.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-8__WWEN_85241c0e-e893-4455-afe8-bda19cb3d161.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555759399023,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-9__WWEN_84fe005f-411b-4980-ae73-7cc7951d0cd9.jpg?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Blue_PDP_Image_Position-9__WWEN_84fe005f-411b-4980-ae73-7cc7951d0cd9.jpg?v=1705598583",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555759071343,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPWP3ZP-A_blue_iphone-14-blue-select-202209_SW_COLOR.png?v=1705598583"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPWP3ZP-A_blue_iphone-14-blue-select-202209_SW_COLOR.png?v=1705598583",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25356511805551,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/64a49797f9fa4d83bbd3401d966ca32d.thumbnail.0000000000.jpg?v=1702031476"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 59000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/64a49797f9fa4d83bbd3401d966ca32d/64a49797f9fa4d83bbd3401d966ca32d.SD-480p-1.5Mbps-21710268.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/64a49797f9fa4d83bbd3401d966ca32d/64a49797f9fa4d83bbd3401d966ca32d.HD-1080p-7.2Mbps-21710268.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/64a49797f9fa4d83bbd3401d966ca32d/64a49797f9fa4d83bbd3401d966ca32d.HD-720p-4.5Mbps-21710268.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/64a49797f9fa4d83bbd3401d966ca32d/64a49797f9fa4d83bbd3401d966ca32d.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:03:30.465Z"
+}

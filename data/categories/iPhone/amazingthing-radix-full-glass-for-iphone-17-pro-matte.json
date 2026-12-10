@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7874278228079,
+  "title": "AmazingThing Radix Full Glass for iPhone 17 Pro - Matte",
+  "handle": "amazingthing-radix-full-glass-for-iphone-17-pro-matte",
+  "url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-iphone-17-pro-matte",
+  "api_url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-iphone-17-pro-matte.js",
+  "vendor": "AmazingThing",
+  "product_type": "Screen Protector",
+  "tags": [
+    "cansdd",
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "<p>AmazingThing Radix Matte Glass is an anti-glare screen protector for iPhone 17. Its matte finish softens reflections and bright light, while the ultra-thin glass keeps touch smooth and responsive.</p>\n<ul>\n<li>Matte anti-glare surface that reduces reflections for clearer viewing in bright environments.</li>\n<li>Soft, smooth tactile feel for comfortable swipes and taps.</li>\n<li>Ultra-thin at 330µm, compatible with most cases while keeping full touch response.</li>\n<li>Five-layer construction with matte tempered glass, anti-fingerprint coating and silicone adhesive for strong adhesion and reduced glare.</li>\n</ul>",
+  "published_at": "2025-09-10T10:11:20+08:00",
+  "created_at": "2025-09-08T16:14:27+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 8900,
+  "price_min": 8900,
+  "price_max": 8900,
+  "price_varies": false,
+  "compare_at_price": 8900,
+  "compare_at_price_min": 8900,
+  "compare_at_price_max": 8900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43589394530415,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4896238010043",
+      "price": 8900,
+      "compare_at_price": 8900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-04.jpg?v=1757385612",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-05.jpg?v=1757385612",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-06.jpg?v=1757385608"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-04.jpg?v=1757385612",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7874278228079,
+    "title": "AmazingThing Radix Full Glass for iPhone 17 Pro - Matte",
+    "handle": "amazingthing-radix-full-glass-for-iphone-17-pro-matte",
+    "description": "<p>AmazingThing Radix Matte Glass is an anti-glare screen protector for iPhone 17. Its matte finish softens reflections and bright light, while the ultra-thin glass keeps touch smooth and responsive.</p>\n<ul>\n<li>Matte anti-glare surface that reduces reflections for clearer viewing in bright environments.</li>\n<li>Soft, smooth tactile feel for comfortable swipes and taps.</li>\n<li>Ultra-thin at 330µm, compatible with most cases while keeping full touch response.</li>\n<li>Five-layer construction with matte tempered glass, anti-fingerprint coating and silicone adhesive for strong adhesion and reduced glare.</li>\n</ul>",
+    "published_at": "2025-09-10T10:11:20+08:00",
+    "created_at": "2025-09-08T16:14:27+08:00",
+    "vendor": "AmazingThing",
+    "type": "Screen Protector",
+    "tags": [
+      "cansdd",
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 8900,
+    "price_min": 8900,
+    "price_max": 8900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 8900,
+    "compare_at_price_min": 8900,
+    "compare_at_price_max": 8900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43589394530415,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4896238010043",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AmazingThing Radix Full Glass for iPhone 17 Pro - Matte",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 8900,
+        "weight": 0,
+        "compare_at_price": 8900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-04.jpg?v=1757385612",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-05.jpg?v=1757385612",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-06.jpg?v=1757385608"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-04.jpg?v=1757385612",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/amazingthing-radix-full-glass-for-iphone-17-pro-matte",
+    "media": [
+      {
+        "alt": null,
+        "id": 30522907230319,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-04.jpg?v=1757385612"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-04.jpg?v=1757385612",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 30522907197551,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-05.jpg?v=1757385612"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-05.jpg?v=1757385612",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 30522907263087,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-06.jpg?v=1757385608"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Matte-Glass-06.jpg?v=1757385608",
+        "width": 1080
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:12:46.881Z"
+}

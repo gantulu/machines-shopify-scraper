@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14914929623151,
+  "title": "Studio Display - Nano-texture glass - Tilt- and height-adjustable stand",
+  "handle": "studio-display-nano-texture-glass-tilt-and-height-adjustable-stand-mff04zp-a",
+  "url": "https://www.machines.com.my/products/studio-display-nano-texture-glass-tilt-and-height-adjustable-stand-mff04zp-a",
+  "api_url": "https://www.machines.com.my/products/studio-display-nano-texture-glass-tilt-and-height-adjustable-stand-mff04zp-a.js",
+  "vendor": "Apple",
+  "product_type": "",
+  "tags": [
+    "Product Exclusion",
+    "StudioDisplay"
+  ],
+  "description": "An immersive 27-inch 5K Retina display, 12MP Center Stage camera with Desk View, advanced mics and speakers and Thunderbolt 5 ports. Studio Display is the perfect partner for Mac.",
+  "published_at": "2026-03-05T10:22:32+08:00",
+  "created_at": "2026-03-04T01:20:21+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 919900,
+  "price_min": 919900,
+  "price_max": 919900,
+  "price_varies": false,
+  "compare_at_price": 919900,
+  "compare_at_price_min": 919900,
+  "compare_at_price_max": 919900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52761801752687,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MFF04ZP/A",
+      "price": 919900,
+      "compare_at_price": 919900,
+      "available": false,
+      "barcode": "195950530100",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270972_m_jpeg_1_e01d60b8-7193-4bc8-86d4-2a45a6f2d38d.jpg?v=1772558423",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270973_m_jpeg_1_6d0cb156-31a2-48ae-9079-17f4732633d1.jpg?v=1772558423",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270974_m_jpeg_1_877708b3-15aa-43e5-9a75-6d36c6cab160.jpg?v=1772558423",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270975_m_jpeg_1_8a71bf16-c856-4000-8082-1a4fe91cea27.jpg?v=1772558423",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270976_m_jpeg_1_e3c9c8ae-084c-448f-94ee-db519e1eb7d4.jpg?v=1772558423",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270977_m_jpeg_1_43c35c5c-bfbc-46d6-b076-6078fb512447.jpg?v=1772558423",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270978_m_jpeg_1_c9792091-908e-4be3-9ab6-9f823e8d8169.jpg?v=1772558423",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270979_m_jpeg_1_5ea793d6-0b9f-4242-8eb7-ae9441864805.jpg?v=1772558423",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270980_m_jpeg_1_031591b0-d4f7-48a7-b119-5c1500c7cd14.jpg?v=1772558424"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270972_m_jpeg_1_e01d60b8-7193-4bc8-86d4-2a45a6f2d38d.jpg?v=1772558423",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14914929623151,
+    "title": "Studio Display - Nano-texture glass - Tilt- and height-adjustable stand",
+    "handle": "studio-display-nano-texture-glass-tilt-and-height-adjustable-stand-mff04zp-a",
+    "description": "An immersive 27-inch 5K Retina display, 12MP Center Stage camera with Desk View, advanced mics and speakers and Thunderbolt 5 ports. Studio Display is the perfect partner for Mac.",
+    "published_at": "2026-03-05T10:22:32+08:00",
+    "created_at": "2026-03-04T01:20:21+08:00",
+    "vendor": "Apple",
+    "type": "",
+    "tags": [
+      "Product Exclusion",
+      "StudioDisplay"
+    ],
+    "price": 919900,
+    "price_min": 919900,
+    "price_max": 919900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 919900,
+    "compare_at_price_min": 919900,
+    "compare_at_price_max": 919900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52761801752687,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MFF04ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Studio Display - Nano-texture glass - Tilt- and height-adjustable stand",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 919900,
+        "weight": 0,
+        "compare_at_price": 919900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950530100",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270972_m_jpeg_1_e01d60b8-7193-4bc8-86d4-2a45a6f2d38d.jpg?v=1772558423",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270973_m_jpeg_1_6d0cb156-31a2-48ae-9079-17f4732633d1.jpg?v=1772558423",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270974_m_jpeg_1_877708b3-15aa-43e5-9a75-6d36c6cab160.jpg?v=1772558423",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270975_m_jpeg_1_8a71bf16-c856-4000-8082-1a4fe91cea27.jpg?v=1772558423",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270976_m_jpeg_1_e3c9c8ae-084c-448f-94ee-db519e1eb7d4.jpg?v=1772558423",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270977_m_jpeg_1_43c35c5c-bfbc-46d6-b076-6078fb512447.jpg?v=1772558423",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270978_m_jpeg_1_c9792091-908e-4be3-9ab6-9f823e8d8169.jpg?v=1772558423",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270979_m_jpeg_1_5ea793d6-0b9f-4242-8eb7-ae9441864805.jpg?v=1772558423",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270980_m_jpeg_1_031591b0-d4f7-48a7-b119-5c1500c7cd14.jpg?v=1772558424"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270972_m_jpeg_1_e01d60b8-7193-4bc8-86d4-2a45a6f2d38d.jpg?v=1772558423",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/studio-display-nano-texture-glass-tilt-and-height-adjustable-stand-mff04zp-a",
+    "media": [
+      {
+        "alt": "Studio_Display_PDP_Image_Position_1__MY-EN",
+        "id": 52760578261103,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270972_m_jpeg_1_e01d60b8-7193-4bc8-86d4-2a45a6f2d38d.jpg?v=1772558423"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270972_m_jpeg_1_e01d60b8-7193-4bc8-86d4-2a45a6f2d38d.jpg?v=1772558423",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_PDP_Image_Position_2__MY-EN",
+        "id": 52760578293871,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270973_m_jpeg_1_6d0cb156-31a2-48ae-9079-17f4732633d1.jpg?v=1772558423"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270973_m_jpeg_1_6d0cb156-31a2-48ae-9079-17f4732633d1.jpg?v=1772558423",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_PDP_Image_Position_3__MY-EN",
+        "id": 52760578326639,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270974_m_jpeg_1_877708b3-15aa-43e5-9a75-6d36c6cab160.jpg?v=1772558423"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270974_m_jpeg_1_877708b3-15aa-43e5-9a75-6d36c6cab160.jpg?v=1772558423",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_PDP_Image_Position_4__MY-EN",
+        "id": 52760578359407,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270975_m_jpeg_1_8a71bf16-c856-4000-8082-1a4fe91cea27.jpg?v=1772558423"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270975_m_jpeg_1_8a71bf16-c856-4000-8082-1a4fe91cea27.jpg?v=1772558423",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_PDP_Image_Position_5__MY-EN",
+        "id": 52760578392175,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270976_m_jpeg_1_e3c9c8ae-084c-448f-94ee-db519e1eb7d4.jpg?v=1772558423"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270976_m_jpeg_1_e3c9c8ae-084c-448f-94ee-db519e1eb7d4.jpg?v=1772558423",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_PDP_Image_Position_6__MY-EN",
+        "id": 52760578424943,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270977_m_jpeg_1_43c35c5c-bfbc-46d6-b076-6078fb512447.jpg?v=1772558423"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270977_m_jpeg_1_43c35c5c-bfbc-46d6-b076-6078fb512447.jpg?v=1772558423",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_PDP_Image_Position_7__MY-EN",
+        "id": 52760578457711,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270978_m_jpeg_1_c9792091-908e-4be3-9ab6-9f823e8d8169.jpg?v=1772558423"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270978_m_jpeg_1_c9792091-908e-4be3-9ab6-9f823e8d8169.jpg?v=1772558423",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_PDP_Image_Position_8__MY-EN",
+        "id": 52760578490479,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270979_m_jpeg_1_5ea793d6-0b9f-4242-8eb7-ae9441864805.jpg?v=1772558423"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270979_m_jpeg_1_5ea793d6-0b9f-4242-8eb7-ae9441864805.jpg?v=1772558423",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_PDP_Image_Position_9__MY-EN",
+        "id": 52760578523247,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270980_m_jpeg_1_031591b0-d4f7-48a7-b119-5c1500c7cd14.jpg?v=1772558424"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270980_m_jpeg_1_031591b0-d4f7-48a7-b119-5c1500c7cd14.jpg?v=1772558424",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:26:26.799Z"
+}

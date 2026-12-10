@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876396580975,
+  "title": "42mm Midnight Purple Modern Buckle - Large",
+  "handle": "2025-apple-watch-modern-buckle-mgg84fe-a",
+  "url": "https://www.machines.com.my/products/2025-apple-watch-modern-buckle-mgg84fe-a",
+  "api_url": "https://www.machines.com.my/products/2025-apple-watch-modern-buckle-mgg84fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "AW Stripe 2025"
+  ],
+  "description": "The Modern Buckle with FineWoven is exquisitely crafted for an elegant look. What looks like a solid buckle is actually a two-piece magnetic closure that’s delightfully simple to secure. We also added an inner layer of Vectran weave for strength and stretch resistance. Made from a durable micro-twill, the FineWoven material has a soft, suede-like feel. It was also designed with the earth in mind — made from 68% post-consumer recycled content and significantly reducing carbon emissions compared to leather.",
+  "published_at": "2025-10-08T20:49:03+08:00",
+  "created_at": "2025-09-10T10:24:37+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 94900,
+  "price_min": 94900,
+  "price_max": 94900,
+  "price_varies": false,
+  "compare_at_price": 94900,
+  "compare_at_price_min": 94900,
+  "compare_at_price_max": 94900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594698424431,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGG84FE/A",
+      "price": 94900,
+      "compare_at_price": 94900,
+      "available": false,
+      "barcode": "195950651171",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898783_m_jpeg_1_139383c8-7c0b-4b94-b805-19744bb61819.jpg?v=1757471079",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898781_m_jpeg_1_0b641c15-e6bb-403a-a28b-cac7850c67d7.jpg?v=1757471079",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898782_m_jpeg_1_437dcdaa-567d-497e-925f-46f17351e868.jpg?v=1757471079"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898783_m_jpeg_1_139383c8-7c0b-4b94-b805-19744bb61819.jpg?v=1757471079",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876396580975,
+    "title": "42mm Midnight Purple Modern Buckle - Large",
+    "handle": "2025-apple-watch-modern-buckle-mgg84fe-a",
+    "description": "The Modern Buckle with FineWoven is exquisitely crafted for an elegant look. What looks like a solid buckle is actually a two-piece magnetic closure that’s delightfully simple to secure. We also added an inner layer of Vectran weave for strength and stretch resistance. Made from a durable micro-twill, the FineWoven material has a soft, suede-like feel. It was also designed with the earth in mind — made from 68% post-consumer recycled content and significantly reducing carbon emissions compared to leather.",
+    "published_at": "2025-10-08T20:49:03+08:00",
+    "created_at": "2025-09-10T10:24:37+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "AW Stripe 2025"
+    ],
+    "price": 94900,
+    "price_min": 94900,
+    "price_max": 94900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 94900,
+    "compare_at_price_min": 94900,
+    "compare_at_price_max": 94900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594698424431,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGG84FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "42mm Midnight Purple Modern Buckle - Large",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 94900,
+        "weight": 0,
+        "compare_at_price": 94900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950651171",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898783_m_jpeg_1_139383c8-7c0b-4b94-b805-19744bb61819.jpg?v=1757471079",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898781_m_jpeg_1_0b641c15-e6bb-403a-a28b-cac7850c67d7.jpg?v=1757471079",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898782_m_jpeg_1_437dcdaa-567d-497e-925f-46f17351e868.jpg?v=1757471079"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898783_m_jpeg_1_139383c8-7c0b-4b94-b805-19744bb61819.jpg?v=1757471079",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-apple-watch-modern-buckle-mgg84fe-a",
+    "media": [
+      {
+        "alt": "42mm-midnight-purple-modern-buckle-small_MGG64ref",
+        "id": 30555772158063,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898783_m_jpeg_1_139383c8-7c0b-4b94-b805-19744bb61819.jpg?v=1757471079"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898783_m_jpeg_1_139383c8-7c0b-4b94-b805-19744bb61819.jpg?v=1757471079",
+        "width": 4000
+      },
+      {
+        "alt": "42mm-midnight-purple-modern-buckle-small_MGG64ref_AV1",
+        "id": 30555772190831,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898781_m_jpeg_1_0b641c15-e6bb-403a-a28b-cac7850c67d7.jpg?v=1757471079"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898781_m_jpeg_1_0b641c15-e6bb-403a-a28b-cac7850c67d7.jpg?v=1757471079",
+        "width": 4000
+      },
+      {
+        "alt": "42mm-midnight-purple-modern-buckle-small_MGG64ref_AV2",
+        "id": 30555772223599,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898782_m_jpeg_1_437dcdaa-567d-497e-925f-46f17351e868.jpg?v=1757471079"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17898782_m_jpeg_1_437dcdaa-567d-497e-925f-46f17351e868.jpg?v=1757471079",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:18:39.352Z"
+}

@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640655528047,
+  "title": "iPhone FineWoven Wallet with MagSafe - Black",
+  "handle": "iphone-finewoven-wallet-with-magsafe-ma6w4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-finewoven-wallet-with-magsafe-ma6w4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-finewoven-wallet-with-magsafe-ma6w4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Wallet",
+  "tags": [
+    "cansdd"
+  ],
+  "description": "<p>Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone. Made from durable micro-twill, the material has a smooth and seamless feel. The FineWoven material in this accessory is made from 100 per cent post-consumer recycled content and significantly reduces carbon emissions compared to leather. The wallet features strong built-in magnets that allow it to effortlessly snap into place on the back of your iPhone. You can even stack it on top of a case with MagSafe to create a look that’s unique to you. The FineWoven wallet supports up to three cards and is shielded so it’s safe for credit cards.</p>",
+  "published_at": "2025-09-18T15:04:09+08:00",
+  "created_at": "2024-09-10T21:24:00+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 24900,
+  "price_min": 24900,
+  "price_max": 24900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550854320239,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MA6W4FE/A",
+      "price": 24900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195949825996",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_981de65f-73de-445e-8778-32329a7f78b3.png?v=1726225117",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV1_98d03feb-03dc-41c3-87f7-d23e3cd2b111.png?v=1726225121",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV2_dcb4cccf-5641-465e-9ba5-9000deb7d242.png?v=1726225125",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV3_0d71ac6c-1edf-477f-b6e6-28c47c223c25.png?v=1726225129",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MA6W4FE-A_black_iphone-finewoven-wallet-with-magsafe-black_MA6W4_SW_COLOR_62b03752-bd90-4331-ac49-1b210b98ed3d.png?v=1726225131"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_981de65f-73de-445e-8778-32329a7f78b3.png?v=1726225117",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640655528047,
+    "title": "iPhone FineWoven Wallet with MagSafe - Black",
+    "handle": "iphone-finewoven-wallet-with-magsafe-ma6w4fe-a",
+    "description": "<p>Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone. Made from durable micro-twill, the material has a smooth and seamless feel. The FineWoven material in this accessory is made from 100 per cent post-consumer recycled content and significantly reduces carbon emissions compared to leather. The wallet features strong built-in magnets that allow it to effortlessly snap into place on the back of your iPhone. You can even stack it on top of a case with MagSafe to create a look that’s unique to you. The FineWoven wallet supports up to three cards and is shielded so it’s safe for credit cards.</p>",
+    "published_at": "2025-09-18T15:04:09+08:00",
+    "created_at": "2024-09-10T21:24:00+08:00",
+    "vendor": "Apple",
+    "type": "Wallet",
+    "tags": [
+      "cansdd"
+    ],
+    "price": 24900,
+    "price_min": 24900,
+    "price_max": 24900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550854320239,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MA6W4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone FineWoven Wallet with MagSafe - Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 24900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949825996",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_981de65f-73de-445e-8778-32329a7f78b3.png?v=1726225117",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV1_98d03feb-03dc-41c3-87f7-d23e3cd2b111.png?v=1726225121",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV2_dcb4cccf-5641-465e-9ba5-9000deb7d242.png?v=1726225125",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV3_0d71ac6c-1edf-477f-b6e6-28c47c223c25.png?v=1726225129",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MA6W4FE-A_black_iphone-finewoven-wallet-with-magsafe-black_MA6W4_SW_COLOR_62b03752-bd90-4331-ac49-1b210b98ed3d.png?v=1726225131"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_981de65f-73de-445e-8778-32329a7f78b3.png?v=1726225117",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-finewoven-wallet-with-magsafe-ma6w4fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099338834031,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_981de65f-73de-445e-8778-32329a7f78b3.png?v=1726225117"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_981de65f-73de-445e-8778-32329a7f78b3.png?v=1726225117",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099339096175,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV1_98d03feb-03dc-41c3-87f7-d23e3cd2b111.png?v=1726225121"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV1_98d03feb-03dc-41c3-87f7-d23e3cd2b111.png?v=1726225121",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099339128943,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV2_dcb4cccf-5641-465e-9ba5-9000deb7d242.png?v=1726225125"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV2_dcb4cccf-5641-465e-9ba5-9000deb7d242.png?v=1726225125",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 27099339358319,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV3_0d71ac6c-1edf-477f-b6e6-28c47c223c25.png?v=1726225129"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-black_MA6W4_AV3_0d71ac6c-1edf-477f-b6e6-28c47c223c25.png?v=1726225129",
+        "width": 2000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099339391087,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MA6W4FE-A_black_iphone-finewoven-wallet-with-magsafe-black_MA6W4_SW_COLOR_62b03752-bd90-4331-ac49-1b210b98ed3d.png?v=1726225131"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MA6W4FE-A_black_iphone-finewoven-wallet-with-magsafe-black_MA6W4_SW_COLOR_62b03752-bd90-4331-ac49-1b210b98ed3d.png?v=1726225131",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:01.514Z"
+}

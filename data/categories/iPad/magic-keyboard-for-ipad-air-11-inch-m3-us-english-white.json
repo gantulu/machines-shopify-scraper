@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7799736926319,
+  "title": "Magic Keyboard for iPad Air 11-inch (M3) - US English - White",
+  "handle": "magic-keyboard-for-ipad-air-11-inch-m3-us-english-white",
+  "url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-air-11-inch-m3-us-english-white",
+  "api_url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-air-11-inch-m3-us-english-white.js",
+  "vendor": "Apple",
+  "product_type": "Magic Keyboard",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p><meta charset=\"utf-8\"><span>Magic Keyboard is the perfect companion for iPad Air. It delivers an amazing typing experience and a trackpad for precision tasks in a sleek, portable design. The keyboard includes a 14‑key function row, a USB‑C connector for pass‑through charging, and front and back protection for your iPad. The floating cantilever design smoothly adjusts to multiple viewing angles and a large glass trackpad expands how you can work with iPadOS.</span></p>",
+  "published_at": "2025-05-29T11:35:24+08:00",
+  "created_at": "2025-05-29T11:31:17+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 129900,
+  "price_min": 129900,
+  "price_max": 129900,
+  "price_varies": false,
+  "compare_at_price": 129900,
+  "compare_at_price_min": 129900,
+  "compare_at_price_max": 129900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43023883927663,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MDFV4ZA/A",
+      "price": 129900,
+      "compare_at_price": 129900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_1.webp?v=1748489518",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_2.webp?v=1748489518",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_3.webp?v=1748489518",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_4.webp?v=1748489518",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_5.webp?v=1748489518"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_1.webp?v=1748489518",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7799736926319,
+    "title": "Magic Keyboard for iPad Air 11-inch (M3) - US English - White",
+    "handle": "magic-keyboard-for-ipad-air-11-inch-m3-us-english-white",
+    "description": "<p><meta charset=\"utf-8\"><span>Magic Keyboard is the perfect companion for iPad Air. It delivers an amazing typing experience and a trackpad for precision tasks in a sleek, portable design. The keyboard includes a 14‑key function row, a USB‑C connector for pass‑through charging, and front and back protection for your iPad. The floating cantilever design smoothly adjusts to multiple viewing angles and a large glass trackpad expands how you can work with iPadOS.</span></p>",
+    "published_at": "2025-05-29T11:35:24+08:00",
+    "created_at": "2025-05-29T11:31:17+08:00",
+    "vendor": "Apple",
+    "type": "Magic Keyboard",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 129900,
+    "price_min": 129900,
+    "price_max": 129900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 129900,
+    "compare_at_price_min": 129900,
+    "compare_at_price_max": 129900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43023883927663,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MDFV4ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Magic Keyboard for iPad Air 11-inch (M3) - US English - White",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 129900,
+        "weight": 0,
+        "compare_at_price": 129900,
+        "inventory_quantity": 6,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_1.webp?v=1748489518",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_2.webp?v=1748489518",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_3.webp?v=1748489518",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_4.webp?v=1748489518",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_5.webp?v=1748489518"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_1.webp?v=1748489518",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magic-keyboard-for-ipad-air-11-inch-m3-us-english-white",
+    "media": [
+      {
+        "alt": null,
+        "id": 29403909292143,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2200,
+          "width": 2200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_1.webp?v=1748489518"
+        },
+        "aspect_ratio": 1,
+        "height": 2200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_1.webp?v=1748489518",
+        "width": 2200
+      },
+      {
+        "alt": null,
+        "id": 29403909324911,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2200,
+          "width": 2200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_2.webp?v=1748489518"
+        },
+        "aspect_ratio": 1,
+        "height": 2200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_2.webp?v=1748489518",
+        "width": 2200
+      },
+      {
+        "alt": null,
+        "id": 29403909357679,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2200,
+          "width": 2200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_3.webp?v=1748489518"
+        },
+        "aspect_ratio": 1,
+        "height": 2200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_3.webp?v=1748489518",
+        "width": 2200
+      },
+      {
+        "alt": null,
+        "id": 29403909390447,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2200,
+          "width": 2200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_4.webp?v=1748489518"
+        },
+        "aspect_ratio": 1,
+        "height": 2200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_4.webp?v=1748489518",
+        "width": 2200
+      },
+      {
+        "alt": null,
+        "id": 29403909423215,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 823,
+          "width": 823,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_5.webp?v=1748489518"
+        },
+        "aspect_ratio": 1,
+        "height": 823,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPadAir11_M3_5.webp?v=1748489518",
+        "width": 823
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:12:36.675Z"
+}

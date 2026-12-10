@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876390486127,
+  "title": "Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case with Black Sport Band - M/L",
+  "handle": "apple-watch-series-11-sport-band-mf8t4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-mf8t4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-mf8t4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 11 brings you invaluable health insights including high or low heart rate notifications and sleep score. Boost your fitness with advanced metrics for all your workouts. Get up to 24 hours of battery life.",
+  "published_at": "2025-09-11T00:51:25+08:00",
+  "created_at": "2025-09-10T10:16:21+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 249900,
+  "price_min": 249900,
+  "price_max": 249900,
+  "price_varies": false,
+  "compare_at_price": 279900,
+  "compare_at_price_min": 279900,
+  "compare_at_price_max": 279900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594679812207,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MF8T4X/A",
+      "price": 249900,
+      "compare_at_price": 279900,
+      "available": true,
+      "barcode": "195950618488",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057557_42_m_jpeg_1_74b0b3a9-9dbf-4f54-84ee-f94a2411a071.webp?v=1758091022",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057558_42_m_jpeg_1_41ef8a2b-eeb7-4dd8-8774-62dd2f71df88.webp?v=1758091022",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_3__MY-EN.jpg?v=1758091068",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_4__MY-EN.jpg?v=1758091022",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_5__MY-EN.jpg?v=1758091022",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_6__MY-EN.jpg?v=1758091022",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_7__MY-EN.jpg?v=1758091022",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_8__MY-EN.jpg?v=1758091022"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057557_42_m_jpeg_1_74b0b3a9-9dbf-4f54-84ee-f94a2411a071.webp?v=1758091022",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876390486127,
+    "title": "Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case with Black Sport Band - M/L",
+    "handle": "apple-watch-series-11-sport-band-mf8t4x-a",
+    "description": "Apple Watch Series 11 brings you invaluable health insights including high or low heart rate notifications and sleep score. Boost your fitness with advanced metrics for all your workouts. Get up to 24 hours of battery life.",
+    "published_at": "2025-09-11T00:51:25+08:00",
+    "created_at": "2025-09-10T10:16:21+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 249900,
+    "price_min": 249900,
+    "price_max": 249900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 279900,
+    "compare_at_price_min": 279900,
+    "compare_at_price_max": 279900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594679812207,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MF8T4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 11 GPS + Cellular 42mm Slate Titanium Case with Black Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 249900,
+        "weight": 0,
+        "compare_at_price": 279900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950618488",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057557_42_m_jpeg_1_74b0b3a9-9dbf-4f54-84ee-f94a2411a071.webp?v=1758091022",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057558_42_m_jpeg_1_41ef8a2b-eeb7-4dd8-8774-62dd2f71df88.webp?v=1758091022",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_3__MY-EN.jpg?v=1758091068",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_4__MY-EN.jpg?v=1758091022",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_5__MY-EN.jpg?v=1758091022",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_6__MY-EN.jpg?v=1758091022",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_7__MY-EN.jpg?v=1758091022",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_8__MY-EN.jpg?v=1758091022"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057557_42_m_jpeg_1_74b0b3a9-9dbf-4f54-84ee-f94a2411a071.webp?v=1758091022",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-11-sport-band-mf8t4x-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 30608692641903,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1680,
+          "width": 1680,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057557_42_m_jpeg_1_74b0b3a9-9dbf-4f54-84ee-f94a2411a071.webp?v=1758091022"
+        },
+        "aspect_ratio": 1,
+        "height": 1680,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057557_42_m_jpeg_1_74b0b3a9-9dbf-4f54-84ee-f94a2411a071.webp?v=1758091022",
+        "width": 1680
+      },
+      {
+        "alt": null,
+        "id": 30608692609135,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1680,
+          "width": 1680,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057558_42_m_jpeg_1_41ef8a2b-eeb7-4dd8-8774-62dd2f71df88.webp?v=1758091022"
+        },
+        "aspect_ratio": 1,
+        "height": 1680,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18057558_42_m_jpeg_1_41ef8a2b-eeb7-4dd8-8774-62dd2f71df88.webp?v=1758091022",
+        "width": 1680
+      },
+      {
+        "alt": null,
+        "id": 30608685858927,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_3__MY-EN.jpg?v=1758091068"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_3__MY-EN.jpg?v=1758091068",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30608685891695,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_4__MY-EN.jpg?v=1758091022"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_4__MY-EN.jpg?v=1758091022",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30608685957231,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_5__MY-EN.jpg?v=1758091022"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_5__MY-EN.jpg?v=1758091022",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30608686022767,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_6__MY-EN.jpg?v=1758091022"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_6__MY-EN.jpg?v=1758091022",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30608686055535,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_7__MY-EN.jpg?v=1758091022"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_7__MY-EN.jpg?v=1758091022",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30608686088303,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_8__MY-EN.jpg?v=1758091022"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_46mm_LTE_Slate_Titanium_Sport_Band_Black_PDP_Image_Position_8__MY-EN.jpg?v=1758091022",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:15:46.189Z"
+}

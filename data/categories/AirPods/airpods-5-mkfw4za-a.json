@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511123132527,
+  "title": "AirPods 5",
+  "handle": "airpods-5-mkfw4za-a",
+  "url": "https://www.machines.com.my/products/airpods-5-mkfw4za-a",
+  "api_url": "https://www.machines.com.my/products/airpods-5-mkfw4za-a.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "AirPods-5",
+    "AP5",
+    "cansdd",
+    "preorder",
+    "Product Exclusion"
+  ],
+  "description": "AirPods 5. Featuring Active Noise Cancellation for an immersive listening experience, Personalised Spatial Audio and a new acoustic architecture for richer sound.",
+  "published_at": "2026-09-10T04:09:44+08:00",
+  "created_at": "2026-09-10T04:01:49+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 59900,
+  "price_min": 59900,
+  "price_max": 59900,
+  "price_varies": false,
+  "compare_at_price": 59900,
+  "compare_at_price_min": 59900,
+  "compare_at_price_max": 59900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260438859887,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKFW4ZA/A",
+      "price": 59900,
+      "compare_at_price": 59900,
+      "available": true,
+      "barcode": "195951379012",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439904_m_jpeg_1.jpg?v=1788984111",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439905_m_jpeg_1.jpg?v=1788984111",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439906_m_jpeg_1.jpg?v=1788984112",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439907_m_jpeg_1.jpg?v=1788984112",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439908_m_jpeg_1.jpg?v=1788984112",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439909_m_jpeg_1.jpg?v=1788984111",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439910_m_jpeg_1.jpg?v=1788984112"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439904_m_jpeg_1.jpg?v=1788984111",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511123132527,
+    "title": "AirPods 5",
+    "handle": "airpods-5-mkfw4za-a",
+    "description": "AirPods 5. Featuring Active Noise Cancellation for an immersive listening experience, Personalised Spatial Audio and a new acoustic architecture for richer sound.",
+    "published_at": "2026-09-10T04:09:44+08:00",
+    "created_at": "2026-09-10T04:01:49+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "AirPods-5",
+      "AP5",
+      "cansdd",
+      "preorder",
+      "Product Exclusion"
+    ],
+    "price": 59900,
+    "price_min": 59900,
+    "price_max": 59900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 59900,
+    "compare_at_price_min": 59900,
+    "compare_at_price_max": 59900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260438859887,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKFW4ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirPods 5",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 59900,
+        "weight": 0,
+        "compare_at_price": 59900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951379012",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439904_m_jpeg_1.jpg?v=1788984111",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439905_m_jpeg_1.jpg?v=1788984111",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439906_m_jpeg_1.jpg?v=1788984112",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439907_m_jpeg_1.jpg?v=1788984112",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439908_m_jpeg_1.jpg?v=1788984112",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439909_m_jpeg_1.jpg?v=1788984111",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439910_m_jpeg_1.jpg?v=1788984112"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439904_m_jpeg_1.jpg?v=1788984111",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-5-mkfw4za-a",
+    "media": [
+      {
+        "alt": "AirPods_5_White_PDP_Image_Position_1__en-MY",
+        "id": 55506336579695,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439904_m_jpeg_1.jpg?v=1788984111"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439904_m_jpeg_1.jpg?v=1788984111",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_5_White_PDP_Image_Position_2__en-MY",
+        "id": 55506336612463,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439905_m_jpeg_1.jpg?v=1788984111"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439905_m_jpeg_1.jpg?v=1788984111",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_5_White_PDP_Image_Position_3__en-MY",
+        "id": 55506336645231,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439906_m_jpeg_1.jpg?v=1788984112"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439906_m_jpeg_1.jpg?v=1788984112",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_5_White_PDP_Image_Position_4__en-MY",
+        "id": 55506336677999,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439907_m_jpeg_1.jpg?v=1788984112"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439907_m_jpeg_1.jpg?v=1788984112",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_5_White_PDP_Image_Position_5__en-MY",
+        "id": 55506336710767,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439908_m_jpeg_1.jpg?v=1788984112"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439908_m_jpeg_1.jpg?v=1788984112",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_5_White_PDP_Image_Position_6__en-MY",
+        "id": 55506336743535,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439909_m_jpeg_1.jpg?v=1788984111"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439909_m_jpeg_1.jpg?v=1788984111",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_5_White_PDP_Image_Position_7__en-MY",
+        "id": 55506336776303,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439910_m_jpeg_1.jpg?v=1788984112"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21439910_m_jpeg_1.jpg?v=1788984112",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 57531811528815,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/12584f33c6674a70a48151da5d4d9268.thumbnail.0000000000.jpg?v=1796888970"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 38000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/12584f33c6674a70a48151da5d4d9268/12584f33c6674a70a48151da5d4d9268.SD-480p-1.5Mbps-104630862.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/12584f33c6674a70a48151da5d4d9268/12584f33c6674a70a48151da5d4d9268.HD-1080p-7.2Mbps-104630862.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/12584f33c6674a70a48151da5d4d9268/12584f33c6674a70a48151da5d4d9268.HD-720p-4.5Mbps-104630862.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/12584f33c6674a70a48151da5d4d9268/12584f33c6674a70a48151da5d4d9268.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:09.493Z"
+}

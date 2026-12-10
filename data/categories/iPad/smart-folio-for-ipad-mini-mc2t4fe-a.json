@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7662352203887,
+  "title": "Smart Folio for iPad mini (A17 Pro) - Light Violet",
+  "handle": "smart-folio-for-ipad-mini-mc2t4fe-a",
+  "url": "https://www.machines.com.my/products/smart-folio-for-ipad-mini-mc2t4fe-a",
+  "api_url": "https://www.machines.com.my/products/smart-folio-for-ipad-mini-mc2t4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Smart Folio",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>The Smart Folio for iPad mini is thin and light, and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing, or making FaceTime calls.</p>",
+  "published_at": "2024-10-29T09:35:47+08:00",
+  "created_at": "2024-10-16T01:16:32+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 24900,
+  "price_min": 24900,
+  "price_max": 24900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42604958679151,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MC2T4FE/A",
+      "price": 24900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195949912801",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4.jpg?v=1729012595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4_AV1.jpg?v=1729012598",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MC2T4FE-A_lightviolet_MWK83_SW_COLOR.png?v=1729012600"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4.jpg?v=1729012595",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7662352203887,
+    "title": "Smart Folio for iPad mini (A17 Pro) - Light Violet",
+    "handle": "smart-folio-for-ipad-mini-mc2t4fe-a",
+    "description": "<p>The Smart Folio for iPad mini is thin and light, and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing, or making FaceTime calls.</p>",
+    "published_at": "2024-10-29T09:35:47+08:00",
+    "created_at": "2024-10-16T01:16:32+08:00",
+    "vendor": "Apple",
+    "type": "Smart Folio",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 24900,
+    "price_min": 24900,
+    "price_max": 24900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42604958679151,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MC2T4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Smart Folio for iPad mini (A17 Pro) - Light Violet",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 24900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949912801",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4.jpg?v=1729012595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4_AV1.jpg?v=1729012598",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MC2T4FE-A_lightviolet_MWK83_SW_COLOR.png?v=1729012600"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4.jpg?v=1729012595",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/smart-folio-for-ipad-mini-mc2t4fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27301638897775,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4.jpg?v=1729012595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4.jpg?v=1729012595",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27301639356527,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4_AV1.jpg?v=1729012598"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-mini-a17-pro-light-violet_MC2T4_AV1.jpg?v=1729012598",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27301639389295,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MC2T4FE-A_lightviolet_MWK83_SW_COLOR.png?v=1729012600"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MC2T4FE-A_lightviolet_MWK83_SW_COLOR.png?v=1729012600",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:09:14.424Z"
+}

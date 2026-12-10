@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7446032810095,
+  "title": "Magic Keyboard for iPad Pro 13‑inch (M4) - Arabic - Black",
+  "handle": "magic-keyboard-for-ipad-pro-13-m4-mwr53ax-a",
+  "url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-pro-13-m4-mwr53ax-a",
+  "api_url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-pro-13-m4-mwr53ax-a.js",
+  "vendor": "Apple",
+  "product_type": "Magic Keyboard",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Magic Keyboard for iPad Pro delivers an amazing typing and trackpad experience in a sleek, portable new design with aluminium palm rest. The keyboard includes a 14-key function row for quick access to features like screen brightness and volume controls, and a USB-C connector for pass-through charging. Its floating cantilever design smoothly adjusts to multiple viewing angles. A new larger trackpad with haptic feedback is perfect for precision tasks like editing a spreadsheet and selecting text, or simply navigating your iPad with intuitive and familiar Multi-Touch gestures. And a durable outer cover provides front and back protection, perfect for taking iPad Pro anywhere.</p>",
+  "published_at": "2024-05-09T08:05:08+08:00",
+  "created_at": "2024-05-08T10:56:19+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 159900,
+  "price_min": 159900,
+  "price_max": 159900,
+  "price_varies": false,
+  "compare_at_price": 159900,
+  "compare_at_price_min": 159900,
+  "compare_at_price_max": 159900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41982990188655,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MWR53AX/A",
+      "price": 159900,
+      "compare_at_price": 159900,
+      "available": false,
+      "barcode": "195949484049",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_2e6549ad-47ff-49d8-9e7d-f03bbbf6d09a.jpg?v=1716467955",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV1_5e5734f5-fc03-426d-9dfa-800e6fdbec48.jpg?v=1716467957",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV2_e32a0424-96b5-43b3-8355-283facce8850.jpg?v=1716467959",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53Z_AV3_602128af-994c-40d7-8ce8-c2e525f6c419.jpg?v=1716467961",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV4_ebdf5f3b-96a4-4564-a435-1ece606e75f5.jpg?v=1716467964",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MWR53AX-A_black_MWR53_SW_COLOR_b95ab7d3-d2ae-461a-95ba-2984d1a2ee10.png?v=1716467966"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_2e6549ad-47ff-49d8-9e7d-f03bbbf6d09a.jpg?v=1716467955",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7446032810095,
+    "title": "Magic Keyboard for iPad Pro 13‑inch (M4) - Arabic - Black",
+    "handle": "magic-keyboard-for-ipad-pro-13-m4-mwr53ax-a",
+    "description": "<p>Magic Keyboard for iPad Pro delivers an amazing typing and trackpad experience in a sleek, portable new design with aluminium palm rest. The keyboard includes a 14-key function row for quick access to features like screen brightness and volume controls, and a USB-C connector for pass-through charging. Its floating cantilever design smoothly adjusts to multiple viewing angles. A new larger trackpad with haptic feedback is perfect for precision tasks like editing a spreadsheet and selecting text, or simply navigating your iPad with intuitive and familiar Multi-Touch gestures. And a durable outer cover provides front and back protection, perfect for taking iPad Pro anywhere.</p>",
+    "published_at": "2024-05-09T08:05:08+08:00",
+    "created_at": "2024-05-08T10:56:19+08:00",
+    "vendor": "Apple",
+    "type": "Magic Keyboard",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 159900,
+    "price_min": 159900,
+    "price_max": 159900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 159900,
+    "compare_at_price_min": 159900,
+    "compare_at_price_max": 159900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41982990188655,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MWR53AX/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Magic Keyboard for iPad Pro 13‑inch (M4) - Arabic - Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 159900,
+        "weight": 0,
+        "compare_at_price": 159900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949484049",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_2e6549ad-47ff-49d8-9e7d-f03bbbf6d09a.jpg?v=1716467955",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV1_5e5734f5-fc03-426d-9dfa-800e6fdbec48.jpg?v=1716467957",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV2_e32a0424-96b5-43b3-8355-283facce8850.jpg?v=1716467959",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53Z_AV3_602128af-994c-40d7-8ce8-c2e525f6c419.jpg?v=1716467961",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV4_ebdf5f3b-96a4-4564-a435-1ece606e75f5.jpg?v=1716467964",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MWR53AX-A_black_MWR53_SW_COLOR_b95ab7d3-d2ae-461a-95ba-2984d1a2ee10.png?v=1716467966"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_2e6549ad-47ff-49d8-9e7d-f03bbbf6d09a.jpg?v=1716467955",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magic-keyboard-for-ipad-pro-13-m4-mwr53ax-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26465643659375,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_2e6549ad-47ff-49d8-9e7d-f03bbbf6d09a.jpg?v=1716467955"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_2e6549ad-47ff-49d8-9e7d-f03bbbf6d09a.jpg?v=1716467955",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465643921519,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV1_5e5734f5-fc03-426d-9dfa-800e6fdbec48.jpg?v=1716467957"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV1_5e5734f5-fc03-426d-9dfa-800e6fdbec48.jpg?v=1716467957",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465644314735,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV2_e32a0424-96b5-43b3-8355-283facce8850.jpg?v=1716467959"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV2_e32a0424-96b5-43b3-8355-283facce8850.jpg?v=1716467959",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465644445807,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53Z_AV3_602128af-994c-40d7-8ce8-c2e525f6c419.jpg?v=1716467961"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53Z_AV3_602128af-994c-40d7-8ce8-c2e525f6c419.jpg?v=1716467961",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465644740719,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV4_ebdf5f3b-96a4-4564-a435-1ece606e75f5.jpg?v=1716467964"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-13inch-m4-us-english-black_MWR53_AV4_ebdf5f3b-96a4-4564-a435-1ece606e75f5.jpg?v=1716467964",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 26465644839023,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWR53AX-A_black_MWR53_SW_COLOR_b95ab7d3-d2ae-461a-95ba-2984d1a2ee10.png?v=1716467966"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWR53AX-A_black_MWR53_SW_COLOR_b95ab7d3-d2ae-461a-95ba-2984d1a2ee10.png?v=1716467966",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:06:05.091Z"
+}

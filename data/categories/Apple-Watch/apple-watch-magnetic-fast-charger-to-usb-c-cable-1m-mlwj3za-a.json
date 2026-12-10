@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196488859759,
+  "title": "Apple Watch Magnetic Fast Charger to USB-C Cable (1m)",
+  "handle": "apple-watch-magnetic-fast-charger-to-usb-c-cable-1m-mlwj3za-a",
+  "url": "https://www.machines.com.my/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1m-mlwj3za-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1m-mlwj3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Cable",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>We wanted to make charging your Apple Watch utterly effortless. And now, it charges up to 33% faster when paired with Apple Watch Series 7, so you can reach 80% charge in about 45 minutes.* Simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically. It’s a completely sealed system free of exposed contacts. And it’s very forgiving, requiring no precise alignment.</p>",
+  "published_at": "2024-01-23T00:15:16+08:00",
+  "created_at": "2023-12-08T02:14:31+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 15900,
+  "compare_at_price_min": 15900,
+  "compare_at_price_max": 15900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270551412847,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MLWJ3ZA/A",
+      "price": 15900,
+      "compare_at_price": 15900,
+      "available": false,
+      "barcode": "194252711224",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_03bd9b5c-0583-41f1-9674-49f07e69d94e.png?v=1705428166",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV1.png?v=1705428166",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV2.png?v=1705428166",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV3.png?v=1705428166"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_03bd9b5c-0583-41f1-9674-49f07e69d94e.png?v=1705428166",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196488859759,
+    "title": "Apple Watch Magnetic Fast Charger to USB-C Cable (1m)",
+    "handle": "apple-watch-magnetic-fast-charger-to-usb-c-cable-1m-mlwj3za-a",
+    "description": "<p>We wanted to make charging your Apple Watch utterly effortless. And now, it charges up to 33% faster when paired with Apple Watch Series 7, so you can reach 80% charge in about 45 minutes.* Simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically. It’s a completely sealed system free of exposed contacts. And it’s very forgiving, requiring no precise alignment.</p>",
+    "published_at": "2024-01-23T00:15:16+08:00",
+    "created_at": "2023-12-08T02:14:31+08:00",
+    "vendor": "Apple",
+    "type": "Cable",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 15900,
+    "compare_at_price_min": 15900,
+    "compare_at_price_max": 15900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270551412847,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MLWJ3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Apple Watch Magnetic Fast Charger to USB-C Cable (1m)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 15900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194252711224",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_03bd9b5c-0583-41f1-9674-49f07e69d94e.png?v=1705428166",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV1.png?v=1705428166",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV2.png?v=1705428166",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV3.png?v=1705428166"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_03bd9b5c-0583-41f1-9674-49f07e69d94e.png?v=1705428166",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1m-mlwj3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555948568687,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_03bd9b5c-0583-41f1-9674-49f07e69d94e.png?v=1705428166"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_03bd9b5c-0583-41f1-9674-49f07e69d94e.png?v=1705428166",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555948601455,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV1.png?v=1705428166"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV1.png?v=1705428166",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555948634223,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV2.png?v=1705428166"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV2.png?v=1705428166",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555948666991,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV3.png?v=1705428166"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLWJ3_AV3.png?v=1705428166",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:38.060Z"
+}

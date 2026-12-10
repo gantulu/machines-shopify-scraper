@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7195551367279,
+  "title": "45mm Midnight Sport Loop - Extra Large",
+  "handle": "2022-apple-watch-sport-loop-mplc3fe-a",
+  "url": "https://www.machines.com.my/products/2022-apple-watch-sport-loop-mplc3fe-a",
+  "api_url": "https://www.machines.com.my/products/2022-apple-watch-sport-loop-mplc3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "MACAWB40",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Soft, breathable and lightweight, the Sport Loop features a hook-and-loop fastener for quick and easy adjustment. The double-layer nylon weave has dense loops on the skin side that provide soft cushioning while allowing moisture to escape. This weave is made with 82% recycled yarn, some of which contains material from discarded fishing nets. This strap is carbon neutral. The Sport Loop contains 45% recycled content by weight, 100% of manufacturing electricity is covered by clean energy, and 50% or more of all carbon-neutral Apple Watch products are shipped without aeroplanes.</p>",
+  "published_at": "2024-01-23T00:33:45+08:00",
+  "created_at": "2023-12-07T13:51:14+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 19900,
+  "price_min": 19900,
+  "price_max": 19900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41269121581167,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MPLC3FE/A",
+      "price": 19900,
+      "compare_at_price": 19900,
+      "available": false,
+      "barcode": "194253312703",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref.png?v=1705443180",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref_AV1_91962f6f-c8e1-40a6-ac71-fbd4bb386461.png?v=1705443180",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref_AV2_8541a407-7140-4b8a-97be-a6cb515b87e9.png?v=1705443180",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MPLC3FE-A_midnight_MPLA3ref_SW_COLOR.png?v=1705443180"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref.png?v=1705443180",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7195551367279,
+    "title": "45mm Midnight Sport Loop - Extra Large",
+    "handle": "2022-apple-watch-sport-loop-mplc3fe-a",
+    "description": "<p>Soft, breathable and lightweight, the Sport Loop features a hook-and-loop fastener for quick and easy adjustment. The double-layer nylon weave has dense loops on the skin side that provide soft cushioning while allowing moisture to escape. This weave is made with 82% recycled yarn, some of which contains material from discarded fishing nets. This strap is carbon neutral. The Sport Loop contains 45% recycled content by weight, 100% of manufacturing electricity is covered by clean energy, and 50% or more of all carbon-neutral Apple Watch products are shipped without aeroplanes.</p>",
+    "published_at": "2024-01-23T00:33:45+08:00",
+    "created_at": "2023-12-07T13:51:14+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "MACAWB40",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 19900,
+    "price_min": 19900,
+    "price_max": 19900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41269121581167,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MPLC3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "45mm Midnight Sport Loop - Extra Large",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 19900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253312703",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref.png?v=1705443180",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref_AV1_91962f6f-c8e1-40a6-ac71-fbd4bb386461.png?v=1705443180",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref_AV2_8541a407-7140-4b8a-97be-a6cb515b87e9.png?v=1705443180",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MPLC3FE-A_midnight_MPLA3ref_SW_COLOR.png?v=1705443180"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref.png?v=1705443180",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2022-apple-watch-sport-loop-mplc3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556883472495,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref.png?v=1705443180"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref.png?v=1705443180",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556883505263,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref_AV1_91962f6f-c8e1-40a6-ac71-fbd4bb386461.png?v=1705443180"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref_AV1_91962f6f-c8e1-40a6-ac71-fbd4bb386461.png?v=1705443180",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556883538031,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref_AV2_8541a407-7140-4b8a-97be-a6cb515b87e9.png?v=1705443180"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPLA3ref_AV2_8541a407-7140-4b8a-97be-a6cb515b87e9.png?v=1705443180",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556883439727,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPLC3FE-A_midnight_MPLA3ref_SW_COLOR.png?v=1705443180"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPLC3FE-A_midnight_MPLA3ref_SW_COLOR.png?v=1705443180",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:00:59.492Z"
+}

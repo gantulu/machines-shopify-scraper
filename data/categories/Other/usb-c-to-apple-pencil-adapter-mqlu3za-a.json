@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7195812003951,
+  "title": "USB-C to Apple Pencil Adapter",
+  "handle": "usb-c-to-apple-pencil-adapter-mqlu3za-a",
+  "url": "https://www.machines.com.my/products/usb-c-to-apple-pencil-adapter-mqlu3za-a",
+  "api_url": "https://www.machines.com.my/products/usb-c-to-apple-pencil-adapter-mqlu3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Pencil",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>The USB-C to Apple Pencil Adapter is required to pair and charge Apple Pencil (1st generation) with iPad (10th generation). Your Apple Pencil plugs into one end of the adapter and the USB-C Charge Cable from your iPad plugs into the other.</p>",
+  "published_at": "2024-01-23T00:30:30+08:00",
+  "created_at": "2023-12-07T17:30:49+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 5500,
+  "price_min": 5500,
+  "price_max": 5500,
+  "price_varies": false,
+  "compare_at_price": 5500,
+  "compare_at_price_min": 5500,
+  "compare_at_price_max": 5500,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41269526134895,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MQLU3ZA/A",
+      "price": 5500,
+      "compare_at_price": 5500,
+      "available": false,
+      "barcode": "194253665175",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_e033ac48-e8f2-4869-b751-f76e5ddd9ab5.jpg?v=1705417267",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_AV1_b1edc0ca-394e-460b-b7f5-f70f3ff6d89c.jpg?v=1705417267",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_AV2_e9c9d9ef-cfe1-4f8f-b6b5-07dc730bde13.jpg?v=1705417267"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_e033ac48-e8f2-4869-b751-f76e5ddd9ab5.jpg?v=1705417267",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7195812003951,
+    "title": "USB-C to Apple Pencil Adapter",
+    "handle": "usb-c-to-apple-pencil-adapter-mqlu3za-a",
+    "description": "<p>The USB-C to Apple Pencil Adapter is required to pair and charge Apple Pencil (1st generation) with iPad (10th generation). Your Apple Pencil plugs into one end of the adapter and the USB-C Charge Cable from your iPad plugs into the other.</p>",
+    "published_at": "2024-01-23T00:30:30+08:00",
+    "created_at": "2023-12-07T17:30:49+08:00",
+    "vendor": "Apple",
+    "type": "Apple Pencil",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 5500,
+    "price_min": 5500,
+    "price_max": 5500,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 5500,
+    "compare_at_price_min": 5500,
+    "compare_at_price_max": 5500,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41269526134895,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MQLU3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "USB-C to Apple Pencil Adapter",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 5500,
+        "weight": 0,
+        "compare_at_price": 5500,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253665175",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_e033ac48-e8f2-4869-b751-f76e5ddd9ab5.jpg?v=1705417267",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_AV1_b1edc0ca-394e-460b-b7f5-f70f3ff6d89c.jpg?v=1705417267",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_AV2_e9c9d9ef-cfe1-4f8f-b6b5-07dc730bde13.jpg?v=1705417267"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_e033ac48-e8f2-4869-b751-f76e5ddd9ab5.jpg?v=1705417267",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/usb-c-to-apple-pencil-adapter-mqlu3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555441516655,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_e033ac48-e8f2-4869-b751-f76e5ddd9ab5.jpg?v=1705417267"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_e033ac48-e8f2-4869-b751-f76e5ddd9ab5.jpg?v=1705417267",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 25555441549423,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_AV1_b1edc0ca-394e-460b-b7f5-f70f3ff6d89c.jpg?v=1705417267"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_AV1_b1edc0ca-394e-460b-b7f5-f70f3ff6d89c.jpg?v=1705417267",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 25555441582191,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_AV2_e9c9d9ef-cfe1-4f8f-b6b5-07dc730bde13.jpg?v=1705417267"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MQLU3_AV2_e9c9d9ef-cfe1-4f8f-b6b5-07dc730bde13.jpg?v=1705417267",
+        "width": 1000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:01:21.250Z"
+}

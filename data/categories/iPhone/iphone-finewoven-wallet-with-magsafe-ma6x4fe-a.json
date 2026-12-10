@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640655888495,
+  "title": "iPhone FineWoven Wallet with MagSafe - Deep Blue",
+  "handle": "iphone-finewoven-wallet-with-magsafe-ma6x4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-finewoven-wallet-with-magsafe-ma6x4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-finewoven-wallet-with-magsafe-ma6x4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Wallet",
+  "tags": [
+    "cansdd"
+  ],
+  "description": "<p>Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone. Made from durable micro-twill, the material has a smooth and seamless feel. The FineWoven material in this accessory is made from 100 per cent post-consumer recycled content and significantly reduces carbon emissions compared to leather. The wallet features strong built-in magnets that allow it to effortlessly snap into place on the back of your iPhone. You can even stack it on top of a case with MagSafe to create a look that’s unique to you. The FineWoven wallet supports up to three cards and is shielded so it’s safe for credit cards.</p>",
+  "published_at": "2025-09-18T15:03:46+08:00",
+  "created_at": "2024-09-10T21:24:18+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 24900,
+  "price_min": 24900,
+  "price_max": 24900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550855008367,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MA6X4FE/A",
+      "price": 24900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195949826016",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_b54a6152-b190-469f-b73f-22396c68b0ab.png?v=1726225180",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV1_9db8e55a-e7c0-4dc5-9ba6-9694c6515217.png?v=1726225184",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV2_1588c336-8e53-4185-a698-0aeb5448ede6.png?v=1726225188",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV3_8ceb2ed6-7e29-4e17-8d96-aae468cf4529.png?v=1726225193",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MA6X4FE-A_deepblue_iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_SW_COLOR_737b73c1-0641-42d1-a123-f1ddb5cdd227.png?v=1726225195"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_b54a6152-b190-469f-b73f-22396c68b0ab.png?v=1726225180",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640655888495,
+    "title": "iPhone FineWoven Wallet with MagSafe - Deep Blue",
+    "handle": "iphone-finewoven-wallet-with-magsafe-ma6x4fe-a",
+    "description": "<p>Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone. Made from durable micro-twill, the material has a smooth and seamless feel. The FineWoven material in this accessory is made from 100 per cent post-consumer recycled content and significantly reduces carbon emissions compared to leather. The wallet features strong built-in magnets that allow it to effortlessly snap into place on the back of your iPhone. You can even stack it on top of a case with MagSafe to create a look that’s unique to you. The FineWoven wallet supports up to three cards and is shielded so it’s safe for credit cards.</p>",
+    "published_at": "2025-09-18T15:03:46+08:00",
+    "created_at": "2024-09-10T21:24:18+08:00",
+    "vendor": "Apple",
+    "type": "Wallet",
+    "tags": [
+      "cansdd"
+    ],
+    "price": 24900,
+    "price_min": 24900,
+    "price_max": 24900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550855008367,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MA6X4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone FineWoven Wallet with MagSafe - Deep Blue",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 24900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949826016",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_b54a6152-b190-469f-b73f-22396c68b0ab.png?v=1726225180",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV1_9db8e55a-e7c0-4dc5-9ba6-9694c6515217.png?v=1726225184",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV2_1588c336-8e53-4185-a698-0aeb5448ede6.png?v=1726225188",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV3_8ceb2ed6-7e29-4e17-8d96-aae468cf4529.png?v=1726225193",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MA6X4FE-A_deepblue_iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_SW_COLOR_737b73c1-0641-42d1-a123-f1ddb5cdd227.png?v=1726225195"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_b54a6152-b190-469f-b73f-22396c68b0ab.png?v=1726225180",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-finewoven-wallet-with-magsafe-ma6x4fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099341127791,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_b54a6152-b190-469f-b73f-22396c68b0ab.png?v=1726225180"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_b54a6152-b190-469f-b73f-22396c68b0ab.png?v=1726225180",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099341914223,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV1_9db8e55a-e7c0-4dc5-9ba6-9694c6515217.png?v=1726225184"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV1_9db8e55a-e7c0-4dc5-9ba6-9694c6515217.png?v=1726225184",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099342078063,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV2_1588c336-8e53-4185-a698-0aeb5448ede6.png?v=1726225188"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV2_1588c336-8e53-4185-a698-0aeb5448ede6.png?v=1726225188",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 27099342110831,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV3_8ceb2ed6-7e29-4e17-8d96-aae468cf4529.png?v=1726225193"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_AV3_8ceb2ed6-7e29-4e17-8d96-aae468cf4529.png?v=1726225193",
+        "width": 2000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27099342143599,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MA6X4FE-A_deepblue_iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_SW_COLOR_737b73c1-0641-42d1-a123-f1ddb5cdd227.png?v=1726225195"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MA6X4FE-A_deepblue_iphone-finewoven-wallet-with-magsafe-deep-blue_MA6X4_SW_COLOR_737b73c1-0641-42d1-a123-f1ddb5cdd227.png?v=1726225195",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:02.796Z"
+}

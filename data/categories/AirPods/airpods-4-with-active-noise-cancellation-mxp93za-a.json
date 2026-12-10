@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640654839919,
+  "title": "AirPods 4 with Active Noise Cancellation",
+  "handle": "airpods-4-with-active-noise-cancellation-mxp93za-a",
+  "url": "https://www.machines.com.my/products/airpods-4-with-active-noise-cancellation-mxp93za-a",
+  "api_url": "https://www.machines.com.my/products/airpods-4-with-active-noise-cancellation-mxp93za-a.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>AirPods 4 with Active Noise Cancellation — featuring a totally transformed audio experience with Adaptive Audio and Transparency mode, and an updated fit for all-day comfort.</p>",
+  "published_at": "2024-09-11T14:28:09+08:00",
+  "created_at": "2024-09-10T21:23:18+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 64900,
+  "price_min": 64900,
+  "price_max": 64900,
+  "price_varies": false,
+  "compare_at_price": 64900,
+  "compare_at_price_min": 64900,
+  "compare_at_price_max": 64900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550853533807,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXP93ZA/A",
+      "price": 64900,
+      "compare_at_price": 64900,
+      "available": true,
+      "barcode": "195949689659",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a.jpg?v=1726225340",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_2__GBEN_17231772-cc44-4f6f-8e20-380f95e747de.jpg?v=1726225345",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_3__GBEN_ebd268cd-a181-42d2-8256-4014adfde866.jpg?v=1726225349",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_4__GBEN_c5b0bada-1b71-4bf3-834c-472f649284c8.jpg?v=1726225355",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_5__GBEN_17ad23a9-16c7-43ff-b8ee-da19a876e3c9.jpg?v=1726225360",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_6__GBEN_7232dfaf-2507-4862-8b9d-4bb2b73350c5.jpg?v=1726225364",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_7__GBEN_722b7f80-9e8b-4c90-93ce-98693bd60619.jpg?v=1726225370",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_8__GBEN.jpg?v=1726225375",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_9__GBEN_584b8551-1b8c-4077-be56-639e6ee0f77e.jpg?v=1726225381"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a.jpg?v=1726225340",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640654839919,
+    "title": "AirPods 4 with Active Noise Cancellation",
+    "handle": "airpods-4-with-active-noise-cancellation-mxp93za-a",
+    "description": "<p>AirPods 4 with Active Noise Cancellation — featuring a totally transformed audio experience with Adaptive Audio and Transparency mode, and an updated fit for all-day comfort.</p>",
+    "published_at": "2024-09-11T14:28:09+08:00",
+    "created_at": "2024-09-10T21:23:18+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 64900,
+    "price_min": 64900,
+    "price_max": 64900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 64900,
+    "compare_at_price_min": 64900,
+    "compare_at_price_max": 64900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550853533807,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXP93ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirPods 4 with Active Noise Cancellation",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 64900,
+        "weight": 0,
+        "compare_at_price": 64900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949689659",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a.jpg?v=1726225340",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_2__GBEN_17231772-cc44-4f6f-8e20-380f95e747de.jpg?v=1726225345",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_3__GBEN_ebd268cd-a181-42d2-8256-4014adfde866.jpg?v=1726225349",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_4__GBEN_c5b0bada-1b71-4bf3-834c-472f649284c8.jpg?v=1726225355",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_5__GBEN_17ad23a9-16c7-43ff-b8ee-da19a876e3c9.jpg?v=1726225360",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_6__GBEN_7232dfaf-2507-4862-8b9d-4bb2b73350c5.jpg?v=1726225364",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_7__GBEN_722b7f80-9e8b-4c90-93ce-98693bd60619.jpg?v=1726225370",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_8__GBEN.jpg?v=1726225375",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_9__GBEN_584b8551-1b8c-4077-be56-639e6ee0f77e.jpg?v=1726225381"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a.jpg?v=1726225340",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-4-with-active-noise-cancellation-mxp93za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27099346796655,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a.jpg?v=1726225340"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_1__GBEN_69bba824-462c-44e6-9d27-3842849dca1a.jpg?v=1726225340",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099346993263,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_2__GBEN_17231772-cc44-4f6f-8e20-380f95e747de.jpg?v=1726225345"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_2__GBEN_17231772-cc44-4f6f-8e20-380f95e747de.jpg?v=1726225345",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099347026031,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_3__GBEN_ebd268cd-a181-42d2-8256-4014adfde866.jpg?v=1726225349"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_3__GBEN_ebd268cd-a181-42d2-8256-4014adfde866.jpg?v=1726225349",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099347189871,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_4__GBEN_c5b0bada-1b71-4bf3-834c-472f649284c8.jpg?v=1726225355"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_4__GBEN_c5b0bada-1b71-4bf3-834c-472f649284c8.jpg?v=1726225355",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099347386479,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_5__GBEN_17ad23a9-16c7-43ff-b8ee-da19a876e3c9.jpg?v=1726225360"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_5__GBEN_17ad23a9-16c7-43ff-b8ee-da19a876e3c9.jpg?v=1726225360",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099349418095,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_6__GBEN_7232dfaf-2507-4862-8b9d-4bb2b73350c5.jpg?v=1726225364"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_6__GBEN_7232dfaf-2507-4862-8b9d-4bb2b73350c5.jpg?v=1726225364",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099349450863,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_7__GBEN_722b7f80-9e8b-4c90-93ce-98693bd60619.jpg?v=1726225370"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_7__GBEN_722b7f80-9e8b-4c90-93ce-98693bd60619.jpg?v=1726225370",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099349483631,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_8__GBEN.jpg?v=1726225375"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_8__GBEN.jpg?v=1726225375",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099349811311,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_9__GBEN_584b8551-1b8c-4077-be56-639e6ee0f77e.jpg?v=1726225381"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AirPods_4_with_Active_Noise_Cancellation_PDP_Image_Position_9__GBEN_584b8551-1b8c-4077-be56-639e6ee0f77e.jpg?v=1726225381",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27099349876847,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/9337200995f043b497492be2edec47e7.thumbnail.0000000000.jpg?v=1726225435"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 38000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9337200995f043b497492be2edec47e7/9337200995f043b497492be2edec47e7.SD-480p-1.5Mbps-34726934.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9337200995f043b497492be2edec47e7/9337200995f043b497492be2edec47e7.HD-1080p-7.2Mbps-34726934.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/9337200995f043b497492be2edec47e7/9337200995f043b497492be2edec47e7.HD-720p-4.5Mbps-34726934.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/9337200995f043b497492be2edec47e7/9337200995f043b497492be2edec47e7.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:08:00.243Z"
+}

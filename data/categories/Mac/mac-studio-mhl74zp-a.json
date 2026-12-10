@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15480732418159,
+  "title": "Mac Studio: Apple M5 Ultra chip with 30-core CPU and 64-core GPU, 1TB SSD",
+  "handle": "mac-studio-mhl74zp-a",
+  "url": "https://www.machines.com.my/products/mac-studio-mhl74zp-a",
+  "api_url": "https://www.machines.com.my/products/mac-studio-mhl74zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "macstudio2026",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-08-26T12:11:10+08:00",
+  "created_at": "2026-08-25T23:30:46+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 2499900,
+  "price_min": 2499900,
+  "price_max": 2499900,
+  "price_varies": false,
+  "compare_at_price": 2499900,
+  "compare_at_price_min": 2499900,
+  "compare_at_price_max": 2499900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54129859690607,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHL74ZP/A",
+      "price": 2499900,
+      "compare_at_price": 2499900,
+      "available": false,
+      "barcode": "195951079172",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_a_6861d89f-e83e-4e36-ba3a-f973a18112a9.webp?v=1787727264",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_b_3a885425-e357-43fa-84f1-85ebc02b37f0.webp?v=1787727264",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_c_9c510ee8-599e-4b8b-9ad4-8b0834bc7d7f.webp?v=1787727264",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_d_8364dea2-36d2-4cd9-823d-143f7ab559cb.webp?v=1787727264",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_e_d18afd5b-2123-41a4-9994-5a2358f474ec.webp?v=1787727264",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_f_0946dcb6-7849-4a93-8ac1-ff34603648e3.webp?v=1787727264",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_g_b1cde3ff-fcbe-453a-bc3c-02da4597e3e0.webp?v=1787727264",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_h_48d1970e-68c7-497f-b504-3c3ca720a54f.webp?v=1787727263"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_a_6861d89f-e83e-4e36-ba3a-f973a18112a9.webp?v=1787727264",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15480732418159,
+    "title": "Mac Studio: Apple M5 Ultra chip with 30-core CPU and 64-core GPU, 1TB SSD",
+    "handle": "mac-studio-mhl74zp-a",
+    "description": null,
+    "published_at": "2026-08-26T12:11:10+08:00",
+    "created_at": "2026-08-25T23:30:46+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "macstudio2026",
+      "Product Exclusion"
+    ],
+    "price": 2499900,
+    "price_min": 2499900,
+    "price_max": 2499900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 2499900,
+    "compare_at_price_min": 2499900,
+    "compare_at_price_max": 2499900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54129859690607,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHL74ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Mac Studio: Apple M5 Ultra chip with 30-core CPU and 64-core GPU, 1TB SSD",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 2499900,
+        "weight": 0,
+        "compare_at_price": 2499900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951079172",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_a_6861d89f-e83e-4e36-ba3a-f973a18112a9.webp?v=1787727264",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_b_3a885425-e357-43fa-84f1-85ebc02b37f0.webp?v=1787727264",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_c_9c510ee8-599e-4b8b-9ad4-8b0834bc7d7f.webp?v=1787727264",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_d_8364dea2-36d2-4cd9-823d-143f7ab559cb.webp?v=1787727264",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_e_d18afd5b-2123-41a4-9994-5a2358f474ec.webp?v=1787727264",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_f_0946dcb6-7849-4a93-8ac1-ff34603648e3.webp?v=1787727264",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_g_b1cde3ff-fcbe-453a-bc3c-02da4597e3e0.webp?v=1787727264",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_h_48d1970e-68c7-497f-b504-3c3ca720a54f.webp?v=1787727263"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_a_6861d89f-e83e-4e36-ba3a-f973a18112a9.webp?v=1787727264",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/mac-studio-mhl74zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 55288113397871,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_a_6861d89f-e83e-4e36-ba3a-f973a18112a9.webp?v=1787727264"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_a_6861d89f-e83e-4e36-ba3a-f973a18112a9.webp?v=1787727264",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55288113430639,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_b_3a885425-e357-43fa-84f1-85ebc02b37f0.webp?v=1787727264"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_b_3a885425-e357-43fa-84f1-85ebc02b37f0.webp?v=1787727264",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55288113463407,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_c_9c510ee8-599e-4b8b-9ad4-8b0834bc7d7f.webp?v=1787727264"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_c_9c510ee8-599e-4b8b-9ad4-8b0834bc7d7f.webp?v=1787727264",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55288113496175,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_d_8364dea2-36d2-4cd9-823d-143f7ab559cb.webp?v=1787727264"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_d_8364dea2-36d2-4cd9-823d-143f7ab559cb.webp?v=1787727264",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55288113528943,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_e_d18afd5b-2123-41a4-9994-5a2358f474ec.webp?v=1787727264"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_e_d18afd5b-2123-41a4-9994-5a2358f474ec.webp?v=1787727264",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55288113561711,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_f_0946dcb6-7849-4a93-8ac1-ff34603648e3.webp?v=1787727264"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_f_0946dcb6-7849-4a93-8ac1-ff34603648e3.webp?v=1787727264",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55288113594479,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_g_b1cde3ff-fcbe-453a-bc3c-02da4597e3e0.webp?v=1787727264"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_g_b1cde3ff-fcbe-453a-bc3c-02da4597e3e0.webp?v=1787727264",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55288113627247,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_h_48d1970e-68c7-497f-b504-3c3ca720a54f.webp?v=1787727263"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Mac_studio_m5ultra_h_48d1970e-68c7-497f-b504-3c3ca720a54f.webp?v=1787727263",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:19.520Z"
+}

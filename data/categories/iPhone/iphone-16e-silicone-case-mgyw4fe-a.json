@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876396482671,
+  "title": "iPhone 16e Silicone Case – Neon Yellow",
+  "handle": "iphone-16e-silicone-case-mgyw4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-16e-silicone-case-mgyw4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-16e-silicone-case-mgyw4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 16 Accessories",
+    "Product Exclusion"
+  ],
+  "description": "Designed by Apple to complement iPhone 16e, the Silicone Case is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+  "published_at": "2025-09-11T11:02:00+08:00",
+  "created_at": "2025-09-10T10:24:34+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 16900,
+  "price_min": 16900,
+  "price_max": 16900,
+  "price_varies": false,
+  "compare_at_price": 16900,
+  "compare_at_price_min": 16900,
+  "compare_at_price_max": 16900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594698227823,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGYW4FE/A",
+      "price": 16900,
+      "compare_at_price": 16900,
+      "available": false,
+      "barcode": "195950855258",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900048_m_jpeg_1.jpg?v=1757471076",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900046_m_jpeg_1.jpg?v=1757471077",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900047_m_jpeg_1.jpg?v=1757471076"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900048_m_jpeg_1.jpg?v=1757471076",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876396482671,
+    "title": "iPhone 16e Silicone Case – Neon Yellow",
+    "handle": "iphone-16e-silicone-case-mgyw4fe-a",
+    "description": "Designed by Apple to complement iPhone 16e, the Silicone Case is a delightful way to protect your iPhone. Made with a 55 per cent recycled silicone material, the case has a silky, soft-touch finish on the exterior that feels great in your hand. And on the inside, there’s a soft microfibre lining for even more protection. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+    "published_at": "2025-09-11T11:02:00+08:00",
+    "created_at": "2025-09-10T10:24:34+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "iPhone 16 Accessories",
+      "Product Exclusion"
+    ],
+    "price": 16900,
+    "price_min": 16900,
+    "price_max": 16900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 16900,
+    "compare_at_price_min": 16900,
+    "compare_at_price_max": 16900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594698227823,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGYW4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 16e Silicone Case – Neon Yellow",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 16900,
+        "weight": 0,
+        "compare_at_price": 16900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950855258",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900048_m_jpeg_1.jpg?v=1757471076",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900046_m_jpeg_1.jpg?v=1757471077",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900047_m_jpeg_1.jpg?v=1757471076"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900048_m_jpeg_1.jpg?v=1757471076",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-16e-silicone-case-mgyw4fe-a",
+    "media": [
+      {
+        "alt": "iphone-16e-silicone-case--neon-yellow_MGYW4",
+        "id": 30555771502703,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900048_m_jpeg_1.jpg?v=1757471076"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900048_m_jpeg_1.jpg?v=1757471076",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-16e-silicone-case--neon-yellow_MGYW4_AV1",
+        "id": 30555771535471,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900046_m_jpeg_1.jpg?v=1757471077"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900046_m_jpeg_1.jpg?v=1757471077",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-16e-silicone-case--neon-yellow_MGYW4_AV2",
+        "id": 30555771568239,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900047_m_jpeg_1.jpg?v=1757471076"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17900047_m_jpeg_1.jpg?v=1757471076",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:18:35.425Z"
+}

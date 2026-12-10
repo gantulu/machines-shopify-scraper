@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7195746762863,
+  "title": "2022 11-inch iPad Pro Wi-Fi + Cellular 2TB - Space Grey (4th generation)",
+  "handle": "2022-11-inch-ipad-pro-4th-generation-mnyl3zp-a",
+  "url": "https://www.machines.com.my/products/2022-11-inch-ipad-pro-4th-generation-mnyl3zp-a",
+  "api_url": "https://www.machines.com.my/products/2022-11-inch-ipad-pro-4th-generation-mnyl3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPad Pro. With astonishing performance, superfast wireless connectivity and next-generation Apple Pencil experience. Plus powerful new productivity and collaboration features in iPadOS 16. iPad Pro is the ultimate iPad experience.</p>",
+  "published_at": "2024-01-23T00:30:47+08:00",
+  "created_at": "2023-12-07T17:16:24+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 859900,
+  "price_min": 859900,
+  "price_max": 859900,
+  "price_varies": false,
+  "compare_at_price": 1014900,
+  "compare_at_price_min": 1014900,
+  "compare_at_price_max": 1014900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41269457420399,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MNYL3ZP/A",
+      "price": 859900,
+      "compare_at_price": 1014900,
+      "available": true,
+      "barcode": "194253278924",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1a__SG_c6cf290d-5b50-4edf-ae19-3264089d6867.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1b__SG_f3999def-d4eb-4cf4-9f6d-e9fdf3c0e082.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-2__SG_bd7008fb-6da6-4408-9744-b02e34f11705.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-3__SG_c48145a0-6cea-4637-8f68-e96b7d0ca2b4.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-4__SG_8bcf285e-2dc6-4751-9fd0-7b0396ba6289.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-5__SG_9db617ef-f87b-42f9-88ae-6a930eb1c6b5.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-6__SG_9540be75-ec3d-4db6-b584-2c02b5b07a9f.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-7__SG_c5444ea2-a4a2-4629-b023-8deb06088f84.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-8__SG_21868dfd-9778-41c5-b91c-380fdea0c407.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-9__SG_4417358e-5397-42f6-9e99-b557e9a26b0c.jpg?v=1705417577",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MNYL3ZP-A_spacegrey_ipad-pro-11-select-cell-spacegray-202210_SW_COLOR.png?v=1705417577"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1a__SG_c6cf290d-5b50-4edf-ae19-3264089d6867.jpg?v=1705417577",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7195746762863,
+    "title": "2022 11-inch iPad Pro Wi-Fi + Cellular 2TB - Space Grey (4th generation)",
+    "handle": "2022-11-inch-ipad-pro-4th-generation-mnyl3zp-a",
+    "description": "<p>iPad Pro. With astonishing performance, superfast wireless connectivity and next-generation Apple Pencil experience. Plus powerful new productivity and collaboration features in iPadOS 16. iPad Pro is the ultimate iPad experience.</p>",
+    "published_at": "2024-01-23T00:30:47+08:00",
+    "created_at": "2023-12-07T17:16:24+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 859900,
+    "price_min": 859900,
+    "price_max": 859900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 1014900,
+    "compare_at_price_min": 1014900,
+    "compare_at_price_max": 1014900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41269457420399,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MNYL3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "2022 11-inch iPad Pro Wi-Fi + Cellular 2TB - Space Grey (4th generation)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 859900,
+        "weight": 0,
+        "compare_at_price": 1014900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253278924",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1a__SG_c6cf290d-5b50-4edf-ae19-3264089d6867.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1b__SG_f3999def-d4eb-4cf4-9f6d-e9fdf3c0e082.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-2__SG_bd7008fb-6da6-4408-9744-b02e34f11705.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-3__SG_c48145a0-6cea-4637-8f68-e96b7d0ca2b4.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-4__SG_8bcf285e-2dc6-4751-9fd0-7b0396ba6289.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-5__SG_9db617ef-f87b-42f9-88ae-6a930eb1c6b5.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-6__SG_9540be75-ec3d-4db6-b584-2c02b5b07a9f.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-7__SG_c5444ea2-a4a2-4629-b023-8deb06088f84.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-8__SG_21868dfd-9778-41c5-b91c-380fdea0c407.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-9__SG_4417358e-5397-42f6-9e99-b557e9a26b0c.jpg?v=1705417577",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MNYL3ZP-A_spacegrey_ipad-pro-11-select-cell-spacegray-202210_SW_COLOR.png?v=1705417577"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1a__SG_c6cf290d-5b50-4edf-ae19-3264089d6867.jpg?v=1705417577",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2022-11-inch-ipad-pro-4th-generation-mnyl3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555459637359,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1a__SG_c6cf290d-5b50-4edf-ae19-3264089d6867.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1a__SG_c6cf290d-5b50-4edf-ae19-3264089d6867.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459670127,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1b__SG_f3999def-d4eb-4cf4-9f6d-e9fdf3c0e082.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-1b__SG_f3999def-d4eb-4cf4-9f6d-e9fdf3c0e082.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459702895,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-2__SG_bd7008fb-6da6-4408-9744-b02e34f11705.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-2__SG_bd7008fb-6da6-4408-9744-b02e34f11705.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459735663,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-3__SG_c48145a0-6cea-4637-8f68-e96b7d0ca2b4.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-3__SG_c48145a0-6cea-4637-8f68-e96b7d0ca2b4.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459768431,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-4__SG_8bcf285e-2dc6-4751-9fd0-7b0396ba6289.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-4__SG_8bcf285e-2dc6-4751-9fd0-7b0396ba6289.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459801199,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-5__SG_9db617ef-f87b-42f9-88ae-6a930eb1c6b5.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-5__SG_9db617ef-f87b-42f9-88ae-6a930eb1c6b5.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459833967,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-6__SG_9540be75-ec3d-4db6-b584-2c02b5b07a9f.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-6__SG_9540be75-ec3d-4db6-b584-2c02b5b07a9f.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459866735,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-7__SG_c5444ea2-a4a2-4629-b023-8deb06088f84.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-7__SG_c5444ea2-a4a2-4629-b023-8deb06088f84.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459899503,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-8__SG_21868dfd-9778-41c5-b91c-380fdea0c407.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-8__SG_21868dfd-9778-41c5-b91c-380fdea0c407.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555459932271,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-9__SG_4417358e-5397-42f6-9e99-b557e9a26b0c.jpg?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Cellular_11_in_4th_Gen_Space_Gray_PDP_Image_5G_Position-9__SG_4417358e-5397-42f6-9e99-b557e9a26b0c.jpg?v=1705417577",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555459604591,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MNYL3ZP-A_spacegrey_ipad-pro-11-select-cell-spacegray-202210_SW_COLOR.png?v=1705417577"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MNYL3ZP-A_spacegrey_ipad-pro-11-select-cell-spacegray-202210_SW_COLOR.png?v=1705417577",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:01:17.419Z"
+}

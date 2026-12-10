@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7541236629615,
+  "title": "USB-C Digital AV Multiport Adapter",
+  "handle": "usb-c-digital-av-multiport-adapter-mw5m3za-a",
+  "url": "https://www.machines.com.my/products/usb-c-digital-av-multiport-adapter-mw5m3za-a",
+  "api_url": "https://www.machines.com.my/products/usb-c-digital-av-multiport-adapter-mw5m3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Cable",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Use the USB-C Digital AV Multiport Adapter to connect your Mac to an HDMI display, standard USB devices, charging cables and more.</p>",
+  "published_at": "2025-02-25T11:43:13+08:00",
+  "created_at": "2024-06-19T14:32:54+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 34900,
+  "price_min": 34900,
+  "price_max": 34900,
+  "price_varies": false,
+  "compare_at_price": 34900,
+  "compare_at_price_min": 34900,
+  "compare_at_price_max": 34900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42197344649327,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MW5M3ZA/A",
+      "price": 34900,
+      "compare_at_price": 34900,
+      "available": true,
+      "barcode": "195949396847",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUF82.png?v=1718778776",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUF82_AV1.png?v=1718778777",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUF82_AV2.png?v=1718778779"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MUF82.png?v=1718778776",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7541236629615,
+    "title": "USB-C Digital AV Multiport Adapter",
+    "handle": "usb-c-digital-av-multiport-adapter-mw5m3za-a",
+    "description": "<p>Use the USB-C Digital AV Multiport Adapter to connect your Mac to an HDMI display, standard USB devices, charging cables and more.</p>",
+    "published_at": "2025-02-25T11:43:13+08:00",
+    "created_at": "2024-06-19T14:32:54+08:00",
+    "vendor": "Apple",
+    "type": "Cable",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 34900,
+    "price_min": 34900,
+    "price_max": 34900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 34900,
+    "compare_at_price_min": 34900,
+    "compare_at_price_max": 34900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42197344649327,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MW5M3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "USB-C Digital AV Multiport Adapter",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 34900,
+        "weight": 0,
+        "compare_at_price": 34900,
+        "inventory_quantity": 19,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949396847",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUF82.png?v=1718778776",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUF82_AV1.png?v=1718778777",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUF82_AV2.png?v=1718778779"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MUF82.png?v=1718778776",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/usb-c-digital-av-multiport-adapter-mw5m3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26659518513263,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1144,
+          "width": 1144,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUF82.png?v=1718778776"
+        },
+        "aspect_ratio": 1,
+        "height": 1144,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUF82.png?v=1718778776",
+        "width": 1144
+      },
+      {
+        "alt": null,
+        "id": 26659518677103,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUF82_AV1.png?v=1718778777"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUF82_AV1.png?v=1718778777",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 26659518906479,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUF82_AV2.png?v=1718778779"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUF82_AV2.png?v=1718778779",
+        "width": 2000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:16.771Z"
+}

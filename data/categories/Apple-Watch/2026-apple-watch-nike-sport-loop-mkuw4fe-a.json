@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511103078511,
+  "title": "46mm After Dark Black Nike Sport Loop",
+  "handle": "2026-apple-watch-nike-sport-loop-mkuw4fe-a",
+  "url": "https://www.machines.com.my/products/2026-apple-watch-nike-sport-loop-mkuw4fe-a",
+  "api_url": "https://www.machines.com.my/products/2026-apple-watch-nike-sport-loop-mkuw4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "Apple Watch accessories 2026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Breathable and lightweight, the Nike Sport Loop is designed for fitness. The iconic Nike “Just Do It” logo is woven into the soft nylon using an innovative technique. A hook-and-loop fastener makes for quick and easy adjustment, and dense loops on the skin side provide soft cushioning while allowing moisture to escape. On the reverse side, the attachment loops are securely anchored for superior durability.",
+  "published_at": "2026-09-10T06:19:59+08:00",
+  "created_at": "2026-09-10T03:44:58+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260386594927,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKUW4FE/A",
+      "price": 15900,
+      "compare_at_price": 19900,
+      "available": true,
+      "barcode": "195951394152",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319939_m_jpeg_1.jpg?v=1788983100",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319937_m_jpeg_1.jpg?v=1788983101",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319938_m_jpeg_1.jpg?v=1788983100"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319939_m_jpeg_1.jpg?v=1788983100",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511103078511,
+    "title": "46mm After Dark Black Nike Sport Loop",
+    "handle": "2026-apple-watch-nike-sport-loop-mkuw4fe-a",
+    "description": "Breathable and lightweight, the Nike Sport Loop is designed for fitness. The iconic Nike “Just Do It” logo is woven into the soft nylon using an innovative technique. A hook-and-loop fastener makes for quick and easy adjustment, and dense loops on the skin side provide soft cushioning while allowing moisture to escape. On the reverse side, the attachment loops are securely anchored for superior durability.",
+    "published_at": "2026-09-10T06:19:59+08:00",
+    "created_at": "2026-09-10T03:44:58+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "Apple Watch accessories 2026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260386594927,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKUW4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "46mm After Dark Black Nike Sport Loop",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951394152",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319939_m_jpeg_1.jpg?v=1788983100",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319937_m_jpeg_1.jpg?v=1788983101",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319938_m_jpeg_1.jpg?v=1788983100"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319939_m_jpeg_1.jpg?v=1788983100",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2026-apple-watch-nike-sport-loop-mkuw4fe-a",
+    "media": [
+      {
+        "alt": "46mm-after-dark-black-nike-sport-loop_MKUW4",
+        "id": 55506216812655,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319939_m_jpeg_1.jpg?v=1788983100"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319939_m_jpeg_1.jpg?v=1788983100",
+        "width": 4000
+      },
+      {
+        "alt": "46mm-after-dark-black-nike-sport-loop_MKUW4_AV1",
+        "id": 55506216845423,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319937_m_jpeg_1.jpg?v=1788983101"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319937_m_jpeg_1.jpg?v=1788983101",
+        "width": 4000
+      },
+      {
+        "alt": "46mm-after-dark-black-nike-sport-loop_MKUW4_AV2",
+        "id": 55506216878191,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319938_m_jpeg_1.jpg?v=1788983100"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319938_m_jpeg_1.jpg?v=1788983100",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:32:06.056Z"
+}

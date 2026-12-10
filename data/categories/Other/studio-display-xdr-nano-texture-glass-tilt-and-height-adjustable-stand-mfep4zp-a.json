@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14914927657071,
+  "title": "Studio Display XDR - Nano-texture glass - Tilt- and height-adjustable stand",
+  "handle": "studio-display-xdr-nano-texture-glass-tilt-and-height-adjustable-stand-mfep4zp-a",
+  "url": "https://www.machines.com.my/products/studio-display-xdr-nano-texture-glass-tilt-and-height-adjustable-stand-mfep4zp-a",
+  "api_url": "https://www.machines.com.my/products/studio-display-xdr-nano-texture-glass-tilt-and-height-adjustable-stand-mfep4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "",
+  "tags": [
+    "Product Exclusion",
+    "StudioDisplayXDR"
+  ],
+  "description": "A 27-inch 5K Retina XDR display takes brightness, colour and responsiveness to the next level. Combined with an advanced camera, three-mic array, six-speaker sound and powerful Thunderbolt 5 capabilities, it’s the ultimate display for pros.",
+  "published_at": "2026-03-05T10:22:34+08:00",
+  "created_at": "2026-03-04T01:18:59+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 1469900,
+  "price_min": 1469900,
+  "price_max": 1469900,
+  "price_varies": false,
+  "compare_at_price": 1469900,
+  "compare_at_price_min": 1469900,
+  "compare_at_price_max": 1469900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52761796313199,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MFEP4ZP/A",
+      "price": 1469900,
+      "compare_at_price": 1469900,
+      "available": false,
+      "barcode": "195950528206",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_2be1234c-c9a1-4565-b5f4-5740767ee7ec.jpg?v=1772558341",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270982_m_jpeg_1_b9e89ab5-1a39-4ae3-8210-16e2089bda57.jpg?v=1772558342",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270983_m_jpeg_1_b8f6cd43-63f1-4d22-a07d-c6b080b05de0.jpg?v=1772558342",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270984_m_jpeg_1_fd05801f-6b6e-4c3e-9ba4-9ace808e5d52.jpg?v=1772558341",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270985_m_jpeg_1_e0fe2fde-770a-4894-9ee0-e285ff642514.jpg?v=1772558342",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270986_m_jpeg_1_3fca60c8-6877-4368-b5a0-be5f7a0c9e57.jpg?v=1772558342",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270987_m_jpeg_1_ea7cc690-6308-4d01-ad35-c15d7bdddf17.jpg?v=1772558342",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270988_m_jpeg_1_21be9d95-48e8-41cb-a824-b64eb6ed105b.jpg?v=1772558342",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270989_m_jpeg_1_005dd775-18c1-4605-9c2f-8e3a5d8bec47.jpg?v=1772558342"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_2be1234c-c9a1-4565-b5f4-5740767ee7ec.jpg?v=1772558341",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14914927657071,
+    "title": "Studio Display XDR - Nano-texture glass - Tilt- and height-adjustable stand",
+    "handle": "studio-display-xdr-nano-texture-glass-tilt-and-height-adjustable-stand-mfep4zp-a",
+    "description": "A 27-inch 5K Retina XDR display takes brightness, colour and responsiveness to the next level. Combined with an advanced camera, three-mic array, six-speaker sound and powerful Thunderbolt 5 capabilities, it’s the ultimate display for pros.",
+    "published_at": "2026-03-05T10:22:34+08:00",
+    "created_at": "2026-03-04T01:18:59+08:00",
+    "vendor": "Apple",
+    "type": "",
+    "tags": [
+      "Product Exclusion",
+      "StudioDisplayXDR"
+    ],
+    "price": 1469900,
+    "price_min": 1469900,
+    "price_max": 1469900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 1469900,
+    "compare_at_price_min": 1469900,
+    "compare_at_price_max": 1469900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52761796313199,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MFEP4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Studio Display XDR - Nano-texture glass - Tilt- and height-adjustable stand",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1469900,
+        "weight": 0,
+        "compare_at_price": 1469900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950528206",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_2be1234c-c9a1-4565-b5f4-5740767ee7ec.jpg?v=1772558341",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270982_m_jpeg_1_b9e89ab5-1a39-4ae3-8210-16e2089bda57.jpg?v=1772558342",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270983_m_jpeg_1_b8f6cd43-63f1-4d22-a07d-c6b080b05de0.jpg?v=1772558342",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270984_m_jpeg_1_fd05801f-6b6e-4c3e-9ba4-9ace808e5d52.jpg?v=1772558341",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270985_m_jpeg_1_e0fe2fde-770a-4894-9ee0-e285ff642514.jpg?v=1772558342",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270986_m_jpeg_1_3fca60c8-6877-4368-b5a0-be5f7a0c9e57.jpg?v=1772558342",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270987_m_jpeg_1_ea7cc690-6308-4d01-ad35-c15d7bdddf17.jpg?v=1772558342",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270988_m_jpeg_1_21be9d95-48e8-41cb-a824-b64eb6ed105b.jpg?v=1772558342",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270989_m_jpeg_1_005dd775-18c1-4605-9c2f-8e3a5d8bec47.jpg?v=1772558342"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_2be1234c-c9a1-4565-b5f4-5740767ee7ec.jpg?v=1772558341",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/studio-display-xdr-nano-texture-glass-tilt-and-height-adjustable-stand-mfep4zp-a",
+    "media": [
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_1__MY-EN",
+        "id": 52760561549423,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_2be1234c-c9a1-4565-b5f4-5740767ee7ec.jpg?v=1772558341"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_2be1234c-c9a1-4565-b5f4-5740767ee7ec.jpg?v=1772558341",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_2__MY-EN",
+        "id": 52760561582191,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270982_m_jpeg_1_b9e89ab5-1a39-4ae3-8210-16e2089bda57.jpg?v=1772558342"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270982_m_jpeg_1_b9e89ab5-1a39-4ae3-8210-16e2089bda57.jpg?v=1772558342",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_3__MY-EN",
+        "id": 52760561614959,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270983_m_jpeg_1_b8f6cd43-63f1-4d22-a07d-c6b080b05de0.jpg?v=1772558342"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270983_m_jpeg_1_b8f6cd43-63f1-4d22-a07d-c6b080b05de0.jpg?v=1772558342",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_4__MY-EN",
+        "id": 52760561647727,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270984_m_jpeg_1_fd05801f-6b6e-4c3e-9ba4-9ace808e5d52.jpg?v=1772558341"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270984_m_jpeg_1_fd05801f-6b6e-4c3e-9ba4-9ace808e5d52.jpg?v=1772558341",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_5__MY-EN",
+        "id": 52760561680495,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270985_m_jpeg_1_e0fe2fde-770a-4894-9ee0-e285ff642514.jpg?v=1772558342"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270985_m_jpeg_1_e0fe2fde-770a-4894-9ee0-e285ff642514.jpg?v=1772558342",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_6__MY-EN",
+        "id": 52760561713263,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270986_m_jpeg_1_3fca60c8-6877-4368-b5a0-be5f7a0c9e57.jpg?v=1772558342"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270986_m_jpeg_1_3fca60c8-6877-4368-b5a0-be5f7a0c9e57.jpg?v=1772558342",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_7__MY-EN",
+        "id": 52760561746031,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270987_m_jpeg_1_ea7cc690-6308-4d01-ad35-c15d7bdddf17.jpg?v=1772558342"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270987_m_jpeg_1_ea7cc690-6308-4d01-ad35-c15d7bdddf17.jpg?v=1772558342",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_8__MY-EN",
+        "id": 52760561778799,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270988_m_jpeg_1_21be9d95-48e8-41cb-a824-b64eb6ed105b.jpg?v=1772558342"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270988_m_jpeg_1_21be9d95-48e8-41cb-a824-b64eb6ed105b.jpg?v=1772558342",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_9__MY-EN",
+        "id": 52760561811567,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270989_m_jpeg_1_005dd775-18c1-4605-9c2f-8e3a5d8bec47.jpg?v=1772558342"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270989_m_jpeg_1_005dd775-18c1-4605-9c2f-8e3a5d8bec47.jpg?v=1772558342",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:25:40.611Z"
+}

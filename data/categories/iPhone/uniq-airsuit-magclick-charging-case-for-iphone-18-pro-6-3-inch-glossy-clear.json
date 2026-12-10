@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15503717990511,
+  "title": "Uniq Airsuit MagClick Charging Case for iPhone 18 Pro 6.3-inch - Glossy Clear",
+  "handle": "uniq-airsuit-magclick-charging-case-for-iphone-18-pro-6-3-inch-glossy-clear",
+  "url": "https://www.machines.com.my/products/uniq-airsuit-magclick-charging-case-for-iphone-18-pro-6-3-inch-glossy-clear",
+  "api_url": "https://www.machines.com.my/products/uniq-airsuit-magclick-charging-case-for-iphone-18-pro-6-3-inch-glossy-clear.js",
+  "vendor": "UNIQ",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:52+08:00",
+  "created_at": "2026-09-07T14:55:35+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 7900,
+  "price_min": 7900,
+  "price_max": 7900,
+  "price_varies": false,
+  "compare_at_price": 7900,
+  "compare_at_price_min": 7900,
+  "compare_at_price_max": 7900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54242448310383,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "8886463698761",
+      "price": 7900,
+      "compare_at_price": 7900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_2.jpg?v=1788923988",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_3.jpg?v=1788923989",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UQ_AirSuit_18Pro_Clear_ProductImage_1.jpg?v=1788923989"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_2.jpg?v=1788923988",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15503717990511,
+    "title": "Uniq Airsuit MagClick Charging Case for iPhone 18 Pro 6.3-inch - Glossy Clear",
+    "handle": "uniq-airsuit-magclick-charging-case-for-iphone-18-pro-6-3-inch-glossy-clear",
+    "description": "",
+    "published_at": "2026-09-18T10:53:52+08:00",
+    "created_at": "2026-09-07T14:55:35+08:00",
+    "vendor": "UNIQ",
+    "type": "Cases",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 7900,
+    "price_min": 7900,
+    "price_max": 7900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 7900,
+    "compare_at_price_min": 7900,
+    "compare_at_price_max": 7900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54242448310383,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "8886463698761",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Uniq Airsuit MagClick Charging Case for iPhone 18 Pro 6.3-inch - Glossy Clear",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 7900,
+        "weight": 0,
+        "compare_at_price": 7900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_2.jpg?v=1788923988",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_3.jpg?v=1788923989",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UQ_AirSuit_18Pro_Clear_ProductImage_1.jpg?v=1788923989"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_2.jpg?v=1788923988",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/uniq-airsuit-magclick-charging-case-for-iphone-18-pro-6-3-inch-glossy-clear",
+    "media": [
+      {
+        "alt": null,
+        "id": 55487261507695,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 0.959,
+          "height": 4170,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_2.jpg?v=1788923988"
+        },
+        "aspect_ratio": 0.959,
+        "height": 4170,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_2.jpg?v=1788923988",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55487261540463,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 0.959,
+          "height": 4170,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_3.jpg?v=1788923989"
+        },
+        "aspect_ratio": 0.959,
+        "height": 4170,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ_Airsuit_18Pro_Clear_ProductImage_3.jpg?v=1788923989",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55487261474927,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 0.959,
+          "height": 4170,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ_AirSuit_18Pro_Clear_ProductImage_1.jpg?v=1788923989"
+        },
+        "aspect_ratio": 0.959,
+        "height": 4170,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UQ_AirSuit_18Pro_Clear_ProductImage_1.jpg?v=1788923989",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:25.936Z"
+}

@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511114252399,
+  "title": "40mm Pavement Grey Nike Sport Band - S/M",
+  "handle": "2026-apple-watch-nike-sport-band-mkt54fe-a",
+  "url": "https://www.machines.com.my/products/2026-apple-watch-nike-sport-band-mkt54fe-a",
+  "api_url": "https://www.machines.com.my/products/2026-apple-watch-nike-sport-band-mkt54fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "Apple Watch accessories 2026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Made with compression-moulded perforations for breathability, the Nike Sport Band is durable and strong, yet surprisingly soft. It features colourful flakes that create a randomised pattern, making each strap completely unique. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. A new aluminium pin-and-tuck closure gives the pin a fresh matt finish. This strap contains at least 32% recycled fluoroelastomer, with each flake containing at least 66% recycled fluoroelastomer.",
+  "published_at": "2026-09-10T06:19:31+08:00",
+  "created_at": "2026-09-10T03:54:34+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260417134703,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKT54FE/A",
+      "price": 15900,
+      "compare_at_price": 19900,
+      "available": true,
+      "barcode": "195951393070",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319882_m_jpeg_1.jpg?v=1788983676",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319880_m_jpeg_1.jpg?v=1788983677",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319881_m_jpeg_1.jpg?v=1788983676"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319882_m_jpeg_1.jpg?v=1788983676",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511114252399,
+    "title": "40mm Pavement Grey Nike Sport Band - S/M",
+    "handle": "2026-apple-watch-nike-sport-band-mkt54fe-a",
+    "description": "Made with compression-moulded perforations for breathability, the Nike Sport Band is durable and strong, yet surprisingly soft. It features colourful flakes that create a randomised pattern, making each strap completely unique. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. A new aluminium pin-and-tuck closure gives the pin a fresh matt finish. This strap contains at least 32% recycled fluoroelastomer, with each flake containing at least 66% recycled fluoroelastomer.",
+    "published_at": "2026-09-10T06:19:31+08:00",
+    "created_at": "2026-09-10T03:54:34+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "Apple Watch accessories 2026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260417134703,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKT54FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "40mm Pavement Grey Nike Sport Band - S/M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 4,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951393070",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319882_m_jpeg_1.jpg?v=1788983676",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319880_m_jpeg_1.jpg?v=1788983677",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319881_m_jpeg_1.jpg?v=1788983676"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319882_m_jpeg_1.jpg?v=1788983676",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2026-apple-watch-nike-sport-band-mkt54fe-a",
+    "media": [
+      {
+        "alt": "40mm-pavement-grey-nike-sport-band-s-m_MKT54ref",
+        "id": 55506286936175,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319882_m_jpeg_1.jpg?v=1788983676"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319882_m_jpeg_1.jpg?v=1788983676",
+        "width": 4000
+      },
+      {
+        "alt": "40mm-pavement-grey-nike-sport-band-s-m_MKT54ref_AV1",
+        "id": 55506286968943,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319880_m_jpeg_1.jpg?v=1788983677"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319880_m_jpeg_1.jpg?v=1788983677",
+        "width": 4000
+      },
+      {
+        "alt": "40mm-pavement-grey-nike-sport-band-s-m_MKT54ref_AV2",
+        "id": 55506287001711,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319881_m_jpeg_1.jpg?v=1788983676"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21319881_m_jpeg_1.jpg?v=1788983676",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:34:54.581Z"
+}

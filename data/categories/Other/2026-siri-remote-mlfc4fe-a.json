@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15601797628015,
+  "title": "Siri Remote",
+  "handle": "2026-siri-remote-mlfc4fe-a",
+  "url": "https://www.machines.com.my/products/2026-siri-remote-mlfc4fe-a",
+  "api_url": "https://www.machines.com.my/products/2026-siri-remote-mlfc4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Accessories",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-11-02T16:20:12+08:00",
+  "created_at": "2026-10-13T21:39:38+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 24900,
+  "price_min": 24900,
+  "price_max": 24900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 67750446825583,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MLFC4FE/A",
+      "price": 24900,
+      "compare_at_price": 24900,
+      "available": false,
+      "barcode": "195951452470",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067935_m_jpeg_1.jpg?v=1791898780",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067934_m_jpeg_1.jpg?v=1791898781",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067933_m_jpeg_1.jpg?v=1791898781",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067932_m_jpeg_1.jpg?v=1791898781"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067935_m_jpeg_1.jpg?v=1791898780",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15601797628015,
+    "title": "Siri Remote",
+    "handle": "2026-siri-remote-mlfc4fe-a",
+    "description": "",
+    "published_at": "2026-11-02T16:20:12+08:00",
+    "created_at": "2026-10-13T21:39:38+08:00",
+    "vendor": "Apple",
+    "type": "Accessories",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 24900,
+    "price_min": 24900,
+    "price_max": 24900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 67750446825583,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MLFC4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Siri Remote",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 24900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951452470",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067935_m_jpeg_1.jpg?v=1791898780",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067934_m_jpeg_1.jpg?v=1791898781",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067933_m_jpeg_1.jpg?v=1791898781",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067932_m_jpeg_1.jpg?v=1791898781"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067935_m_jpeg_1.jpg?v=1791898780",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2026-siri-remote-mlfc4fe-a",
+    "media": [
+      {
+        "alt": "siri-remote_MLFC4",
+        "id": 55929827229807,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067935_m_jpeg_1.jpg?v=1791898780"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067935_m_jpeg_1.jpg?v=1791898780",
+        "width": 4000
+      },
+      {
+        "alt": "siri-remote_MLFC4_AV1",
+        "id": 55929827262575,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067934_m_jpeg_1.jpg?v=1791898781"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067934_m_jpeg_1.jpg?v=1791898781",
+        "width": 4000
+      },
+      {
+        "alt": "siri-remote_MLFC4_AV2",
+        "id": 55929827295343,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067933_m_jpeg_1.jpg?v=1791898781"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067933_m_jpeg_1.jpg?v=1791898781",
+        "width": 4000
+      },
+      {
+        "alt": "siri-remote_MLFC4_AV3",
+        "id": 55929827328111,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067932_m_jpeg_1.jpg?v=1791898781"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22067932_m_jpeg_1.jpg?v=1791898781",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:55.712Z"
+}

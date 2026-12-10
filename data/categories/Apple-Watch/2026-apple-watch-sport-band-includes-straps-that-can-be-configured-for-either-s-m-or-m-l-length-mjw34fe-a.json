@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511120478319,
+  "title": "46mm Wildflower Blue Sport Band - M/L",
+  "handle": "2026-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-mjw34fe-a",
+  "url": "https://www.machines.com.my/products/2026-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-mjw34fe-a",
+  "api_url": "https://www.machines.com.my/products/2026-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-mjw34fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "Apple Watch accessories 2026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Made from a custom high-performance fluoroelastomer, the Sport Band is durable and strong, yet surprisingly soft. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. An innovative pin-and-tuck closure ensures a clean fit.",
+  "published_at": "2026-09-10T06:19:14+08:00",
+  "created_at": "2026-09-10T04:00:03+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260435026031,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJW34FE/A",
+      "price": 15900,
+      "compare_at_price": 19900,
+      "available": true,
+      "barcode": "195951308821",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045205_m_jpeg_1.jpg?v=1788984005",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045203_m_jpeg_1.jpg?v=1788984005",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045204_m_jpeg_1.jpg?v=1788984005"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045205_m_jpeg_1.jpg?v=1788984005",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511120478319,
+    "title": "46mm Wildflower Blue Sport Band - M/L",
+    "handle": "2026-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-mjw34fe-a",
+    "description": "Made from a custom high-performance fluoroelastomer, the Sport Band is durable and strong, yet surprisingly soft. The smooth, dense material drapes elegantly across your wrist and feels comfortable next to your skin. An innovative pin-and-tuck closure ensures a clean fit.",
+    "published_at": "2026-09-10T06:19:14+08:00",
+    "created_at": "2026-09-10T04:00:03+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "Apple Watch accessories 2026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260435026031,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJW34FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "46mm Wildflower Blue Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951308821",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045205_m_jpeg_1.jpg?v=1788984005",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045203_m_jpeg_1.jpg?v=1788984005",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045204_m_jpeg_1.jpg?v=1788984005"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045205_m_jpeg_1.jpg?v=1788984005",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2026-apple-watch-sport-band-includes-straps-that-can-be-configured-for-either-s-m-or-m-l-length-mjw34fe-a",
+    "media": [
+      {
+        "alt": "46mm-wildflower-blue-sport-band-m-l_MJW24ref",
+        "id": 55506327011439,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045205_m_jpeg_1.jpg?v=1788984005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045205_m_jpeg_1.jpg?v=1788984005",
+        "width": 4000
+      },
+      {
+        "alt": "46mm-wildflower-blue-sport-band-m-l_MJW24ref_AV1",
+        "id": 55506327044207,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045203_m_jpeg_1.jpg?v=1788984005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045203_m_jpeg_1.jpg?v=1788984005",
+        "width": 4000
+      },
+      {
+        "alt": "46mm-wildflower-blue-sport-band-m-l_MJW24ref_AV2",
+        "id": 55506327076975,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045204_m_jpeg_1.jpg?v=1788984005"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045204_m_jpeg_1.jpg?v=1788984005",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:36:48.938Z"
+}

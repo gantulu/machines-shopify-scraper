@@ -1,0 +1,385 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7446043852911,
+  "title": "13-inch iPad Pro Wi-Fi + Cellular 256GB Standard Glass - Space Black (M4)",
+  "handle": "13-inch-ipad-pro-m4-mvxr3zp-a",
+  "url": "https://www.machines.com.my/products/13-inch-ipad-pro-m4-mvxr3zp-a",
+  "api_url": "https://www.machines.com.my/products/13-inch-ipad-pro-m4-mvxr3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "DG 2025",
+    "Product Exclusion",
+    "Q425DG"
+  ],
+  "description": "<p>The new iPad Pro is impossibly thin, featuring outrageous performance with the Apple M4 chip, a breakthrough Ultra Retina XDR display, and superfast Wi-Fi 6E and 5G. Along with Apple Pencil Pro and Magic Keyboard, it brings endless versatility, creativity and productivity to your fingertips.</p>",
+  "published_at": "2024-05-09T08:04:56+08:00",
+  "created_at": "2024-05-08T11:31:40+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 564900,
+  "price_min": 564900,
+  "price_max": 564900,
+  "price_varies": false,
+  "compare_at_price": 624900,
+  "compare_at_price_min": 624900,
+  "compare_at_price_max": 624900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41983108644975,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MVXR3ZP/A",
+      "price": 564900,
+      "compare_at_price": 624900,
+      "available": false,
+      "barcode": "195949245381",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1a__GBEN_5c45fd87-62e6-4b8c-b3a6-3051ac798123.jpg?v=1716469355",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1b__GBEN_2fd4472a-2cc0-4a3b-bc9d-1c7bee031073.jpg?v=1716469358",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_2__GBEN_461ff65a-29e1-4735-8e27-e1788a0033d3.jpg?v=1716469361",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_3__GBEN_4533e4a7-d1d1-4a34-944d-1d168a00e85f.jpg?v=1716469364",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_4__GBEN_b91e3339-81bb-4b74-a7f6-5214521f1c8f.jpg?v=1716469367",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_5__GBEN_4c9fae7c-c9c8-4f98-8889-0aa0280c7564.jpg?v=1716469372",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_6__GBEN_43cffb7d-91dc-461b-94a8-027612d42200.jpg?v=1716469374",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_7__GBEN_8b480f76-aeb0-4047-a110-4389ac63bbd4.jpg?v=1716469377",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_8__GBEN_ab5bbd9d-c323-4b95-a4ba-2bf98f27137d.jpg?v=1716469381",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_9__GBEN__V2_a99bb272-96e8-4dfb-81cd-3258c21a3100.jpg?v=1716469384",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MVXR3ZP-A_spaceblack_ipad-pro-13-select-wificell-spaceblack-202405_SW_COLOR_3247f46b-69bd-4474-8564-c2cf04a003bd.png?v=1716469386"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1a__GBEN_5c45fd87-62e6-4b8c-b3a6-3051ac798123.jpg?v=1716469355",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7446043852911,
+    "title": "13-inch iPad Pro Wi-Fi + Cellular 256GB Standard Glass - Space Black (M4)",
+    "handle": "13-inch-ipad-pro-m4-mvxr3zp-a",
+    "description": "<p>The new iPad Pro is impossibly thin, featuring outrageous performance with the Apple M4 chip, a breakthrough Ultra Retina XDR display, and superfast Wi-Fi 6E and 5G. Along with Apple Pencil Pro and Magic Keyboard, it brings endless versatility, creativity and productivity to your fingertips.</p>",
+    "published_at": "2024-05-09T08:04:56+08:00",
+    "created_at": "2024-05-08T11:31:40+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "DG 2025",
+      "Product Exclusion",
+      "Q425DG"
+    ],
+    "price": 564900,
+    "price_min": 564900,
+    "price_max": 564900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 624900,
+    "compare_at_price_min": 624900,
+    "compare_at_price_max": 624900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41983108644975,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MVXR3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "13-inch iPad Pro Wi-Fi + Cellular 256GB Standard Glass - Space Black (M4)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 564900,
+        "weight": 0,
+        "compare_at_price": 624900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949245381",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1a__GBEN_5c45fd87-62e6-4b8c-b3a6-3051ac798123.jpg?v=1716469355",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1b__GBEN_2fd4472a-2cc0-4a3b-bc9d-1c7bee031073.jpg?v=1716469358",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_2__GBEN_461ff65a-29e1-4735-8e27-e1788a0033d3.jpg?v=1716469361",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_3__GBEN_4533e4a7-d1d1-4a34-944d-1d168a00e85f.jpg?v=1716469364",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_4__GBEN_b91e3339-81bb-4b74-a7f6-5214521f1c8f.jpg?v=1716469367",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_5__GBEN_4c9fae7c-c9c8-4f98-8889-0aa0280c7564.jpg?v=1716469372",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_6__GBEN_43cffb7d-91dc-461b-94a8-027612d42200.jpg?v=1716469374",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_7__GBEN_8b480f76-aeb0-4047-a110-4389ac63bbd4.jpg?v=1716469377",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_8__GBEN_ab5bbd9d-c323-4b95-a4ba-2bf98f27137d.jpg?v=1716469381",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_9__GBEN__V2_a99bb272-96e8-4dfb-81cd-3258c21a3100.jpg?v=1716469384",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MVXR3ZP-A_spaceblack_ipad-pro-13-select-wificell-spaceblack-202405_SW_COLOR_3247f46b-69bd-4474-8564-c2cf04a003bd.png?v=1716469386"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1a__GBEN_5c45fd87-62e6-4b8c-b3a6-3051ac798123.jpg?v=1716469355",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/13-inch-ipad-pro-m4-mvxr3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26465772142703,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1a__GBEN_5c45fd87-62e6-4b8c-b3a6-3051ac798123.jpg?v=1716469355"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1a__GBEN_5c45fd87-62e6-4b8c-b3a6-3051ac798123.jpg?v=1716469355",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465772404847,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1b__GBEN_2fd4472a-2cc0-4a3b-bc9d-1c7bee031073.jpg?v=1716469358"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_1b__GBEN_2fd4472a-2cc0-4a3b-bc9d-1c7bee031073.jpg?v=1716469358",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465772765295,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_2__GBEN_461ff65a-29e1-4735-8e27-e1788a0033d3.jpg?v=1716469361"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_2__GBEN_461ff65a-29e1-4735-8e27-e1788a0033d3.jpg?v=1716469361",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465772896367,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_3__GBEN_4533e4a7-d1d1-4a34-944d-1d168a00e85f.jpg?v=1716469364"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_3__GBEN_4533e4a7-d1d1-4a34-944d-1d168a00e85f.jpg?v=1716469364",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465773158511,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_4__GBEN_b91e3339-81bb-4b74-a7f6-5214521f1c8f.jpg?v=1716469367"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_4__GBEN_b91e3339-81bb-4b74-a7f6-5214521f1c8f.jpg?v=1716469367",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465773650031,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_5__GBEN_4c9fae7c-c9c8-4f98-8889-0aa0280c7564.jpg?v=1716469372"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_5__GBEN_4c9fae7c-c9c8-4f98-8889-0aa0280c7564.jpg?v=1716469372",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465773813871,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_6__GBEN_43cffb7d-91dc-461b-94a8-027612d42200.jpg?v=1716469374"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_6__GBEN_43cffb7d-91dc-461b-94a8-027612d42200.jpg?v=1716469374",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465774338159,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_7__GBEN_8b480f76-aeb0-4047-a110-4389ac63bbd4.jpg?v=1716469377"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_7__GBEN_8b480f76-aeb0-4047-a110-4389ac63bbd4.jpg?v=1716469377",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465774633071,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_8__GBEN_ab5bbd9d-c323-4b95-a4ba-2bf98f27137d.jpg?v=1716469381"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_8__GBEN_ab5bbd9d-c323-4b95-a4ba-2bf98f27137d.jpg?v=1716469381",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465774895215,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_9__GBEN__V2_a99bb272-96e8-4dfb-81cd-3258c21a3100.jpg?v=1716469384"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Pro_13_M4_Cellular_Space_Black_PDP_Image_Position_9__GBEN__V2_a99bb272-96e8-4dfb-81cd-3258c21a3100.jpg?v=1716469384",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 26465775321199,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MVXR3ZP-A_spaceblack_ipad-pro-13-select-wificell-spaceblack-202405_SW_COLOR_3247f46b-69bd-4474-8564-c2cf04a003bd.png?v=1716469386"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MVXR3ZP-A_spaceblack_ipad-pro-13-select-wificell-spaceblack-202405_SW_COLOR_3247f46b-69bd-4474-8564-c2cf04a003bd.png?v=1716469386",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 26465775648879,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/d7abdeb775af4b5091342f5e11cd6c36.thumbnail.0000000000.jpg?v=1716469446"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 52000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d7abdeb775af4b5091342f5e11cd6c36/d7abdeb775af4b5091342f5e11cd6c36.SD-480p-1.5Mbps-29514108.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d7abdeb775af4b5091342f5e11cd6c36/d7abdeb775af4b5091342f5e11cd6c36.HD-1080p-7.2Mbps-29514108.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/d7abdeb775af4b5091342f5e11cd6c36/d7abdeb775af4b5091342f5e11cd6c36.HD-720p-4.5Mbps-29514108.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/d7abdeb775af4b5091342f5e11cd6c36/d7abdeb775af4b5091342f5e11cd6c36.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:06:20.409Z"
+}

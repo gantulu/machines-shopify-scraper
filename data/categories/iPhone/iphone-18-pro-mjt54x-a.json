@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511120183407,
+  "title": "iPhone 18 Pro 2TB Burgundy",
+  "handle": "iphone-18-pro-mjt54x-a",
+  "url": "https://www.machines.com.my/products/iphone-18-pro-mjt54x-a",
+  "api_url": "https://www.machines.com.my/products/iphone-18-pro-mjt54x-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "iP18P",
+    "iPhone-18-Pro",
+    "npisdd",
+    "Product Exclusion"
+  ],
+  "description": "iPhone 18 Pro. 6.3-inch ProMotion display, 48MP Fusion Main camera with variable aperture, big leap in battery life and A20 Pro chip.",
+  "published_at": "2026-09-10T04:24:06+08:00",
+  "created_at": "2026-09-10T03:59:57+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 1149900,
+  "price_min": 1149900,
+  "price_max": 1149900,
+  "price_varies": false,
+  "compare_at_price": 1149900,
+  "compare_at_price_min": 1149900,
+  "compare_at_price_max": 1149900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260434534511,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJT54X/A",
+      "price": 1149900,
+      "compare_at_price": 1149900,
+      "available": true,
+      "barcode": "195951417400",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443992_m_jpeg_1_15e61083-84b8-4cd3-ad6f-6c5f4f65c486.jpg?v=1788983999",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443993_m_jpeg_1_31702f0d-cffb-4918-b12f-8afe6f6ef633.jpg?v=1788983999",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443994_m_jpeg_1_af22a534-73db-4e39-9d24-ae0c43d6ff7c.jpg?v=1788984000",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443995_m_jpeg_1_5cddb400-a99d-401e-a58f-527c5db91971.jpg?v=1788984000",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443996_m_jpeg_1_4072fe3b-1dca-4f98-a50d-ea8a940f00c0.jpg?v=1788983999",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443997_m_jpeg_1_469183bc-a618-4af5-a2b5-a130f25dae00.jpg?v=1788983999",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443998_m_jpeg_1_3d909d0e-28d1-4053-ae2f-033fd93d5773.jpg?v=1788983999",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443999_m_jpeg_1_fd033a83-1456-4b96-a9e6-8a713d2dbf62.jpg?v=1788984000",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444000_m_jpeg_1_a0fd8903-a803-402e-a3ca-9a0f4c5fe3d5.jpg?v=1788984000",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444001_m_jpeg_1_4513ada9-8652-41db-a96c-a13962eb4f56.jpg?v=1788983999",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444002_m_jpeg_1_a430f63e-2702-43ff-a647-648977a7834b.jpg?v=1788984000"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443992_m_jpeg_1_15e61083-84b8-4cd3-ad6f-6c5f4f65c486.jpg?v=1788983999",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511120183407,
+    "title": "iPhone 18 Pro 2TB Burgundy",
+    "handle": "iphone-18-pro-mjt54x-a",
+    "description": "iPhone 18 Pro. 6.3-inch ProMotion display, 48MP Fusion Main camera with variable aperture, big leap in battery life and A20 Pro chip.",
+    "published_at": "2026-09-10T04:24:06+08:00",
+    "created_at": "2026-09-10T03:59:57+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "iP18P",
+      "iPhone-18-Pro",
+      "npisdd",
+      "Product Exclusion"
+    ],
+    "price": 1149900,
+    "price_min": 1149900,
+    "price_max": 1149900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 1149900,
+    "compare_at_price_min": 1149900,
+    "compare_at_price_max": 1149900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260434534511,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJT54X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 18 Pro 2TB Burgundy",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1149900,
+        "weight": 0,
+        "compare_at_price": 1149900,
+        "inventory_quantity": 6,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951417400",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443992_m_jpeg_1_15e61083-84b8-4cd3-ad6f-6c5f4f65c486.jpg?v=1788983999",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443993_m_jpeg_1_31702f0d-cffb-4918-b12f-8afe6f6ef633.jpg?v=1788983999",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443994_m_jpeg_1_af22a534-73db-4e39-9d24-ae0c43d6ff7c.jpg?v=1788984000",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443995_m_jpeg_1_5cddb400-a99d-401e-a58f-527c5db91971.jpg?v=1788984000",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443996_m_jpeg_1_4072fe3b-1dca-4f98-a50d-ea8a940f00c0.jpg?v=1788983999",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443997_m_jpeg_1_469183bc-a618-4af5-a2b5-a130f25dae00.jpg?v=1788983999",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443998_m_jpeg_1_3d909d0e-28d1-4053-ae2f-033fd93d5773.jpg?v=1788983999",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443999_m_jpeg_1_fd033a83-1456-4b96-a9e6-8a713d2dbf62.jpg?v=1788984000",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444000_m_jpeg_1_a0fd8903-a803-402e-a3ca-9a0f4c5fe3d5.jpg?v=1788984000",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444001_m_jpeg_1_4513ada9-8652-41db-a96c-a13962eb4f56.jpg?v=1788983999",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444002_m_jpeg_1_a430f63e-2702-43ff-a647-648977a7834b.jpg?v=1788984000"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443992_m_jpeg_1_15e61083-84b8-4cd3-ad6f-6c5f4f65c486.jpg?v=1788983999",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-18-pro-mjt54x-a",
+    "media": [
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_1__en-MY",
+        "id": 55506325078127,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443992_m_jpeg_1_15e61083-84b8-4cd3-ad6f-6c5f4f65c486.jpg?v=1788983999"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443992_m_jpeg_1_15e61083-84b8-4cd3-ad6f-6c5f4f65c486.jpg?v=1788983999",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_1b__en-MY",
+        "id": 55506325110895,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443993_m_jpeg_1_31702f0d-cffb-4918-b12f-8afe6f6ef633.jpg?v=1788983999"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443993_m_jpeg_1_31702f0d-cffb-4918-b12f-8afe6f6ef633.jpg?v=1788983999",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_2__en-MY",
+        "id": 55506325143663,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443994_m_jpeg_1_af22a534-73db-4e39-9d24-ae0c43d6ff7c.jpg?v=1788984000"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443994_m_jpeg_1_af22a534-73db-4e39-9d24-ae0c43d6ff7c.jpg?v=1788984000",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_3__en-MY",
+        "id": 55506325176431,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443995_m_jpeg_1_5cddb400-a99d-401e-a58f-527c5db91971.jpg?v=1788984000"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443995_m_jpeg_1_5cddb400-a99d-401e-a58f-527c5db91971.jpg?v=1788984000",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_4__en-MY",
+        "id": 55506325209199,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443996_m_jpeg_1_4072fe3b-1dca-4f98-a50d-ea8a940f00c0.jpg?v=1788983999"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443996_m_jpeg_1_4072fe3b-1dca-4f98-a50d-ea8a940f00c0.jpg?v=1788983999",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_5__en-MY",
+        "id": 55506325241967,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443997_m_jpeg_1_469183bc-a618-4af5-a2b5-a130f25dae00.jpg?v=1788983999"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443997_m_jpeg_1_469183bc-a618-4af5-a2b5-a130f25dae00.jpg?v=1788983999",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_6__en-MY",
+        "id": 55506325274735,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443998_m_jpeg_1_3d909d0e-28d1-4053-ae2f-033fd93d5773.jpg?v=1788983999"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443998_m_jpeg_1_3d909d0e-28d1-4053-ae2f-033fd93d5773.jpg?v=1788983999",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_7__en-MY",
+        "id": 55506325307503,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443999_m_jpeg_1_fd033a83-1456-4b96-a9e6-8a713d2dbf62.jpg?v=1788984000"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21443999_m_jpeg_1_fd033a83-1456-4b96-a9e6-8a713d2dbf62.jpg?v=1788984000",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_8__en-MY",
+        "id": 55506325340271,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444000_m_jpeg_1_a0fd8903-a803-402e-a3ca-9a0f4c5fe3d5.jpg?v=1788984000"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444000_m_jpeg_1_a0fd8903-a803-402e-a3ca-9a0f4c5fe3d5.jpg?v=1788984000",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_9__en-MY",
+        "id": 55506325373039,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444001_m_jpeg_1_4513ada9-8652-41db-a96c-a13962eb4f56.jpg?v=1788983999"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444001_m_jpeg_1_4513ada9-8652-41db-a96c-a13962eb4f56.jpg?v=1788983999",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Burgundy_PDP_Image_Position_10__en-MY",
+        "id": 55506325405807,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444002_m_jpeg_1_a430f63e-2702-43ff-a647-648977a7834b.jpg?v=1788984000"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444002_m_jpeg_1_a430f63e-2702-43ff-a647-648977a7834b.jpg?v=1788984000",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55543201136751,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/708e1c970961406aa27ac61c7febeaaa.thumbnail.0000000000.jpg?v=1789272727"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 45000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.SD-480p-1.5Mbps-94251482.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.HD-1080p-7.2Mbps-94251482.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.HD-720p-4.5Mbps-94251482.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:36:41.239Z"
+}

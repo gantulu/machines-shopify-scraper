@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7874278719599,
+  "title": "AmazingThing Radix Full Glass for iPhone 17 Pro Max - Privacy",
+  "handle": "amazingthing-radix-full-glass-for-iphone-17-pro-max-privacy",
+  "url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-iphone-17-pro-max-privacy",
+  "api_url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-iphone-17-pro-max-privacy.js",
+  "vendor": "AmazingThing",
+  "product_type": "Screen Protector",
+  "tags": [
+    "cansdd",
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "<p>AmazingThing Radix Privacy Glass is a privacy screen protector for iPhone 17. It narrows the viewing angle to ±28°, so people beside you can't read your screen while the front view stays clear.</p>\n<ul>\n<li>Privacy filter with a ±28° viewing angle, useful for commuting, public spaces and meetings.</li>\n<li>Ultra-thin at 330µm, keeping touch responsive and swipes precise.</li>\n<li>Smooth oleophobic coating that reduces fingerprints and smudges.</li>\n<li>Five-layer construction: anti-reflective coating, tempered glass, optical adhesive, privacy filter and silicone base.</li>\n</ul>",
+  "published_at": "2025-09-10T10:11:19+08:00",
+  "created_at": "2025-09-08T16:19:29+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43589396267119,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4896238010081",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-07.jpg?v=1757385833",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-08.jpg?v=1757385833",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-09.jpg?v=1757385829"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-07.jpg?v=1757385833",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7874278719599,
+    "title": "AmazingThing Radix Full Glass for iPhone 17 Pro Max - Privacy",
+    "handle": "amazingthing-radix-full-glass-for-iphone-17-pro-max-privacy",
+    "description": "<p>AmazingThing Radix Privacy Glass is a privacy screen protector for iPhone 17. It narrows the viewing angle to ±28°, so people beside you can't read your screen while the front view stays clear.</p>\n<ul>\n<li>Privacy filter with a ±28° viewing angle, useful for commuting, public spaces and meetings.</li>\n<li>Ultra-thin at 330µm, keeping touch responsive and swipes precise.</li>\n<li>Smooth oleophobic coating that reduces fingerprints and smudges.</li>\n<li>Five-layer construction: anti-reflective coating, tempered glass, optical adhesive, privacy filter and silicone base.</li>\n</ul>",
+    "published_at": "2025-09-10T10:11:19+08:00",
+    "created_at": "2025-09-08T16:19:29+08:00",
+    "vendor": "AmazingThing",
+    "type": "Screen Protector",
+    "tags": [
+      "cansdd",
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43589396267119,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4896238010081",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "AmazingThing Radix Full Glass for iPhone 17 Pro Max - Privacy",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-07.jpg?v=1757385833",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-08.jpg?v=1757385833",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-09.jpg?v=1757385829"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-07.jpg?v=1757385833",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/amazingthing-radix-full-glass-for-iphone-17-pro-max-privacy",
+    "media": [
+      {
+        "alt": null,
+        "id": 30522975715439,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-07.jpg?v=1757385833"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-07.jpg?v=1757385833",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 30522975682671,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-08.jpg?v=1757385833"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-08.jpg?v=1757385833",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 30522975748207,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-09.jpg?v=1757385829"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX_Privacy-Glass-09.jpg?v=1757385829",
+        "width": 1080
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:12:53.250Z"
+}

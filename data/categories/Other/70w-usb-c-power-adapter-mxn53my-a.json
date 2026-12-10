@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7617009811567,
+  "title": "70W USB-C Power Adapter",
+  "handle": "70w-usb-c-power-adapter-mxn53my-a",
+  "url": "https://www.machines.com.my/products/70w-usb-c-power-adapter-mxn53my-a",
+  "api_url": "https://www.machines.com.my/products/70w-usb-c-power-adapter-mxn53my-a.js",
+  "vendor": "Apple",
+  "product_type": "Power Adapter",
+  "tags": [
+    "cansdd"
+  ],
+  "description": "<p>The 70W USB-C Power Adapter offers fast, efficient charging at home, in the office or on the go. It’s compatible with numerous USB-C devices and charging cables. Apple recommends pairing this power adapter with your 13-inch or 15-inch MacBook Air with M2 chip, your 13-inch MacBook Pro (2016 and later) or your 14-inch MacBook Pro. Use it with MacBook Air with M2 chip models to take advantage of fast charging, so you can go from 0 to 50 per cent charge in around 30 minutes.</p>",
+  "published_at": "2025-04-10T15:14:38+08:00",
+  "created_at": "2024-08-08T01:18:51+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 23900,
+  "price_min": 23900,
+  "price_max": 23900,
+  "price_varies": false,
+  "compare_at_price": 23900,
+  "compare_at_price_min": 23900,
+  "compare_at_price_max": 23900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42490850082927,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MXN53MY/A",
+      "price": 23900,
+      "compare_at_price": 23900,
+      "available": true,
+      "barcode": "195949686214",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_GEO_MY.png?v=1723051134",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_AV1_GEO_MY.png?v=1723051136",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_AV2_GEO_MY.png?v=1723051138"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_GEO_MY.png?v=1723051134",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7617009811567,
+    "title": "70W USB-C Power Adapter",
+    "handle": "70w-usb-c-power-adapter-mxn53my-a",
+    "description": "<p>The 70W USB-C Power Adapter offers fast, efficient charging at home, in the office or on the go. It’s compatible with numerous USB-C devices and charging cables. Apple recommends pairing this power adapter with your 13-inch or 15-inch MacBook Air with M2 chip, your 13-inch MacBook Pro (2016 and later) or your 14-inch MacBook Pro. Use it with MacBook Air with M2 chip models to take advantage of fast charging, so you can go from 0 to 50 per cent charge in around 30 minutes.</p>",
+    "published_at": "2025-04-10T15:14:38+08:00",
+    "created_at": "2024-08-08T01:18:51+08:00",
+    "vendor": "Apple",
+    "type": "Power Adapter",
+    "tags": [
+      "cansdd"
+    ],
+    "price": 23900,
+    "price_min": 23900,
+    "price_max": 23900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 23900,
+    "compare_at_price_min": 23900,
+    "compare_at_price_max": 23900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42490850082927,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MXN53MY/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "70W USB-C Power Adapter",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 23900,
+        "weight": 0,
+        "compare_at_price": 23900,
+        "inventory_quantity": 9,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949686214",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_GEO_MY.png?v=1723051134",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_AV1_GEO_MY.png?v=1723051136",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_AV2_GEO_MY.png?v=1723051138"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_GEO_MY.png?v=1723051134",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/70w-usb-c-power-adapter-mxn53my-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26950049792111,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 0.974,
+          "height": 2154,
+          "width": 2099,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_GEO_MY.png?v=1723051134"
+        },
+        "aspect_ratio": 0.974,
+        "height": 2154,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_GEO_MY.png?v=1723051134",
+        "width": 2099
+      },
+      {
+        "alt": null,
+        "id": 26950049857647,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 0.974,
+          "height": 2608,
+          "width": 2541,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_AV1_GEO_MY.png?v=1723051136"
+        },
+        "aspect_ratio": 0.974,
+        "height": 2608,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_AV1_GEO_MY.png?v=1723051136",
+        "width": 2541
+      },
+      {
+        "alt": null,
+        "id": 26950049923183,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 0.974,
+          "height": 2608,
+          "width": 2541,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_AV2_GEO_MY.png?v=1723051138"
+        },
+        "aspect_ratio": 0.974,
+        "height": 2608,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/70w-usbc-power-adapter_MQLN3_AV2_GEO_MY.png?v=1723051138",
+        "width": 2541
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:29.559Z"
+}

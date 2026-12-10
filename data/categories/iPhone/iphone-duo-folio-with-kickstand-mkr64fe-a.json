@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511107764335,
+  "title": "iPhone Duo Folio with Kickstand - Taupe",
+  "handle": "iphone-duo-folio-with-kickstand-mkr64fe-a",
+  "url": "https://www.machines.com.my/products/iphone-duo-folio-with-kickstand-mkr64fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-duo-folio-with-kickstand-mkr64fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "Designed by Apple to complement iPhone Duo, the iPhone Duo Folio with Kickstand features TechWoven, a custom technical fabric made from 100 per cent high-quality recycled polyester yarns. This case is thin and light, and features an integrated kickstand that enables a wide range of angles for reading, viewing or making FaceTime calls. When it’s not needed, the kickstand snaps neatly back into place. With built-in magnets that align perfectly with iPhone Duo, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your device and snap a MagSafe charger, Qi2 25W or Qi-certified charger on the outside or behind the open kickstand to charge. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+  "published_at": "2026-09-10T08:19:24+08:00",
+  "created_at": "2026-09-10T03:48:47+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 52900,
+  "price_min": 52900,
+  "price_max": 52900,
+  "price_varies": false,
+  "compare_at_price": 52900,
+  "compare_at_price_min": 52900,
+  "compare_at_price_max": 52900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260401307759,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKR64FE/A",
+      "price": 52900,
+      "compare_at_price": 52900,
+      "available": true,
+      "barcode": "195951382333",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359100_m_jpeg_1.jpg?v=1788983331",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359099_m_jpeg_1.jpg?v=1788983330",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359098_m_jpeg_1.jpg?v=1788983331",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359097_m_jpeg_1.jpg?v=1788983330",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359096_m_jpeg_1.jpg?v=1788983329"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359100_m_jpeg_1.jpg?v=1788983331",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511107764335,
+    "title": "iPhone Duo Folio with Kickstand - Taupe",
+    "handle": "iphone-duo-folio-with-kickstand-mkr64fe-a",
+    "description": "Designed by Apple to complement iPhone Duo, the iPhone Duo Folio with Kickstand features TechWoven, a custom technical fabric made from 100 per cent high-quality recycled polyester yarns. This case is thin and light, and features an integrated kickstand that enables a wide range of angles for reading, viewing or making FaceTime calls. When it’s not needed, the kickstand snaps neatly back into place. With built-in magnets that align perfectly with iPhone Duo, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your device and snap a MagSafe charger, Qi2 25W or Qi-certified charger on the outside or behind the open kickstand to charge. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+    "published_at": "2026-09-10T08:19:24+08:00",
+    "created_at": "2026-09-10T03:48:47+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 52900,
+    "price_min": 52900,
+    "price_max": 52900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 52900,
+    "compare_at_price_min": 52900,
+    "compare_at_price_max": 52900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260401307759,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKR64FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone Duo Folio with Kickstand - Taupe",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 52900,
+        "weight": 0,
+        "compare_at_price": 52900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951382333",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359100_m_jpeg_1.jpg?v=1788983331",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359099_m_jpeg_1.jpg?v=1788983330",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359098_m_jpeg_1.jpg?v=1788983331",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359097_m_jpeg_1.jpg?v=1788983330",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359096_m_jpeg_1.jpg?v=1788983329"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359100_m_jpeg_1.jpg?v=1788983331",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-duo-folio-with-kickstand-mkr64fe-a",
+    "media": [
+      {
+        "alt": "iphone-duo-folio-with-kickstand-taupe_MKR64",
+        "id": 55506242568303,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359100_m_jpeg_1.jpg?v=1788983331"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359100_m_jpeg_1.jpg?v=1788983331",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-duo-folio-with-kickstand-taupe_MKR64_AV1",
+        "id": 55506242601071,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359099_m_jpeg_1.jpg?v=1788983330"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359099_m_jpeg_1.jpg?v=1788983330",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-duo-folio-with-kickstand-taupe_MKR64_AV2",
+        "id": 55506242633839,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359098_m_jpeg_1.jpg?v=1788983331"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359098_m_jpeg_1.jpg?v=1788983331",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-duo-folio-with-kickstand-taupe_MKR64_AV3",
+        "id": 55506242666607,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359097_m_jpeg_1.jpg?v=1788983330"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359097_m_jpeg_1.jpg?v=1788983330",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-duo-folio-with-kickstand-taupe_MKR64_AV4_GEO_US",
+        "id": 55506242699375,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359096_m_jpeg_1.jpg?v=1788983329"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21359096_m_jpeg_1.jpg?v=1788983329",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:33:01.303Z"
+}

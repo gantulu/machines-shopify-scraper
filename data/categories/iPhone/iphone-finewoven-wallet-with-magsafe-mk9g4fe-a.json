@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511108845679,
+  "title": "iPhone FineWoven Wallet with MagSafe – Magenta",
+  "handle": "iphone-finewoven-wallet-with-magsafe-mk9g4fe-a",
+  "url": "https://www.machines.com.my/products/iphone-finewoven-wallet-with-magsafe-mk9g4fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-finewoven-wallet-with-magsafe-mk9g4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Wallet",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone. Made from durable micro-twill, the material has a smooth and seamless feel. The FineWoven material in this accessory is made from 100 per cent post-consumer recycled content and significantly reduces carbon emissions compared to leather. The wallet features strong built-in magnets that allow it to effortlessly snap into place on the back of your iPhone. You can even stack it on top of a case with MagSafe to create a look that’s unique to you. The FineWoven wallet supports up to three cards and is shielded so it’s safe for credit cards.",
+  "published_at": "2026-09-10T08:29:13+08:00",
+  "created_at": "2026-09-10T03:49:38+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 22900,
+  "price_min": 22900,
+  "price_max": 22900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260404256879,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MK9G4FE/A",
+      "price": 22900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195951407647",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320138_m_jpeg_1.jpg?v=1788983380",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320134_m_jpeg_1.jpg?v=1788983380",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320135_m_jpeg_1.jpg?v=1788983380",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320136_m_jpeg_1.jpg?v=1788983380",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320137_m_jpeg_1.jpg?v=1788983381"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320138_m_jpeg_1.jpg?v=1788983380",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511108845679,
+    "title": "iPhone FineWoven Wallet with MagSafe – Magenta",
+    "handle": "iphone-finewoven-wallet-with-magsafe-mk9g4fe-a",
+    "description": "Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone. Made from durable micro-twill, the material has a smooth and seamless feel. The FineWoven material in this accessory is made from 100 per cent post-consumer recycled content and significantly reduces carbon emissions compared to leather. The wallet features strong built-in magnets that allow it to effortlessly snap into place on the back of your iPhone. You can even stack it on top of a case with MagSafe to create a look that’s unique to you. The FineWoven wallet supports up to three cards and is shielded so it’s safe for credit cards.",
+    "published_at": "2026-09-10T08:29:13+08:00",
+    "created_at": "2026-09-10T03:49:38+08:00",
+    "vendor": "Apple",
+    "type": "Wallet",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 22900,
+    "price_min": 22900,
+    "price_max": 22900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260404256879,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MK9G4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone FineWoven Wallet with MagSafe – Magenta",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 22900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 13,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951407647",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320138_m_jpeg_1.jpg?v=1788983380",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320134_m_jpeg_1.jpg?v=1788983380",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320135_m_jpeg_1.jpg?v=1788983380",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320136_m_jpeg_1.jpg?v=1788983380",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320137_m_jpeg_1.jpg?v=1788983381"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320138_m_jpeg_1.jpg?v=1788983380",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-finewoven-wallet-with-magsafe-mk9g4fe-a",
+    "media": [
+      {
+        "alt": "iphone-finewoven-wallet-with-magsafe-magenta_MK9G4",
+        "id": 55506249187439,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320138_m_jpeg_1.jpg?v=1788983380"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320138_m_jpeg_1.jpg?v=1788983380",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-finewoven-wallet-with-magsafe-magenta_MK9G4_AV1",
+        "id": 55506249220207,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320134_m_jpeg_1.jpg?v=1788983380"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320134_m_jpeg_1.jpg?v=1788983380",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-finewoven-wallet-with-magsafe-magenta_MK9G4_AV2",
+        "id": 55506249252975,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320135_m_jpeg_1.jpg?v=1788983380"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320135_m_jpeg_1.jpg?v=1788983380",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-finewoven-wallet-with-magsafe-magenta_MK9G4_AV3",
+        "id": 55506249285743,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320136_m_jpeg_1.jpg?v=1788983380"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320136_m_jpeg_1.jpg?v=1788983380",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-finewoven-wallet-with-magsafe-magenta_MK9G4_AV4",
+        "id": 55506249318511,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320137_m_jpeg_1.jpg?v=1788983381"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320137_m_jpeg_1.jpg?v=1788983381",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:33:12.816Z"
+}

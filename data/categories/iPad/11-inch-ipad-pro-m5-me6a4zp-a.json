@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7907535814767,
+  "title": "11-inch iPad Pro Wi-Fi + Cellular 2TB Standard Glass - Silver (M5)",
+  "handle": "11-inch-ipad-pro-m5-me6a4zp-a",
+  "url": "https://www.machines.com.my/products/11-inch-ipad-pro-m5-me6a4zp-a",
+  "api_url": "https://www.machines.com.my/products/11-inch-ipad-pro-m5-me6a4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p class=\"BodyandLegalFootnotes\" style=\"margin-bottom: 0cm; line-height: 14.0pt; mso-line-height-rule: exactly;\"><span lang=\"EN-SG\" style=\"mso-ascii-font-family: Helvetica; mso-ascii-theme-font: minor-latin; mso-hansi-font-family: Helvetica; mso-hansi-theme-font: minor-latin; color: windowtext;\">iPad Pro, powered by the Apple M5 chip, delivers outrageous performance for effortless productivity and advanced AI workflows. With a stunning Ultra Retina XDR display, super-fast Wi-Fi 7 and 5G Connectivity, Neural Accelerators for AI workloads and a redesigned iPadOS, there’s no limit to what you can do with iPad Pro. Paired with Apple Pencil Pro and Magic Keyboard for iPad Pro, it brings endless versatility, creativity and productivity to your fingertips.</span></p>",
+  "published_at": "2025-10-16T11:41:44+08:00",
+  "created_at": "2025-10-15T22:13:27+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 1129900,
+  "price_min": 1129900,
+  "price_max": 1129900,
+  "price_varies": false,
+  "compare_at_price": 1129900,
+  "compare_at_price_min": 1129900,
+  "compare_at_price_max": 1129900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43737843499119,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "ME6A4ZP/A",
+      "price": 1129900,
+      "compare_at_price": 1129900,
+      "available": false,
+      "barcode": "195950403053",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291465_m_jpeg_1_c380d132-7187-4b64-9c41-d9f57c9a9bc9.jpg?v=1760537610",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291466_m_jpeg_1_330c458d-efa6-4646-8bdb-ef6bb63fc05d.jpg?v=1760537610",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291467_m_jpeg_1_1118f355-b9d8-497f-b3d1-c92c7f9b10e4.jpg?v=1760537610",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291468_m_jpeg_1_2f53e83e-6062-482f-90b8-a5abd3464693.jpg?v=1760537609",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291469_m_jpeg_1_4f75e2c7-f4ea-4fbe-9f13-c356360f3960.jpg?v=1760537610",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291470_m_jpeg_1_63fc5056-4f5d-415d-a413-d3898e529bd9.jpg?v=1760537610",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291471_m_jpeg_1_8e24d712-6749-4ca7-ad84-01086c565e4e.jpg?v=1760537609",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291472_m_jpeg_1_33edc52e-4726-4443-afb6-5fd488f17604.jpg?v=1760537610",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291473_m_jpeg_1_85677b91-f5ee-463a-b357-25477099788e.jpg?v=1760537610"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291465_m_jpeg_1_c380d132-7187-4b64-9c41-d9f57c9a9bc9.jpg?v=1760537610",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7907535814767,
+    "title": "11-inch iPad Pro Wi-Fi + Cellular 2TB Standard Glass - Silver (M5)",
+    "handle": "11-inch-ipad-pro-m5-me6a4zp-a",
+    "description": "<p class=\"BodyandLegalFootnotes\" style=\"margin-bottom: 0cm; line-height: 14.0pt; mso-line-height-rule: exactly;\"><span lang=\"EN-SG\" style=\"mso-ascii-font-family: Helvetica; mso-ascii-theme-font: minor-latin; mso-hansi-font-family: Helvetica; mso-hansi-theme-font: minor-latin; color: windowtext;\">iPad Pro, powered by the Apple M5 chip, delivers outrageous performance for effortless productivity and advanced AI workflows. With a stunning Ultra Retina XDR display, super-fast Wi-Fi 7 and 5G Connectivity, Neural Accelerators for AI workloads and a redesigned iPadOS, there’s no limit to what you can do with iPad Pro. Paired with Apple Pencil Pro and Magic Keyboard for iPad Pro, it brings endless versatility, creativity and productivity to your fingertips.</span></p>",
+    "published_at": "2025-10-16T11:41:44+08:00",
+    "created_at": "2025-10-15T22:13:27+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 1129900,
+    "price_min": 1129900,
+    "price_max": 1129900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 1129900,
+    "compare_at_price_min": 1129900,
+    "compare_at_price_max": 1129900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43737843499119,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "ME6A4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "11-inch iPad Pro Wi-Fi + Cellular 2TB Standard Glass - Silver (M5)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1129900,
+        "weight": 0,
+        "compare_at_price": 1129900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950403053",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291465_m_jpeg_1_c380d132-7187-4b64-9c41-d9f57c9a9bc9.jpg?v=1760537610",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291466_m_jpeg_1_330c458d-efa6-4646-8bdb-ef6bb63fc05d.jpg?v=1760537610",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291467_m_jpeg_1_1118f355-b9d8-497f-b3d1-c92c7f9b10e4.jpg?v=1760537610",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291468_m_jpeg_1_2f53e83e-6062-482f-90b8-a5abd3464693.jpg?v=1760537609",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291469_m_jpeg_1_4f75e2c7-f4ea-4fbe-9f13-c356360f3960.jpg?v=1760537610",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291470_m_jpeg_1_63fc5056-4f5d-415d-a413-d3898e529bd9.jpg?v=1760537610",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291471_m_jpeg_1_8e24d712-6749-4ca7-ad84-01086c565e4e.jpg?v=1760537609",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291472_m_jpeg_1_33edc52e-4726-4443-afb6-5fd488f17604.jpg?v=1760537610",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291473_m_jpeg_1_85677b91-f5ee-463a-b357-25477099788e.jpg?v=1760537610"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291465_m_jpeg_1_c380d132-7187-4b64-9c41-d9f57c9a9bc9.jpg?v=1760537610",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/11-inch-ipad-pro-m5-me6a4zp-a",
+    "media": [
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_1__WWEN",
+        "id": 30812996730991,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291465_m_jpeg_1_c380d132-7187-4b64-9c41-d9f57c9a9bc9.jpg?v=1760537610"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291465_m_jpeg_1_c380d132-7187-4b64-9c41-d9f57c9a9bc9.jpg?v=1760537610",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_2__WWEN",
+        "id": 30812996763759,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291466_m_jpeg_1_330c458d-efa6-4646-8bdb-ef6bb63fc05d.jpg?v=1760537610"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291466_m_jpeg_1_330c458d-efa6-4646-8bdb-ef6bb63fc05d.jpg?v=1760537610",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_3__WWEN",
+        "id": 30812996796527,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291467_m_jpeg_1_1118f355-b9d8-497f-b3d1-c92c7f9b10e4.jpg?v=1760537610"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291467_m_jpeg_1_1118f355-b9d8-497f-b3d1-c92c7f9b10e4.jpg?v=1760537610",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_4__WWEN",
+        "id": 30812996829295,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291468_m_jpeg_1_2f53e83e-6062-482f-90b8-a5abd3464693.jpg?v=1760537609"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291468_m_jpeg_1_2f53e83e-6062-482f-90b8-a5abd3464693.jpg?v=1760537609",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_5__WWEN",
+        "id": 30812996862063,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291469_m_jpeg_1_4f75e2c7-f4ea-4fbe-9f13-c356360f3960.jpg?v=1760537610"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291469_m_jpeg_1_4f75e2c7-f4ea-4fbe-9f13-c356360f3960.jpg?v=1760537610",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_6__WWEN",
+        "id": 30812996894831,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291470_m_jpeg_1_63fc5056-4f5d-415d-a413-d3898e529bd9.jpg?v=1760537610"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291470_m_jpeg_1_63fc5056-4f5d-415d-a413-d3898e529bd9.jpg?v=1760537610",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_7__WWEN",
+        "id": 30812996927599,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291471_m_jpeg_1_8e24d712-6749-4ca7-ad84-01086c565e4e.jpg?v=1760537609"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291471_m_jpeg_1_8e24d712-6749-4ca7-ad84-01086c565e4e.jpg?v=1760537609",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_8__WWEN",
+        "id": 30812996960367,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291472_m_jpeg_1_33edc52e-4726-4443-afb6-5fd488f17604.jpg?v=1760537610"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291472_m_jpeg_1_33edc52e-4726-4443-afb6-5fd488f17604.jpg?v=1760537610",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_11-in_M5_Cellular_Silver_PDP_Image_Position_9__WWEN",
+        "id": 30812996993135,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291473_m_jpeg_1_85677b91-f5ee-463a-b357-25477099788e.jpg?v=1760537610"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291473_m_jpeg_1_85677b91-f5ee-463a-b357-25477099788e.jpg?v=1760537610",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:22:14.869Z"
+}

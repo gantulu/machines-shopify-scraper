@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196497150063,
+  "title": "BeatsX Earphones - White",
+  "handle": "beatsx-mlyf2pa-a",
+  "url": "https://www.machines.com.my/products/beatsx-mlyf2pa-a",
+  "api_url": "https://www.machines.com.my/products/beatsx-mlyf2pa-a.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Connect via Class 1 Bluetooth with your device for wireless listening. Up to 8 hours of battery life for when you’re on the go. With Fast Fuel, a 5-minute charge gives you 2 hours of playback when battery is low.</p>",
+  "published_at": "2024-01-23T00:13:12+08:00",
+  "created_at": "2023-12-08T03:18:55+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 31900,
+  "price_min": 31900,
+  "price_max": 31900,
+  "price_varies": false,
+  "compare_at_price": 31900,
+  "compare_at_price_min": 31900,
+  "compare_at_price_max": 31900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270583263343,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MLYF2PA/A",
+      "price": 31900,
+      "compare_at_price": 31900,
+      "available": false,
+      "barcode": "190198114860",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MLYF2_lg.jpg?v=1705409811",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MLYF2PA-A_white_MLYF2_SW_COLOR.png?v=1705409812"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MLYF2_lg.jpg?v=1705409811",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196497150063,
+    "title": "BeatsX Earphones - White",
+    "handle": "beatsx-mlyf2pa-a",
+    "description": "<p>Connect via Class 1 Bluetooth with your device for wireless listening. Up to 8 hours of battery life for when you’re on the go. With Fast Fuel, a 5-minute charge gives you 2 hours of playback when battery is low.</p>",
+    "published_at": "2024-01-23T00:13:12+08:00",
+    "created_at": "2023-12-08T03:18:55+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 31900,
+    "price_min": 31900,
+    "price_max": 31900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 31900,
+    "compare_at_price_min": 31900,
+    "compare_at_price_max": 31900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270583263343,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MLYF2PA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "BeatsX Earphones - White",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 31900,
+        "weight": 0,
+        "compare_at_price": 31900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "190198114860",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MLYF2_lg.jpg?v=1705409811",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MLYF2PA-A_white_MLYF2_SW_COLOR.png?v=1705409812"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MLYF2_lg.jpg?v=1705409811",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beatsx-mlyf2pa-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554920505455,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 600,
+          "width": 600,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLYF2_lg.jpg?v=1705409811"
+        },
+        "aspect_ratio": 1,
+        "height": 600,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLYF2_lg.jpg?v=1705409811",
+        "width": 600
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25554920472687,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLYF2PA-A_white_MLYF2_SW_COLOR.png?v=1705409812"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MLYF2PA-A_white_MLYF2_SW_COLOR.png?v=1705409812",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:58.458Z"
+}

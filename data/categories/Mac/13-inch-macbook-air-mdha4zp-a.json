@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14914928705647,
+  "title": "13-inch MacBook Air: Apple M5 chip with 10-core CPU and 8-core GPU, 512GB SSD - Starlight",
+  "handle": "13-inch-macbook-air-mdha4zp-a",
+  "url": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a",
+  "api_url": "https://www.machines.com.my/products/13-inch-macbook-air-mdha4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Machines December DDS",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-03-05T13:53:28+08:00",
+  "created_at": "2026-03-04T01:20:03+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 499900,
+  "price_min": 499900,
+  "price_max": 499900,
+  "price_varies": false,
+  "compare_at_price": 549900,
+  "compare_at_price_min": 549900,
+  "compare_at_price_max": 549900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52761799262319,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MDHA4ZP/A",
+      "price": 499900,
+      "compare_at_price": 549900,
+      "available": true,
+      "barcode": "195950689006",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250137_m_jpeg_1_dc158710-b4ea-4b63-ba6c-9682614b7c4c.jpg?v=1772558406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250138_m_jpeg_1_cb02e2b2-b593-45f1-b25c-4ab383581084.jpg?v=1772558406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250139_m_jpeg_1_1f03fce0-e993-46b6-9403-ad00a592e42b.jpg?v=1772558406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250140_m_jpeg_1_65373162-5ce0-436e-a321-2c80c2e5f4e2.jpg?v=1772558406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250141_m_jpeg_1_818dd52c-ef75-48eb-afca-5d2da408e334.jpg?v=1772558406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250142_m_jpeg_1_848ba434-f74b-4358-bdd5-6c5c2093f8ec.jpg?v=1772558406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250143_m_jpeg_1_51819da5-f59e-4be5-8aa8-d205a1e75f8b.jpg?v=1772558406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250144_m_jpeg_1_e48247b1-820a-4deb-abba-ada1fa04f49f.jpg?v=1772558406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250145_m_jpeg_1_a0fa9ab9-7707-4871-b119-1efe1aba871d.jpg?v=1772558406"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250137_m_jpeg_1_dc158710-b4ea-4b63-ba6c-9682614b7c4c.jpg?v=1772558406",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14914928705647,
+    "title": "13-inch MacBook Air: Apple M5 chip with 10-core CPU and 8-core GPU, 512GB SSD - Starlight",
+    "handle": "13-inch-macbook-air-mdha4zp-a",
+    "description": null,
+    "published_at": "2026-03-05T13:53:28+08:00",
+    "created_at": "2026-03-04T01:20:03+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Machines December DDS",
+      "Product Exclusion"
+    ],
+    "price": 499900,
+    "price_min": 499900,
+    "price_max": 499900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 549900,
+    "compare_at_price_min": 549900,
+    "compare_at_price_max": 549900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52761799262319,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MDHA4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "13-inch MacBook Air: Apple M5 chip with 10-core CPU and 8-core GPU, 512GB SSD - Starlight",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 499900,
+        "weight": 0,
+        "compare_at_price": 549900,
+        "inventory_quantity": 18,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950689006",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250137_m_jpeg_1_dc158710-b4ea-4b63-ba6c-9682614b7c4c.jpg?v=1772558406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250138_m_jpeg_1_cb02e2b2-b593-45f1-b25c-4ab383581084.jpg?v=1772558406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250139_m_jpeg_1_1f03fce0-e993-46b6-9403-ad00a592e42b.jpg?v=1772558406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250140_m_jpeg_1_65373162-5ce0-436e-a321-2c80c2e5f4e2.jpg?v=1772558406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250141_m_jpeg_1_818dd52c-ef75-48eb-afca-5d2da408e334.jpg?v=1772558406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250142_m_jpeg_1_848ba434-f74b-4358-bdd5-6c5c2093f8ec.jpg?v=1772558406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250143_m_jpeg_1_51819da5-f59e-4be5-8aa8-d205a1e75f8b.jpg?v=1772558406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250144_m_jpeg_1_e48247b1-820a-4deb-abba-ada1fa04f49f.jpg?v=1772558406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250145_m_jpeg_1_a0fa9ab9-7707-4871-b119-1efe1aba871d.jpg?v=1772558406"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250137_m_jpeg_1_dc158710-b4ea-4b63-ba6c-9682614b7c4c.jpg?v=1772558406",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/13-inch-macbook-air-mdha4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_1__MY-EN",
+        "id": 52760573575279,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250137_m_jpeg_1_dc158710-b4ea-4b63-ba6c-9682614b7c4c.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250137_m_jpeg_1_dc158710-b4ea-4b63-ba6c-9682614b7c4c.jpg?v=1772558406",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_2__MY-EN",
+        "id": 52760573608047,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250138_m_jpeg_1_cb02e2b2-b593-45f1-b25c-4ab383581084.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250138_m_jpeg_1_cb02e2b2-b593-45f1-b25c-4ab383581084.jpg?v=1772558406",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_3__MY-EN",
+        "id": 52760573640815,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250139_m_jpeg_1_1f03fce0-e993-46b6-9403-ad00a592e42b.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250139_m_jpeg_1_1f03fce0-e993-46b6-9403-ad00a592e42b.jpg?v=1772558406",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_4__MY-EN",
+        "id": 52760573673583,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250140_m_jpeg_1_65373162-5ce0-436e-a321-2c80c2e5f4e2.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250140_m_jpeg_1_65373162-5ce0-436e-a321-2c80c2e5f4e2.jpg?v=1772558406",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_5__MY-EN",
+        "id": 52760573706351,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250141_m_jpeg_1_818dd52c-ef75-48eb-afca-5d2da408e334.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250141_m_jpeg_1_818dd52c-ef75-48eb-afca-5d2da408e334.jpg?v=1772558406",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_6__MY-EN",
+        "id": 52760573739119,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250142_m_jpeg_1_848ba434-f74b-4358-bdd5-6c5c2093f8ec.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250142_m_jpeg_1_848ba434-f74b-4358-bdd5-6c5c2093f8ec.jpg?v=1772558406",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_7__MY-EN",
+        "id": 52760573771887,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250143_m_jpeg_1_51819da5-f59e-4be5-8aa8-d205a1e75f8b.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250143_m_jpeg_1_51819da5-f59e-4be5-8aa8-d205a1e75f8b.jpg?v=1772558406",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_8__MY-EN",
+        "id": 52760573804655,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250144_m_jpeg_1_e48247b1-820a-4deb-abba-ada1fa04f49f.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250144_m_jpeg_1_e48247b1-820a-4deb-abba-ada1fa04f49f.jpg?v=1772558406",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Air_13-in_M5_Starlight_PDP_Image_Position_9__MY-EN",
+        "id": 52760573837423,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250145_m_jpeg_1_a0fa9ab9-7707-4871-b119-1efe1aba871d.jpg?v=1772558406"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250145_m_jpeg_1_a0fa9ab9-7707-4871-b119-1efe1aba871d.jpg?v=1772558406",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:26:10.123Z"
+}

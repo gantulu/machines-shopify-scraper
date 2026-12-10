@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7576534941807,
+  "title": "Beats Solo 4 — On-Ear Wireless Headphones – Matt Black",
+  "handle": "beats-solo-4-on-ear-wireless-headphones-matt-black",
+  "url": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black",
+  "api_url": "https://www.machines.com.my/products/beats-solo-4-on-ear-wireless-headphones-matt-black.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "3PP-Campaign",
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>The original go-to headphones for active music lovers are back — and better than ever.<br></p>\n<ul>\n<li>Spatial Audio with Dynamic Head Tracking¹</li>\n<li>Lossless audio via USB-C or 3.5 mm audio cable²</li>\n<li>Up to 50 hours of Battery Life³</li>\n<li>Compatible with iOS and Android</li>\n</ul>",
+  "published_at": "2024-07-11T14:39:33+08:00",
+  "created_at": "2024-07-11T14:39:32+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 89900,
+  "price_min": 89900,
+  "price_max": 89900,
+  "price_varies": false,
+  "compare_at_price": 89900,
+  "compare_at_price_min": 89900,
+  "compare_at_price_max": 89900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42290991235183,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MUW23ZP/A",
+      "price": 89900,
+      "compare_at_price": 89900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0.jpg?v=1720681247",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV1.jpg?v=1720681280",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV2_a2824a57-0260-4db6-93d4-c4ab9770f535.jpg?v=1720681247",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV3_4750159e-f99c-4ac4-bf69-798659c6459b.jpg?v=1720681247",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV4_be61ba32-e036-4c63-ab23-c35b9c39b1be.jpg?v=1720681247",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV5_0ca70723-81ac-448c-a8db-4df5765727c6.jpg?v=1720681248"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0.jpg?v=1720681247",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7576534941807,
+    "title": "Beats Solo 4 — On-Ear Wireless Headphones – Matt Black",
+    "handle": "beats-solo-4-on-ear-wireless-headphones-matt-black",
+    "description": "<p>The original go-to headphones for active music lovers are back — and better than ever.<br></p>\n<ul>\n<li>Spatial Audio with Dynamic Head Tracking¹</li>\n<li>Lossless audio via USB-C or 3.5 mm audio cable²</li>\n<li>Up to 50 hours of Battery Life³</li>\n<li>Compatible with iOS and Android</li>\n</ul>",
+    "published_at": "2024-07-11T14:39:33+08:00",
+    "created_at": "2024-07-11T14:39:32+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "3PP-Campaign",
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 89900,
+    "price_min": 89900,
+    "price_max": 89900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 89900,
+    "compare_at_price_min": 89900,
+    "compare_at_price_max": 89900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42290991235183,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MUW23ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Beats Solo 4 — On-Ear Wireless Headphones – Matt Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 89900,
+        "weight": 0,
+        "compare_at_price": 89900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0.jpg?v=1720681247",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV1.jpg?v=1720681280",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV2_a2824a57-0260-4db6-93d4-c4ab9770f535.jpg?v=1720681247",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV3_4750159e-f99c-4ac4-bf69-798659c6459b.jpg?v=1720681247",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV4_be61ba32-e036-4c63-ab23-c35b9c39b1be.jpg?v=1720681247",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV5_0ca70723-81ac-448c-a8db-4df5765727c6.jpg?v=1720681248"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0.jpg?v=1720681247",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beats-solo-4-on-ear-wireless-headphones-matt-black",
+    "media": [
+      {
+        "alt": null,
+        "id": 26797783220335,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1144,
+          "width": 1144,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0.jpg?v=1720681247"
+        },
+        "aspect_ratio": 1,
+        "height": 1144,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_fa9880cd-8e4b-48a1-a2ae-78b0b3f2b0e0.jpg?v=1720681247",
+        "width": 1144
+      },
+      {
+        "alt": null,
+        "id": 26797784531055,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1144,
+          "width": 1144,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV1.jpg?v=1720681280"
+        },
+        "aspect_ratio": 1,
+        "height": 1144,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV1.jpg?v=1720681280",
+        "width": 1144
+      },
+      {
+        "alt": null,
+        "id": 26797783285871,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1144,
+          "width": 1144,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV2_a2824a57-0260-4db6-93d4-c4ab9770f535.jpg?v=1720681247"
+        },
+        "aspect_ratio": 1,
+        "height": 1144,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV2_a2824a57-0260-4db6-93d4-c4ab9770f535.jpg?v=1720681247",
+        "width": 1144
+      },
+      {
+        "alt": null,
+        "id": 26797783318639,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1144,
+          "width": 1144,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV3_4750159e-f99c-4ac4-bf69-798659c6459b.jpg?v=1720681247"
+        },
+        "aspect_ratio": 1,
+        "height": 1144,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV3_4750159e-f99c-4ac4-bf69-798659c6459b.jpg?v=1720681247",
+        "width": 1144
+      },
+      {
+        "alt": null,
+        "id": 26797783351407,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1144,
+          "width": 1144,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV4_be61ba32-e036-4c63-ab23-c35b9c39b1be.jpg?v=1720681247"
+        },
+        "aspect_ratio": 1,
+        "height": 1144,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV4_be61ba32-e036-4c63-ab23-c35b9c39b1be.jpg?v=1720681247",
+        "width": 1144
+      },
+      {
+        "alt": null,
+        "id": 26797783384175,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1144,
+          "width": 1144,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV5_0ca70723-81ac-448c-a8db-4df5765727c6.jpg?v=1720681248"
+        },
+        "aspect_ratio": 1,
+        "height": 1144,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MUW23_AV5_0ca70723-81ac-448c-a8db-4df5765727c6.jpg?v=1720681248",
+        "width": 1144
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:23.163Z"
+}

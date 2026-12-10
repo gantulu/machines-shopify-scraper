@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7195708227695,
+  "title": "2022 12.9-inch iPad Pro Wi-Fi 512GB - Silver (6th generation)",
+  "handle": "2022-12-9-inch-ipad-pro-6th-generation-mnxv3zp-a",
+  "url": "https://www.machines.com.my/products/2022-12-9-inch-ipad-pro-6th-generation-mnxv3zp-a",
+  "api_url": "https://www.machines.com.my/products/2022-12-9-inch-ipad-pro-6th-generation-mnxv3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPad Pro. With astonishing performance, superfast wireless connectivity and next-generation Apple Pencil experience. Plus powerful new productivity and collaboration features in iPadOS 16. iPad Pro is the ultimate iPad experience.</p>",
+  "published_at": "2024-01-23T00:30:57+08:00",
+  "created_at": "2023-12-07T17:03:09+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 594900,
+  "price_min": 594900,
+  "price_max": 594900,
+  "price_varies": false,
+  "compare_at_price": 689900,
+  "compare_at_price_min": 689900,
+  "compare_at_price_max": 689900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41269415346287,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MNXV3ZP/A",
+      "price": 594900,
+      "compare_at_price": 689900,
+      "available": false,
+      "barcode": "194253242888",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1a__SG_fe7701dc-b5de-4646-98a5-27c42f513382.jpg?v=1705417887",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1b__SG_3bf44c49-1bad-47ac-804d-05ad3910acbb.jpg?v=1705417887",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-2__SG_546440fa-5221-4fd0-bf3c-f6fe2e57a53b.jpg?v=1705417887",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-3__SG_ad0f7f38-16ab-4f62-b553-812396c0f9bd.jpg?v=1705417887",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-4__SG_3c3ae8f6-1f41-499b-9305-78d77a5072c6.jpg?v=1705417887",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-5__SG_bfcc1738-83bb-4082-9c8a-e2483d096d22.jpg?v=1705417888",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-6__SG_446a16ad-761c-4693-bf38-82ee630b028e.jpg?v=1705417888",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-7__SG_e2a33872-681c-48c6-9f23-7346e47bf7b7.jpg?v=1705417888",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-8__SG_5279f514-e959-468b-a9a4-ada2556a0468.jpg?v=1705417888",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-9__SG_5062a665-773f-422b-92c9-eec4b25a7a8e.jpg?v=1705417888",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MNXV3ZP-A_silver_ipad-pro-13-select-wifi-silver-202210_SW_COLOR.png?v=1705417888"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1a__SG_fe7701dc-b5de-4646-98a5-27c42f513382.jpg?v=1705417887",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7195708227695,
+    "title": "2022 12.9-inch iPad Pro Wi-Fi 512GB - Silver (6th generation)",
+    "handle": "2022-12-9-inch-ipad-pro-6th-generation-mnxv3zp-a",
+    "description": "<p>iPad Pro. With astonishing performance, superfast wireless connectivity and next-generation Apple Pencil experience. Plus powerful new productivity and collaboration features in iPadOS 16. iPad Pro is the ultimate iPad experience.</p>",
+    "published_at": "2024-01-23T00:30:57+08:00",
+    "created_at": "2023-12-07T17:03:09+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 594900,
+    "price_min": 594900,
+    "price_max": 594900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 689900,
+    "compare_at_price_min": 689900,
+    "compare_at_price_max": 689900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41269415346287,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MNXV3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "2022 12.9-inch iPad Pro Wi-Fi 512GB - Silver (6th generation)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 594900,
+        "weight": 0,
+        "compare_at_price": 689900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253242888",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1a__SG_fe7701dc-b5de-4646-98a5-27c42f513382.jpg?v=1705417887",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1b__SG_3bf44c49-1bad-47ac-804d-05ad3910acbb.jpg?v=1705417887",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-2__SG_546440fa-5221-4fd0-bf3c-f6fe2e57a53b.jpg?v=1705417887",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-3__SG_ad0f7f38-16ab-4f62-b553-812396c0f9bd.jpg?v=1705417887",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-4__SG_3c3ae8f6-1f41-499b-9305-78d77a5072c6.jpg?v=1705417887",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-5__SG_bfcc1738-83bb-4082-9c8a-e2483d096d22.jpg?v=1705417888",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-6__SG_446a16ad-761c-4693-bf38-82ee630b028e.jpg?v=1705417888",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-7__SG_e2a33872-681c-48c6-9f23-7346e47bf7b7.jpg?v=1705417888",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-8__SG_5279f514-e959-468b-a9a4-ada2556a0468.jpg?v=1705417888",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-9__SG_5062a665-773f-422b-92c9-eec4b25a7a8e.jpg?v=1705417888",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MNXV3ZP-A_silver_ipad-pro-13-select-wifi-silver-202210_SW_COLOR.png?v=1705417888"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1a__SG_fe7701dc-b5de-4646-98a5-27c42f513382.jpg?v=1705417887",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2022-12-9-inch-ipad-pro-6th-generation-mnxv3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555491192943,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1a__SG_fe7701dc-b5de-4646-98a5-27c42f513382.jpg?v=1705417887"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1a__SG_fe7701dc-b5de-4646-98a5-27c42f513382.jpg?v=1705417887",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491225711,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1b__SG_3bf44c49-1bad-47ac-804d-05ad3910acbb.jpg?v=1705417887"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-1b__SG_3bf44c49-1bad-47ac-804d-05ad3910acbb.jpg?v=1705417887",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491258479,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-2__SG_546440fa-5221-4fd0-bf3c-f6fe2e57a53b.jpg?v=1705417887"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-2__SG_546440fa-5221-4fd0-bf3c-f6fe2e57a53b.jpg?v=1705417887",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491291247,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-3__SG_ad0f7f38-16ab-4f62-b553-812396c0f9bd.jpg?v=1705417887"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-3__SG_ad0f7f38-16ab-4f62-b553-812396c0f9bd.jpg?v=1705417887",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491324015,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-4__SG_3c3ae8f6-1f41-499b-9305-78d77a5072c6.jpg?v=1705417887"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-4__SG_3c3ae8f6-1f41-499b-9305-78d77a5072c6.jpg?v=1705417887",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491356783,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-5__SG_bfcc1738-83bb-4082-9c8a-e2483d096d22.jpg?v=1705417888"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-5__SG_bfcc1738-83bb-4082-9c8a-e2483d096d22.jpg?v=1705417888",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491389551,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-6__SG_446a16ad-761c-4693-bf38-82ee630b028e.jpg?v=1705417888"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-6__SG_446a16ad-761c-4693-bf38-82ee630b028e.jpg?v=1705417888",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491422319,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-7__SG_e2a33872-681c-48c6-9f23-7346e47bf7b7.jpg?v=1705417888"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-7__SG_e2a33872-681c-48c6-9f23-7346e47bf7b7.jpg?v=1705417888",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491455087,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-8__SG_5279f514-e959-468b-a9a4-ada2556a0468.jpg?v=1705417888"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-8__SG_5279f514-e959-468b-a9a4-ada2556a0468.jpg?v=1705417888",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555491487855,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-9__SG_5062a665-773f-422b-92c9-eec4b25a7a8e.jpg?v=1705417888"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPad_Pro_Wi-Fi_12-9_in_6th_Gen_Silver_PDP_Image_Position-9__SG_5062a665-773f-422b-92c9-eec4b25a7a8e.jpg?v=1705417888",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555491160175,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MNXV3ZP-A_silver_ipad-pro-13-select-wifi-silver-202210_SW_COLOR.png?v=1705417888"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MNXV3ZP-A_silver_ipad-pro-13-select-wifi-silver-202210_SW_COLOR.png?v=1705417888",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:01:11.018Z"
+}

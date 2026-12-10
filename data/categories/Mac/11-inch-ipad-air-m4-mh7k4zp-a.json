@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14912276234351,
+  "title": "11-inch iPad Air Wi-Fi + Cellular 512GB - Starlight (M4)",
+  "handle": "11-inch-ipad-air-m4-mh7k4zp-a",
+  "url": "https://www.machines.com.my/products/11-inch-ipad-air-m4-mh7k4zp-a",
+  "api_url": "https://www.machines.com.my/products/11-inch-ipad-air-m4-mh7k4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Machines December DDS",
+    "Product Exclusion"
+  ],
+  "description": "The 11-inch iPad Air. Now supercharged by the Apple M4 chip. It features a stunning Liquid Retina display, a 12MP Center Stage front camera for great video calls, iPadOS, and blazing-fast Wi-Fi 7 and 5G. And it works with Apple Pencil Pro, Magic Keyboard for iPad Air and more, so you can multitask, study, work, play and create with ease.",
+  "published_at": "2026-03-03T11:53:34+08:00",
+  "created_at": "2026-03-03T02:34:32+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 489900,
+  "price_min": 489900,
+  "price_max": 489900,
+  "price_varies": false,
+  "compare_at_price": 549900,
+  "compare_at_price_min": 549900,
+  "compare_at_price_max": 549900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52756568342639,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MH7K4ZP/A",
+      "price": 489900,
+      "compare_at_price": 549900,
+      "available": false,
+      "barcode": "195950813104",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241458_m_jpeg_1_c86ea69a-139f-4270-ad20-6e06f234be82.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241459_m_jpeg_1_0ad1c9db-036d-48f1-bd1e-d4238df370cd.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241460_m_jpeg_1_91abc79d-29ab-4539-8d1c-e4cceb900b7c.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241461_m_jpeg_1_28222444-6531-46d6-a4bb-8263d78cfd9d.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241462_m_jpeg_1_bfb00bcb-7800-48d2-94ab-c7d82c269782.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241463_m_jpeg_1_86480c9d-b9cd-40e3-880b-622ec61ba99d.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241464_m_jpeg_1_23861e7f-baec-4bb2-a035-3577d262f1bb.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241465_m_jpeg_1_f4ecd6a7-dd19-45a1-b1d4-e0e49d663995.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241466_m_jpeg_1_b67e2b34-fcdf-4afd-ac18-9e1d1d73a3ce.jpg?v=1772476474",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241467_m_jpeg_1_796ee98d-f8da-4e0b-9d7a-2d5763e03a15.jpg?v=1772476474"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241458_m_jpeg_1_c86ea69a-139f-4270-ad20-6e06f234be82.jpg?v=1772476474",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14912276234351,
+    "title": "11-inch iPad Air Wi-Fi + Cellular 512GB - Starlight (M4)",
+    "handle": "11-inch-ipad-air-m4-mh7k4zp-a",
+    "description": "The 11-inch iPad Air. Now supercharged by the Apple M4 chip. It features a stunning Liquid Retina display, a 12MP Center Stage front camera for great video calls, iPadOS, and blazing-fast Wi-Fi 7 and 5G. And it works with Apple Pencil Pro, Magic Keyboard for iPad Air and more, so you can multitask, study, work, play and create with ease.",
+    "published_at": "2026-03-03T11:53:34+08:00",
+    "created_at": "2026-03-03T02:34:32+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Machines December DDS",
+      "Product Exclusion"
+    ],
+    "price": 489900,
+    "price_min": 489900,
+    "price_max": 489900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 549900,
+    "compare_at_price_min": 549900,
+    "compare_at_price_max": 549900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52756568342639,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MH7K4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "11-inch iPad Air Wi-Fi + Cellular 512GB - Starlight (M4)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 489900,
+        "weight": 0,
+        "compare_at_price": 549900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950813104",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241458_m_jpeg_1_c86ea69a-139f-4270-ad20-6e06f234be82.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241459_m_jpeg_1_0ad1c9db-036d-48f1-bd1e-d4238df370cd.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241460_m_jpeg_1_91abc79d-29ab-4539-8d1c-e4cceb900b7c.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241461_m_jpeg_1_28222444-6531-46d6-a4bb-8263d78cfd9d.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241462_m_jpeg_1_bfb00bcb-7800-48d2-94ab-c7d82c269782.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241463_m_jpeg_1_86480c9d-b9cd-40e3-880b-622ec61ba99d.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241464_m_jpeg_1_23861e7f-baec-4bb2-a035-3577d262f1bb.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241465_m_jpeg_1_f4ecd6a7-dd19-45a1-b1d4-e0e49d663995.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241466_m_jpeg_1_b67e2b34-fcdf-4afd-ac18-9e1d1d73a3ce.jpg?v=1772476474",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241467_m_jpeg_1_796ee98d-f8da-4e0b-9d7a-2d5763e03a15.jpg?v=1772476474"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241458_m_jpeg_1_c86ea69a-139f-4270-ad20-6e06f234be82.jpg?v=1772476474",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/11-inch-ipad-air-m4-mh7k4zp-a",
+    "media": [
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_1__MY-EN",
+        "id": 52744704163951,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241458_m_jpeg_1_c86ea69a-139f-4270-ad20-6e06f234be82.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241458_m_jpeg_1_c86ea69a-139f-4270-ad20-6e06f234be82.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_2__MY-EN",
+        "id": 52744704196719,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241459_m_jpeg_1_0ad1c9db-036d-48f1-bd1e-d4238df370cd.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241459_m_jpeg_1_0ad1c9db-036d-48f1-bd1e-d4238df370cd.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_3__MY-EN",
+        "id": 52744704229487,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241460_m_jpeg_1_91abc79d-29ab-4539-8d1c-e4cceb900b7c.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241460_m_jpeg_1_91abc79d-29ab-4539-8d1c-e4cceb900b7c.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_4__MY-EN",
+        "id": 52744704262255,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241461_m_jpeg_1_28222444-6531-46d6-a4bb-8263d78cfd9d.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241461_m_jpeg_1_28222444-6531-46d6-a4bb-8263d78cfd9d.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_5__MY-EN",
+        "id": 52744704295023,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241462_m_jpeg_1_bfb00bcb-7800-48d2-94ab-c7d82c269782.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241462_m_jpeg_1_bfb00bcb-7800-48d2-94ab-c7d82c269782.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_6__MY-EN",
+        "id": 52744704327791,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241463_m_jpeg_1_86480c9d-b9cd-40e3-880b-622ec61ba99d.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241463_m_jpeg_1_86480c9d-b9cd-40e3-880b-622ec61ba99d.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_7__MY-EN",
+        "id": 52744704360559,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241464_m_jpeg_1_23861e7f-baec-4bb2-a035-3577d262f1bb.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241464_m_jpeg_1_23861e7f-baec-4bb2-a035-3577d262f1bb.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_8__MY-EN",
+        "id": 52744704393327,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241465_m_jpeg_1_f4ecd6a7-dd19-45a1-b1d4-e0e49d663995.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241465_m_jpeg_1_f4ecd6a7-dd19-45a1-b1d4-e0e49d663995.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_9__MY-EN",
+        "id": 52744704426095,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241466_m_jpeg_1_b67e2b34-fcdf-4afd-ac18-9e1d1d73a3ce.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241466_m_jpeg_1_b67e2b34-fcdf-4afd-ac18-9e1d1d73a3ce.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-in_M4_Cellular_Starlight_PDP_Image_Position_10__MY-EN",
+        "id": 52744704458863,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241467_m_jpeg_1_796ee98d-f8da-4e0b-9d7a-2d5763e03a15.jpg?v=1772476474"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19241467_m_jpeg_1_796ee98d-f8da-4e0b-9d7a-2d5763e03a15.jpg?v=1772476474",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 52744704852079,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/43b3d8aeca0540bf87fcf79c863b7a68.thumbnail.0000000000.jpg?v=1772476518"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 43000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/43b3d8aeca0540bf87fcf79c863b7a68/43b3d8aeca0540bf87fcf79c863b7a68.SD-480p-1.5Mbps-76977977.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/43b3d8aeca0540bf87fcf79c863b7a68/43b3d8aeca0540bf87fcf79c863b7a68.HD-1080p-7.2Mbps-76977977.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/43b3d8aeca0540bf87fcf79c863b7a68/43b3d8aeca0540bf87fcf79c863b7a68.HD-720p-4.5Mbps-76977977.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/43b3d8aeca0540bf87fcf79c863b7a68/43b3d8aeca0540bf87fcf79c863b7a68.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:24:44.060Z"
+}

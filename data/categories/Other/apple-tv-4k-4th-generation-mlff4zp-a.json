@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15601798578287,
+  "title": "Apple TV 4K 4th generation",
+  "handle": "apple-tv-4k-4th-generation-mlff4zp-a",
+  "url": "https://www.machines.com.my/products/apple-tv-4k-4th-generation-mlff4zp-a",
+  "api_url": "https://www.machines.com.my/products/apple-tv-4k-4th-generation-mlff4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple TV",
+  "tags": [
+    "AppleTV2026",
+    "preorder",
+    "Product Exclusion"
+  ],
+  "description": "Apple TV 4K delivers stunning 4K picture in Dolby Vision and HDR10+. Spatial Audio with Dolby Atmos immerses you in theater-like sound. Watch the latest shows, movies, sports, and live TV from your favorite apps. And enjoy Apple TV, Photos, FaceTime, Apple Fitness+, Apple Music, and Apple Arcade. Connect four HomePod speakers for rich home theater surround sound. Use Apple TV 4K as a home hub to connect and control smart home accessories.",
+  "published_at": "2026-10-14T08:00:45+08:00",
+  "created_at": "2026-10-13T21:40:00+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 134900,
+  "price_min": 134900,
+  "price_max": 134900,
+  "price_varies": false,
+  "compare_at_price": 134900,
+  "compare_at_price_min": 134900,
+  "compare_at_price_max": 134900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 67750453084271,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MLFF4ZP/A",
+      "price": 134900,
+      "compare_at_price": 134900,
+      "available": true,
+      "barcode": "195951453248",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177021_m_jpeg_1.jpg?v=1791898803",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177022_m_jpeg_1.jpg?v=1791898803",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177023_m_jpeg_1.jpg?v=1791898804",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177024_m_jpeg_1.jpg?v=1791898804",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177025_m_jpeg_1.jpg?v=1791898803",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177026_m_jpeg_1.jpg?v=1791898803",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177027_m_jpeg_1.jpg?v=1791898803",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177028_m_jpeg_1.jpg?v=1791898803"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177021_m_jpeg_1.jpg?v=1791898803",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15601798578287,
+    "title": "Apple TV 4K 4th generation",
+    "handle": "apple-tv-4k-4th-generation-mlff4zp-a",
+    "description": "Apple TV 4K delivers stunning 4K picture in Dolby Vision and HDR10+. Spatial Audio with Dolby Atmos immerses you in theater-like sound. Watch the latest shows, movies, sports, and live TV from your favorite apps. And enjoy Apple TV, Photos, FaceTime, Apple Fitness+, Apple Music, and Apple Arcade. Connect four HomePod speakers for rich home theater surround sound. Use Apple TV 4K as a home hub to connect and control smart home accessories.",
+    "published_at": "2026-10-14T08:00:45+08:00",
+    "created_at": "2026-10-13T21:40:00+08:00",
+    "vendor": "Apple",
+    "type": "Apple TV",
+    "tags": [
+      "AppleTV2026",
+      "preorder",
+      "Product Exclusion"
+    ],
+    "price": 134900,
+    "price_min": 134900,
+    "price_max": 134900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 134900,
+    "compare_at_price_min": 134900,
+    "compare_at_price_max": 134900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 67750453084271,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MLFF4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple TV 4K 4th generation",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 134900,
+        "weight": 0,
+        "compare_at_price": 134900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951453248",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177021_m_jpeg_1.jpg?v=1791898803",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177022_m_jpeg_1.jpg?v=1791898803",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177023_m_jpeg_1.jpg?v=1791898804",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177024_m_jpeg_1.jpg?v=1791898804",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177025_m_jpeg_1.jpg?v=1791898803",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177026_m_jpeg_1.jpg?v=1791898803",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177027_m_jpeg_1.jpg?v=1791898803",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177028_m_jpeg_1.jpg?v=1791898803"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177021_m_jpeg_1.jpg?v=1791898803",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-tv-4k-4th-generation-mlff4zp-a",
+    "media": [
+      {
+        "alt": "Apple_TV_4K_4th_generation_PDP_Image_Position_1__en-MY",
+        "id": 55929832898671,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177021_m_jpeg_1.jpg?v=1791898803"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177021_m_jpeg_1.jpg?v=1791898803",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_TV_4K_4th_generation_PDP_Image_Position_2__en-MY",
+        "id": 55929832931439,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177022_m_jpeg_1.jpg?v=1791898803"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177022_m_jpeg_1.jpg?v=1791898803",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_TV_4K_4th_generation_PDP_Image_Position_3__en-MY",
+        "id": 55929832964207,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177023_m_jpeg_1.jpg?v=1791898804"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177023_m_jpeg_1.jpg?v=1791898804",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_TV_4K_4th_generation_PDP_Image_Position_4__en-MY",
+        "id": 55929832996975,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177024_m_jpeg_1.jpg?v=1791898804"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177024_m_jpeg_1.jpg?v=1791898804",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_TV_4K_4th_generation_PDP_Image_Position_5__en-MY",
+        "id": 55929833029743,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177025_m_jpeg_1.jpg?v=1791898803"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177025_m_jpeg_1.jpg?v=1791898803",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_TV_4K_4th_generation_PDP_Image_Position_6__en-MY",
+        "id": 55929833062511,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177026_m_jpeg_1.jpg?v=1791898803"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177026_m_jpeg_1.jpg?v=1791898803",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_TV_4K_4th_generation_PDP_Image_Position_7__en-MY",
+        "id": 55929833095279,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177027_m_jpeg_1.jpg?v=1791898803"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177027_m_jpeg_1.jpg?v=1791898803",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_TV_4K_4th_generation_PDP_Image_Position_8__en-MY",
+        "id": 55929833128047,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177028_m_jpeg_1.jpg?v=1791898803"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22177028_m_jpeg_1.jpg?v=1791898803",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:58.264Z"
+}

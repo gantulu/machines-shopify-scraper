@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15659807801455,
+  "title": "14-inch MacBook Pro: Apple M6 chip with 12-core CPU and 12-core GPU, 1TB SSD - Space Black",
+  "handle": "14-inch-macbook-pro-m6-mhwt4zp-a",
+  "url": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhwt4zp-a",
+  "api_url": "https://www.machines.com.my/products/14-inch-macbook-pro-m6-mhwt4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "MacBookProM6",
+    "Product Exclusion"
+  ],
+  "description": "<p><meta charset=\"utf-8\">Experience powerful performance with the 14-inch MacBook Pro in Space Black. Featuring the Apple M6 chip with a 12-core CPU, 12-core GPU and 1TB SSD, it brings incredible speed to demanding workflows. Enjoy powerful on-device AI, all-day battery life and a stunning Liquid Retina XDR display.</p>",
+  "published_at": "2026-10-27T21:58:15+08:00",
+  "created_at": "2026-10-27T21:26:33+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 829900,
+  "price_min": 829900,
+  "price_max": 829900,
+  "price_varies": false,
+  "compare_at_price": 829900,
+  "compare_at_price_min": 829900,
+  "compare_at_price_max": 829900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68027278983279,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHWT4ZP/A",
+      "price": 829900,
+      "compare_at_price": 829900,
+      "available": true,
+      "barcode": "195951080505",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335676_m_jpeg_1_38517ed5-585f-4006-b24d-832a0d419517.jpg?v=1793107596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335677_m_jpeg_1_c8d666be-de6e-4118-89f1-f206abd442c4.jpg?v=1793107596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335678_m_jpeg_1_1d949c5d-21af-4429-b940-d8f0723ff28c.jpg?v=1793107595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335679_m_jpeg_1_5bfd554a-c596-4756-9543-1495cc8d15fe.jpg?v=1793107596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335680_m_jpeg_1_5ee71048-c409-4e18-96e4-4f45541b41d9.jpg?v=1793107596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335681_m_jpeg_1_3755e89f-c3a9-4229-a297-0c43e11f2484.jpg?v=1793107596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335682_m_jpeg_1_470ad536-4d7b-4ad2-8986-7e388d4317fe.jpg?v=1793107596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335683_m_jpeg_1_48651aa5-965f-4421-a669-8ab36ab074fa.jpg?v=1793107596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335684_m_jpeg_1_c84fba59-84b9-451e-9430-5e36750eef2c.jpg?v=1793107596"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335676_m_jpeg_1_38517ed5-585f-4006-b24d-832a0d419517.jpg?v=1793107596",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15659807801455,
+    "title": "14-inch MacBook Pro: Apple M6 chip with 12-core CPU and 12-core GPU, 1TB SSD - Space Black",
+    "handle": "14-inch-macbook-pro-m6-mhwt4zp-a",
+    "description": "<p><meta charset=\"utf-8\">Experience powerful performance with the 14-inch MacBook Pro in Space Black. Featuring the Apple M6 chip with a 12-core CPU, 12-core GPU and 1TB SSD, it brings incredible speed to demanding workflows. Enjoy powerful on-device AI, all-day battery life and a stunning Liquid Retina XDR display.</p>",
+    "published_at": "2026-10-27T21:58:15+08:00",
+    "created_at": "2026-10-27T21:26:33+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "MacBookProM6",
+      "Product Exclusion"
+    ],
+    "price": 829900,
+    "price_min": 829900,
+    "price_max": 829900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 829900,
+    "compare_at_price_min": 829900,
+    "compare_at_price_max": 829900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68027278983279,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHWT4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "14-inch MacBook Pro: Apple M6 chip with 12-core CPU and 12-core GPU, 1TB SSD - Space Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 829900,
+        "weight": 0,
+        "compare_at_price": 829900,
+        "inventory_quantity": 14,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951080505",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335676_m_jpeg_1_38517ed5-585f-4006-b24d-832a0d419517.jpg?v=1793107596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335677_m_jpeg_1_c8d666be-de6e-4118-89f1-f206abd442c4.jpg?v=1793107596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335678_m_jpeg_1_1d949c5d-21af-4429-b940-d8f0723ff28c.jpg?v=1793107595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335679_m_jpeg_1_5bfd554a-c596-4756-9543-1495cc8d15fe.jpg?v=1793107596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335680_m_jpeg_1_5ee71048-c409-4e18-96e4-4f45541b41d9.jpg?v=1793107596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335681_m_jpeg_1_3755e89f-c3a9-4229-a297-0c43e11f2484.jpg?v=1793107596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335682_m_jpeg_1_470ad536-4d7b-4ad2-8986-7e388d4317fe.jpg?v=1793107596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335683_m_jpeg_1_48651aa5-965f-4421-a669-8ab36ab074fa.jpg?v=1793107596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335684_m_jpeg_1_c84fba59-84b9-451e-9430-5e36750eef2c.jpg?v=1793107596"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335676_m_jpeg_1_38517ed5-585f-4006-b24d-832a0d419517.jpg?v=1793107596",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/14-inch-macbook-pro-m6-mhwt4zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_1__en-MY",
+        "id": 56264078721135,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335676_m_jpeg_1_38517ed5-585f-4006-b24d-832a0d419517.jpg?v=1793107596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335676_m_jpeg_1_38517ed5-585f-4006-b24d-832a0d419517.jpg?v=1793107596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_2__en-MY",
+        "id": 56264078753903,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335677_m_jpeg_1_c8d666be-de6e-4118-89f1-f206abd442c4.jpg?v=1793107596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335677_m_jpeg_1_c8d666be-de6e-4118-89f1-f206abd442c4.jpg?v=1793107596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_3__en-MY",
+        "id": 56264078786671,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335678_m_jpeg_1_1d949c5d-21af-4429-b940-d8f0723ff28c.jpg?v=1793107595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335678_m_jpeg_1_1d949c5d-21af-4429-b940-d8f0723ff28c.jpg?v=1793107595",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_4__en-MY",
+        "id": 56264078819439,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335679_m_jpeg_1_5bfd554a-c596-4756-9543-1495cc8d15fe.jpg?v=1793107596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335679_m_jpeg_1_5bfd554a-c596-4756-9543-1495cc8d15fe.jpg?v=1793107596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_5__en-MY",
+        "id": 56264078852207,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335680_m_jpeg_1_5ee71048-c409-4e18-96e4-4f45541b41d9.jpg?v=1793107596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335680_m_jpeg_1_5ee71048-c409-4e18-96e4-4f45541b41d9.jpg?v=1793107596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_6__en-MY",
+        "id": 56264078884975,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335681_m_jpeg_1_3755e89f-c3a9-4229-a297-0c43e11f2484.jpg?v=1793107596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335681_m_jpeg_1_3755e89f-c3a9-4229-a297-0c43e11f2484.jpg?v=1793107596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_7__en-MY",
+        "id": 56264078917743,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335682_m_jpeg_1_470ad536-4d7b-4ad2-8986-7e388d4317fe.jpg?v=1793107596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335682_m_jpeg_1_470ad536-4d7b-4ad2-8986-7e388d4317fe.jpg?v=1793107596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_8__en-MY",
+        "id": 56264078950511,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335683_m_jpeg_1_48651aa5-965f-4421-a669-8ab36ab074fa.jpg?v=1793107596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335683_m_jpeg_1_48651aa5-965f-4421-a669-8ab36ab074fa.jpg?v=1793107596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_14-inch_M6_Space_Black_PDP_Image_Position_9__en-MY",
+        "id": 56264078983279,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335684_m_jpeg_1_c84fba59-84b9-451e-9430-5e36750eef2c.jpg?v=1793107596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335684_m_jpeg_1_c84fba59-84b9-451e-9430-5e36750eef2c.jpg?v=1793107596",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 56264080228463,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/5e8175880d0945a7846fe831f93c10c6.thumbnail.0000000000.jpg?v=1793107643"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 43000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/5e8175880d0945a7846fe831f93c10c6/5e8175880d0945a7846fe831f93c10c6.SD-480p-1.5Mbps-99059131.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/5e8175880d0945a7846fe831f93c10c6/5e8175880d0945a7846fe831f93c10c6.HD-1080p-7.2Mbps-99059131.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/5e8175880d0945a7846fe831f93c10c6/5e8175880d0945a7846fe831f93c10c6.HD-720p-4.5Mbps-99059131.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/5e8175880d0945a7846fe831f93c10c6/5e8175880d0945a7846fe831f93c10c6.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:39:12.885Z"
+}

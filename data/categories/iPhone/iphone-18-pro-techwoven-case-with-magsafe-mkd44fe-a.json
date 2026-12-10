@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511099310191,
+  "title": "iPhone 18 Pro TechWoven Case with MagSafe – Taupe",
+  "handle": "iphone-18-pro-techwoven-case-with-magsafe-mkd44fe-a",
+  "url": "https://www.machines.com.my/products/iphone-18-pro-techwoven-case-with-magsafe-mkd44fe-a",
+  "api_url": "https://www.machines.com.my/products/iphone-18-pro-techwoven-case-with-magsafe-mkd44fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Cases",
+  "tags": [
+    "cansdd",
+    "iPhone Accessories 2026",
+    "Product Exclusion"
+  ],
+  "description": "Designed by Apple, the TechWoven Case with MagSafe offers beautiful personalisation and protection for your iPhone 18 Pro. This case is made from a custom technical woven fabric, made from 100 per cent recycled polyester. Multiple coloured yarns are woven together on a Jacquard loom, creating a dimensional texture with a rich depth of colour. The sides of the case are coated with lightly textured TPU for a better grip. The refined anodised aluminium buttons provide precise and responsive feedback. Featuring two connection points, this case can securely attach to the Wrist Strap or Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. With built-in magnets that align perfectly with iPhone 18 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2 25W or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+  "published_at": "2026-09-10T08:14:13+08:00",
+  "created_at": "2026-09-10T03:40:54+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 20900,
+  "price_min": 20900,
+  "price_max": 20900,
+  "price_varies": false,
+  "compare_at_price": 24900,
+  "compare_at_price_min": 24900,
+  "compare_at_price_max": 24900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260376109167,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKD44FE/A",
+      "price": 20900,
+      "compare_at_price": 24900,
+      "available": true,
+      "barcode": "195951381596",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320112_m_jpeg_1.jpg?v=1788982857",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320107_m_jpeg_1.jpg?v=1788982857",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320108_m_jpeg_1.jpg?v=1788982856",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320109_m_jpeg_1.jpg?v=1788982856",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320110_m_jpeg_1.jpg?v=1788982856",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320111_m_jpeg_1.jpg?v=1788982857"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320112_m_jpeg_1.jpg?v=1788982857",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511099310191,
+    "title": "iPhone 18 Pro TechWoven Case with MagSafe – Taupe",
+    "handle": "iphone-18-pro-techwoven-case-with-magsafe-mkd44fe-a",
+    "description": "Designed by Apple, the TechWoven Case with MagSafe offers beautiful personalisation and protection for your iPhone 18 Pro. This case is made from a custom technical woven fabric, made from 100 per cent recycled polyester. Multiple coloured yarns are woven together on a Jacquard loom, creating a dimensional texture with a rich depth of colour. The sides of the case are coated with lightly textured TPU for a better grip. The refined anodised aluminium buttons provide precise and responsive feedback. Featuring two connection points, this case can securely attach to the Wrist Strap or Crossbody Strap, allowing you to conveniently wear your iPhone hands-free. With built-in magnets that align perfectly with iPhone 18 Pro, this case offers a magical attach experience and faster wireless charging, every time. When it’s time to charge, just leave the case on your iPhone and snap on your MagSafe charger, or set it on your Qi2 25W or Qi-certified charger. Like every Apple-designed case, it undergoes thousands of hours of testing throughout the design and manufacturing process. So not only does it look great, it’s built to protect your iPhone from scratches and drops.",
+    "published_at": "2026-09-10T08:14:13+08:00",
+    "created_at": "2026-09-10T03:40:54+08:00",
+    "vendor": "Apple",
+    "type": "Cases",
+    "tags": [
+      "cansdd",
+      "iPhone Accessories 2026",
+      "Product Exclusion"
+    ],
+    "price": 20900,
+    "price_min": 20900,
+    "price_max": 20900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 24900,
+    "compare_at_price_min": 24900,
+    "compare_at_price_max": 24900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260376109167,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKD44FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 18 Pro TechWoven Case with MagSafe – Taupe",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 20900,
+        "weight": 0,
+        "compare_at_price": 24900,
+        "inventory_quantity": 6,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951381596",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320112_m_jpeg_1.jpg?v=1788982857",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320107_m_jpeg_1.jpg?v=1788982857",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320108_m_jpeg_1.jpg?v=1788982856",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320109_m_jpeg_1.jpg?v=1788982856",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320110_m_jpeg_1.jpg?v=1788982856",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320111_m_jpeg_1.jpg?v=1788982857"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320112_m_jpeg_1.jpg?v=1788982857",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-18-pro-techwoven-case-with-magsafe-mkd44fe-a",
+    "media": [
+      {
+        "alt": "iphone-18-pro-techwoven-case-with-magsafe--taupe_MKD44",
+        "id": 55506191548527,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320112_m_jpeg_1.jpg?v=1788982857"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320112_m_jpeg_1.jpg?v=1788982857",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-techwoven-case-with-magsafe--taupe_MKD44_AV1",
+        "id": 55506191581295,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320107_m_jpeg_1.jpg?v=1788982857"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320107_m_jpeg_1.jpg?v=1788982857",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-techwoven-case-with-magsafe--taupe_MKD44_AV2",
+        "id": 55506191614063,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320108_m_jpeg_1.jpg?v=1788982856"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320108_m_jpeg_1.jpg?v=1788982856",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-techwoven-case-with-magsafe--taupe_MKD44_AV3",
+        "id": 55506191646831,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320109_m_jpeg_1.jpg?v=1788982856"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320109_m_jpeg_1.jpg?v=1788982856",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-techwoven-case-with-magsafe--taupe_MKD44_AV4",
+        "id": 55506191679599,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320110_m_jpeg_1.jpg?v=1788982856"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320110_m_jpeg_1.jpg?v=1788982856",
+        "width": 4000
+      },
+      {
+        "alt": "iphone-18-pro-techwoven-case-with-magsafe--taupe_MKD44_AV5",
+        "id": 55506191712367,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320111_m_jpeg_1.jpg?v=1788982857"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21320111_m_jpeg_1.jpg?v=1788982857",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:31:03.173Z"
+}

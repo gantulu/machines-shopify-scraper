@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15666737807471,
+  "title": "16-inch MacBook Pro with PROLED XDR Display: Apple M5 Max chip with 18-core CPU and 40-core GPU, 2TB SSD - Space Black",
+  "handle": "16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj334zp-a",
+  "url": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj334zp-a",
+  "api_url": "https://www.machines.com.my/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj334zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "MacBookProPROLED",
+    "Product Exclusion"
+  ],
+  "description": "<p><meta charset=\"utf-8\">The 16-inch MacBook Pro in Space Black with PROLED XDR Display delivers spectacular brightness, contrast and colour. Powered by the Apple M5 Max chip with an 18-core CPU, 40-core GPU and 2TB SSD, it brings incredible performance and powerful AI capabilities to demanding pro workflows. And Touch lets you scroll, pinch and draw right onscreen.</p>",
+  "published_at": "2026-10-29T02:07:29+08:00",
+  "created_at": "2026-10-29T01:29:53+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 2299900,
+  "price_min": 2299900,
+  "price_max": 2299900,
+  "price_varies": false,
+  "compare_at_price": 2299900,
+  "compare_at_price_min": 2299900,
+  "compare_at_price_max": 2299900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68044975964271,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJ334ZP/A",
+      "price": 2299900,
+      "compare_at_price": 2299900,
+      "available": false,
+      "barcode": "195951200774",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335029_m_jpeg_1_9f143bce-c09d-4760-bcbf-c74585e679e7.jpg?v=1793208595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335030_m_jpeg_1_8869d5b0-21a2-4068-86bd-2541540f0347.jpg?v=1793208595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335031_m_jpeg_1_13ef1cb7-dff3-4d6f-b156-0b6c7a79a5a2.jpg?v=1793208596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335032_m_jpeg_1_56ff1241-db7f-4833-936d-1cfb3a7d1cb6.jpg?v=1793208596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335033_m_jpeg_1_bcc9a7f9-a7cc-414f-aeb7-1662dace0596.jpg?v=1793208596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335034_m_jpeg_1_789736f3-411c-4bba-bc14-18b039e01140.jpg?v=1793208595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335035_m_jpeg_1_80c5f9e8-6ebb-4101-8e81-62d1ae8d916d.jpg?v=1793208595",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335036_m_jpeg_1_c72687b1-e3b0-4740-b890-12bc89f7c6ad.jpg?v=1793208596",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335037_m_jpeg_1_b45e6cb4-be7b-4a8d-ad37-315f1b2fd89d.jpg?v=1793208595"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335029_m_jpeg_1_9f143bce-c09d-4760-bcbf-c74585e679e7.jpg?v=1793208595",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15666737807471,
+    "title": "16-inch MacBook Pro with PROLED XDR Display: Apple M5 Max chip with 18-core CPU and 40-core GPU, 2TB SSD - Space Black",
+    "handle": "16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj334zp-a",
+    "description": "<p><meta charset=\"utf-8\">The 16-inch MacBook Pro in Space Black with PROLED XDR Display delivers spectacular brightness, contrast and colour. Powered by the Apple M5 Max chip with an 18-core CPU, 40-core GPU and 2TB SSD, it brings incredible performance and powerful AI capabilities to demanding pro workflows. And Touch lets you scroll, pinch and draw right onscreen.</p>",
+    "published_at": "2026-10-29T02:07:29+08:00",
+    "created_at": "2026-10-29T01:29:53+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "MacBookProPROLED",
+      "Product Exclusion"
+    ],
+    "price": 2299900,
+    "price_min": 2299900,
+    "price_max": 2299900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 2299900,
+    "compare_at_price_min": 2299900,
+    "compare_at_price_max": 2299900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68044975964271,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJ334ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "16-inch MacBook Pro with PROLED XDR Display: Apple M5 Max chip with 18-core CPU and 40-core GPU, 2TB SSD - Space Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 2299900,
+        "weight": 0,
+        "compare_at_price": 2299900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951200774",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335029_m_jpeg_1_9f143bce-c09d-4760-bcbf-c74585e679e7.jpg?v=1793208595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335030_m_jpeg_1_8869d5b0-21a2-4068-86bd-2541540f0347.jpg?v=1793208595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335031_m_jpeg_1_13ef1cb7-dff3-4d6f-b156-0b6c7a79a5a2.jpg?v=1793208596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335032_m_jpeg_1_56ff1241-db7f-4833-936d-1cfb3a7d1cb6.jpg?v=1793208596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335033_m_jpeg_1_bcc9a7f9-a7cc-414f-aeb7-1662dace0596.jpg?v=1793208596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335034_m_jpeg_1_789736f3-411c-4bba-bc14-18b039e01140.jpg?v=1793208595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335035_m_jpeg_1_80c5f9e8-6ebb-4101-8e81-62d1ae8d916d.jpg?v=1793208595",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335036_m_jpeg_1_c72687b1-e3b0-4740-b890-12bc89f7c6ad.jpg?v=1793208596",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335037_m_jpeg_1_b45e6cb4-be7b-4a8d-ad37-315f1b2fd89d.jpg?v=1793208595"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335029_m_jpeg_1_9f143bce-c09d-4760-bcbf-c74585e679e7.jpg?v=1793208595",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj334zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_1__en-MY",
+        "id": 56294249136239,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335029_m_jpeg_1_9f143bce-c09d-4760-bcbf-c74585e679e7.jpg?v=1793208595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335029_m_jpeg_1_9f143bce-c09d-4760-bcbf-c74585e679e7.jpg?v=1793208595",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_2__en-MY",
+        "id": 56294249169007,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335030_m_jpeg_1_8869d5b0-21a2-4068-86bd-2541540f0347.jpg?v=1793208595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335030_m_jpeg_1_8869d5b0-21a2-4068-86bd-2541540f0347.jpg?v=1793208595",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_3__en-MY",
+        "id": 56294249201775,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335031_m_jpeg_1_13ef1cb7-dff3-4d6f-b156-0b6c7a79a5a2.jpg?v=1793208596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335031_m_jpeg_1_13ef1cb7-dff3-4d6f-b156-0b6c7a79a5a2.jpg?v=1793208596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_4__en-MY",
+        "id": 56294249234543,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335032_m_jpeg_1_56ff1241-db7f-4833-936d-1cfb3a7d1cb6.jpg?v=1793208596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335032_m_jpeg_1_56ff1241-db7f-4833-936d-1cfb3a7d1cb6.jpg?v=1793208596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_5__en-MY",
+        "id": 56294249267311,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335033_m_jpeg_1_bcc9a7f9-a7cc-414f-aeb7-1662dace0596.jpg?v=1793208596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335033_m_jpeg_1_bcc9a7f9-a7cc-414f-aeb7-1662dace0596.jpg?v=1793208596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_6__en-MY",
+        "id": 56294249300079,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335034_m_jpeg_1_789736f3-411c-4bba-bc14-18b039e01140.jpg?v=1793208595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335034_m_jpeg_1_789736f3-411c-4bba-bc14-18b039e01140.jpg?v=1793208595",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_7__en-MY",
+        "id": 56294249332847,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335035_m_jpeg_1_80c5f9e8-6ebb-4101-8e81-62d1ae8d916d.jpg?v=1793208595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335035_m_jpeg_1_80c5f9e8-6ebb-4101-8e81-62d1ae8d916d.jpg?v=1793208595",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_8__en-MY",
+        "id": 56294249365615,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335036_m_jpeg_1_c72687b1-e3b0-4740-b890-12bc89f7c6ad.jpg?v=1793208596"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335036_m_jpeg_1_c72687b1-e3b0-4740-b890-12bc89f7c6ad.jpg?v=1793208596",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_PROLED_XDR_Display_16-in_M5_Max_Space_Black_PDP_Image_Position_9__en-MY",
+        "id": 56294249398383,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335037_m_jpeg_1_b45e6cb4-be7b-4a8d-ad37-315f1b2fd89d.jpg?v=1793208595"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22335037_m_jpeg_1_b45e6cb4-be7b-4a8d-ad37-315f1b2fd89d.jpg?v=1793208595",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 56294254149743,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/73bcfb1a773e455794fe1c8911ad9866.thumbnail.0000000000.jpg?v=1793208659"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 52000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/73bcfb1a773e455794fe1c8911ad9866/73bcfb1a773e455794fe1c8911ad9866.SD-480p-1.5Mbps-99216691.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/73bcfb1a773e455794fe1c8911ad9866/73bcfb1a773e455794fe1c8911ad9866.HD-1080p-7.2Mbps-99216691.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/73bcfb1a773e455794fe1c8911ad9866/73bcfb1a773e455794fe1c8911ad9866.HD-720p-4.5Mbps-99216691.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/73bcfb1a773e455794fe1c8911ad9866/73bcfb1a773e455794fe1c8911ad9866.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:39:39.887Z"
+}

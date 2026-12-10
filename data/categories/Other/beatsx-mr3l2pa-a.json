@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196498231407,
+  "title": "BeatsX Earphones - Matt Gold",
+  "handle": "beatsx-mr3l2pa-a",
+  "url": "https://www.machines.com.my/products/beatsx-mr3l2pa-a",
+  "api_url": "https://www.machines.com.my/products/beatsx-mr3l2pa-a.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Connect via Class 1 Bluetooth with your device for wireless listening. Up to 8 hours of battery life for when you’re on the go. With Fast Fuel, a 5-minute charge gives you 2 hours of playback when battery is low.</p>",
+  "published_at": "2024-01-23T00:12:54+08:00",
+  "created_at": "2023-12-08T03:26:09+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 31900,
+  "price_min": 31900,
+  "price_max": 31900,
+  "price_varies": false,
+  "compare_at_price": 31900,
+  "compare_at_price_min": 31900,
+  "compare_at_price_max": 31900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270588964975,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MR3L2PA/A",
+      "price": 31900,
+      "compare_at_price": 31900,
+      "available": false,
+      "barcode": "190198626660",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2.png?v=1705409450",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV1.png?v=1705409450",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV2.png?v=1705409450",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV3.png?v=1705409450",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV4.png?v=1705409450",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV5.png?v=1705409450",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV6.png?v=1705409450",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2PA-A_mattegold_MR3L2_SW_COLOR.png?v=1705409450"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2.png?v=1705409450",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196498231407,
+    "title": "BeatsX Earphones - Matt Gold",
+    "handle": "beatsx-mr3l2pa-a",
+    "description": "<p>Connect via Class 1 Bluetooth with your device for wireless listening. Up to 8 hours of battery life for when you’re on the go. With Fast Fuel, a 5-minute charge gives you 2 hours of playback when battery is low.</p>",
+    "published_at": "2024-01-23T00:12:54+08:00",
+    "created_at": "2023-12-08T03:26:09+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 31900,
+    "price_min": 31900,
+    "price_max": 31900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 31900,
+    "compare_at_price_min": 31900,
+    "compare_at_price_max": 31900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270588964975,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MR3L2PA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "BeatsX Earphones - Matt Gold",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 31900,
+        "weight": 0,
+        "compare_at_price": 31900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "190198626660",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2.png?v=1705409450",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV1.png?v=1705409450",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV2.png?v=1705409450",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV3.png?v=1705409450",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV4.png?v=1705409450",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV5.png?v=1705409450",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV6.png?v=1705409450",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2PA-A_mattegold_MR3L2_SW_COLOR.png?v=1705409450"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/MR3L2.png?v=1705409450",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beatsx-mr3l2pa-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554866143343,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 0.922,
+          "height": 2538,
+          "width": 2339,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2.png?v=1705409450"
+        },
+        "aspect_ratio": 0.922,
+        "height": 2538,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2.png?v=1705409450",
+        "width": 2339
+      },
+      {
+        "alt": null,
+        "id": 25554866176111,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 0.385,
+          "height": 2000,
+          "width": 769,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV1.png?v=1705409450"
+        },
+        "aspect_ratio": 0.385,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV1.png?v=1705409450",
+        "width": 769
+      },
+      {
+        "alt": null,
+        "id": 25554866241647,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 0.38,
+          "height": 4295,
+          "width": 1630,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV2.png?v=1705409450"
+        },
+        "aspect_ratio": 0.38,
+        "height": 4295,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV2.png?v=1705409450",
+        "width": 1630
+      },
+      {
+        "alt": null,
+        "id": 25554866274415,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 0.464,
+          "height": 3067,
+          "width": 1422,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV3.png?v=1705409450"
+        },
+        "aspect_ratio": 0.464,
+        "height": 3067,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV3.png?v=1705409450",
+        "width": 1422
+      },
+      {
+        "alt": null,
+        "id": 25554866307183,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 0.526,
+          "height": 3332,
+          "width": 1751,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV4.png?v=1705409450"
+        },
+        "aspect_ratio": 0.526,
+        "height": 3332,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV4.png?v=1705409450",
+        "width": 1751
+      },
+      {
+        "alt": null,
+        "id": 25554866339951,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.556,
+          "height": 1727,
+          "width": 2688,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV5.png?v=1705409450"
+        },
+        "aspect_ratio": 1.556,
+        "height": 1727,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV5.png?v=1705409450",
+        "width": 2688
+      },
+      {
+        "alt": null,
+        "id": 25554866372719,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 0.287,
+          "height": 2884,
+          "width": 827,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV6.png?v=1705409450"
+        },
+        "aspect_ratio": 0.287,
+        "height": 2884,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2_AV6.png?v=1705409450",
+        "width": 827
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25554866077807,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2PA-A_mattegold_MR3L2_SW_COLOR.png?v=1705409450"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MR3L2PA-A_mattegold_MR3L2_SW_COLOR.png?v=1705409450",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:03:09.989Z"
+}

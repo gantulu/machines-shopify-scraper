@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511113269359,
+  "title": "Apple Watch Series 12 GPS + Cellular 46mm Radiant Gold Titanium Case with Radiant Gold Milanese Loop - S/M",
+  "handle": "apple-watch-series-12-milanese-loop-mjgu4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgu4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mjgu4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW122026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T04:38:47+08:00",
+  "created_at": "2026-09-10T03:53:39+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 349900,
+  "price_min": 349900,
+  "price_max": 349900,
+  "price_varies": false,
+  "compare_at_price": 379900,
+  "compare_at_price_min": 379900,
+  "compare_at_price_max": 379900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260415168623,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJGU4X/A",
+      "price": 349900,
+      "compare_at_price": 379900,
+      "available": true,
+      "barcode": "195951235424",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469911_m_jpeg_1_ad2e5f60-b6d7-41dd-9ab0-fd11b7d8e602.jpg?v=1788983622",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469912_m_jpeg_1_22497927-ce44-4142-8d89-a3ce23767d3a.jpg?v=1788983622",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469913_m_jpeg_1_d9da6eb2-a1cf-4408-8ba5-4b1926546829.jpg?v=1788983622",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469914_m_jpeg_1_abc31e20-2a43-480d-a33c-58e7e21b35f9.jpg?v=1788983622",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469915_m_jpeg_1_77db4468-2bbe-42f7-a263-20118cb4fabb.jpg?v=1788983622",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469916_m_jpeg_1_8f74e7b4-8e2c-4f72-97e1-b4bcca7b2728.jpg?v=1788983622",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469917_m_jpeg_1_abda39cb-fd20-47e9-ae48-eb6cdd65e64b.jpg?v=1788983622",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469918_m_jpeg_1_9cd6cef4-b00a-4206-8a19-15c735d635cf.jpg?v=1788983622"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469911_m_jpeg_1_ad2e5f60-b6d7-41dd-9ab0-fd11b7d8e602.jpg?v=1788983622",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511113269359,
+    "title": "Apple Watch Series 12 GPS + Cellular 46mm Radiant Gold Titanium Case with Radiant Gold Milanese Loop - S/M",
+    "handle": "apple-watch-series-12-milanese-loop-mjgu4x-a",
+    "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T04:38:47+08:00",
+    "created_at": "2026-09-10T03:53:39+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW122026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 349900,
+    "price_min": 349900,
+    "price_max": 349900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 379900,
+    "compare_at_price_min": 379900,
+    "compare_at_price_max": 379900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260415168623,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJGU4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 12 GPS + Cellular 46mm Radiant Gold Titanium Case with Radiant Gold Milanese Loop - S/M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 349900,
+        "weight": 0,
+        "compare_at_price": 379900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951235424",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469911_m_jpeg_1_ad2e5f60-b6d7-41dd-9ab0-fd11b7d8e602.jpg?v=1788983622",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469912_m_jpeg_1_22497927-ce44-4142-8d89-a3ce23767d3a.jpg?v=1788983622",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469913_m_jpeg_1_d9da6eb2-a1cf-4408-8ba5-4b1926546829.jpg?v=1788983622",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469914_m_jpeg_1_abc31e20-2a43-480d-a33c-58e7e21b35f9.jpg?v=1788983622",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469915_m_jpeg_1_77db4468-2bbe-42f7-a263-20118cb4fabb.jpg?v=1788983622",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469916_m_jpeg_1_8f74e7b4-8e2c-4f72-97e1-b4bcca7b2728.jpg?v=1788983622",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469917_m_jpeg_1_abda39cb-fd20-47e9-ae48-eb6cdd65e64b.jpg?v=1788983622",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469918_m_jpeg_1_9cd6cef4-b00a-4206-8a19-15c735d635cf.jpg?v=1788983622"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469911_m_jpeg_1_ad2e5f60-b6d7-41dd-9ab0-fd11b7d8e602.jpg?v=1788983622",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-12-milanese-loop-mjgu4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_plus_Cellular_Radiant_Gold_Titanium_Milanese_Loop_Radiant_Gold_PDP_Image_Position_1__en-MY",
+        "id": 55506279432303,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469911_m_jpeg_1_ad2e5f60-b6d7-41dd-9ab0-fd11b7d8e602.jpg?v=1788983622"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469911_m_jpeg_1_ad2e5f60-b6d7-41dd-9ab0-fd11b7d8e602.jpg?v=1788983622",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_plus_Cellular_Radiant_Gold_Titanium_Milanese_Loop_Radiant_Gold_PDP_Image_Position_2__en-MY",
+        "id": 55506279465071,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469912_m_jpeg_1_22497927-ce44-4142-8d89-a3ce23767d3a.jpg?v=1788983622"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469912_m_jpeg_1_22497927-ce44-4142-8d89-a3ce23767d3a.jpg?v=1788983622",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_plus_Cellular_Radiant_Gold_Titanium_Milanese_Loop_Radiant_Gold_PDP_Image_Position_3__en-MY",
+        "id": 55506279497839,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469913_m_jpeg_1_d9da6eb2-a1cf-4408-8ba5-4b1926546829.jpg?v=1788983622"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469913_m_jpeg_1_d9da6eb2-a1cf-4408-8ba5-4b1926546829.jpg?v=1788983622",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_plus_Cellular_Radiant_Gold_Titanium_Milanese_Loop_Radiant_Gold_PDP_Image_Position_4__en-MY",
+        "id": 55506279530607,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469914_m_jpeg_1_abc31e20-2a43-480d-a33c-58e7e21b35f9.jpg?v=1788983622"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469914_m_jpeg_1_abc31e20-2a43-480d-a33c-58e7e21b35f9.jpg?v=1788983622",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_plus_Cellular_Radiant_Gold_Titanium_Milanese_Loop_Radiant_Gold_PDP_Image_Position_5__en-MY",
+        "id": 55506279563375,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469915_m_jpeg_1_77db4468-2bbe-42f7-a263-20118cb4fabb.jpg?v=1788983622"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469915_m_jpeg_1_77db4468-2bbe-42f7-a263-20118cb4fabb.jpg?v=1788983622",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_plus_Cellular_Radiant_Gold_Titanium_Milanese_Loop_Radiant_Gold_PDP_Image_Position_6__en-MY",
+        "id": 55506279596143,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469916_m_jpeg_1_8f74e7b4-8e2c-4f72-97e1-b4bcca7b2728.jpg?v=1788983622"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469916_m_jpeg_1_8f74e7b4-8e2c-4f72-97e1-b4bcca7b2728.jpg?v=1788983622",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_plus_Cellular_Radiant_Gold_Titanium_Milanese_Loop_Radiant_Gold_PDP_Image_Position_7__en-MY",
+        "id": 55506279628911,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469917_m_jpeg_1_abda39cb-fd20-47e9-ae48-eb6cdd65e64b.jpg?v=1788983622"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469917_m_jpeg_1_abda39cb-fd20-47e9-ae48-eb6cdd65e64b.jpg?v=1788983622",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_46mm_GPS_plus_Cellular_Radiant_Gold_Titanium_Milanese_Loop_Radiant_Gold_PDP_Image_Position_8__en-MY",
+        "id": 55506279661679,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469918_m_jpeg_1_9cd6cef4-b00a-4206-8a19-15c735d635cf.jpg?v=1788983622"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469918_m_jpeg_1_9cd6cef4-b00a-4206-8a19-15c735d635cf.jpg?v=1788983622",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:34:39.203Z"
+}

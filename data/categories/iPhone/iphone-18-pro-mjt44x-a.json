@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511114678383,
+  "title": "iPhone 18 Pro 2TB Silver",
+  "handle": "iphone-18-pro-mjt44x-a",
+  "url": "https://www.machines.com.my/products/iphone-18-pro-mjt44x-a",
+  "api_url": "https://www.machines.com.my/products/iphone-18-pro-mjt44x-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "iP18P",
+    "iPhone-18-Pro",
+    "npisdd",
+    "Product Exclusion"
+  ],
+  "description": "iPhone 18 Pro. 6.3-inch ProMotion display, 48MP Fusion Main camera with variable aperture, big leap in battery life and A20 Pro chip.",
+  "published_at": "2026-09-10T04:24:09+08:00",
+  "created_at": "2026-09-10T03:54:59+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 1149900,
+  "price_min": 1149900,
+  "price_max": 1149900,
+  "price_varies": false,
+  "compare_at_price": 1149900,
+  "compare_at_price_min": 1149900,
+  "compare_at_price_max": 1149900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260418019439,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJT44X/A",
+      "price": 1149900,
+      "compare_at_price": 1149900,
+      "available": false,
+      "barcode": "195951417394",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444039_m_jpeg_1_b7b549a7-e250-4b7e-be16-dd0662b33b3c.jpg?v=1788983701",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444040_m_jpeg_1_412d5d91-bf4f-4277-93ae-e05bf8e0ba81.jpg?v=1788983701",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444041_m_jpeg_1_91501d72-b48f-4d7a-966d-aa20498aa57b.jpg?v=1788983702",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444042_m_jpeg_1_1ad123b5-49fe-4355-af9a-82dc579f8c59.jpg?v=1788983701",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444043_m_jpeg_1_1ba861c6-af2a-4bd6-bdac-1a57da2b08eb.jpg?v=1788983701",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444044_m_jpeg_1_34f917a6-0e37-401a-9abd-411de0062691.jpg?v=1788983702",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444045_m_jpeg_1_51a729db-5d92-4835-9bdb-1dd18bfab245.jpg?v=1788983702",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444046_m_jpeg_1_354a9a98-2073-4882-b7e6-1e699e2770c5.jpg?v=1788983701",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444047_m_jpeg_1_d8e34b26-57e1-42a2-a697-17cde16eb4bf.jpg?v=1788983703",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444048_m_jpeg_1_0fd4ff00-5947-4000-9b1c-d345db620e34.jpg?v=1788983701",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444049_m_jpeg_1_42210043-79ad-4142-9cca-aeaa509c64d0.jpg?v=1788983701"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444039_m_jpeg_1_b7b549a7-e250-4b7e-be16-dd0662b33b3c.jpg?v=1788983701",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511114678383,
+    "title": "iPhone 18 Pro 2TB Silver",
+    "handle": "iphone-18-pro-mjt44x-a",
+    "description": "iPhone 18 Pro. 6.3-inch ProMotion display, 48MP Fusion Main camera with variable aperture, big leap in battery life and A20 Pro chip.",
+    "published_at": "2026-09-10T04:24:09+08:00",
+    "created_at": "2026-09-10T03:54:59+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "iP18P",
+      "iPhone-18-Pro",
+      "npisdd",
+      "Product Exclusion"
+    ],
+    "price": 1149900,
+    "price_min": 1149900,
+    "price_max": 1149900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 1149900,
+    "compare_at_price_min": 1149900,
+    "compare_at_price_max": 1149900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260418019439,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJT44X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 18 Pro 2TB Silver",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1149900,
+        "weight": 0,
+        "compare_at_price": 1149900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951417394",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444039_m_jpeg_1_b7b549a7-e250-4b7e-be16-dd0662b33b3c.jpg?v=1788983701",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444040_m_jpeg_1_412d5d91-bf4f-4277-93ae-e05bf8e0ba81.jpg?v=1788983701",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444041_m_jpeg_1_91501d72-b48f-4d7a-966d-aa20498aa57b.jpg?v=1788983702",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444042_m_jpeg_1_1ad123b5-49fe-4355-af9a-82dc579f8c59.jpg?v=1788983701",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444043_m_jpeg_1_1ba861c6-af2a-4bd6-bdac-1a57da2b08eb.jpg?v=1788983701",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444044_m_jpeg_1_34f917a6-0e37-401a-9abd-411de0062691.jpg?v=1788983702",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444045_m_jpeg_1_51a729db-5d92-4835-9bdb-1dd18bfab245.jpg?v=1788983702",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444046_m_jpeg_1_354a9a98-2073-4882-b7e6-1e699e2770c5.jpg?v=1788983701",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444047_m_jpeg_1_d8e34b26-57e1-42a2-a697-17cde16eb4bf.jpg?v=1788983703",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444048_m_jpeg_1_0fd4ff00-5947-4000-9b1c-d345db620e34.jpg?v=1788983701",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444049_m_jpeg_1_42210043-79ad-4142-9cca-aeaa509c64d0.jpg?v=1788983701"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444039_m_jpeg_1_b7b549a7-e250-4b7e-be16-dd0662b33b3c.jpg?v=1788983701",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-18-pro-mjt44x-a",
+    "media": [
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_1__en-MY",
+        "id": 55506289164399,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444039_m_jpeg_1_b7b549a7-e250-4b7e-be16-dd0662b33b3c.jpg?v=1788983701"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444039_m_jpeg_1_b7b549a7-e250-4b7e-be16-dd0662b33b3c.jpg?v=1788983701",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_1b__en-MY",
+        "id": 55506289197167,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444040_m_jpeg_1_412d5d91-bf4f-4277-93ae-e05bf8e0ba81.jpg?v=1788983701"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444040_m_jpeg_1_412d5d91-bf4f-4277-93ae-e05bf8e0ba81.jpg?v=1788983701",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_2__en-MY",
+        "id": 55506289229935,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444041_m_jpeg_1_91501d72-b48f-4d7a-966d-aa20498aa57b.jpg?v=1788983702"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444041_m_jpeg_1_91501d72-b48f-4d7a-966d-aa20498aa57b.jpg?v=1788983702",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_3__en-MY",
+        "id": 55506289262703,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444042_m_jpeg_1_1ad123b5-49fe-4355-af9a-82dc579f8c59.jpg?v=1788983701"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444042_m_jpeg_1_1ad123b5-49fe-4355-af9a-82dc579f8c59.jpg?v=1788983701",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_4__en-MY",
+        "id": 55506289295471,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444043_m_jpeg_1_1ba861c6-af2a-4bd6-bdac-1a57da2b08eb.jpg?v=1788983701"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444043_m_jpeg_1_1ba861c6-af2a-4bd6-bdac-1a57da2b08eb.jpg?v=1788983701",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_5__en-MY",
+        "id": 55506289328239,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444044_m_jpeg_1_34f917a6-0e37-401a-9abd-411de0062691.jpg?v=1788983702"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444044_m_jpeg_1_34f917a6-0e37-401a-9abd-411de0062691.jpg?v=1788983702",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_6__en-MY",
+        "id": 55506289361007,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444045_m_jpeg_1_51a729db-5d92-4835-9bdb-1dd18bfab245.jpg?v=1788983702"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444045_m_jpeg_1_51a729db-5d92-4835-9bdb-1dd18bfab245.jpg?v=1788983702",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_7__en-MY",
+        "id": 55506289393775,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444046_m_jpeg_1_354a9a98-2073-4882-b7e6-1e699e2770c5.jpg?v=1788983701"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444046_m_jpeg_1_354a9a98-2073-4882-b7e6-1e699e2770c5.jpg?v=1788983701",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_8__en-MY",
+        "id": 55506289426543,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444047_m_jpeg_1_d8e34b26-57e1-42a2-a697-17cde16eb4bf.jpg?v=1788983703"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444047_m_jpeg_1_d8e34b26-57e1-42a2-a697-17cde16eb4bf.jpg?v=1788983703",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_9__en-MY",
+        "id": 55506289459311,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444048_m_jpeg_1_0fd4ff00-5947-4000-9b1c-d345db620e34.jpg?v=1788983701"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444048_m_jpeg_1_0fd4ff00-5947-4000-9b1c-d345db620e34.jpg?v=1788983701",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_18_Pro_Silver_PDP_Image_Position_10__en-MY",
+        "id": 55506289492079,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444049_m_jpeg_1_42210043-79ad-4142-9cca-aeaa509c64d0.jpg?v=1788983701"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444049_m_jpeg_1_42210043-79ad-4142-9cca-aeaa509c64d0.jpg?v=1788983701",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 55543201136751,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/708e1c970961406aa27ac61c7febeaaa.thumbnail.0000000000.jpg?v=1789272727"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 45000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.SD-480p-1.5Mbps-94251482.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.HD-1080p-7.2Mbps-94251482.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.HD-720p-4.5Mbps-94251482.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/708e1c970961406aa27ac61c7febeaaa/708e1c970961406aa27ac61c7febeaaa.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:35:02.373Z"
+}

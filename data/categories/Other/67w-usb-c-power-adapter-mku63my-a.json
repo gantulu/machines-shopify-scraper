@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196475981935,
+  "title": "67W USB-C Power Adapter",
+  "handle": "67w-usb-c-power-adapter-mku63my-a",
+  "url": "https://www.machines.com.my/products/67w-usb-c-power-adapter-mku63my-a",
+  "api_url": "https://www.machines.com.my/products/67w-usb-c-power-adapter-mku63my-a.js",
+  "vendor": "Apple",
+  "product_type": "Power Adapter",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>The 67W USB-C Power Adapter offers fast, efficient charging at home, in the office or on the go. It’s compatible with numerous USB-C devices and charging cables. Apple recommends pairing this power adapter with your 13-inch MacBook Pro (2016 and later) or your 14-inch MacBook Pro with Apple M1 Pro chip.</p>",
+  "published_at": "2024-01-23T00:17:36+08:00",
+  "created_at": "2023-12-08T00:46:21+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 23900,
+  "price_min": 23900,
+  "price_max": 23900,
+  "price_varies": false,
+  "compare_at_price": 23900,
+  "compare_at_price_min": 23900,
+  "compare_at_price_max": 23900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270511763567,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKU63MY/A",
+      "price": 23900,
+      "compare_at_price": 23900,
+      "available": false,
+      "barcode": "194252646274",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MKU63_GEO_MY.png?v=1707219791",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MKU63_AV1_GEO_MY_a7b1f809-bbcb-4278-9eeb-15fcc4dd1fcf.png?v=1707219793",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MKU63_AV2_GEO_MY_502a8a54-97c2-4582-bb45-4cb92c2cd175.png?v=1707219795"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MKU63_GEO_MY.png?v=1707219791",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196475981935,
+    "title": "67W USB-C Power Adapter",
+    "handle": "67w-usb-c-power-adapter-mku63my-a",
+    "description": "<p>The 67W USB-C Power Adapter offers fast, efficient charging at home, in the office or on the go. It’s compatible with numerous USB-C devices and charging cables. Apple recommends pairing this power adapter with your 13-inch MacBook Pro (2016 and later) or your 14-inch MacBook Pro with Apple M1 Pro chip.</p>",
+    "published_at": "2024-01-23T00:17:36+08:00",
+    "created_at": "2023-12-08T00:46:21+08:00",
+    "vendor": "Apple",
+    "type": "Power Adapter",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 23900,
+    "price_min": 23900,
+    "price_max": 23900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 23900,
+    "compare_at_price_min": 23900,
+    "compare_at_price_max": 23900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270511763567,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKU63MY/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "67W USB-C Power Adapter",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 23900,
+        "weight": 0,
+        "compare_at_price": 23900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194252646274",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MKU63_GEO_MY.png?v=1707219791",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MKU63_AV1_GEO_MY_a7b1f809-bbcb-4278-9eeb-15fcc4dd1fcf.png?v=1707219793",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MKU63_AV2_GEO_MY_502a8a54-97c2-4582-bb45-4cb92c2cd175.png?v=1707219795"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MKU63_GEO_MY.png?v=1707219791",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/67w-usb-c-power-adapter-mku63my-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25652380991599,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 0.974,
+          "height": 2900,
+          "width": 2825,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MKU63_GEO_MY.png?v=1707219791"
+        },
+        "aspect_ratio": 0.974,
+        "height": 2900,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MKU63_GEO_MY.png?v=1707219791",
+        "width": 2825
+      },
+      {
+        "alt": null,
+        "id": 25652381024367,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 0.974,
+          "height": 2000,
+          "width": 1948,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MKU63_AV1_GEO_MY_a7b1f809-bbcb-4278-9eeb-15fcc4dd1fcf.png?v=1707219793"
+        },
+        "aspect_ratio": 0.974,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MKU63_AV1_GEO_MY_a7b1f809-bbcb-4278-9eeb-15fcc4dd1fcf.png?v=1707219793",
+        "width": 1948
+      },
+      {
+        "alt": null,
+        "id": 25652381253743,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 0.974,
+          "height": 2000,
+          "width": 1948,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MKU63_AV2_GEO_MY_502a8a54-97c2-4582-bb45-4cb92c2cd175.png?v=1707219795"
+        },
+        "aspect_ratio": 0.974,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MKU63_AV2_GEO_MY_502a8a54-97c2-4582-bb45-4cb92c2cd175.png?v=1707219795",
+        "width": 1948
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:34.216Z"
+}

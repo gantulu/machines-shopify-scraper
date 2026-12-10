@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7753294643311,
+  "title": "iPad Wi-Fi 512GB - Pink (A16)",
+  "handle": "2025-ipad-a16-md5c4zp-a",
+  "url": "https://www.machines.com.my/products/2025-ipad-a16-md5c4zp-a",
+  "api_url": "https://www.machines.com.my/products/2025-ipad-a16-md5c4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.",
+  "published_at": "2025-03-06T09:51:17+08:00",
+  "created_at": "2025-03-06T07:07:00+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 334900,
+  "price_min": 334900,
+  "price_max": 334900,
+  "price_varies": false,
+  "compare_at_price": 334900,
+  "compare_at_price_min": 334900,
+  "compare_at_price_max": 334900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42866537660527,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MD5C4ZP/A",
+      "price": 334900,
+      "compare_at_price": 334900,
+      "available": true,
+      "barcode": "195950088878",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744984_2cc5c029-f875-450f-a5d0-eee53a9616a9.jpg?v=1741310891",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744985_214bc781-04da-4ff1-8a06-fe47938581e8.jpg?v=1741310891",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744986_b157a25e-e720-4312-a869-cc64aff03c88.jpg?v=1741310891",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744987_94aa0cab-2aa4-4233-93ab-96f7d83934e0.jpg?v=1741310891",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744988_7af903b6-e6ef-4ea8-b823-c316d25845e3.jpg?v=1741310891",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744989_c8f3f36a-130f-4bac-9216-7a5860a75a2b.jpg?v=1741310891",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744990_4510e66f-88c2-4e0c-8e46-1e94cc2da491.jpg?v=1741310891",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_A16_WiFi_Pink_PDP_Image_Position_8__SGMY-EN.jpg?v=1741566184"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744984_2cc5c029-f875-450f-a5d0-eee53a9616a9.jpg?v=1741310891",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7753294643311,
+    "title": "iPad Wi-Fi 512GB - Pink (A16)",
+    "handle": "2025-ipad-a16-md5c4zp-a",
+    "description": "The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.",
+    "published_at": "2025-03-06T09:51:17+08:00",
+    "created_at": "2025-03-06T07:07:00+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 334900,
+    "price_min": 334900,
+    "price_max": 334900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 334900,
+    "compare_at_price_min": 334900,
+    "compare_at_price_max": 334900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42866537660527,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MD5C4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPad Wi-Fi 512GB - Pink (A16)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 334900,
+        "weight": 0,
+        "compare_at_price": 334900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950088878",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744984_2cc5c029-f875-450f-a5d0-eee53a9616a9.jpg?v=1741310891",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744985_214bc781-04da-4ff1-8a06-fe47938581e8.jpg?v=1741310891",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744986_b157a25e-e720-4312-a869-cc64aff03c88.jpg?v=1741310891",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744987_94aa0cab-2aa4-4233-93ab-96f7d83934e0.jpg?v=1741310891",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744988_7af903b6-e6ef-4ea8-b823-c316d25845e3.jpg?v=1741310891",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744989_c8f3f36a-130f-4bac-9216-7a5860a75a2b.jpg?v=1741310891",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744990_4510e66f-88c2-4e0c-8e46-1e94cc2da491.jpg?v=1741310891",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_A16_WiFi_Pink_PDP_Image_Position_8__SGMY-EN.jpg?v=1741566184"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744984_2cc5c029-f875-450f-a5d0-eee53a9616a9.jpg?v=1741310891",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-ipad-a16-md5c4zp-a",
+    "media": [
+      {
+        "alt": "iPad_A16_WiFi_Pink_PDP_Image_Position_1__GBEN",
+        "id": 28547113549935,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744984_2cc5c029-f875-450f-a5d0-eee53a9616a9.jpg?v=1741310891"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744984_2cc5c029-f875-450f-a5d0-eee53a9616a9.jpg?v=1741310891",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_WiFi_Pink_PDP_Image_Position_2__GBEN",
+        "id": 28547113582703,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744985_214bc781-04da-4ff1-8a06-fe47938581e8.jpg?v=1741310891"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744985_214bc781-04da-4ff1-8a06-fe47938581e8.jpg?v=1741310891",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_WiFi_Pink_PDP_Image_Position_3__GBEN",
+        "id": 28547113615471,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744986_b157a25e-e720-4312-a869-cc64aff03c88.jpg?v=1741310891"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744986_b157a25e-e720-4312-a869-cc64aff03c88.jpg?v=1741310891",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_WiFi_Pink_PDP_Image_Position_4__GBEN",
+        "id": 28547113648239,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744987_94aa0cab-2aa4-4233-93ab-96f7d83934e0.jpg?v=1741310891"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744987_94aa0cab-2aa4-4233-93ab-96f7d83934e0.jpg?v=1741310891",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_WiFi_Pink_PDP_Image_Position_5__GBEN",
+        "id": 28547113681007,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744988_7af903b6-e6ef-4ea8-b823-c316d25845e3.jpg?v=1741310891"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744988_7af903b6-e6ef-4ea8-b823-c316d25845e3.jpg?v=1741310891",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_WiFi_Pink_PDP_Image_Position_6__GBEN",
+        "id": 28547113713775,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744989_c8f3f36a-130f-4bac-9216-7a5860a75a2b.jpg?v=1741310891"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744989_c8f3f36a-130f-4bac-9216-7a5860a75a2b.jpg?v=1741310891",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_WiFi_Pink_PDP_Image_Position_7__GBEN",
+        "id": 28547113746543,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744990_4510e66f-88c2-4e0c-8e46-1e94cc2da491.jpg?v=1741310891"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744990_4510e66f-88c2-4e0c-8e46-1e94cc2da491.jpg?v=1741310891",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 28562376753263,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_A16_WiFi_Pink_PDP_Image_Position_8__SGMY-EN.jpg?v=1741566184"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_A16_WiFi_Pink_PDP_Image_Position_8__SGMY-EN.jpg?v=1741566184",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:50.495Z"
+}

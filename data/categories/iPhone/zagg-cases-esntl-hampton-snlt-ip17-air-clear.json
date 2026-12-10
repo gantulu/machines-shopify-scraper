@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7874293465199,
+  "title": "ZAGG-Cases-Essential Hampton Snap Lite iPhone Air - Clear",
+  "handle": "zagg-cases-esntl-hampton-snlt-ip17-air-clear",
+  "url": "https://www.machines.com.my/products/zagg-cases-esntl-hampton-snlt-ip17-air-clear",
+  "api_url": "https://www.machines.com.my/products/zagg-cases-esntl-hampton-snlt-ip17-air-clear.js",
+  "vendor": "ZAGG",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2025-09-19T09:42:20+08:00",
+  "created_at": "2025-09-08T17:11:04+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43589435555951,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "840390364234",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-1.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-9.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-8.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-7.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-10.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-5.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-6.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-3.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-4.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-11.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-12.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-13.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-3.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-1.png?v=1758502752",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-2.png?v=1758502752"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-1.png?v=1758502752",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7874293465199,
+    "title": "ZAGG-Cases-Essential Hampton Snap Lite iPhone Air - Clear",
+    "handle": "zagg-cases-esntl-hampton-snlt-ip17-air-clear",
+    "description": "",
+    "published_at": "2025-09-19T09:42:20+08:00",
+    "created_at": "2025-09-08T17:11:04+08:00",
+    "vendor": "ZAGG",
+    "type": "Cases",
+    "tags": [
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43589435555951,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "840390364234",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "ZAGG-Cases-Essential Hampton Snap Lite iPhone Air - Clear",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-1.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-9.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-8.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-7.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-10.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-5.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-6.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-3.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-4.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-11.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-12.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-13.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-3.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-1.png?v=1758502752",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-2.png?v=1758502752"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-1.png?v=1758502752",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/zagg-cases-esntl-hampton-snlt-ip17-air-clear",
+    "media": [
+      {
+        "alt": null,
+        "id": 30577644470383,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-1.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-1.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644535919,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-9.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-9.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644568687,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-8.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-8.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644634223,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-7.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-7.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577645355119,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-10.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-10.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644142703,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-5.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-5.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644208239,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-6.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-6.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644241007,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-3.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-3.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644175471,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-4.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-4.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644666991,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-11.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-11.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644503151,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-12.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-702319504-702320438-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-12.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577644601455,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-13.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-pdt-13.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577645617263,
+        "position": 13,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-3.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-3.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577645650031,
+        "position": 14,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-1.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-1.png?v=1758502752",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30577645420655,
+        "position": 15,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-2.png?v=1758502752"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319488-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Capitol-Clear-APAC-PKG-2.png?v=1758502752",
+        "width": 3000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:13:17.548Z"
+}

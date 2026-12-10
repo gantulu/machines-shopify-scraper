@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511113465967,
+  "title": "49mm Translucent Grey Ocean Band - Natural Titanium Finish",
+  "handle": "2026-apple-watch-ocean-band-mk7k4fe-a",
+  "url": "https://www.machines.com.my/products/2026-apple-watch-ocean-band-mk7k4fe-a",
+  "api_url": "https://www.machines.com.my/products/2026-apple-watch-ocean-band-mk7k4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "Apple Watch accessories 2026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "The Ocean Band is moulded in a high-performance elastomer with a tubular geometry allowing it to stretch for a perfect fit, even over a wetsuit. The corrosion-resistant titanium buckle and adjustable loop secure the strap during high-speed water sports. For extra length, an extension strap is sold separately — perfect if you need extra length to wear the strap over your wetsuit.",
+  "published_at": "2026-09-10T06:19:31+08:00",
+  "created_at": "2026-09-10T03:53:59+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260415627375,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MK7K4FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": false,
+      "barcode": "195951352503",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093749_m_jpeg_1.jpg?v=1788983641",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093747_m_jpeg_1_9658b2ad-df8b-4f1b-b92b-abd451a0828b.jpg?v=1788983642",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093748_m_jpeg_1_263e4a11-5f33-465e-8d3f-1488cfab3554.jpg?v=1788983641"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093749_m_jpeg_1.jpg?v=1788983641",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511113465967,
+    "title": "49mm Translucent Grey Ocean Band - Natural Titanium Finish",
+    "handle": "2026-apple-watch-ocean-band-mk7k4fe-a",
+    "description": "The Ocean Band is moulded in a high-performance elastomer with a tubular geometry allowing it to stretch for a perfect fit, even over a wetsuit. The corrosion-resistant titanium buckle and adjustable loop secure the strap during high-speed water sports. For extra length, an extension strap is sold separately — perfect if you need extra length to wear the strap over your wetsuit.",
+    "published_at": "2026-09-10T06:19:31+08:00",
+    "created_at": "2026-09-10T03:53:59+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "Apple Watch accessories 2026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260415627375,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MK7K4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "49mm Translucent Grey Ocean Band - Natural Titanium Finish",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951352503",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093749_m_jpeg_1.jpg?v=1788983641",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093747_m_jpeg_1_9658b2ad-df8b-4f1b-b92b-abd451a0828b.jpg?v=1788983642",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093748_m_jpeg_1_263e4a11-5f33-465e-8d3f-1488cfab3554.jpg?v=1788983641"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093749_m_jpeg_1.jpg?v=1788983641",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2026-apple-watch-ocean-band-mk7k4fe-a",
+    "media": [
+      {
+        "alt": "49mm-translucent-gray-ocean-band-natural-titanium-finish_MK7K4",
+        "id": 55506281398383,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093749_m_jpeg_1.jpg?v=1788983641"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093749_m_jpeg_1.jpg?v=1788983641",
+        "width": 4000
+      },
+      {
+        "alt": "49mm-translucent-gray-ocean-band-natural-titanium-finish_MK7K4_AV1",
+        "id": 55506281431151,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093747_m_jpeg_1_9658b2ad-df8b-4f1b-b92b-abd451a0828b.jpg?v=1788983642"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093747_m_jpeg_1_9658b2ad-df8b-4f1b-b92b-abd451a0828b.jpg?v=1788983642",
+        "width": 4000
+      },
+      {
+        "alt": "49mm-translucent-gray-ocean-band-natural-titanium-finish_MK7K4_AV2",
+        "id": 55506281463919,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093748_m_jpeg_1_263e4a11-5f33-465e-8d3f-1488cfab3554.jpg?v=1788983641"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21093748_m_jpeg_1_263e4a11-5f33-465e-8d3f-1488cfab3554.jpg?v=1788983641",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:34:43.043Z"
+}

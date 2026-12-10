@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876388946031,
+  "title": "Apple Watch Series 11 GPS 42mm Rose Gold Aluminium Case with Light Blush Sport Band - S/M",
+  "handle": "apple-watch-series-11-sport-band-meu04x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu04x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-meu04x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 11 brings you invaluable health insights including high or low heart rate notifications and sleep score. Boost your fitness with advanced metrics for all your workouts. Get up to 24 hours of battery life.",
+  "published_at": "2025-09-11T00:51:32+08:00",
+  "created_at": "2025-09-10T10:15:41+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 124900,
+  "price_min": 124900,
+  "price_max": 124900,
+  "price_varies": false,
+  "compare_at_price": 154900,
+  "compare_at_price_min": 154900,
+  "compare_at_price_max": 154900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594676338799,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MEU04X/A",
+      "price": 124900,
+      "compare_at_price": 154900,
+      "available": true,
+      "barcode": "195950617818",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079827_m_jpeg_1.jpg?v=1757470544",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079828_m_jpeg_1.jpg?v=1757470544",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_42mm_LTE_Gold_Titanium_Sport_Band_Light_Blush_PDP_Image_Position_3__MY-EN_a0ed57e8-515f-4eef-890c-aa846c072037.jpg?v=1758091776",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079830_m_jpeg_1.jpg?v=1758091710",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079831_m_jpeg_1.jpg?v=1758091710",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079832_m_jpeg_1.jpg?v=1758091710",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079833_m_jpeg_1.jpg?v=1758091710",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079834_m_jpeg_1.jpg?v=1758091710"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079827_m_jpeg_1.jpg?v=1757470544",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876388946031,
+    "title": "Apple Watch Series 11 GPS 42mm Rose Gold Aluminium Case with Light Blush Sport Band - S/M",
+    "handle": "apple-watch-series-11-sport-band-meu04x-a",
+    "description": "Apple Watch Series 11 brings you invaluable health insights including high or low heart rate notifications and sleep score. Boost your fitness with advanced metrics for all your workouts. Get up to 24 hours of battery life.",
+    "published_at": "2025-09-11T00:51:32+08:00",
+    "created_at": "2025-09-10T10:15:41+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 124900,
+    "price_min": 124900,
+    "price_max": 124900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 154900,
+    "compare_at_price_min": 154900,
+    "compare_at_price_max": 154900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594676338799,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MEU04X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 11 GPS 42mm Rose Gold Aluminium Case with Light Blush Sport Band - S/M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 124900,
+        "weight": 0,
+        "compare_at_price": 154900,
+        "inventory_quantity": 28,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950617818",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079827_m_jpeg_1.jpg?v=1757470544",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079828_m_jpeg_1.jpg?v=1757470544",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_42mm_LTE_Gold_Titanium_Sport_Band_Light_Blush_PDP_Image_Position_3__MY-EN_a0ed57e8-515f-4eef-890c-aa846c072037.jpg?v=1758091776",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079830_m_jpeg_1.jpg?v=1758091710",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079831_m_jpeg_1.jpg?v=1758091710",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079832_m_jpeg_1.jpg?v=1758091710",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079833_m_jpeg_1.jpg?v=1758091710",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079834_m_jpeg_1.jpg?v=1758091710"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079827_m_jpeg_1.jpg?v=1757470544",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-11-sport-band-meu04x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Series_11_42mm_GPS_Rose_Gold_Aluminum_Sport_Band_Light_Blush_PDP_Image_Position_1__WWEN",
+        "id": 30555641479279,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079827_m_jpeg_1.jpg?v=1757470544"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079827_m_jpeg_1.jpg?v=1757470544",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_42mm_GPS_Rose_Gold_Aluminum_Sport_Band_Light_Blush_PDP_Image_Position_2__WWEN",
+        "id": 30555641512047,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079828_m_jpeg_1.jpg?v=1757470544"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079828_m_jpeg_1.jpg?v=1757470544",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 30608751394927,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_42mm_LTE_Gold_Titanium_Sport_Band_Light_Blush_PDP_Image_Position_3__MY-EN_a0ed57e8-515f-4eef-890c-aa846c072037.jpg?v=1758091776"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_11_42mm_LTE_Gold_Titanium_Sport_Band_Light_Blush_PDP_Image_Position_3__MY-EN_a0ed57e8-515f-4eef-890c-aa846c072037.jpg?v=1758091776",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_42mm_GPS_Rose_Gold_Aluminum_Sport_Band_Light_Blush_PDP_Image_Position_4__WWEN",
+        "id": 30555641577583,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079830_m_jpeg_1.jpg?v=1758091710"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079830_m_jpeg_1.jpg?v=1758091710",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_42mm_GPS_Rose_Gold_Aluminum_Sport_Band_Light_Blush_PDP_Image_Position_5__WWEN",
+        "id": 30555641610351,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079831_m_jpeg_1.jpg?v=1758091710"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079831_m_jpeg_1.jpg?v=1758091710",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_42mm_GPS_Rose_Gold_Aluminum_Sport_Band_Light_Blush_PDP_Image_Position_6__WWEN",
+        "id": 30555641643119,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079832_m_jpeg_1.jpg?v=1758091710"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079832_m_jpeg_1.jpg?v=1758091710",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_42mm_GPS_Rose_Gold_Aluminum_Sport_Band_Light_Blush_PDP_Image_Position_7__WWEN",
+        "id": 30555641675887,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079833_m_jpeg_1.jpg?v=1758091710"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079833_m_jpeg_1.jpg?v=1758091710",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_42mm_GPS_Rose_Gold_Aluminum_Sport_Band_Light_Blush_PDP_Image_Position_9__WWEN",
+        "id": 30555641708655,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079834_m_jpeg_1.jpg?v=1758091710"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079834_m_jpeg_1.jpg?v=1758091710",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:15:05.278Z"
+}

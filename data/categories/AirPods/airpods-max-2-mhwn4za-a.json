@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14933929394287,
+  "title": "AirPods Max 2 - Orange",
+  "handle": "airpods-max-2-mhwn4za-a",
+  "url": "https://www.machines.com.my/products/airpods-max-2-mhwn4za-a",
+  "api_url": "https://www.machines.com.my/products/airpods-max-2-mhwn4za-a.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "airpodsmax2",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-03-17T10:31:07+08:00",
+  "created_at": "2026-03-16T21:40:05+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 229900,
+  "price_min": 229900,
+  "price_max": 229900,
+  "price_varies": false,
+  "compare_at_price": 229900,
+  "compare_at_price_min": 229900,
+  "compare_at_price_max": 229900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52814474903663,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHWN4ZA/A",
+      "price": 229900,
+      "compare_at_price": 229900,
+      "available": true,
+      "barcode": "195951039510",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357202_m_jpeg_1.jpg?v=1773668407",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357203_m_jpeg_1.jpg?v=1773668407",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357204_m_jpeg_1.jpg?v=1773668407",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357205_m_jpeg_1.jpg?v=1773668407",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357206_m_jpeg_1.jpg?v=1773668407",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357207_m_jpeg_1.jpg?v=1773668407",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357208_m_jpeg_1.jpg?v=1773668407",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357209_m_jpeg_1.jpg?v=1773668407"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357202_m_jpeg_1.jpg?v=1773668407",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14933929394287,
+    "title": "AirPods Max 2 - Orange",
+    "handle": "airpods-max-2-mhwn4za-a",
+    "description": null,
+    "published_at": "2026-03-17T10:31:07+08:00",
+    "created_at": "2026-03-16T21:40:05+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "airpodsmax2",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 229900,
+    "price_min": 229900,
+    "price_max": 229900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 229900,
+    "compare_at_price_min": 229900,
+    "compare_at_price_max": 229900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52814474903663,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHWN4ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AirPods Max 2 - Orange",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 229900,
+        "weight": 0,
+        "compare_at_price": 229900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951039510",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357202_m_jpeg_1.jpg?v=1773668407",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357203_m_jpeg_1.jpg?v=1773668407",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357204_m_jpeg_1.jpg?v=1773668407",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357205_m_jpeg_1.jpg?v=1773668407",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357206_m_jpeg_1.jpg?v=1773668407",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357207_m_jpeg_1.jpg?v=1773668407",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357208_m_jpeg_1.jpg?v=1773668407",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357209_m_jpeg_1.jpg?v=1773668407"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357202_m_jpeg_1.jpg?v=1773668407",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-max-2-mhwn4za-a",
+    "media": [
+      {
+        "alt": "AirPods_Max_2_Orange_PDP_Image_Position_01__SEA-EN",
+        "id": 53080292294767,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357202_m_jpeg_1.jpg?v=1773668407"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357202_m_jpeg_1.jpg?v=1773668407",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_Orange_PDP_Image_Position_02__SEA-EN",
+        "id": 53080292327535,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357203_m_jpeg_1.jpg?v=1773668407"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357203_m_jpeg_1.jpg?v=1773668407",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_Orange_PDP_Image_Position_03__SEA-EN",
+        "id": 53080292360303,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357204_m_jpeg_1.jpg?v=1773668407"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357204_m_jpeg_1.jpg?v=1773668407",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_Orange_PDP_Image_Position_04__SEA-EN",
+        "id": 53080292393071,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357205_m_jpeg_1.jpg?v=1773668407"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357205_m_jpeg_1.jpg?v=1773668407",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_Orange_PDP_Image_Position_05__SEA-EN",
+        "id": 53080292425839,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357206_m_jpeg_1.jpg?v=1773668407"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357206_m_jpeg_1.jpg?v=1773668407",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_Orange_PDP_Image_Position_06__SEA-EN",
+        "id": 53080292458607,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357207_m_jpeg_1.jpg?v=1773668407"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357207_m_jpeg_1.jpg?v=1773668407",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_Orange_PDP_Image_Position_07__SEA-EN",
+        "id": 53080292491375,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357208_m_jpeg_1.jpg?v=1773668407"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357208_m_jpeg_1.jpg?v=1773668407",
+        "width": 4000
+      },
+      {
+        "alt": "AirPods_Max_2_Orange_PDP_Image_Position_08__SEA-EN",
+        "id": 53080292524143,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357209_m_jpeg_1.jpg?v=1773668407"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19357209_m_jpeg_1.jpg?v=1773668407",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:02.880Z"
+}

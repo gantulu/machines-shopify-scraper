@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196452847727,
+  "title": "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)",
+  "handle": "apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m-mt0h3za-a",
+  "url": "https://www.machines.com.my/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m-mt0h3za-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m-mt0h3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Cable",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>Durable, woven cable with fast-charging capabilities for selected Apple Watch models. Simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically.</p>",
+  "published_at": "2024-01-23T00:20:11+08:00",
+  "created_at": "2023-12-07T22:54:26+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 15900,
+  "price_min": 15900,
+  "price_max": 15900,
+  "price_varies": false,
+  "compare_at_price": 15900,
+  "compare_at_price_min": 15900,
+  "compare_at_price_max": 15900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270409003119,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MT0H3ZA/A",
+      "price": 15900,
+      "compare_at_price": 15900,
+      "available": true,
+      "barcode": "194253939252",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV1_3f372dbf-a954-46c0-b93c-3350daa969b7.png?v=1705435420",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV2_16cd81c1-ad1c-40a1-bfb4-05d44705e982.png?v=1705435420",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV3_b5659a8c-d979-4a50-9abf-808e470fc23b.png?v=1705435420"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV1_3f372dbf-a954-46c0-b93c-3350daa969b7.png?v=1705435420",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196452847727,
+    "title": "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)",
+    "handle": "apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m-mt0h3za-a",
+    "description": "<p>Durable, woven cable with fast-charging capabilities for selected Apple Watch models. Simply hold the connector near the back of the watch, where magnets cause it to snap into place automatically.</p>",
+    "published_at": "2024-01-23T00:20:11+08:00",
+    "created_at": "2023-12-07T22:54:26+08:00",
+    "vendor": "Apple",
+    "type": "Cable",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 15900,
+    "price_min": 15900,
+    "price_max": 15900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 15900,
+    "compare_at_price_min": 15900,
+    "compare_at_price_max": 15900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270409003119,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MT0H3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 15900,
+        "weight": 0,
+        "compare_at_price": 15900,
+        "inventory_quantity": 18,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253939252",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV1_3f372dbf-a954-46c0-b93c-3350daa969b7.png?v=1705435420",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV2_16cd81c1-ad1c-40a1-bfb4-05d44705e982.png?v=1705435420",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV3_b5659a8c-d979-4a50-9abf-808e470fc23b.png?v=1705435420"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV1_3f372dbf-a954-46c0-b93c-3350daa969b7.png?v=1705435420",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m-mt0h3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556177027183,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV1_3f372dbf-a954-46c0-b93c-3350daa969b7.png?v=1705435420"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV1_3f372dbf-a954-46c0-b93c-3350daa969b7.png?v=1705435420",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556177059951,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV2_16cd81c1-ad1c-40a1-bfb4-05d44705e982.png?v=1705435420"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV2_16cd81c1-ad1c-40a1-bfb4-05d44705e982.png?v=1705435420",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556177092719,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV3_b5659a8c-d979-4a50-9abf-808e470fc23b.png?v=1705435420"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/apple-watch-magnetic-fast-charger-to-usb-c-cable-1-m_MT0H3_AV3_b5659a8c-d979-4a50-9abf-808e470fc23b.png?v=1705435420",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:16.341Z"
+}

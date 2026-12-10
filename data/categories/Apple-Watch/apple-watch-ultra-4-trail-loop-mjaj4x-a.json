@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511117103215,
+  "title": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Sand Trail Loop - S/M",
+  "handle": "apple-watch-ultra-4-trail-loop-mjaj4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-ultra-4-trail-loop-mjaj4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-ultra-4-trail-loop-mjaj4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AWUT4",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Ultra 4 is the ultimate running and sports watch with multi-day battery life to go the distance. It delivers game-changing health and fitness tracking, enabled by the most accurate heart rate sensing in a wearable. With high-frequency HRV readings for insights on stress, recovery and your readiness to take on the day. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T05:59:54+08:00",
+  "created_at": "2026-09-10T03:57:12+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 369900,
+  "price_min": 369900,
+  "price_max": 369900,
+  "price_varies": false,
+  "compare_at_price": 369900,
+  "compare_at_price_min": 369900,
+  "compare_at_price_max": 369900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260427554927,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJAJ4X/A",
+      "price": 369900,
+      "compare_at_price": 369900,
+      "available": true,
+      "barcode": "195951215969",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457008_m_jpeg_1_e0f186b9-86dd-496e-a58e-ee4c057d8234.jpg?v=1788983835",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457009_m_jpeg_1_821127ed-c52f-4bb8-951b-3445a7efae74.jpg?v=1788983834",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457010_m_jpeg_1_c605964c-5bf0-4569-9060-d179a337a56e.jpg?v=1788983834",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457011_m_jpeg_1_ea76ca42-82bc-4a50-b0ba-b724a8003da4.jpg?v=1788983835",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457012_m_jpeg_1_fe910ed9-d353-4d95-89f5-5a95da0998d2.jpg?v=1788983834",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457013_m_jpeg_1_354f01c4-de79-49af-bd18-6126ca77a90d.jpg?v=1788983835",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457014_m_jpeg_1_ff7159d1-7cf5-4f57-9704-00a0202c4d14.jpg?v=1788983834",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457015_m_jpeg_1_1649d12a-9b93-497d-b827-2a5ffa265817.jpg?v=1788983835"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457008_m_jpeg_1_e0f186b9-86dd-496e-a58e-ee4c057d8234.jpg?v=1788983835",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511117103215,
+    "title": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Sand Trail Loop - S/M",
+    "handle": "apple-watch-ultra-4-trail-loop-mjaj4x-a",
+    "description": "Apple Watch Ultra 4 is the ultimate running and sports watch with multi-day battery life to go the distance. It delivers game-changing health and fitness tracking, enabled by the most accurate heart rate sensing in a wearable. With high-frequency HRV readings for insights on stress, recovery and your readiness to take on the day. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T05:59:54+08:00",
+    "created_at": "2026-09-10T03:57:12+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AWUT4",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 369900,
+    "price_min": 369900,
+    "price_max": 369900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 369900,
+    "compare_at_price_min": 369900,
+    "compare_at_price_max": 369900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260427554927,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJAJ4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Sand Trail Loop - S/M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 369900,
+        "weight": 0,
+        "compare_at_price": 369900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951215969",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457008_m_jpeg_1_e0f186b9-86dd-496e-a58e-ee4c057d8234.jpg?v=1788983835",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457009_m_jpeg_1_821127ed-c52f-4bb8-951b-3445a7efae74.jpg?v=1788983834",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457010_m_jpeg_1_c605964c-5bf0-4569-9060-d179a337a56e.jpg?v=1788983834",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457011_m_jpeg_1_ea76ca42-82bc-4a50-b0ba-b724a8003da4.jpg?v=1788983835",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457012_m_jpeg_1_fe910ed9-d353-4d95-89f5-5a95da0998d2.jpg?v=1788983834",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457013_m_jpeg_1_354f01c4-de79-49af-bd18-6126ca77a90d.jpg?v=1788983835",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457014_m_jpeg_1_ff7159d1-7cf5-4f57-9704-00a0202c4d14.jpg?v=1788983834",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457015_m_jpeg_1_1649d12a-9b93-497d-b827-2a5ffa265817.jpg?v=1788983835"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457008_m_jpeg_1_e0f186b9-86dd-496e-a58e-ee4c057d8234.jpg?v=1788983835",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-ultra-4-trail-loop-mjaj4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Trail_Loop_Sand_PDP_Image_Position_1__en-MY",
+        "id": 55506304925807,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457008_m_jpeg_1_e0f186b9-86dd-496e-a58e-ee4c057d8234.jpg?v=1788983835"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457008_m_jpeg_1_e0f186b9-86dd-496e-a58e-ee4c057d8234.jpg?v=1788983835",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Trail_Loop_Sand_PDP_Image_Position_2__en-MY",
+        "id": 55506304958575,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457009_m_jpeg_1_821127ed-c52f-4bb8-951b-3445a7efae74.jpg?v=1788983834"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457009_m_jpeg_1_821127ed-c52f-4bb8-951b-3445a7efae74.jpg?v=1788983834",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Trail_Loop_Sand_PDP_Image_Position_3__en-MY",
+        "id": 55506304991343,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457010_m_jpeg_1_c605964c-5bf0-4569-9060-d179a337a56e.jpg?v=1788983834"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457010_m_jpeg_1_c605964c-5bf0-4569-9060-d179a337a56e.jpg?v=1788983834",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Trail_Loop_Sand_PDP_Image_Position_4__en-MY",
+        "id": 55506305024111,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457011_m_jpeg_1_ea76ca42-82bc-4a50-b0ba-b724a8003da4.jpg?v=1788983835"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457011_m_jpeg_1_ea76ca42-82bc-4a50-b0ba-b724a8003da4.jpg?v=1788983835",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Trail_Loop_Sand_PDP_Image_Position_5__en-MY",
+        "id": 55506305056879,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457012_m_jpeg_1_fe910ed9-d353-4d95-89f5-5a95da0998d2.jpg?v=1788983834"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457012_m_jpeg_1_fe910ed9-d353-4d95-89f5-5a95da0998d2.jpg?v=1788983834",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Trail_Loop_Sand_PDP_Image_Position_6__en-MY",
+        "id": 55506305089647,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457013_m_jpeg_1_354f01c4-de79-49af-bd18-6126ca77a90d.jpg?v=1788983835"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457013_m_jpeg_1_354f01c4-de79-49af-bd18-6126ca77a90d.jpg?v=1788983835",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Trail_Loop_Sand_PDP_Image_Position_7__en-MY",
+        "id": 55506305122415,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457014_m_jpeg_1_ff7159d1-7cf5-4f57-9704-00a0202c4d14.jpg?v=1788983834"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457014_m_jpeg_1_ff7159d1-7cf5-4f57-9704-00a0202c4d14.jpg?v=1788983834",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Trail_Loop_Sand_PDP_Image_Position_8__en-MY",
+        "id": 55506305155183,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457015_m_jpeg_1_1649d12a-9b93-497d-b827-2a5ffa265817.jpg?v=1788983835"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457015_m_jpeg_1_1649d12a-9b93-497d-b827-2a5ffa265817.jpg?v=1788983835",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:35:51.197Z"
+}

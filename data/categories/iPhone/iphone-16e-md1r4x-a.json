@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7746225864815,
+  "title": "iPhone 16e 128GB White",
+  "handle": "iphone-16e-md1r4x-a",
+  "url": "https://www.machines.com.my/products/iphone-16e-md1r4x-a",
+  "api_url": "https://www.machines.com.my/products/iphone-16e-md1r4x-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPhone 16e is powered by the A18 chip. Shoot super-high-resolution photos with the 48MP Fusion camera. And with supersized battery life, you have more time to text, browse, and more.</p>",
+  "published_at": "2025-02-20T08:52:15+08:00",
+  "created_at": "2025-02-20T03:17:47+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 279900,
+  "price_min": 279900,
+  "price_max": 279900,
+  "price_varies": false,
+  "compare_at_price": 279900,
+  "compare_at_price_min": 279900,
+  "compare_at_price_max": 279900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42837683830895,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MD1R4X/A",
+      "price": 279900,
+      "compare_at_price": 279900,
+      "available": false,
+      "barcode": "195950049978",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/373cc234-116d-59b6-b9a8-ae2f92c35338_m_jpg_1.jpg?v=1739992670",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/7f2f9117-9faa-5c31-b43b-d23b41688d29_m_jpg_1.jpg?v=1739992670",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/7bc59883-cf7c-585c-91ab-0e43479ef075_m_jpg_1.jpg?v=1739992670",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/5cf84894-4a5d-575a-89fc-02f65ca12b8b_m_jpg_1.jpg?v=1739992670",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/2eac9dfc-449f-5210-a24d-c9815d688652_m_jpg_1.jpg?v=1739992670",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16e_Black_PDP_Image_Position_6_Feature_Story__MY-EN_e2420cbb-449a-4833-a1b5-fd30f701a1e7.jpg?v=1740104831",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16e_Black_PDP_Image_Position_7_Features_and_Specs__MY-EN_74ae26c8-4126-480e-b5ed-b33dae95eabe.jpg?v=1740104831",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cee66652-382f-5084-ab6c-6fe88f605b85_m_jpg_1.jpg?v=1740104757",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/4ea0f096-9703-5929-9fc9-ba3fe9a799b7_m_jpg_1.jpg?v=1740104757"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/373cc234-116d-59b6-b9a8-ae2f92c35338_m_jpg_1.jpg?v=1739992670",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7746225864815,
+    "title": "iPhone 16e 128GB White",
+    "handle": "iphone-16e-md1r4x-a",
+    "description": "<p>iPhone 16e is powered by the A18 chip. Shoot super-high-resolution photos with the 48MP Fusion camera. And with supersized battery life, you have more time to text, browse, and more.</p>",
+    "published_at": "2025-02-20T08:52:15+08:00",
+    "created_at": "2025-02-20T03:17:47+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 279900,
+    "price_min": 279900,
+    "price_max": 279900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 279900,
+    "compare_at_price_min": 279900,
+    "compare_at_price_max": 279900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42837683830895,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MD1R4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 16e 128GB White",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 279900,
+        "weight": 0,
+        "compare_at_price": 279900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950049978",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/373cc234-116d-59b6-b9a8-ae2f92c35338_m_jpg_1.jpg?v=1739992670",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/7f2f9117-9faa-5c31-b43b-d23b41688d29_m_jpg_1.jpg?v=1739992670",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/7bc59883-cf7c-585c-91ab-0e43479ef075_m_jpg_1.jpg?v=1739992670",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/5cf84894-4a5d-575a-89fc-02f65ca12b8b_m_jpg_1.jpg?v=1739992670",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/2eac9dfc-449f-5210-a24d-c9815d688652_m_jpg_1.jpg?v=1739992670",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16e_Black_PDP_Image_Position_6_Feature_Story__MY-EN_e2420cbb-449a-4833-a1b5-fd30f701a1e7.jpg?v=1740104831",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16e_Black_PDP_Image_Position_7_Features_and_Specs__MY-EN_74ae26c8-4126-480e-b5ed-b33dae95eabe.jpg?v=1740104831",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cee66652-382f-5084-ab6c-6fe88f605b85_m_jpg_1.jpg?v=1740104757",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/4ea0f096-9703-5929-9fc9-ba3fe9a799b7_m_jpg_1.jpg?v=1740104757"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/373cc234-116d-59b6-b9a8-ae2f92c35338_m_jpg_1.jpg?v=1739992670",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-16e-md1r4x-a",
+    "media": [
+      {
+        "alt": "iPhone_16e_White_PDP_Image_Position_1__WWEN",
+        "id": 28493423050863,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/373cc234-116d-59b6-b9a8-ae2f92c35338_m_jpg_1.jpg?v=1739992670"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/373cc234-116d-59b6-b9a8-ae2f92c35338_m_jpg_1.jpg?v=1739992670",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_16e_White_PDP_Image_Position_2__WWEN",
+        "id": 28493423083631,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/7f2f9117-9faa-5c31-b43b-d23b41688d29_m_jpg_1.jpg?v=1739992670"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/7f2f9117-9faa-5c31-b43b-d23b41688d29_m_jpg_1.jpg?v=1739992670",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_16e_White_PDP_Image_Position_3__WWEN",
+        "id": 28493423116399,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/7bc59883-cf7c-585c-91ab-0e43479ef075_m_jpg_1.jpg?v=1739992670"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/7bc59883-cf7c-585c-91ab-0e43479ef075_m_jpg_1.jpg?v=1739992670",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_16e_White_PDP_Image_Position_4__WWEN",
+        "id": 28493423149167,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/5cf84894-4a5d-575a-89fc-02f65ca12b8b_m_jpg_1.jpg?v=1739992670"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/5cf84894-4a5d-575a-89fc-02f65ca12b8b_m_jpg_1.jpg?v=1739992670",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_16e_White_PDP_Image_Position_5__WWEN",
+        "id": 28493423214703,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/2eac9dfc-449f-5210-a24d-c9815d688652_m_jpg_1.jpg?v=1739992670"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/2eac9dfc-449f-5210-a24d-c9815d688652_m_jpg_1.jpg?v=1739992670",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 28499243204719,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16e_Black_PDP_Image_Position_6_Feature_Story__MY-EN_e2420cbb-449a-4833-a1b5-fd30f701a1e7.jpg?v=1740104831"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16e_Black_PDP_Image_Position_6_Feature_Story__MY-EN_e2420cbb-449a-4833-a1b5-fd30f701a1e7.jpg?v=1740104831",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 28499243237487,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16e_Black_PDP_Image_Position_7_Features_and_Specs__MY-EN_74ae26c8-4126-480e-b5ed-b33dae95eabe.jpg?v=1740104831"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPhone_16e_Black_PDP_Image_Position_7_Features_and_Specs__MY-EN_74ae26c8-4126-480e-b5ed-b33dae95eabe.jpg?v=1740104831",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_16e_White_PDP_Image_Position_8__WWEN",
+        "id": 28493423444079,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cee66652-382f-5084-ab6c-6fe88f605b85_m_jpg_1.jpg?v=1740104757"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cee66652-382f-5084-ab6c-6fe88f605b85_m_jpg_1.jpg?v=1740104757",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_16e_White_PDP_Image_Position_9__WWEN",
+        "id": 28493423509615,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/4ea0f096-9703-5929-9fc9-ba3fe9a799b7_m_jpg_1.jpg?v=1740104757"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/4ea0f096-9703-5929-9fc9-ba3fe9a799b7_m_jpg_1.jpg?v=1740104757",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 28493423738991,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/8f24eb0f56f445ccb4abbe0189094c55.thumbnail.0000000000.jpg?v=1739992705"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 38000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8f24eb0f56f445ccb4abbe0189094c55/8f24eb0f56f445ccb4abbe0189094c55.SD-480p-1.5Mbps-42898363.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8f24eb0f56f445ccb4abbe0189094c55/8f24eb0f56f445ccb4abbe0189094c55.HD-1080p-7.2Mbps-42898363.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/8f24eb0f56f445ccb4abbe0189094c55/8f24eb0f56f445ccb4abbe0189094c55.HD-720p-4.5Mbps-42898363.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/8f24eb0f56f445ccb4abbe0189094c55/8f24eb0f56f445ccb4abbe0189094c55.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:28.717Z"
+}

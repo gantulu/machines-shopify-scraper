@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15465458827375,
+  "title": "Microsoft 365 Family ESD (1 Year Subscription)",
+  "handle": "microsoft-365-family-esd-1-year-subscription",
+  "url": "https://www.machines.com.my/products/microsoft-365-family-esd-1-year-subscription",
+  "api_url": "https://www.machines.com.my/products/microsoft-365-family-esd-1-year-subscription.js",
+  "vendor": "Microsoft",
+  "product_type": "Software",
+  "tags": [
+    "Product Exclusion"
+  ],
+  "description": "<p><meta charset=\"utf-8\">Microsoft 365 Family is a subscription for 1-6 people that includes advanced security, cloud storage, and innovative apps with Microsoft Copilot<br></p>\n<ul>\n<li>For 1 to 6 people (AI features for subscription owner only)</li>\n<li>Each person can use on up to 5 devices simultaneously</li>\n<li>Works on PC, Mac, iPhone, iPad, and Android phones and tablets</li>\n<li>2 TB (2000 GB) of shared, secure cloud storage</li>\n<li>Word, Excel, PowerPoint, Outlook, and OneNote desktop apps with Microsoft Copilot</li>\n<li>Advanced Copilot chat with higher usage than free for select Copilot features</li>\n<li>Higher usage for AI image creation in Copilot</li>\n<li>Use Copilot in select apps with work files in a secure way</li>\n<li>Microsoft Defender advanced security for your family’s personal data and devices</li>\n<li>OneDrive ransomware protection for your family’s photos and files</li>\n<li>Microsoft Teams with Copilot to call, chat, and collaborate</li>\n<li>Ongoing support for help when you and your family need it<br>\n</li>\n</ul>\n<p> </p>\n<ol>\n<li>App availability varies by device/language. Features vary by platform. System requirements apply, see <a href=\"https://support.microsoft.com/en-us/office/system-requirements/microsoft-365-and-office-resources?ms.url=m365cominformation#coreui-heading-1hdaxqh\" target=\"_blank\" rel=\"noopener\">aka.ms/systemrequirements</a>.</li>\n<li>AI features only available to subscription owner and cannot be shared; usage limits apply. <a href=\"https://support.microsoft.com/en-us/office/ai-credits-and-limits-for-microsoft-365-subscriptions-68530f1a-4459-4d02-9818-8233c1f673b8\" target=\"_blank\" rel=\"noopener\">Learn more</a>. Minimum age limits may apply to use of AI features. <a href=\"https://support.microsoft.com/en-us/office/frequently-asked-questions-about-copilot-in-microsoft-365-subscriptions-bda0d6e8-346d-41ce-ab1e-f6af6229c462\" target=\"_blank\" rel=\"noopener\">Details</a>.</li>\n<li>Copilot in Excel requires AutoSave to be enabled, meaning the file must be saved to OneDrive; it doesn't function with unsaved files.</li>\n<li>Employer must have an enterprise subscription that includes Microsoft 365 desktop apps and have multi-account access enabled (excludes government tenants). Applies to select AI features in Word, Excel, PowerPoint, and Outlook desktop apps and in select mobile apps. <a href=\"https://support.microsoft.com/en-US/accounts-billing/subscriptions/use-microsoft-365-personal-family-or-premium-at-work\" target=\"_blank\" rel=\"noopener\">See details</a>.</li>\n<li>Defender is not available in <a href=\"https://support.microsoft.com/en-US/defender/microsoft-defender-is-not-currently-available-in-these-regions\" target=\"_blank\" rel=\"noopener\">certain regions</a>.  </li>\n</ol>",
+  "published_at": "2026-08-21T11:24:34+08:00",
+  "created_at": "2026-08-20T14:57:23+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 54000,
+  "price_min": 54000,
+  "price_max": 54000,
+  "price_varies": false,
+  "compare_at_price": 54000,
+  "compare_at_price_min": 54000,
+  "compare_at_price_max": 54000,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54073496764527,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "ESDEP2-36890",
+      "price": 54000,
+      "compare_at_price": 54000,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_1-1.png?v=1791361406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_2-1.png?v=1791361406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_3-1.png?v=1791361407",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_4-1.png?v=1791361406",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_5-1.png?v=1791361406"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_1-1.png?v=1791361406",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15465458827375,
+    "title": "Microsoft 365 Family ESD (1 Year Subscription)",
+    "handle": "microsoft-365-family-esd-1-year-subscription",
+    "description": "<p><meta charset=\"utf-8\">Microsoft 365 Family is a subscription for 1-6 people that includes advanced security, cloud storage, and innovative apps with Microsoft Copilot<br></p>\n<ul>\n<li>For 1 to 6 people (AI features for subscription owner only)</li>\n<li>Each person can use on up to 5 devices simultaneously</li>\n<li>Works on PC, Mac, iPhone, iPad, and Android phones and tablets</li>\n<li>2 TB (2000 GB) of shared, secure cloud storage</li>\n<li>Word, Excel, PowerPoint, Outlook, and OneNote desktop apps with Microsoft Copilot</li>\n<li>Advanced Copilot chat with higher usage than free for select Copilot features</li>\n<li>Higher usage for AI image creation in Copilot</li>\n<li>Use Copilot in select apps with work files in a secure way</li>\n<li>Microsoft Defender advanced security for your family’s personal data and devices</li>\n<li>OneDrive ransomware protection for your family’s photos and files</li>\n<li>Microsoft Teams with Copilot to call, chat, and collaborate</li>\n<li>Ongoing support for help when you and your family need it<br>\n</li>\n</ul>\n<p> </p>\n<ol>\n<li>App availability varies by device/language. Features vary by platform. System requirements apply, see <a href=\"https://support.microsoft.com/en-us/office/system-requirements/microsoft-365-and-office-resources?ms.url=m365cominformation#coreui-heading-1hdaxqh\" target=\"_blank\" rel=\"noopener\">aka.ms/systemrequirements</a>.</li>\n<li>AI features only available to subscription owner and cannot be shared; usage limits apply. <a href=\"https://support.microsoft.com/en-us/office/ai-credits-and-limits-for-microsoft-365-subscriptions-68530f1a-4459-4d02-9818-8233c1f673b8\" target=\"_blank\" rel=\"noopener\">Learn more</a>. Minimum age limits may apply to use of AI features. <a href=\"https://support.microsoft.com/en-us/office/frequently-asked-questions-about-copilot-in-microsoft-365-subscriptions-bda0d6e8-346d-41ce-ab1e-f6af6229c462\" target=\"_blank\" rel=\"noopener\">Details</a>.</li>\n<li>Copilot in Excel requires AutoSave to be enabled, meaning the file must be saved to OneDrive; it doesn't function with unsaved files.</li>\n<li>Employer must have an enterprise subscription that includes Microsoft 365 desktop apps and have multi-account access enabled (excludes government tenants). Applies to select AI features in Word, Excel, PowerPoint, and Outlook desktop apps and in select mobile apps. <a href=\"https://support.microsoft.com/en-US/accounts-billing/subscriptions/use-microsoft-365-personal-family-or-premium-at-work\" target=\"_blank\" rel=\"noopener\">See details</a>.</li>\n<li>Defender is not available in <a href=\"https://support.microsoft.com/en-US/defender/microsoft-defender-is-not-currently-available-in-these-regions\" target=\"_blank\" rel=\"noopener\">certain regions</a>.  </li>\n</ol>",
+    "published_at": "2026-08-21T11:24:34+08:00",
+    "created_at": "2026-08-20T14:57:23+08:00",
+    "vendor": "Microsoft",
+    "type": "Software",
+    "tags": [
+      "Product Exclusion"
+    ],
+    "price": 54000,
+    "price_min": 54000,
+    "price_max": 54000,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 54000,
+    "compare_at_price_min": 54000,
+    "compare_at_price_max": 54000,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54073496764527,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "ESDEP2-36890",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Microsoft 365 Family ESD (1 Year Subscription)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 54000,
+        "weight": 0,
+        "compare_at_price": 54000,
+        "inventory_quantity": 0,
+        "inventory_management": null,
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_1-1.png?v=1791361406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_2-1.png?v=1791361406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_3-1.png?v=1791361407",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_4-1.png?v=1791361406",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_5-1.png?v=1791361406"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_1-1.png?v=1791361406",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/microsoft-365-family-esd-1-year-subscription",
+    "media": [
+      {
+        "alt": null,
+        "id": 55835159429231,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_1-1.png?v=1791361406"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_1-1.png?v=1791361406",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55835159461999,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_2-1.png?v=1791361406"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_2-1.png?v=1791361406",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55835159494767,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_3-1.png?v=1791361407"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_3-1.png?v=1791361407",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55835159527535,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_4-1.png?v=1791361406"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_4-1.png?v=1791361406",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55835159560303,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_5-1.png?v=1791361406"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00_m365_family_infographic_5-1.png?v=1791361406",
+        "width": 2000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:10.575Z"
+}

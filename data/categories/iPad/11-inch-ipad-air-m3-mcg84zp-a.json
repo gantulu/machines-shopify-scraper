@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7753300443247,
+  "title": "11-inch iPad Air Wi-Fi + Cellular 1TB - Space Gray (M3)",
+  "handle": "11-inch-ipad-air-m3-mcg84zp-a",
+  "url": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mcg84zp-a",
+  "api_url": "https://www.machines.com.my/products/11-inch-ipad-air-m3-mcg84zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "The 11-inch iPad Air is supercharged by the lightning-fast Apple M3 chip. It features a stunning Liquid Retina display, a 12MP Center Stage front camera for even better video calls, and blazing-fast Wi-Fi 6E and 5G. And it works with Apple Pencil Pro, Magic Keyboard, and Smart Folio, so you can multitask, study, work, play, and create from anywhere.",
+  "published_at": "2025-03-06T09:51:30+08:00",
+  "created_at": "2025-03-06T07:12:27+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 499900,
+  "price_min": 499900,
+  "price_max": 499900,
+  "price_varies": false,
+  "compare_at_price": 546900,
+  "compare_at_price_min": 546900,
+  "compare_at_price_max": 546900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42866551029871,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MCG84ZP/A",
+      "price": 499900,
+      "compare_at_price": 546900,
+      "available": true,
+      "barcode": "195949988967",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745997_219d6eed-1e8e-4f86-83ff-bbc336cd955a.jpg?v=1741311290",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745998_2d61ec1c-8e25-4886-a1ad-a42586f2ef97.jpg?v=1741311290",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745999_16c6436b-ba27-4b8d-a9c2-cf42d837ce1a.jpg?v=1741311290",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746000_051896b4-4501-486e-ba0e-3db32219ef39.jpg?v=1741311290",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746001_2959edf9-7939-4258-bc17-9f7a16077a3b.jpg?v=1741311290",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746002_ac48ccad-7679-4e19-adc1-ecf7f5124a6f.jpg?v=1741311290",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746003_89137791-53cc-4e96-88ca-8f5198220d77.jpg?v=1741311290",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746004_a2a146c1-5004-467a-95dd-8c1c47e7bbe2.jpg?v=1741311291",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746005_386df973-a98c-4f48-817e-c49cb8ff6fe6.jpg?v=1741311290",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13-inch_M3_Cellular_Space_Gray_PDP_Image_Position_10__MY-EN.jpg?v=1741569255"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745997_219d6eed-1e8e-4f86-83ff-bbc336cd955a.jpg?v=1741311290",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7753300443247,
+    "title": "11-inch iPad Air Wi-Fi + Cellular 1TB - Space Gray (M3)",
+    "handle": "11-inch-ipad-air-m3-mcg84zp-a",
+    "description": "The 11-inch iPad Air is supercharged by the lightning-fast Apple M3 chip. It features a stunning Liquid Retina display, a 12MP Center Stage front camera for even better video calls, and blazing-fast Wi-Fi 6E and 5G. And it works with Apple Pencil Pro, Magic Keyboard, and Smart Folio, so you can multitask, study, work, play, and create from anywhere.",
+    "published_at": "2025-03-06T09:51:30+08:00",
+    "created_at": "2025-03-06T07:12:27+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 499900,
+    "price_min": 499900,
+    "price_max": 499900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 546900,
+    "compare_at_price_min": 546900,
+    "compare_at_price_max": 546900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42866551029871,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MCG84ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "11-inch iPad Air Wi-Fi + Cellular 1TB - Space Gray (M3)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 499900,
+        "weight": 0,
+        "compare_at_price": 546900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949988967",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745997_219d6eed-1e8e-4f86-83ff-bbc336cd955a.jpg?v=1741311290",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745998_2d61ec1c-8e25-4886-a1ad-a42586f2ef97.jpg?v=1741311290",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745999_16c6436b-ba27-4b8d-a9c2-cf42d837ce1a.jpg?v=1741311290",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746000_051896b4-4501-486e-ba0e-3db32219ef39.jpg?v=1741311290",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746001_2959edf9-7939-4258-bc17-9f7a16077a3b.jpg?v=1741311290",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746002_ac48ccad-7679-4e19-adc1-ecf7f5124a6f.jpg?v=1741311290",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746003_89137791-53cc-4e96-88ca-8f5198220d77.jpg?v=1741311290",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746004_a2a146c1-5004-467a-95dd-8c1c47e7bbe2.jpg?v=1741311291",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746005_386df973-a98c-4f48-817e-c49cb8ff6fe6.jpg?v=1741311290",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13-inch_M3_Cellular_Space_Gray_PDP_Image_Position_10__MY-EN.jpg?v=1741569255"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745997_219d6eed-1e8e-4f86-83ff-bbc336cd955a.jpg?v=1741311290",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/11-inch-ipad-air-m3-mcg84zp-a",
+    "media": [
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_1__WWEN",
+        "id": 28547167289455,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745997_219d6eed-1e8e-4f86-83ff-bbc336cd955a.jpg?v=1741311290"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745997_219d6eed-1e8e-4f86-83ff-bbc336cd955a.jpg?v=1741311290",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_2__WWEN",
+        "id": 28547167322223,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745998_2d61ec1c-8e25-4886-a1ad-a42586f2ef97.jpg?v=1741311290"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745998_2d61ec1c-8e25-4886-a1ad-a42586f2ef97.jpg?v=1741311290",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_3__WWEN",
+        "id": 28547167354991,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745999_16c6436b-ba27-4b8d-a9c2-cf42d837ce1a.jpg?v=1741311290"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16745999_16c6436b-ba27-4b8d-a9c2-cf42d837ce1a.jpg?v=1741311290",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_4__WWEN",
+        "id": 28547167420527,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746000_051896b4-4501-486e-ba0e-3db32219ef39.jpg?v=1741311290"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746000_051896b4-4501-486e-ba0e-3db32219ef39.jpg?v=1741311290",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_5__WWEN",
+        "id": 28547167453295,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746001_2959edf9-7939-4258-bc17-9f7a16077a3b.jpg?v=1741311290"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746001_2959edf9-7939-4258-bc17-9f7a16077a3b.jpg?v=1741311290",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_6__WWEN",
+        "id": 28547167486063,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746002_ac48ccad-7679-4e19-adc1-ecf7f5124a6f.jpg?v=1741311290"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746002_ac48ccad-7679-4e19-adc1-ecf7f5124a6f.jpg?v=1741311290",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_7__WWEN",
+        "id": 28547167551599,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746003_89137791-53cc-4e96-88ca-8f5198220d77.jpg?v=1741311290"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746003_89137791-53cc-4e96-88ca-8f5198220d77.jpg?v=1741311290",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_8__WWEN",
+        "id": 28547167584367,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746004_a2a146c1-5004-467a-95dd-8c1c47e7bbe2.jpg?v=1741311291"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746004_a2a146c1-5004-467a-95dd-8c1c47e7bbe2.jpg?v=1741311291",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Air_11-inch_M3_Cellular_Space_Gray_PDP_Image_Position_9__WWEN",
+        "id": 28547167617135,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746005_386df973-a98c-4f48-817e-c49cb8ff6fe6.jpg?v=1741311290"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16746005_386df973-a98c-4f48-817e-c49cb8ff6fe6.jpg?v=1741311290",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 28562459164783,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13-inch_M3_Cellular_Space_Gray_PDP_Image_Position_10__MY-EN.jpg?v=1741569255"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_Air_13-inch_M3_Cellular_Space_Gray_PDP_Image_Position_10__MY-EN.jpg?v=1741569255",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 28547168108655,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/cc84753bf0774d86872100a443cc97d1.thumbnail.0000000000.jpg?v=1741216395"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 43000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/cc84753bf0774d86872100a443cc97d1/cc84753bf0774d86872100a443cc97d1.SD-480p-1.5Mbps-43683882.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/cc84753bf0774d86872100a443cc97d1/cc84753bf0774d86872100a443cc97d1.HD-1080p-7.2Mbps-43683882.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/cc84753bf0774d86872100a443cc97d1/cc84753bf0774d86872100a443cc97d1.HD-720p-4.5Mbps-43683882.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/cc84753bf0774d86872100a443cc97d1/cc84753bf0774d86872100a443cc97d1.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:12:06.023Z"
+}

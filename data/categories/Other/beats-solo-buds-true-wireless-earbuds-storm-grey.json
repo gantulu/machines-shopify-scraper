@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7547443675247,
+  "title": "Beats Solo Buds - True Wireless Earbuds (Storm Grey)",
+  "handle": "beats-solo-buds-true-wireless-earbuds-storm-grey",
+  "url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-storm-grey",
+  "api_url": "https://www.machines.com.my/products/beats-solo-buds-true-wireless-earbuds-storm-grey.js",
+  "vendor": "Beats",
+  "product_type": "Beats",
+  "tags": [
+    "3PP-Campaign",
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<ul>\n<li>More than a little powerful</li>\n<li>Designed for music first</li>\n<li>Custom dual-layer drivers</li>\n<li>Laser-cut venting</li>\n<li>Four ear tip sizes</li>\n<li>Battery all day</li>\n<li>iOS and Android friendly</li>\n<li>Clear calls and Class 1 Bluetooth®</li>\n</ul>\n<!---->",
+  "published_at": "2024-06-25T14:52:13+08:00",
+  "created_at": "2024-06-25T14:52:13+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 34900,
+  "price_min": 34900,
+  "price_max": 34900,
+  "price_varies": false,
+  "compare_at_price": 34900,
+  "compare_at_price_min": 34900,
+  "compare_at_price_max": 34900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42210957361263,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MUVY3ZP/A",
+      "price": 34900,
+      "compare_at_price": 34900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle01_v062.jpg?v=1719823764",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle02_v044.jpg?v=1719823764",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle03_v051.jpg?v=1719823764",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle04_v035.jpg?v=1719823764",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle05_v054.jpg?v=1719823764",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle06_v039.jpg?v=1719823764",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle07_v043.jpg?v=1719823764"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle01_v062.jpg?v=1719823764",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7547443675247,
+    "title": "Beats Solo Buds - True Wireless Earbuds (Storm Grey)",
+    "handle": "beats-solo-buds-true-wireless-earbuds-storm-grey",
+    "description": "<ul>\n<li>More than a little powerful</li>\n<li>Designed for music first</li>\n<li>Custom dual-layer drivers</li>\n<li>Laser-cut venting</li>\n<li>Four ear tip sizes</li>\n<li>Battery all day</li>\n<li>iOS and Android friendly</li>\n<li>Clear calls and Class 1 Bluetooth®</li>\n</ul>\n<!---->",
+    "published_at": "2024-06-25T14:52:13+08:00",
+    "created_at": "2024-06-25T14:52:13+08:00",
+    "vendor": "Beats",
+    "type": "Beats",
+    "tags": [
+      "3PP-Campaign",
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 34900,
+    "price_min": 34900,
+    "price_max": 34900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 34900,
+    "compare_at_price_min": 34900,
+    "compare_at_price_max": 34900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42210957361263,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MUVY3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Beats Solo Buds - True Wireless Earbuds (Storm Grey)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 34900,
+        "weight": 0,
+        "compare_at_price": 34900,
+        "inventory_quantity": 3,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle01_v062.jpg?v=1719823764",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle02_v044.jpg?v=1719823764",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle03_v051.jpg?v=1719823764",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle04_v035.jpg?v=1719823764",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle05_v054.jpg?v=1719823764",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle06_v039.jpg?v=1719823764",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle07_v043.jpg?v=1719823764"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle01_v062.jpg?v=1719823764",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/beats-solo-buds-true-wireless-earbuds-storm-grey",
+    "media": [
+      {
+        "alt": null,
+        "id": 26740218822767,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle01_v062.jpg?v=1719823764"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle01_v062.jpg?v=1719823764",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740218789999,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle02_v044.jpg?v=1719823764"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle02_v044.jpg?v=1719823764",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740218757231,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle03_v051.jpg?v=1719823764"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle03_v051.jpg?v=1719823764",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740218724463,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle04_v035.jpg?v=1719823764"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle04_v035.jpg?v=1719823764",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740218691695,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle05_v054.jpg?v=1719823764"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle05_v054.jpg?v=1719823764",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740218658927,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle06_v039.jpg?v=1719823764"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle06_v039.jpg?v=1719823764",
+        "width": 4250
+      },
+      {
+        "alt": null,
+        "id": 26740218626159,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4250,
+          "width": 4250,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle07_v043.jpg?v=1719823764"
+        },
+        "aspect_ratio": 1,
+        "height": 4250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/eComm_463_464-GINKO-RGB-Angle07_v043.jpg?v=1719823764",
+        "width": 4250
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:19.340Z"
+}

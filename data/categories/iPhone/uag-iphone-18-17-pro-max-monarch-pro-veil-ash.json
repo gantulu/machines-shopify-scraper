@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15505853120623,
+  "title": "UAG iPhone 18/17 Pro Max Monarch Pro - Veil Ash",
+  "handle": "uag-iphone-18-17-pro-max-monarch-pro-veil-ash",
+  "url": "https://www.machines.com.my/products/uag-iphone-18-17-pro-max-monarch-pro-veil-ash",
+  "api_url": "https://www.machines.com.my/products/uag-iphone-18-17-pro-max-monarch-pro-veil-ash.js",
+  "vendor": "UAG",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:47+08:00",
+  "created_at": "2026-09-08T09:07:10+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 30900,
+  "price_min": 30900,
+  "price_max": 30900,
+  "price_varies": false,
+  "compare_at_price": 30900,
+  "compare_at_price_min": 30900,
+  "compare_at_price_max": 30900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54247659602031,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "840283930195",
+      "price": 30900,
+      "compare_at_price": 30900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-VEIL_ASH_STD_01.avif?v=1789630742",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-2026-QUEEN_MONARCH-PRO-VEIL_ICE_STD_06.avif?v=1789630162",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG26_Launch_Apple_iPhone18_Pro_CompatibilityCharts.avif?v=1789630162",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-2026-QUEEN_MONARCH-PRO-VEIL_ICE_STD_08.avif?v=1789630162",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_QUEEN_MONARCH-PRO-VEIL_ICE_NDV_04.avif?v=1789630162",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181235.avif?v=1789630162",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181217.avif?v=1789630162",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181243.avif?v=1789630162"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-VEIL_ASH_STD_01.avif?v=1789630742",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15505853120623,
+    "title": "UAG iPhone 18/17 Pro Max Monarch Pro - Veil Ash",
+    "handle": "uag-iphone-18-17-pro-max-monarch-pro-veil-ash",
+    "description": "",
+    "published_at": "2026-09-18T10:53:47+08:00",
+    "created_at": "2026-09-08T09:07:10+08:00",
+    "vendor": "UAG",
+    "type": "Cases",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 30900,
+    "price_min": 30900,
+    "price_max": 30900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 30900,
+    "compare_at_price_min": 30900,
+    "compare_at_price_max": 30900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54247659602031,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "840283930195",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "UAG iPhone 18/17 Pro Max Monarch Pro - Veil Ash",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 30900,
+        "weight": 0,
+        "compare_at_price": 30900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-VEIL_ASH_STD_01.avif?v=1789630742",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-2026-QUEEN_MONARCH-PRO-VEIL_ICE_STD_06.avif?v=1789630162",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG26_Launch_Apple_iPhone18_Pro_CompatibilityCharts.avif?v=1789630162",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-2026-QUEEN_MONARCH-PRO-VEIL_ICE_STD_08.avif?v=1789630162",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_QUEEN_MONARCH-PRO-VEIL_ICE_NDV_04.avif?v=1789630162",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181235.avif?v=1789630162",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181217.avif?v=1789630162",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181243.avif?v=1789630162"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-VEIL_ASH_STD_01.avif?v=1789630742",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/uag-iphone-18-17-pro-max-monarch-pro-veil-ash",
+    "media": [
+      {
+        "alt": null,
+        "id": 55586410365039,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-VEIL_ASH_STD_01.avif?v=1789630742"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-MAX-2026-KING_MONARCH-PRO-VEIL_ASH_STD_01.avif?v=1789630742",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586328969327,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-2026-QUEEN_MONARCH-PRO-VEIL_ICE_STD_06.avif?v=1789630162"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-2026-QUEEN_MONARCH-PRO-VEIL_ICE_STD_06.avif?v=1789630162",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586328936559,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG26_Launch_Apple_iPhone18_Pro_CompatibilityCharts.avif?v=1789630162"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG26_Launch_Apple_iPhone18_Pro_CompatibilityCharts.avif?v=1789630162",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586328903791,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-2026-QUEEN_MONARCH-PRO-VEIL_ICE_STD_08.avif?v=1789630162"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_APPLE_IPHONE-18-PRO-2026-QUEEN_MONARCH-PRO-VEIL_ICE_STD_08.avif?v=1789630162",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586328871023,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1920,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_QUEEN_MONARCH-PRO-VEIL_ICE_NDV_04.avif?v=1789630162"
+        },
+        "aspect_ratio": 1,
+        "height": 1920,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_HS_QUEEN_MONARCH-PRO-VEIL_ICE_NDV_04.avif?v=1789630162",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586328838255,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.499,
+          "height": 1281,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181235.avif?v=1789630162"
+        },
+        "aspect_ratio": 1.499,
+        "height": 1281,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181235.avif?v=1789630162",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586328805487,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1.499,
+          "height": 1281,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181217.avif?v=1789630162"
+        },
+        "aspect_ratio": 1.499,
+        "height": 1281,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181217.avif?v=1789630162",
+        "width": 1920
+      },
+      {
+        "alt": null,
+        "id": 55586328772719,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1.499,
+          "height": 1281,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181243.avif?v=1789630162"
+        },
+        "aspect_ratio": 1.499,
+        "height": 1281,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/UAG_Studio_081226_FlipFold8-iPhone18Test_Derrick_181243.avif?v=1789630162",
+        "width": 1920
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:28:22.499Z"
+}

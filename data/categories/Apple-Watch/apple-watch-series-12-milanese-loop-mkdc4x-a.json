@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511099539567,
+  "title": "Apple Watch Series 12 GPS 42mm Dark Bronze Aluminium Case with Dark Bronze Milanese Loop",
+  "handle": "apple-watch-series-12-milanese-loop-mkdc4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mkdc4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-12-milanese-loop-mkdc4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW122026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T04:38:52+08:00",
+  "created_at": "2026-09-10T03:41:47+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 174900,
+  "price_min": 174900,
+  "price_max": 174900,
+  "price_varies": false,
+  "compare_at_price": 204900,
+  "compare_at_price_min": 204900,
+  "compare_at_price_max": 204900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260376567919,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKDC4X/A",
+      "price": 174900,
+      "compare_at_price": 204900,
+      "available": false,
+      "barcode": "195951375434",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469823_m_jpeg_1.jpg?v=1788982909",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469824_m_jpeg_1.jpg?v=1788982910",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469825_m_jpeg_1.jpg?v=1788982909",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469826_m_jpeg_1.jpg?v=1788982909",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469827_m_jpeg_1.jpg?v=1788982909",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469828_m_jpeg_1.jpg?v=1788982909",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469829_m_jpeg_1.jpg?v=1788982909",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469830_m_jpeg_1.jpg?v=1788982909"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469823_m_jpeg_1.jpg?v=1788982909",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511099539567,
+    "title": "Apple Watch Series 12 GPS 42mm Dark Bronze Aluminium Case with Dark Bronze Milanese Loop",
+    "handle": "apple-watch-series-12-milanese-loop-mkdc4x-a",
+    "description": "Apple Watch Series 12 is a more powerful health and fitness tracker. Better understand your body with the most accurate heart rate sensing in a wearable, with high-frequency HRV readings for insights on stress and recovery, cycle tracking and sleep score. Stay motivated with readiness, advanced workout metrics and features like Pacer, Heart Rate Zones and more. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T04:38:52+08:00",
+    "created_at": "2026-09-10T03:41:47+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW122026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 174900,
+    "price_min": 174900,
+    "price_max": 174900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 204900,
+    "compare_at_price_min": 204900,
+    "compare_at_price_max": 204900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260376567919,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKDC4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Apple Watch Series 12 GPS 42mm Dark Bronze Aluminium Case with Dark Bronze Milanese Loop",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 174900,
+        "weight": 0,
+        "compare_at_price": 204900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951375434",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469823_m_jpeg_1.jpg?v=1788982909",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469824_m_jpeg_1.jpg?v=1788982910",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469825_m_jpeg_1.jpg?v=1788982909",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469826_m_jpeg_1.jpg?v=1788982909",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469827_m_jpeg_1.jpg?v=1788982909",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469828_m_jpeg_1.jpg?v=1788982909",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469829_m_jpeg_1.jpg?v=1788982909",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469830_m_jpeg_1.jpg?v=1788982909"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469823_m_jpeg_1.jpg?v=1788982909",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-12-milanese-loop-mkdc4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_Dark_Bronze_Aluminum_Milanese_Loop_Dark_Bronze_PDP_Image_Position_1__en-MY",
+        "id": 55506194694255,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469823_m_jpeg_1.jpg?v=1788982909"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469823_m_jpeg_1.jpg?v=1788982909",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_Dark_Bronze_Aluminum_Milanese_Loop_Dark_Bronze_PDP_Image_Position_2__en-MY",
+        "id": 55506194727023,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469824_m_jpeg_1.jpg?v=1788982910"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469824_m_jpeg_1.jpg?v=1788982910",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_Dark_Bronze_Aluminum_Milanese_Loop_Dark_Bronze_PDP_Image_Position_3__en-MY",
+        "id": 55506194759791,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469825_m_jpeg_1.jpg?v=1788982909"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469825_m_jpeg_1.jpg?v=1788982909",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_Dark_Bronze_Aluminum_Milanese_Loop_Dark_Bronze_PDP_Image_Position_4__en-MY",
+        "id": 55506194792559,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469826_m_jpeg_1.jpg?v=1788982909"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469826_m_jpeg_1.jpg?v=1788982909",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_Dark_Bronze_Aluminum_Milanese_Loop_Dark_Bronze_PDP_Image_Position_5__en-MY",
+        "id": 55506194825327,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469827_m_jpeg_1.jpg?v=1788982909"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469827_m_jpeg_1.jpg?v=1788982909",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_Dark_Bronze_Aluminum_Milanese_Loop_Dark_Bronze_PDP_Image_Position_6__en-MY",
+        "id": 55506194858095,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469828_m_jpeg_1.jpg?v=1788982909"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469828_m_jpeg_1.jpg?v=1788982909",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_Dark_Bronze_Aluminum_Milanese_Loop_Dark_Bronze_PDP_Image_Position_7__en-MY",
+        "id": 55506194890863,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469829_m_jpeg_1.jpg?v=1788982909"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469829_m_jpeg_1.jpg?v=1788982909",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_12_42mm_GPS_Dark_Bronze_Aluminum_Milanese_Loop_Dark_Bronze_PDP_Image_Position_8__en-MY",
+        "id": 55506194923631,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469830_m_jpeg_1.jpg?v=1788982909"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21469830_m_jpeg_1.jpg?v=1788982909",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:31:07.007Z"
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876394909807,
+  "title": "49mm Green/Neon Trail Loop – S/M - Natural Titanium Finish",
+  "handle": "2025-apple-watch-trail-loop-mft44fe-a",
+  "url": "https://www.machines.com.my/products/2025-apple-watch-trail-loop-mft44fe-a",
+  "api_url": "https://www.machines.com.my/products/2025-apple-watch-trail-loop-mft44fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "AW Stripe 2025",
+    "cansdd",
+    "MACAWB80",
+    "Product Exclusion"
+  ],
+  "description": "The ultra-thin, lightweight Trail Loop is made from a nylon weave creating a soft strap with increased elasticity for a comfortable fit. The strap is infinitely adjustable with a convenient pull tab for quick adjustments on the go. This strap is carbon neutral. The Trail Loop contains 30% recycled content by weight, 100% of manufacturing electricity is covered by clean energy, and 50% or more of all carbon-neutral Apple Watch products are shipped without aeroplanes.",
+  "published_at": "2025-10-08T20:59:56+08:00",
+  "created_at": "2025-09-10T10:23:56+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594694885487,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MFT44FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": false,
+      "barcode": "195950574784",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899741_m_jpeg_1.jpg?v=1757471038",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899739_m_jpeg_1.jpg?v=1757471038",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899740_m_jpeg_1.jpg?v=1757471038"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899741_m_jpeg_1.jpg?v=1757471038",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876394909807,
+    "title": "49mm Green/Neon Trail Loop – S/M - Natural Titanium Finish",
+    "handle": "2025-apple-watch-trail-loop-mft44fe-a",
+    "description": "The ultra-thin, lightweight Trail Loop is made from a nylon weave creating a soft strap with increased elasticity for a comfortable fit. The strap is infinitely adjustable with a convenient pull tab for quick adjustments on the go. This strap is carbon neutral. The Trail Loop contains 30% recycled content by weight, 100% of manufacturing electricity is covered by clean energy, and 50% or more of all carbon-neutral Apple Watch products are shipped without aeroplanes.",
+    "published_at": "2025-10-08T20:59:56+08:00",
+    "created_at": "2025-09-10T10:23:56+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "AW Stripe 2025",
+      "cansdd",
+      "MACAWB80",
+      "Product Exclusion"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594694885487,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MFT44FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "49mm Green/Neon Trail Loop – S/M - Natural Titanium Finish",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950574784",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899741_m_jpeg_1.jpg?v=1757471038",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899739_m_jpeg_1.jpg?v=1757471038",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899740_m_jpeg_1.jpg?v=1757471038"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899741_m_jpeg_1.jpg?v=1757471038",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-apple-watch-trail-loop-mft44fe-a",
+    "media": [
+      {
+        "alt": "49mm-green-neon-trail-loop--s-m-natural-titanium-finish_MFT44ref",
+        "id": 30555758952559,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899741_m_jpeg_1.jpg?v=1757471038"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899741_m_jpeg_1.jpg?v=1757471038",
+        "width": 4000
+      },
+      {
+        "alt": "49mm-green-neon-trail-loop--s-m-natural-titanium-finish_MFT44ref_AV1",
+        "id": 30555759018095,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899739_m_jpeg_1.jpg?v=1757471038"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899739_m_jpeg_1.jpg?v=1757471038",
+        "width": 4000
+      },
+      {
+        "alt": "49mm-green-neon-trail-loop--s-m-natural-titanium-finish_MFT44ref_AV2",
+        "id": 30555759050863,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899740_m_jpeg_1.jpg?v=1757471038"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899740_m_jpeg_1.jpg?v=1757471038",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:17:48.057Z"
+}

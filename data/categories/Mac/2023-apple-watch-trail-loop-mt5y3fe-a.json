@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196436791407,
+  "title": "49mm Green/Grey Trail Loop - S/M",
+  "handle": "2023-apple-watch-trail-loop-mt5y3fe-a",
+  "url": "https://www.machines.com.my/products/2023-apple-watch-trail-loop-mt5y3fe-a",
+  "api_url": "https://www.machines.com.my/products/2023-apple-watch-trail-loop-mt5y3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "MACAWB80",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>The ultra-thin, lightweight Trail Loop is made from a nylon weave creating a soft strap with increased elasticity for a comfortable fit. The strap is infinitely adjustable with a convenient pull tab for quick adjustments on the go. This strap is carbon neutral. The Trail Loop contains 32% recycled content by weight, 100% of manufacturing electricity is covered by clean energy, and 50% or more of all carbon-neutral Apple Watch products are shipped without aeroplanes.</p>",
+  "published_at": "2024-01-23T00:21:06+08:00",
+  "created_at": "2023-12-07T22:25:14+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270324625519,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MT5Y3FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": true,
+      "barcode": "194253950738",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref.png?v=1705436331",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV1.png?v=1705436331",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV2.png?v=1705436331",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV3.png?v=1705436331",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MT5Y3FE-A_greengrey_MT5Y3ref_SW_COLOR.png?v=1705436331"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref.png?v=1705436331",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196436791407,
+    "title": "49mm Green/Grey Trail Loop - S/M",
+    "handle": "2023-apple-watch-trail-loop-mt5y3fe-a",
+    "description": "<p>The ultra-thin, lightweight Trail Loop is made from a nylon weave creating a soft strap with increased elasticity for a comfortable fit. The strap is infinitely adjustable with a convenient pull tab for quick adjustments on the go. This strap is carbon neutral. The Trail Loop contains 32% recycled content by weight, 100% of manufacturing electricity is covered by clean energy, and 50% or more of all carbon-neutral Apple Watch products are shipped without aeroplanes.</p>",
+    "published_at": "2024-01-23T00:21:06+08:00",
+    "created_at": "2023-12-07T22:25:14+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "MACAWB80",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270324625519,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MT5Y3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "49mm Green/Grey Trail Loop - S/M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 10,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253950738",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref.png?v=1705436331",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV1.png?v=1705436331",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV2.png?v=1705436331",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV3.png?v=1705436331",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MT5Y3FE-A_greengrey_MT5Y3ref_SW_COLOR.png?v=1705436331"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref.png?v=1705436331",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2023-apple-watch-trail-loop-mt5y3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25556221263983,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref.png?v=1705436331"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref.png?v=1705436331",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556221296751,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV1.png?v=1705436331"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV1.png?v=1705436331",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556221329519,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV2.png?v=1705436331"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV2.png?v=1705436331",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25556221362287,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV3.png?v=1705436331"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/49mm-green-gray-trail-loop-s-m_MT5Y3ref_AV3.png?v=1705436331",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25556221231215,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT5Y3FE-A_greengrey_MT5Y3ref_SW_COLOR.png?v=1705436331"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MT5Y3FE-A_greengrey_MT5Y3ref_SW_COLOR.png?v=1705436331",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:01:57.140Z"
+}

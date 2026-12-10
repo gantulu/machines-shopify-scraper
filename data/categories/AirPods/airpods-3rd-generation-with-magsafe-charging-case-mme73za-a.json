@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196495675503,
+  "title": "AirPods (3rd generation) with MagSafe Charging Case",
+  "handle": "airpods-3rd-generation-with-magsafe-charging-case-mme73za-a",
+  "url": "https://www.machines.com.my/products/airpods-3rd-generation-with-magsafe-charging-case-mme73za-a",
+  "api_url": "https://www.machines.com.my/products/airpods-3rd-generation-with-magsafe-charging-case-mme73za-a.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "cansdd",
+    "D.APP",
+    "Double Day",
+    "Non-PPT",
+    "Product Exclusion"
+  ],
+  "description": "<p>AirPods (3rd generation) feature Spatial Audio that places sound all around you, Adaptive EQ that tunes music to your ears, and longer battery life. It’s all sweat and water resistant and delivers an experience that’s simply magical.</p>",
+  "published_at": "2024-01-23T00:13:36+08:00",
+  "created_at": "2023-12-08T03:02:19+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 73900,
+  "price_min": 73900,
+  "price_max": 73900,
+  "price_varies": false,
+  "compare_at_price": 87900,
+  "compare_at_price_min": 87900,
+  "compare_at_price_max": 87900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270574547055,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MME73ZA/A",
+      "price": 73900,
+      "compare_at_price": 87900,
+      "available": false,
+      "barcode": "194252818503",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-1__WWEN.jpg?v=1705597285",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-2__WWEN.jpg?v=1705597285",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-3__WWEN.jpg?v=1705597285",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-4__WWEN.jpg?v=1705597285",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-5__WWEN.jpg?v=1705597285",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-6__WWEN.jpg?v=1705597285",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-7__WWEN.jpg?v=1705597285",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-8__WWEN.jpg?v=1705597285"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-1__WWEN.jpg?v=1705597285",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196495675503,
+    "title": "AirPods (3rd generation) with MagSafe Charging Case",
+    "handle": "airpods-3rd-generation-with-magsafe-charging-case-mme73za-a",
+    "description": "<p>AirPods (3rd generation) feature Spatial Audio that places sound all around you, Adaptive EQ that tunes music to your ears, and longer battery life. It’s all sweat and water resistant and delivers an experience that’s simply magical.</p>",
+    "published_at": "2024-01-23T00:13:36+08:00",
+    "created_at": "2023-12-08T03:02:19+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "cansdd",
+      "D.APP",
+      "Double Day",
+      "Non-PPT",
+      "Product Exclusion"
+    ],
+    "price": 73900,
+    "price_min": 73900,
+    "price_max": 73900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 87900,
+    "compare_at_price_min": 87900,
+    "compare_at_price_max": 87900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270574547055,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MME73ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "AirPods (3rd generation) with MagSafe Charging Case",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 73900,
+        "weight": 0,
+        "compare_at_price": 87900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194252818503",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-1__WWEN.jpg?v=1705597285",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-2__WWEN.jpg?v=1705597285",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-3__WWEN.jpg?v=1705597285",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-4__WWEN.jpg?v=1705597285",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-5__WWEN.jpg?v=1705597285",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-6__WWEN.jpg?v=1705597285",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-7__WWEN.jpg?v=1705597285",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-8__WWEN.jpg?v=1705597285"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-1__WWEN.jpg?v=1705597285",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-3rd-generation-with-magsafe-charging-case-mme73za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555911671919,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-1__WWEN.jpg?v=1705597285"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-1__WWEN.jpg?v=1705597285",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555911704687,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-2__WWEN.jpg?v=1705597285"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-2__WWEN.jpg?v=1705597285",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555911737455,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-3__WWEN.jpg?v=1705597285"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-3__WWEN.jpg?v=1705597285",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555911770223,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-4__WWEN.jpg?v=1705597285"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-4__WWEN.jpg?v=1705597285",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555911802991,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-5__WWEN.jpg?v=1705597285"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-5__WWEN.jpg?v=1705597285",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555911835759,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-6__WWEN.jpg?v=1705597285"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-6__WWEN.jpg?v=1705597285",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555911868527,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-7__WWEN.jpg?v=1705597285"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-7__WWEN.jpg?v=1705597285",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555911901295,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-8__WWEN.jpg?v=1705597285"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/Airpods_PDP_Image_Position-8__WWEN.jpg?v=1705597285",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25353581035631,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/89c37754295e4b87a865e8652050cba6.thumbnail.0000000000.jpg?v=1701975849"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 43000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/89c37754295e4b87a865e8652050cba6/89c37754295e4b87a865e8652050cba6.SD-480p-1.5Mbps-21676398.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/89c37754295e4b87a865e8652050cba6/89c37754295e4b87a865e8652050cba6.HD-1080p-7.2Mbps-21676398.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/89c37754295e4b87a865e8652050cba6/89c37754295e4b87a865e8652050cba6.HD-720p-4.5Mbps-21676398.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/89c37754295e4b87a865e8652050cba6/89c37754295e4b87a865e8652050cba6.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:02:45.704Z"
+}

@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511112286319,
+  "title": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Natural Titanium Milanese Loop - M",
+  "handle": "apple-watch-ultra-4-milanese-loop-mja94x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-ultra-4-milanese-loop-mja94x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-ultra-4-milanese-loop-mja94x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AWUT4",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Ultra 4 is the ultimate running and sports watch with multi-day battery life to go the distance. It delivers game-changing health and fitness tracking, enabled by the most accurate heart rate sensing in a wearable. With high-frequency HRV readings for insights on stress, recovery and your readiness to take on the day. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T05:50:59+08:00",
+  "created_at": "2026-09-10T03:52:50+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 419900,
+  "price_min": 419900,
+  "price_max": 419900,
+  "price_varies": false,
+  "compare_at_price": 419900,
+  "compare_at_price_min": 419900,
+  "compare_at_price_max": 419900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260412416111,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJA94X/A",
+      "price": 419900,
+      "compare_at_price": 419900,
+      "available": true,
+      "barcode": "195951214405",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456968_m_jpeg_1_4f12f7c7-416d-4fc3-85a7-fab9fdf98e3c.jpg?v=1788983574",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456969_m_jpeg_1_080da9fa-7bef-4e41-a711-35d82bc4a2b3.jpg?v=1788983573",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456970_m_jpeg_1_729c7e0d-2e70-40e8-9e6b-8c9e02b584b8.jpg?v=1788983573",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456971_m_jpeg_1_c3534f31-ca2d-4d65-8806-f91db0134a51.jpg?v=1788983573",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456972_m_jpeg_1_9e444e7e-343f-468d-8dc5-98f016436e87.jpg?v=1788983573",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456973_m_jpeg_1_fbe60db4-c31a-4a3f-84aa-ed9b400633a7.jpg?v=1788983573",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456974_m_jpeg_1_a676411b-66dd-454b-94b4-b0950ee8ef3e.jpg?v=1788983573",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456975_m_jpeg_1_57e4de5e-a94c-489a-b638-f657e835777d.jpg?v=1788983573"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456968_m_jpeg_1_4f12f7c7-416d-4fc3-85a7-fab9fdf98e3c.jpg?v=1788983574",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511112286319,
+    "title": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Natural Titanium Milanese Loop - M",
+    "handle": "apple-watch-ultra-4-milanese-loop-mja94x-a",
+    "description": "Apple Watch Ultra 4 is the ultimate running and sports watch with multi-day battery life to go the distance. It delivers game-changing health and fitness tracking, enabled by the most accurate heart rate sensing in a wearable. With high-frequency HRV readings for insights on stress, recovery and your readiness to take on the day. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T05:50:59+08:00",
+    "created_at": "2026-09-10T03:52:50+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AWUT4",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 419900,
+    "price_min": 419900,
+    "price_max": 419900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 419900,
+    "compare_at_price_min": 419900,
+    "compare_at_price_max": 419900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260412416111,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJA94X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Natural Titanium Milanese Loop - M",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 419900,
+        "weight": 0,
+        "compare_at_price": 419900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951214405",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456968_m_jpeg_1_4f12f7c7-416d-4fc3-85a7-fab9fdf98e3c.jpg?v=1788983574",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456969_m_jpeg_1_080da9fa-7bef-4e41-a711-35d82bc4a2b3.jpg?v=1788983573",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456970_m_jpeg_1_729c7e0d-2e70-40e8-9e6b-8c9e02b584b8.jpg?v=1788983573",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456971_m_jpeg_1_c3534f31-ca2d-4d65-8806-f91db0134a51.jpg?v=1788983573",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456972_m_jpeg_1_9e444e7e-343f-468d-8dc5-98f016436e87.jpg?v=1788983573",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456973_m_jpeg_1_fbe60db4-c31a-4a3f-84aa-ed9b400633a7.jpg?v=1788983573",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456974_m_jpeg_1_a676411b-66dd-454b-94b4-b0950ee8ef3e.jpg?v=1788983573",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456975_m_jpeg_1_57e4de5e-a94c-489a-b638-f657e835777d.jpg?v=1788983573"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456968_m_jpeg_1_4f12f7c7-416d-4fc3-85a7-fab9fdf98e3c.jpg?v=1788983574",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-ultra-4-milanese-loop-mja94x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_1__en-MY",
+        "id": 55506273894511,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456968_m_jpeg_1_4f12f7c7-416d-4fc3-85a7-fab9fdf98e3c.jpg?v=1788983574"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456968_m_jpeg_1_4f12f7c7-416d-4fc3-85a7-fab9fdf98e3c.jpg?v=1788983574",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_2__en-MY",
+        "id": 55506273927279,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456969_m_jpeg_1_080da9fa-7bef-4e41-a711-35d82bc4a2b3.jpg?v=1788983573"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456969_m_jpeg_1_080da9fa-7bef-4e41-a711-35d82bc4a2b3.jpg?v=1788983573",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_3__en-MY",
+        "id": 55506273960047,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456970_m_jpeg_1_729c7e0d-2e70-40e8-9e6b-8c9e02b584b8.jpg?v=1788983573"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456970_m_jpeg_1_729c7e0d-2e70-40e8-9e6b-8c9e02b584b8.jpg?v=1788983573",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_4__en-MY",
+        "id": 55506273992815,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456971_m_jpeg_1_c3534f31-ca2d-4d65-8806-f91db0134a51.jpg?v=1788983573"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456971_m_jpeg_1_c3534f31-ca2d-4d65-8806-f91db0134a51.jpg?v=1788983573",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_5__en-MY",
+        "id": 55506274025583,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456972_m_jpeg_1_9e444e7e-343f-468d-8dc5-98f016436e87.jpg?v=1788983573"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456972_m_jpeg_1_9e444e7e-343f-468d-8dc5-98f016436e87.jpg?v=1788983573",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_6__en-MY",
+        "id": 55506274058351,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456973_m_jpeg_1_fbe60db4-c31a-4a3f-84aa-ed9b400633a7.jpg?v=1788983573"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456973_m_jpeg_1_fbe60db4-c31a-4a3f-84aa-ed9b400633a7.jpg?v=1788983573",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_7__en-MY",
+        "id": 55506274091119,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456974_m_jpeg_1_a676411b-66dd-454b-94b4-b0950ee8ef3e.jpg?v=1788983573"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456974_m_jpeg_1_a676411b-66dd-454b-94b4-b0950ee8ef3e.jpg?v=1788983573",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Milanese_Loop_Natural_PDP_Image_Position_8__en-MY",
+        "id": 55506274123887,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456975_m_jpeg_1_57e4de5e-a94c-489a-b638-f657e835777d.jpg?v=1788983573"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21456975_m_jpeg_1_57e4de5e-a94c-489a-b638-f657e835777d.jpg?v=1788983573",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:34:19.861Z"
+}

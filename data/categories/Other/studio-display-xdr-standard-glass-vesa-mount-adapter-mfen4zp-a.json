@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14914927558767,
+  "title": "Studio Display XDR - Standard glass - VESA mount adapter",
+  "handle": "studio-display-xdr-standard-glass-vesa-mount-adapter-mfen4zp-a",
+  "url": "https://www.machines.com.my/products/studio-display-xdr-standard-glass-vesa-mount-adapter-mfen4zp-a",
+  "api_url": "https://www.machines.com.my/products/studio-display-xdr-standard-glass-vesa-mount-adapter-mfen4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "",
+  "tags": [
+    "Product Exclusion",
+    "StudioDisplayXDR"
+  ],
+  "description": "A 27-inch 5K Retina XDR display takes brightness, colour and responsiveness to the next level. Combined with an advanced camera, three-mic array, six-speaker sound and powerful Thunderbolt 5 capabilities, it’s the ultimate display for pros.",
+  "published_at": "2026-03-05T10:22:34+08:00",
+  "created_at": "2026-03-04T01:18:54+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 1199900,
+  "price_min": 1199900,
+  "price_max": 1199900,
+  "price_varies": false,
+  "compare_at_price": 1199900,
+  "compare_at_price_min": 1199900,
+  "compare_at_price_max": 1199900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52761796116591,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MFEN4ZP/A",
+      "price": 1199900,
+      "compare_at_price": 1199900,
+      "available": true,
+      "barcode": "195950527827",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_19a0cf77-5153-4dc2-8d11-0cdb0cffbaec.jpg?v=1772558336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270982_m_jpeg_1_525ee322-186f-4291-91d4-18965a8b9e95.jpg?v=1772558336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270983_m_jpeg_1_65630c5d-29a1-4eb5-b205-33e33cd6a07a.jpg?v=1772558336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270984_m_jpeg_1_d393567c-025f-4c39-87a7-368270b57f9f.jpg?v=1772558336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270985_m_jpeg_1_db20aff9-12c5-424f-9908-4527eaa2bdb0.jpg?v=1772558336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270986_m_jpeg_1_edb038ba-1a4a-40b4-a100-96b7369316fd.jpg?v=1772558336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270987_m_jpeg_1_348d59f8-3855-43a9-bb1c-88b7b7c6182e.jpg?v=1772558336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270988_m_jpeg_1_f95a9329-47e0-4fcb-8559-0ca27893d5ac.jpg?v=1772558336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270989_m_jpeg_1_b5c9cb07-17f2-4349-87b3-dbe86b8106cc.jpg?v=1772558336"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_19a0cf77-5153-4dc2-8d11-0cdb0cffbaec.jpg?v=1772558336",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14914927558767,
+    "title": "Studio Display XDR - Standard glass - VESA mount adapter",
+    "handle": "studio-display-xdr-standard-glass-vesa-mount-adapter-mfen4zp-a",
+    "description": "A 27-inch 5K Retina XDR display takes brightness, colour and responsiveness to the next level. Combined with an advanced camera, three-mic array, six-speaker sound and powerful Thunderbolt 5 capabilities, it’s the ultimate display for pros.",
+    "published_at": "2026-03-05T10:22:34+08:00",
+    "created_at": "2026-03-04T01:18:54+08:00",
+    "vendor": "Apple",
+    "type": "",
+    "tags": [
+      "Product Exclusion",
+      "StudioDisplayXDR"
+    ],
+    "price": 1199900,
+    "price_min": 1199900,
+    "price_max": 1199900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 1199900,
+    "compare_at_price_min": 1199900,
+    "compare_at_price_max": 1199900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52761796116591,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MFEN4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Studio Display XDR - Standard glass - VESA mount adapter",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1199900,
+        "weight": 0,
+        "compare_at_price": 1199900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950527827",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_19a0cf77-5153-4dc2-8d11-0cdb0cffbaec.jpg?v=1772558336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270982_m_jpeg_1_525ee322-186f-4291-91d4-18965a8b9e95.jpg?v=1772558336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270983_m_jpeg_1_65630c5d-29a1-4eb5-b205-33e33cd6a07a.jpg?v=1772558336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270984_m_jpeg_1_d393567c-025f-4c39-87a7-368270b57f9f.jpg?v=1772558336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270985_m_jpeg_1_db20aff9-12c5-424f-9908-4527eaa2bdb0.jpg?v=1772558336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270986_m_jpeg_1_edb038ba-1a4a-40b4-a100-96b7369316fd.jpg?v=1772558336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270987_m_jpeg_1_348d59f8-3855-43a9-bb1c-88b7b7c6182e.jpg?v=1772558336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270988_m_jpeg_1_f95a9329-47e0-4fcb-8559-0ca27893d5ac.jpg?v=1772558336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270989_m_jpeg_1_b5c9cb07-17f2-4349-87b3-dbe86b8106cc.jpg?v=1772558336"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_19a0cf77-5153-4dc2-8d11-0cdb0cffbaec.jpg?v=1772558336",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/studio-display-xdr-standard-glass-vesa-mount-adapter-mfen4zp-a",
+    "media": [
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_1__MY-EN",
+        "id": 52760560599151,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_19a0cf77-5153-4dc2-8d11-0cdb0cffbaec.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270981_m_jpeg_1_19a0cf77-5153-4dc2-8d11-0cdb0cffbaec.jpg?v=1772558336",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_2__MY-EN",
+        "id": 52760560631919,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270982_m_jpeg_1_525ee322-186f-4291-91d4-18965a8b9e95.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270982_m_jpeg_1_525ee322-186f-4291-91d4-18965a8b9e95.jpg?v=1772558336",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_3__MY-EN",
+        "id": 52760560664687,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270983_m_jpeg_1_65630c5d-29a1-4eb5-b205-33e33cd6a07a.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270983_m_jpeg_1_65630c5d-29a1-4eb5-b205-33e33cd6a07a.jpg?v=1772558336",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_4__MY-EN",
+        "id": 52760560697455,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270984_m_jpeg_1_d393567c-025f-4c39-87a7-368270b57f9f.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270984_m_jpeg_1_d393567c-025f-4c39-87a7-368270b57f9f.jpg?v=1772558336",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_5__MY-EN",
+        "id": 52760560730223,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270985_m_jpeg_1_db20aff9-12c5-424f-9908-4527eaa2bdb0.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270985_m_jpeg_1_db20aff9-12c5-424f-9908-4527eaa2bdb0.jpg?v=1772558336",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_6__MY-EN",
+        "id": 52760560762991,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270986_m_jpeg_1_edb038ba-1a4a-40b4-a100-96b7369316fd.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270986_m_jpeg_1_edb038ba-1a4a-40b4-a100-96b7369316fd.jpg?v=1772558336",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_7__MY-EN",
+        "id": 52760560795759,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270987_m_jpeg_1_348d59f8-3855-43a9-bb1c-88b7b7c6182e.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270987_m_jpeg_1_348d59f8-3855-43a9-bb1c-88b7b7c6182e.jpg?v=1772558336",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_8__MY-EN",
+        "id": 52760560828527,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270988_m_jpeg_1_f95a9329-47e0-4fcb-8559-0ca27893d5ac.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270988_m_jpeg_1_f95a9329-47e0-4fcb-8559-0ca27893d5ac.jpg?v=1772558336",
+        "width": 4000
+      },
+      {
+        "alt": "Studio_Display_XDR_PDP_Image_Position_9__MY-EN",
+        "id": 52760560861295,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270989_m_jpeg_1_b5c9cb07-17f2-4349-87b3-dbe86b8106cc.jpg?v=1772558336"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19270989_m_jpeg_1_b5c9cb07-17f2-4349-87b3-dbe86b8106cc.jpg?v=1772558336",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:25:36.751Z"
+}

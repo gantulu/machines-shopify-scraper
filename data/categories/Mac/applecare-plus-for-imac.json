@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7221522464879,
+  "title": "AppleCare+ for iMac",
+  "handle": "applecare-plus-for-imac",
+  "url": "https://www.machines.com.my/products/applecare-plus-for-imac",
+  "api_url": "https://www.machines.com.my/products/applecare-plus-for-imac.js",
+  "vendor": "Apple QA",
+  "product_type": "AppleCare",
+  "tags": [
+    "apple_care",
+    "apple_care_care+",
+    "cansdd",
+    "D.APP",
+    "Non-PPT",
+    "Product Exclusion",
+    "spo-disabled",
+    "spo-notify-me-disable"
+  ],
+  "description": "<!---->",
+  "published_at": "2025-03-19T10:57:43+08:00",
+  "created_at": "2024-01-24T15:29:40+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 0,
+  "price_min": 0,
+  "price_max": 0,
+  "price_varies": false,
+  "compare_at_price": 0,
+  "compare_at_price_min": 0,
+  "compare_at_price_max": 0,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41378474131567,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": null,
+      "price": 0,
+      "compare_at_price": 0,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": false,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_f912eaa3-d17a-4bd4-a6fb-c8966df73fbf.png?v=1742352971"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_f912eaa3-d17a-4bd4-a6fb-c8966df73fbf.png?v=1742352971",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7221522464879,
+    "title": "AppleCare+ for iMac",
+    "handle": "applecare-plus-for-imac",
+    "description": "<!---->",
+    "published_at": "2025-03-19T10:57:43+08:00",
+    "created_at": "2024-01-24T15:29:40+08:00",
+    "vendor": "Apple QA",
+    "type": "AppleCare",
+    "tags": [
+      "apple_care",
+      "apple_care_care+",
+      "cansdd",
+      "D.APP",
+      "Non-PPT",
+      "Product Exclusion",
+      "spo-disabled",
+      "spo-notify-me-disable"
+    ],
+    "price": 0,
+    "price_min": 0,
+    "price_max": 0,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 0,
+    "compare_at_price_min": 0,
+    "compare_at_price_max": 0,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41378474131567,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": false,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AppleCare+ for iMac",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": 0,
+        "inventory_quantity": 30,
+        "inventory_management": null,
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_f912eaa3-d17a-4bd4-a6fb-c8966df73fbf.png?v=1742352971"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_f912eaa3-d17a-4bd4-a6fb-c8966df73fbf.png?v=1742352971",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/applecare-plus-for-imac",
+    "media": [
+      {
+        "alt": null,
+        "id": 25586627379311,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 110,
+          "width": 110,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_f912eaa3-d17a-4bd4-a6fb-c8966df73fbf.png?v=1742352971"
+        },
+        "aspect_ratio": 1,
+        "height": 110,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_f912eaa3-d17a-4bd4-a6fb-c8966df73fbf.png?v=1742352971",
+        "width": 110
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:17.868Z"
+}

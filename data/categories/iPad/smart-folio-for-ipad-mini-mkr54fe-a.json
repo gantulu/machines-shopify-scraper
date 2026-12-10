@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15655198851183,
+  "title": "Smart Folio for iPad mini (A20 Pro) - Taupe",
+  "handle": "smart-folio-for-ipad-mini-mkr54fe-a",
+  "url": "https://www.machines.com.my/products/smart-folio-for-ipad-mini-mkr54fe-a",
+  "api_url": "https://www.machines.com.my/products/smart-folio-for-ipad-mini-mkr54fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Smart Folio",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "The Smart Folio for iPad mini is thin and light, and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing, or making FaceTime calls.",
+  "published_at": "2026-10-30T09:51:29+08:00",
+  "created_at": "2026-10-26T21:17:48+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 34900,
+  "price_min": 34900,
+  "price_max": 34900,
+  "price_varies": false,
+  "compare_at_price": 34900,
+  "compare_at_price_min": 34900,
+  "compare_at_price_max": 34900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68015418474607,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MKR54FE/A",
+      "price": 34900,
+      "compare_at_price": 34900,
+      "available": false,
+      "barcode": "195951503233",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320270_m_jpeg_1.jpg?v=1793020671",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320269_m_jpeg_1.jpg?v=1793020671",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320268_m_jpeg_1.jpg?v=1793020670",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320266_m_jpeg_1.jpg?v=1793020671",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320265_m_jpeg_1.jpg?v=1793020671"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320270_m_jpeg_1.jpg?v=1793020671",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15655198851183,
+    "title": "Smart Folio for iPad mini (A20 Pro) - Taupe",
+    "handle": "smart-folio-for-ipad-mini-mkr54fe-a",
+    "description": "The Smart Folio for iPad mini is thin and light, and offers front and back protection for your device. It automatically wakes your iPad when opened and puts it to sleep when closed. The Smart Folio attaches magnetically, and you can easily fold it into different positions to create a stand for reading, viewing, typing, or making FaceTime calls.",
+    "published_at": "2026-10-30T09:51:29+08:00",
+    "created_at": "2026-10-26T21:17:48+08:00",
+    "vendor": "Apple",
+    "type": "Smart Folio",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 34900,
+    "price_min": 34900,
+    "price_max": 34900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 34900,
+    "compare_at_price_min": 34900,
+    "compare_at_price_max": 34900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68015418474607,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MKR54FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Smart Folio for iPad mini (A20 Pro) - Taupe",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 34900,
+        "weight": 0,
+        "compare_at_price": 34900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951503233",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320270_m_jpeg_1.jpg?v=1793020671",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320269_m_jpeg_1.jpg?v=1793020671",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320268_m_jpeg_1.jpg?v=1793020670",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320266_m_jpeg_1.jpg?v=1793020671",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320265_m_jpeg_1.jpg?v=1793020671"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320270_m_jpeg_1.jpg?v=1793020671",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/smart-folio-for-ipad-mini-mkr54fe-a",
+    "media": [
+      {
+        "alt": "smart-folio-for-ipad-mini-a20-pro-taupe_MKR54",
+        "id": 56243432194159,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320270_m_jpeg_1.jpg?v=1793020671"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320270_m_jpeg_1.jpg?v=1793020671",
+        "width": 4000
+      },
+      {
+        "alt": "smart-folio-for-ipad-mini-a20-pro-taupe_MKR54_AV1",
+        "id": 56243432226927,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320269_m_jpeg_1.jpg?v=1793020671"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320269_m_jpeg_1.jpg?v=1793020671",
+        "width": 4000
+      },
+      {
+        "alt": "smart-folio-for-ipad-mini-a20-pro-taupe_MKR54_AV2",
+        "id": 56243432259695,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320268_m_jpeg_1.jpg?v=1793020670"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320268_m_jpeg_1.jpg?v=1793020670",
+        "width": 4000
+      },
+      {
+        "alt": "smart-folio-for-ipad-mini-a20-pro-taupe_MKR54_AV3",
+        "id": 56243432292463,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320266_m_jpeg_1.jpg?v=1793020671"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320266_m_jpeg_1.jpg?v=1793020671",
+        "width": 4000
+      },
+      {
+        "alt": "smart-folio-for-ipad-mini-a20-pro-taupe_MKR54_AV4",
+        "id": 56243432325231,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320265_m_jpeg_1.jpg?v=1793020671"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320265_m_jpeg_1.jpg?v=1793020671",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:38:07.267Z"
+}

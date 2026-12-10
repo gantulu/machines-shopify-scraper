@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7710999445615,
+  "title": "AmazingThing Radix Supreme Glass for iPhone 16 Pro Max (Clear)",
+  "handle": "amazingthing-radix-supreme-glass-for-iphone-16-pro-max-clear",
+  "url": "https://www.machines.com.my/products/amazingthing-radix-supreme-glass-for-iphone-16-pro-max-clear",
+  "api_url": "https://www.machines.com.my/products/amazingthing-radix-supreme-glass-for-iphone-16-pro-max-clear.js",
+  "vendor": "AmazingThing",
+  "product_type": "Screen Protector",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p><meta charset=\"utf-8\"><strong><span class=\"heading text-base-xl font-medium leading-none flex items-center gap-2d5 md:gap-3\">Features<br><meta charset=\"utf-8\"></span></strong></p>\n<ul>\n<li>Supreme anti-glare coating reduces reflections to preserve clarity in bright settings.</li>\n<li>Tempered glass featuring DefendEdge technology for enhanced durability and scratch resistance.</li>\n<li>Drop-tested up to 4 ft for reliable protection in demanding environments.<br>Oleophobic coating repels fingerprints, water, and dirt for a pristine display.</li>\n<li>92% light transmission ensures vivid colors and sharp details for ultra clarity.</li>\n<li>Ultra-thin 330μm glass ensures a perfect fit with case compatibility.</li>\n</ul>\n<p><strong><span class=\"heading text-base-xl font-medium leading-none flex items-center gap-2d5 md:gap-3\"><br></span></strong></p>",
+  "published_at": "2024-12-26T14:34:14+08:00",
+  "created_at": "2024-12-26T14:34:14+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 7900,
+  "price_min": 7900,
+  "price_max": 7900,
+  "price_varies": false,
+  "compare_at_price": 7900,
+  "compare_at_price_min": 7900,
+  "compare_at_price_max": 7900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42733718896751,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4892878091046",
+      "price": 7900,
+      "compare_at_price": 7900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_1.webp?v=1735194753",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_2.webp?v=1735194753",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_3.webp?v=1735194753"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_1.webp?v=1735194753",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7710999445615,
+    "title": "AmazingThing Radix Supreme Glass for iPhone 16 Pro Max (Clear)",
+    "handle": "amazingthing-radix-supreme-glass-for-iphone-16-pro-max-clear",
+    "description": "<p><meta charset=\"utf-8\"><strong><span class=\"heading text-base-xl font-medium leading-none flex items-center gap-2d5 md:gap-3\">Features<br><meta charset=\"utf-8\"></span></strong></p>\n<ul>\n<li>Supreme anti-glare coating reduces reflections to preserve clarity in bright settings.</li>\n<li>Tempered glass featuring DefendEdge technology for enhanced durability and scratch resistance.</li>\n<li>Drop-tested up to 4 ft for reliable protection in demanding environments.<br>Oleophobic coating repels fingerprints, water, and dirt for a pristine display.</li>\n<li>92% light transmission ensures vivid colors and sharp details for ultra clarity.</li>\n<li>Ultra-thin 330μm glass ensures a perfect fit with case compatibility.</li>\n</ul>\n<p><strong><span class=\"heading text-base-xl font-medium leading-none flex items-center gap-2d5 md:gap-3\"><br></span></strong></p>",
+    "published_at": "2024-12-26T14:34:14+08:00",
+    "created_at": "2024-12-26T14:34:14+08:00",
+    "vendor": "AmazingThing",
+    "type": "Screen Protector",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 7900,
+    "price_min": 7900,
+    "price_max": 7900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 7900,
+    "compare_at_price_min": 7900,
+    "compare_at_price_max": 7900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42733718896751,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4892878091046",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "AmazingThing Radix Supreme Glass for iPhone 16 Pro Max (Clear)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 7900,
+        "weight": 0,
+        "compare_at_price": 7900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_1.webp?v=1735194753",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_2.webp?v=1735194753",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_3.webp?v=1735194753"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_1.webp?v=1735194753",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/amazingthing-radix-supreme-glass-for-iphone-16-pro-max-clear",
+    "media": [
+      {
+        "alt": null,
+        "id": 27894857498735,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_1.webp?v=1735194753"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_1.webp?v=1735194753",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 27894857531503,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_2.webp?v=1735194753"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_2.webp?v=1735194753",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 27894857564271,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_3.webp?v=1735194753"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Screen_Protector_iPhone16_Radix_UltraClarity_3.webp?v=1735194753",
+        "width": 1000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:10.794Z"
+}

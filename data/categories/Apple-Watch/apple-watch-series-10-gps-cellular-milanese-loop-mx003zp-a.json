@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7640642846831,
+  "title": "Apple Watch Series 10 GPS + Cellular 46mm Gold Titanium Case with Gold Milanese Loop - M/L",
+  "handle": "apple-watch-series-10-gps-cellular-milanese-loop-mx003zp-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-10-gps-cellular-milanese-loop-mx003zp-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-10-gps-cellular-milanese-loop-mx003zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Meet Apple Watch Series 10. A bigger display with more screen area and a thinner, lighter design. Get advanced fitness and health features with Sleep Apnoea Notifications, plus faster charging.</p>",
+  "published_at": "2024-09-11T12:09:15+08:00",
+  "created_at": "2024-09-10T21:09:37+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 331900,
+  "price_min": 331900,
+  "price_max": 331900,
+  "price_varies": false,
+  "compare_at_price": 379900,
+  "compare_at_price_min": 379900,
+  "compare_at_price_max": 379900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42550838231151,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MX003ZP/A",
+      "price": 331900,
+      "compare_at_price": 379900,
+      "available": true,
+      "barcode": "195949572852",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_1__GBEN.jpg?v=1727183649",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_2__GBEN.jpg?v=1727183651",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_3__GBEN.jpg?v=1727183654",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_4__GBEN.jpg?v=1727183656",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_5__GBEN.jpg?v=1727183658",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_6__GBEN.jpg?v=1727183660",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_7__GBEN.jpg?v=1727183662",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_8__GBEN.jpg?v=1727183665",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_9__GBEN.jpg?v=1727183667",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MX003ZP-A_gold_watch-case-42-titanium-gold-cell-s10_SW_COLOR.png?v=1727183669",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MX003ZP-A_gold_46mm-gold-milaneseloop-s-m_MC7K4ref_SW_COLOR.png?v=1727183671"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_1__GBEN.jpg?v=1727183649",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7640642846831,
+    "title": "Apple Watch Series 10 GPS + Cellular 46mm Gold Titanium Case with Gold Milanese Loop - M/L",
+    "handle": "apple-watch-series-10-gps-cellular-milanese-loop-mx003zp-a",
+    "description": "<p>Meet Apple Watch Series 10. A bigger display with more screen area and a thinner, lighter design. Get advanced fitness and health features with Sleep Apnoea Notifications, plus faster charging.</p>",
+    "published_at": "2024-09-11T12:09:15+08:00",
+    "created_at": "2024-09-10T21:09:37+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 331900,
+    "price_min": 331900,
+    "price_max": 331900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 379900,
+    "compare_at_price_min": 379900,
+    "compare_at_price_max": 379900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42550838231151,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MX003ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 10 GPS + Cellular 46mm Gold Titanium Case with Gold Milanese Loop - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 331900,
+        "weight": 0,
+        "compare_at_price": 379900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949572852",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_1__GBEN.jpg?v=1727183649",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_2__GBEN.jpg?v=1727183651",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_3__GBEN.jpg?v=1727183654",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_4__GBEN.jpg?v=1727183656",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_5__GBEN.jpg?v=1727183658",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_6__GBEN.jpg?v=1727183660",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_7__GBEN.jpg?v=1727183662",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_8__GBEN.jpg?v=1727183665",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_9__GBEN.jpg?v=1727183667",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MX003ZP-A_gold_watch-case-42-titanium-gold-cell-s10_SW_COLOR.png?v=1727183669",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MX003ZP-A_gold_46mm-gold-milaneseloop-s-m_MC7K4ref_SW_COLOR.png?v=1727183671"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_1__GBEN.jpg?v=1727183649",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-10-gps-cellular-milanese-loop-mx003zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 27161521651823,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_1__GBEN.jpg?v=1727183649"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_1__GBEN.jpg?v=1727183649",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161521750127,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_2__GBEN.jpg?v=1727183651"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_2__GBEN.jpg?v=1727183651",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161521913967,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_3__GBEN.jpg?v=1727183654"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_3__GBEN.jpg?v=1727183654",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161522012271,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_4__GBEN.jpg?v=1727183656"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_4__GBEN.jpg?v=1727183656",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161522110575,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_5__GBEN.jpg?v=1727183658"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_5__GBEN.jpg?v=1727183658",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161522176111,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_6__GBEN.jpg?v=1727183660"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_6__GBEN.jpg?v=1727183660",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161522241647,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_7__GBEN.jpg?v=1727183662"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_7__GBEN.jpg?v=1727183662",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161522307183,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_8__GBEN.jpg?v=1727183665"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_8__GBEN.jpg?v=1727183665",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 27161522372719,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_9__GBEN.jpg?v=1727183667"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/Apple_Watch_Series_10_46mm_LTE_Gold_Titanium_Milanese_Loop_Gold_PDP_Image_Position_9__GBEN.jpg?v=1727183667",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27161522438255,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MX003ZP-A_gold_watch-case-42-titanium-gold-cell-s10_SW_COLOR.png?v=1727183669"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MX003ZP-A_gold_watch-case-42-titanium-gold-cell-s10_SW_COLOR.png?v=1727183669",
+        "width": 204
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 27161522503791,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MX003ZP-A_gold_46mm-gold-milaneseloop-s-m_MC7K4ref_SW_COLOR.png?v=1727183671"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MX003ZP-A_gold_46mm-gold-milaneseloop-s-m_MC7K4ref_SW_COLOR.png?v=1727183671",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 27161522634863,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/1fa12e09c92a4c82939ff9a734a27cfe.thumbnail.0000000000.jpg?v=1727183732"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 52000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/1fa12e09c92a4c82939ff9a734a27cfe/1fa12e09c92a4c82939ff9a734a27cfe.SD-480p-1.5Mbps-35244719.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/1fa12e09c92a4c82939ff9a734a27cfe/1fa12e09c92a4c82939ff9a734a27cfe.HD-1080p-7.2Mbps-35244719.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/1fa12e09c92a4c82939ff9a734a27cfe/1fa12e09c92a4c82939ff9a734a27cfe.HD-720p-4.5Mbps-35244719.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/1fa12e09c92a4c82939ff9a734a27cfe/1fa12e09c92a4c82939ff9a734a27cfe.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:50.047Z"
+}

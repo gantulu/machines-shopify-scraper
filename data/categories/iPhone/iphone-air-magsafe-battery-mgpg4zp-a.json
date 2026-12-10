@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876396351599,
+  "title": "iPhone Air MagSafe Battery",
+  "handle": "iphone-air-magsafe-battery-mgpg4zp-a",
+  "url": "https://www.machines.com.my/products/iphone-air-magsafe-battery-mgpg4zp-a",
+  "api_url": "https://www.machines.com.my/products/iphone-air-magsafe-battery-mgpg4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "MagSafe Charger",
+  "tags": [
+    "cansdd",
+    "iphone air",
+    "iPhone Air Accessores",
+    "Product Exclusion"
+  ],
+  "description": "The iPhone Air MagSafe Battery was created exclusively for iPhone Air. Designed to slip into your pocket, it feels great in your hand and adds up to 65 per cent additional charge to iPhone Air — extending battery life further than the battery life of any other iPhone.Attach﻿﻿ the MagSafe Battery to your fully charged iPhone Air for all-day use. To maximise battery life, the combined system will choose the best times to recharge. Or when you need a quick boost, just snap it on for up to 12W of fast wireless charging on the go.For even faster charging of your iPhone Air, attach the MagSafe Battery and connect your iPhone Air to a 25W or higher power adapter at the same time.",
+  "published_at": "2025-09-11T11:05:52+08:00",
+  "created_at": "2025-09-10T10:24:31+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 42900,
+  "price_min": 42900,
+  "price_max": 42900,
+  "price_varies": false,
+  "compare_at_price": 42900,
+  "compare_at_price_min": 42900,
+  "compare_at_price_max": 42900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594697998447,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGPG4ZP/A",
+      "price": 42900,
+      "compare_at_price": 42900,
+      "available": false,
+      "barcode": "195950669794",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975649_m_png_1.png?v=1757471074",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975647_m_png_1.png?v=1757471074",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975648_m_png_1.png?v=1757471074"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975649_m_png_1.png?v=1757471074",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876396351599,
+    "title": "iPhone Air MagSafe Battery",
+    "handle": "iphone-air-magsafe-battery-mgpg4zp-a",
+    "description": "The iPhone Air MagSafe Battery was created exclusively for iPhone Air. Designed to slip into your pocket, it feels great in your hand and adds up to 65 per cent additional charge to iPhone Air — extending battery life further than the battery life of any other iPhone.Attach﻿﻿ the MagSafe Battery to your fully charged iPhone Air for all-day use. To maximise battery life, the combined system will choose the best times to recharge. Or when you need a quick boost, just snap it on for up to 12W of fast wireless charging on the go.For even faster charging of your iPhone Air, attach the MagSafe Battery and connect your iPhone Air to a 25W or higher power adapter at the same time.",
+    "published_at": "2025-09-11T11:05:52+08:00",
+    "created_at": "2025-09-10T10:24:31+08:00",
+    "vendor": "Apple",
+    "type": "MagSafe Charger",
+    "tags": [
+      "cansdd",
+      "iphone air",
+      "iPhone Air Accessores",
+      "Product Exclusion"
+    ],
+    "price": 42900,
+    "price_min": 42900,
+    "price_max": 42900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 42900,
+    "compare_at_price_min": 42900,
+    "compare_at_price_max": 42900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594697998447,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGPG4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone Air MagSafe Battery",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 42900,
+        "weight": 0,
+        "compare_at_price": 42900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950669794",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975649_m_png_1.png?v=1757471074",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975647_m_png_1.png?v=1757471074",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975648_m_png_1.png?v=1757471074"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975649_m_png_1.png?v=1757471074",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-air-magsafe-battery-mgpg4zp-a",
+    "media": [
+      {
+        "alt": "MGPG4",
+        "id": 30555770781807,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975649_m_png_1.png?v=1757471074"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975649_m_png_1.png?v=1757471074",
+        "width": 4000
+      },
+      {
+        "alt": "MGPG4_AV1",
+        "id": 30555770814575,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975647_m_png_1.png?v=1757471074"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975647_m_png_1.png?v=1757471074",
+        "width": 4000
+      },
+      {
+        "alt": "MGPG4_AV2",
+        "id": 30555770847343,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975648_m_png_1.png?v=1757471074"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17975648_m_png_1.png?v=1757471074",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:18:31.574Z"
+}

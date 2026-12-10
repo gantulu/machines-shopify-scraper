@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14914928443503,
+  "title": "16-inch MacBook Pro: Apple M5 Max chip with 18-core CPU and 40-core GPU, 2TB SSD - Silver",
+  "handle": "16-inch-macbook-pro-m5-max-mge94zp-a",
+  "url": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-max-mge94zp-a",
+  "api_url": "https://www.machines.com.my/products/16-inch-macbook-pro-m5-max-mge94zp-a.js",
+  "vendor": "Apple",
+  "product_type": "Mac",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": null,
+  "published_at": "2026-03-09T11:32:11+08:00",
+  "created_at": "2026-03-04T01:19:57+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 2099900,
+  "price_min": 2099900,
+  "price_max": 2099900,
+  "price_varies": false,
+  "compare_at_price": 2099900,
+  "compare_at_price_min": 2099900,
+  "compare_at_price_max": 2099900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52761798541423,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGE94ZP/A",
+      "price": 2099900,
+      "compare_at_price": 2099900,
+      "available": true,
+      "barcode": "195950714487",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250364_m_jpeg_1_8f3f506d-0df7-4b51-84c9-fe1f8883f8db.jpg?v=1772558399",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250365_m_jpeg_1_aa33631b-5bac-4f0c-ae64-de78a718532c.jpg?v=1772558399",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250366_m_jpeg_1_162a66cf-41bc-4e0b-a5d4-b5a3495ddf07.jpg?v=1772558399",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250367_m_jpeg_1_d9916465-35ca-43a9-a3e0-534b53bf2bfa.jpg?v=1772558399",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250368_m_jpeg_1_3e02e512-0e3b-490c-a0dd-e93a54e8da2b.jpg?v=1772558399",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250369_m_jpeg_1_82c0206b-c55d-43f7-8b0a-f34ca1179c5a.jpg?v=1772558399",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250370_m_jpeg_1_fd0567ed-754f-441a-bba8-6d2794430223.jpg?v=1772558399",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250371_m_jpeg_1_08705204-fbf2-486c-b38d-b6c23fb75dc2.jpg?v=1772558399",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250372_m_jpeg_1_7d8c9967-b464-427e-bec4-6c9ea566704b.jpg?v=1772558399"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250364_m_jpeg_1_8f3f506d-0df7-4b51-84c9-fe1f8883f8db.jpg?v=1772558399",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14914928443503,
+    "title": "16-inch MacBook Pro: Apple M5 Max chip with 18-core CPU and 40-core GPU, 2TB SSD - Silver",
+    "handle": "16-inch-macbook-pro-m5-max-mge94zp-a",
+    "description": null,
+    "published_at": "2026-03-09T11:32:11+08:00",
+    "created_at": "2026-03-04T01:19:57+08:00",
+    "vendor": "Apple",
+    "type": "Mac",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 2099900,
+    "price_min": 2099900,
+    "price_max": 2099900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 2099900,
+    "compare_at_price_min": 2099900,
+    "compare_at_price_max": 2099900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52761798541423,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGE94ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "16-inch MacBook Pro: Apple M5 Max chip with 18-core CPU and 40-core GPU, 2TB SSD - Silver",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 2099900,
+        "weight": 0,
+        "compare_at_price": 2099900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950714487",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250364_m_jpeg_1_8f3f506d-0df7-4b51-84c9-fe1f8883f8db.jpg?v=1772558399",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250365_m_jpeg_1_aa33631b-5bac-4f0c-ae64-de78a718532c.jpg?v=1772558399",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250366_m_jpeg_1_162a66cf-41bc-4e0b-a5d4-b5a3495ddf07.jpg?v=1772558399",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250367_m_jpeg_1_d9916465-35ca-43a9-a3e0-534b53bf2bfa.jpg?v=1772558399",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250368_m_jpeg_1_3e02e512-0e3b-490c-a0dd-e93a54e8da2b.jpg?v=1772558399",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250369_m_jpeg_1_82c0206b-c55d-43f7-8b0a-f34ca1179c5a.jpg?v=1772558399",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250370_m_jpeg_1_fd0567ed-754f-441a-bba8-6d2794430223.jpg?v=1772558399",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250371_m_jpeg_1_08705204-fbf2-486c-b38d-b6c23fb75dc2.jpg?v=1772558399",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250372_m_jpeg_1_7d8c9967-b464-427e-bec4-6c9ea566704b.jpg?v=1772558399"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250364_m_jpeg_1_8f3f506d-0df7-4b51-84c9-fe1f8883f8db.jpg?v=1772558399",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/16-inch-macbook-pro-m5-max-mge94zp-a",
+    "media": [
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_1__MY-EN",
+        "id": 52760570396783,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250364_m_jpeg_1_8f3f506d-0df7-4b51-84c9-fe1f8883f8db.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250364_m_jpeg_1_8f3f506d-0df7-4b51-84c9-fe1f8883f8db.jpg?v=1772558399",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_2__MY-EN",
+        "id": 52760570429551,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250365_m_jpeg_1_aa33631b-5bac-4f0c-ae64-de78a718532c.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250365_m_jpeg_1_aa33631b-5bac-4f0c-ae64-de78a718532c.jpg?v=1772558399",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_3__MY-EN",
+        "id": 52760570462319,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250366_m_jpeg_1_162a66cf-41bc-4e0b-a5d4-b5a3495ddf07.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250366_m_jpeg_1_162a66cf-41bc-4e0b-a5d4-b5a3495ddf07.jpg?v=1772558399",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_4__MY-EN",
+        "id": 52760570495087,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250367_m_jpeg_1_d9916465-35ca-43a9-a3e0-534b53bf2bfa.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250367_m_jpeg_1_d9916465-35ca-43a9-a3e0-534b53bf2bfa.jpg?v=1772558399",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_5__MY-EN",
+        "id": 52760570527855,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250368_m_jpeg_1_3e02e512-0e3b-490c-a0dd-e93a54e8da2b.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250368_m_jpeg_1_3e02e512-0e3b-490c-a0dd-e93a54e8da2b.jpg?v=1772558399",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_6__MY-EN",
+        "id": 52760570560623,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250369_m_jpeg_1_82c0206b-c55d-43f7-8b0a-f34ca1179c5a.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250369_m_jpeg_1_82c0206b-c55d-43f7-8b0a-f34ca1179c5a.jpg?v=1772558399",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_7__MY-EN",
+        "id": 52760570593391,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250370_m_jpeg_1_fd0567ed-754f-441a-bba8-6d2794430223.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250370_m_jpeg_1_fd0567ed-754f-441a-bba8-6d2794430223.jpg?v=1772558399",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_8__MY-EN",
+        "id": 52760570626159,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250371_m_jpeg_1_08705204-fbf2-486c-b38d-b6c23fb75dc2.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250371_m_jpeg_1_08705204-fbf2-486c-b38d-b6c23fb75dc2.jpg?v=1772558399",
+        "width": 4000
+      },
+      {
+        "alt": "MacBook_Pro_16-in_M5_Max_Silver_PDP_Image_Position_9__MY-EN",
+        "id": 52760570658927,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250372_m_jpeg_1_7d8c9967-b464-427e-bec4-6c9ea566704b.jpg?v=1772558399"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19250372_m_jpeg_1_7d8c9967-b464-427e-bec4-6c9ea566704b.jpg?v=1772558399",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:26:01.161Z"
+}

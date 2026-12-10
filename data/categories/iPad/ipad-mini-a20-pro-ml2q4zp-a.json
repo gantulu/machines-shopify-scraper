@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15655201701999,
+  "title": "iPad mini Wi-Fi 256GB Nano-texture glass - Midnight (A20 Pro)",
+  "handle": "ipad-mini-a20-pro-ml2q4zp-a",
+  "url": "https://www.machines.com.my/products/ipad-mini-a20-pro-ml2q4zp-a",
+  "api_url": "https://www.machines.com.my/products/ipad-mini-a20-pro-ml2q4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "iPadMini(A20 Pro)",
+    "Product Exclusion"
+  ],
+  "description": "iPad mini. Thin, light, and ultraportable, featuring a stunning 8.5-inch OLED display and the power-packed A20 Pro chip. And it works with Apple Pencil Pro and Apple Pencil (USB-C) so you can write, draw, and take amazing notes.",
+  "published_at": "2026-10-26T22:03:33+08:00",
+  "created_at": "2026-10-26T21:19:47+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 379900,
+  "price_min": 379900,
+  "price_max": 379900,
+  "price_varies": false,
+  "compare_at_price": 379900,
+  "compare_at_price_min": 379900,
+  "compare_at_price_max": 379900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 68015428337775,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "ML2Q4ZP/A",
+      "price": 379900,
+      "compare_at_price": 379900,
+      "available": false,
+      "barcode": "195951403922",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320882_m_jpeg_1_0e7763f8-f794-4a8c-9ac4-de4b048683f2.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320883_m_jpeg_1_719f85dc-7737-4d32-8096-623282853c87.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320884_m_jpeg_1_bff41564-a7e2-4d73-bb35-e967a75506e2.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320885_m_jpeg_1_0ceb1236-5f7b-46e1-9f64-f6180a7a9e40.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320886_m_jpeg_1_4f0e3e18-3550-479b-9272-28b81bffab05.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320887_m_jpeg_1_c7052d46-b7f7-4fa6-9283-91eda8a79b0b.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320888_m_jpeg_1_8f71c402-82a9-44b9-8dd7-d92c8b21b92f.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320889_m_jpeg_1_c92fefcd-cd25-42fc-bdf6-02e75a887df3.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320890_m_jpeg_1_3eb87464-9530-400c-863d-075aeb8d5893.jpg?v=1793020790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320891_m_jpeg_1_75a240f7-b7ce-4e10-a842-b2422b663070.jpg?v=1793020790"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320882_m_jpeg_1_0e7763f8-f794-4a8c-9ac4-de4b048683f2.jpg?v=1793020790",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15655201701999,
+    "title": "iPad mini Wi-Fi 256GB Nano-texture glass - Midnight (A20 Pro)",
+    "handle": "ipad-mini-a20-pro-ml2q4zp-a",
+    "description": "iPad mini. Thin, light, and ultraportable, featuring a stunning 8.5-inch OLED display and the power-packed A20 Pro chip. And it works with Apple Pencil Pro and Apple Pencil (USB-C) so you can write, draw, and take amazing notes.",
+    "published_at": "2026-10-26T22:03:33+08:00",
+    "created_at": "2026-10-26T21:19:47+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "iPadMini(A20 Pro)",
+      "Product Exclusion"
+    ],
+    "price": 379900,
+    "price_min": 379900,
+    "price_max": 379900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 379900,
+    "compare_at_price_min": 379900,
+    "compare_at_price_max": 379900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 68015428337775,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "ML2Q4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPad mini Wi-Fi 256GB Nano-texture glass - Midnight (A20 Pro)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 379900,
+        "weight": 0,
+        "compare_at_price": 379900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951403922",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320882_m_jpeg_1_0e7763f8-f794-4a8c-9ac4-de4b048683f2.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320883_m_jpeg_1_719f85dc-7737-4d32-8096-623282853c87.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320884_m_jpeg_1_bff41564-a7e2-4d73-bb35-e967a75506e2.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320885_m_jpeg_1_0ceb1236-5f7b-46e1-9f64-f6180a7a9e40.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320886_m_jpeg_1_4f0e3e18-3550-479b-9272-28b81bffab05.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320887_m_jpeg_1_c7052d46-b7f7-4fa6-9283-91eda8a79b0b.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320888_m_jpeg_1_8f71c402-82a9-44b9-8dd7-d92c8b21b92f.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320889_m_jpeg_1_c92fefcd-cd25-42fc-bdf6-02e75a887df3.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320890_m_jpeg_1_3eb87464-9530-400c-863d-075aeb8d5893.jpg?v=1793020790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320891_m_jpeg_1_75a240f7-b7ce-4e10-a842-b2422b663070.jpg?v=1793020790"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320882_m_jpeg_1_0e7763f8-f794-4a8c-9ac4-de4b048683f2.jpg?v=1793020790",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/ipad-mini-a20-pro-ml2q4zp-a",
+    "media": [
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_1__MY-EN",
+        "id": 56243445006447,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320882_m_jpeg_1_0e7763f8-f794-4a8c-9ac4-de4b048683f2.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320882_m_jpeg_1_0e7763f8-f794-4a8c-9ac4-de4b048683f2.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_2__MY-EN",
+        "id": 56243445039215,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320883_m_jpeg_1_719f85dc-7737-4d32-8096-623282853c87.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320883_m_jpeg_1_719f85dc-7737-4d32-8096-623282853c87.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_3__MY-EN",
+        "id": 56243445071983,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320884_m_jpeg_1_bff41564-a7e2-4d73-bb35-e967a75506e2.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320884_m_jpeg_1_bff41564-a7e2-4d73-bb35-e967a75506e2.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_4__MY-EN",
+        "id": 56243445104751,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320885_m_jpeg_1_0ceb1236-5f7b-46e1-9f64-f6180a7a9e40.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320885_m_jpeg_1_0ceb1236-5f7b-46e1-9f64-f6180a7a9e40.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_5__MY-EN",
+        "id": 56243445137519,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320886_m_jpeg_1_4f0e3e18-3550-479b-9272-28b81bffab05.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320886_m_jpeg_1_4f0e3e18-3550-479b-9272-28b81bffab05.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_6__MY-EN",
+        "id": 56243445170287,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320887_m_jpeg_1_c7052d46-b7f7-4fa6-9283-91eda8a79b0b.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320887_m_jpeg_1_c7052d46-b7f7-4fa6-9283-91eda8a79b0b.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_7__MY-EN",
+        "id": 56243445203055,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320888_m_jpeg_1_8f71c402-82a9-44b9-8dd7-d92c8b21b92f.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320888_m_jpeg_1_8f71c402-82a9-44b9-8dd7-d92c8b21b92f.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_8__MY-EN",
+        "id": 56243445235823,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320889_m_jpeg_1_c92fefcd-cd25-42fc-bdf6-02e75a887df3.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320889_m_jpeg_1_c92fefcd-cd25-42fc-bdf6-02e75a887df3.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_9__MY-EN",
+        "id": 56243445268591,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320890_m_jpeg_1_3eb87464-9530-400c-863d-075aeb8d5893.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320890_m_jpeg_1_3eb87464-9530-400c-863d-075aeb8d5893.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_mini_A20_Pro_Wi-Fi_Midnight_PDP_Image_Position_10__MY-EN",
+        "id": 56243445301359,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320891_m_jpeg_1_75a240f7-b7ce-4e10-a842-b2422b663070.jpg?v=1793020790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-22320891_m_jpeg_1_75a240f7-b7ce-4e10-a842-b2422b663070.jpg?v=1793020790",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 56243455524975,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "width": 3840,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/32573c2a234f463a8616d47f3b243937.thumbnail.0000000000.jpg?v=1793020870"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 51000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/32573c2a234f463a8616d47f3b243937/32573c2a234f463a8616d47f3b243937.SD-480p-1.5Mbps-98924372.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/32573c2a234f463a8616d47f3b243937/32573c2a234f463a8616d47f3b243937.HD-1080p-7.2Mbps-98924372.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/32573c2a234f463a8616d47f3b243937/32573c2a234f463a8616d47f3b243937.HD-720p-4.5Mbps-98924372.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/32573c2a234f463a8616d47f3b243937/32573c2a234f463a8616d47f3b243937.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:38:16.274Z"
+}

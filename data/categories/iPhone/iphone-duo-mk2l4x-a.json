@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511099179119,
+  "title": "iPhone Duo 2TB Night Sky",
+  "handle": "iphone-duo-mk2l4x-a",
+  "url": "https://www.machines.com.my/products/iphone-duo-mk2l4x-a",
+  "api_url": "https://www.machines.com.my/products/iphone-duo-mk2l4x-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "iPhoneDuo",
+    "preorder",
+    "Product Exclusion"
+  ],
+  "description": "iPhone Duo. Largest iPhone display ever. In a thin, foldable design. Durable titanium frame. Unique iOS experiences. 48MP Dual Fusion camera system. A20 Pro chip.",
+  "published_at": "2026-09-10T04:15:45+08:00",
+  "created_at": "2026-09-10T03:40:52+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 1549900,
+  "price_min": 1549900,
+  "price_max": 1549900,
+  "price_varies": false,
+  "compare_at_price": 1549900,
+  "compare_at_price_min": 1549900,
+  "compare_at_price_max": 1549900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260375879791,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MK2L4X/A",
+      "price": 1549900,
+      "compare_at_price": 1549900,
+      "available": true,
+      "barcode": "195951407326",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_04d1d3d4-2160-455c-91ad-8faa787f8d83.jpg?v=1788982854",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444166_m_jpeg_1_07a3c65d-9f07-43ff-bd3a-ffcc9dd0a8f4.jpg?v=1788982854",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444167_m_jpeg_1_63fb9ea5-937a-41dd-863f-1f8f21e014d9.jpg?v=1788982855",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444168_m_jpeg_1_626278e8-1a78-49d3-bf2a-5efbf55d83ad.jpg?v=1788982855",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444169_m_jpeg_1_e242595e-79ee-41c6-9c11-3119d54c8a09.jpg?v=1788982855",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444170_m_jpeg_1_6ad30e11-4017-40c6-b6da-ab42d9d899af.jpg?v=1788982855",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444171_m_jpeg_1_12a332c3-72ca-46e5-ac77-9ea58b250e78.jpg?v=1788982854",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444172_m_jpeg_1_e2af7f15-cd85-4c4f-8d0a-4850f03a34c6.jpg?v=1788982855",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444173_m_jpeg_1_c6e114d3-e01d-4a98-ad39-45d8572b1c50.jpg?v=1788982854"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_04d1d3d4-2160-455c-91ad-8faa787f8d83.jpg?v=1788982854",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511099179119,
+    "title": "iPhone Duo 2TB Night Sky",
+    "handle": "iphone-duo-mk2l4x-a",
+    "description": "iPhone Duo. Largest iPhone display ever. In a thin, foldable design. Durable titanium frame. Unique iOS experiences. 48MP Dual Fusion camera system. A20 Pro chip.",
+    "published_at": "2026-09-10T04:15:45+08:00",
+    "created_at": "2026-09-10T03:40:52+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "iPhoneDuo",
+      "preorder",
+      "Product Exclusion"
+    ],
+    "price": 1549900,
+    "price_min": 1549900,
+    "price_max": 1549900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 1549900,
+    "compare_at_price_min": 1549900,
+    "compare_at_price_max": 1549900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260375879791,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MK2L4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone Duo 2TB Night Sky",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 1549900,
+        "weight": 0,
+        "compare_at_price": 1549900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951407326",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_04d1d3d4-2160-455c-91ad-8faa787f8d83.jpg?v=1788982854",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444166_m_jpeg_1_07a3c65d-9f07-43ff-bd3a-ffcc9dd0a8f4.jpg?v=1788982854",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444167_m_jpeg_1_63fb9ea5-937a-41dd-863f-1f8f21e014d9.jpg?v=1788982855",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444168_m_jpeg_1_626278e8-1a78-49d3-bf2a-5efbf55d83ad.jpg?v=1788982855",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444169_m_jpeg_1_e242595e-79ee-41c6-9c11-3119d54c8a09.jpg?v=1788982855",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444170_m_jpeg_1_6ad30e11-4017-40c6-b6da-ab42d9d899af.jpg?v=1788982855",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444171_m_jpeg_1_12a332c3-72ca-46e5-ac77-9ea58b250e78.jpg?v=1788982854",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444172_m_jpeg_1_e2af7f15-cd85-4c4f-8d0a-4850f03a34c6.jpg?v=1788982855",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444173_m_jpeg_1_c6e114d3-e01d-4a98-ad39-45d8572b1c50.jpg?v=1788982854"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_04d1d3d4-2160-455c-91ad-8faa787f8d83.jpg?v=1788982854",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-duo-mk2l4x-a",
+    "media": [
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_1__en-MY",
+        "id": 55506190696559,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_04d1d3d4-2160-455c-91ad-8faa787f8d83.jpg?v=1788982854"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444165_m_jpeg_1_04d1d3d4-2160-455c-91ad-8faa787f8d83.jpg?v=1788982854",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_2__en-MY",
+        "id": 55506190729327,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444166_m_jpeg_1_07a3c65d-9f07-43ff-bd3a-ffcc9dd0a8f4.jpg?v=1788982854"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444166_m_jpeg_1_07a3c65d-9f07-43ff-bd3a-ffcc9dd0a8f4.jpg?v=1788982854",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_3__en-MY",
+        "id": 55506190762095,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444167_m_jpeg_1_63fb9ea5-937a-41dd-863f-1f8f21e014d9.jpg?v=1788982855"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444167_m_jpeg_1_63fb9ea5-937a-41dd-863f-1f8f21e014d9.jpg?v=1788982855",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_4__en-MY",
+        "id": 55506190794863,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444168_m_jpeg_1_626278e8-1a78-49d3-bf2a-5efbf55d83ad.jpg?v=1788982855"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444168_m_jpeg_1_626278e8-1a78-49d3-bf2a-5efbf55d83ad.jpg?v=1788982855",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_5__en-MY",
+        "id": 55506190827631,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444169_m_jpeg_1_e242595e-79ee-41c6-9c11-3119d54c8a09.jpg?v=1788982855"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444169_m_jpeg_1_e242595e-79ee-41c6-9c11-3119d54c8a09.jpg?v=1788982855",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_6__en-MY",
+        "id": 55506190860399,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444170_m_jpeg_1_6ad30e11-4017-40c6-b6da-ab42d9d899af.jpg?v=1788982855"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444170_m_jpeg_1_6ad30e11-4017-40c6-b6da-ab42d9d899af.jpg?v=1788982855",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_7__en-MY",
+        "id": 55506190893167,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444171_m_jpeg_1_12a332c3-72ca-46e5-ac77-9ea58b250e78.jpg?v=1788982854"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444171_m_jpeg_1_12a332c3-72ca-46e5-ac77-9ea58b250e78.jpg?v=1788982854",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_8__en-MY",
+        "id": 55506190925935,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444172_m_jpeg_1_e2af7f15-cd85-4c4f-8d0a-4850f03a34c6.jpg?v=1788982855"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444172_m_jpeg_1_e2af7f15-cd85-4c4f-8d0a-4850f03a34c6.jpg?v=1788982855",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_Duo_Night_Sky_PDP_Image_Position_9__en-MY",
+        "id": 55506190958703,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444173_m_jpeg_1_c6e114d3-e01d-4a98-ad39-45d8572b1c50.jpg?v=1788982854"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21444173_m_jpeg_1_c6e114d3-e01d-4a98-ad39-45d8572b1c50.jpg?v=1788982854",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:31:00.609Z"
+}

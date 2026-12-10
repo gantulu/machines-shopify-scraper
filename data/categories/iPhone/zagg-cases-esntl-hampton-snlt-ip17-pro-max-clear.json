@@ -1,0 +1,391 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7874293563503,
+  "title": "ZAGG-Cases-Essential Hampton Snap Lite iPhone 17 Pro Max - Clear",
+  "handle": "zagg-cases-esntl-hampton-snlt-ip17-pro-max-clear",
+  "url": "https://www.machines.com.my/products/zagg-cases-esntl-hampton-snlt-ip17-pro-max-clear",
+  "api_url": "https://www.machines.com.my/products/zagg-cases-esntl-hampton-snlt-ip17-pro-max-clear.js",
+  "vendor": "ZAGG",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2025-09-19T09:42:19+08:00",
+  "created_at": "2025-09-08T17:11:52+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43589435818095,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "840390364258",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-2_acb57060-4ec8-4049-bbcb-7c1ba1b0f312.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-9_1_559023dc-19eb-4bb8-9a28-a0f74155634b.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-8_b8bc72c1-c8dd-40b7-9014-69f5d142b9ac.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-7_d7695ba0-ecab-4d78-8151-fdfd73024ea0.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-10_16596e54-5141-4cef-a0d8-45cdea0eb10d.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-5_da807038-f028-433f-ac05-598851ed4193.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-6_dece2a18-898f-49d5-adbe-0502b05cef17.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-3_fd9a9486-f920-4bfb-97a8-b677c7358a93.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-4_1ba4ef68-ab16-4f90-bf49-17b558fbcfe3.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-11_31cff6d0-4523-4198-a030-24133da8aa54.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-12_fdd34a4a-29d2-4d7a-99e9-4b236a94a0f9.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-13_532739a9-d8f2-4008-ad29-268530d13bbf.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-PKG-1_d9b0b527-6b1a-46b3-9919-1675ca4d63f0.png?v=1758503400",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-PKG-2_3e0f269c-5096-448f-9c2a-ce21c93a54ff.png?v=1758503400"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-2_acb57060-4ec8-4049-bbcb-7c1ba1b0f312.png?v=1758503400",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7874293563503,
+    "title": "ZAGG-Cases-Essential Hampton Snap Lite iPhone 17 Pro Max - Clear",
+    "handle": "zagg-cases-esntl-hampton-snlt-ip17-pro-max-clear",
+    "description": "",
+    "published_at": "2025-09-19T09:42:19+08:00",
+    "created_at": "2025-09-08T17:11:52+08:00",
+    "vendor": "ZAGG",
+    "type": "Cases",
+    "tags": [
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43589435818095,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "840390364258",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "ZAGG-Cases-Essential Hampton Snap Lite iPhone 17 Pro Max - Clear",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-2_acb57060-4ec8-4049-bbcb-7c1ba1b0f312.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-9_1_559023dc-19eb-4bb8-9a28-a0f74155634b.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-8_b8bc72c1-c8dd-40b7-9014-69f5d142b9ac.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-7_d7695ba0-ecab-4d78-8151-fdfd73024ea0.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-10_16596e54-5141-4cef-a0d8-45cdea0eb10d.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-5_da807038-f028-433f-ac05-598851ed4193.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-6_dece2a18-898f-49d5-adbe-0502b05cef17.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-3_fd9a9486-f920-4bfb-97a8-b677c7358a93.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-4_1ba4ef68-ab16-4f90-bf49-17b558fbcfe3.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-11_31cff6d0-4523-4198-a030-24133da8aa54.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-12_fdd34a4a-29d2-4d7a-99e9-4b236a94a0f9.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-13_532739a9-d8f2-4008-ad29-268530d13bbf.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-PKG-1_d9b0b527-6b1a-46b3-9919-1675ca4d63f0.png?v=1758503400",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-PKG-2_3e0f269c-5096-448f-9c2a-ce21c93a54ff.png?v=1758503400"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-2_acb57060-4ec8-4049-bbcb-7c1ba1b0f312.png?v=1758503400",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/zagg-cases-esntl-hampton-snlt-ip17-pro-max-clear",
+    "media": [
+      {
+        "alt": null,
+        "id": 30623783125103,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-2_acb57060-4ec8-4049-bbcb-7c1ba1b0f312.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-2_acb57060-4ec8-4049-bbcb-7c1ba1b0f312.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623783452783,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-9_1_559023dc-19eb-4bb8-9a28-a0f74155634b.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-9_1_559023dc-19eb-4bb8-9a28-a0f74155634b.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623782109295,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-8_b8bc72c1-c8dd-40b7-9014-69f5d142b9ac.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-8_b8bc72c1-c8dd-40b7-9014-69f5d142b9ac.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623783092335,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-7_d7695ba0-ecab-4d78-8151-fdfd73024ea0.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-7_d7695ba0-ecab-4d78-8151-fdfd73024ea0.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623782305903,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-10_16596e54-5141-4cef-a0d8-45cdea0eb10d.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-10_16596e54-5141-4cef-a0d8-45cdea0eb10d.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623781224559,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-5_da807038-f028-433f-ac05-598851ed4193.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-5_da807038-f028-433f-ac05-598851ed4193.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623781191791,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-6_dece2a18-898f-49d5-adbe-0502b05cef17.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-6_dece2a18-898f-49d5-adbe-0502b05cef17.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623781290095,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-3_fd9a9486-f920-4bfb-97a8-b677c7358a93.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-3_fd9a9486-f920-4bfb-97a8-b677c7358a93.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623781486703,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-4_1ba4ef68-ab16-4f90-bf49-17b558fbcfe3.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-4_1ba4ef68-ab16-4f90-bf49-17b558fbcfe3.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623783420015,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-11_31cff6d0-4523-4198-a030-24133da8aa54.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-11_31cff6d0-4523-4198-a030-24133da8aa54.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623782371439,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-12_fdd34a4a-29d2-4d7a-99e9-4b236a94a0f9.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489_702319505_7702320439-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-12_fdd34a4a-29d2-4d7a-99e9-4b236a94a0f9.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623783256175,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-13_532739a9-d8f2-4008-ad29-268530d13bbf.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-pdt-13_532739a9-d8f2-4008-ad29-268530d13bbf.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623783485551,
+        "position": 13,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-PKG-1_d9b0b527-6b1a-46b3-9919-1675ca4d63f0.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-PKG-1_d9b0b527-6b1a-46b3-9919-1675ca4d63f0.png?v=1758503400",
+        "width": 3000
+      },
+      {
+        "alt": null,
+        "id": 30623782010991,
+        "position": 14,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 3000,
+          "width": 3000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-PKG-2_3e0f269c-5096-448f-9c2a-ce21c93a54ff.png?v=1758503400"
+        },
+        "aspect_ratio": 1,
+        "height": 3000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/702319489-ZAGG-Cases-ESNTLHamptonSNLT-Apple-Basin-Clear-APAC-PKG-2_3e0f269c-5096-448f-9c2a-ce21c93a54ff.png?v=1758503400",
+        "width": 3000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:13:20.119Z"
+}

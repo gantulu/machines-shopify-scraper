@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7907536404591,
+  "title": "13-inch iPad Pro Wi-Fi 1TB Standard Glass - Space Black (M5)",
+  "handle": "13-inch-ipad-pro-m5-mdyn4zp-a",
+  "url": "https://www.machines.com.my/products/13-inch-ipad-pro-m5-mdyn4zp-a",
+  "api_url": "https://www.machines.com.my/products/13-inch-ipad-pro-m5-mdyn4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPad Pro, powered by the Apple M5 chip, delivers outrageous performance for effortless productivity and advanced AI workflows. With a stunning Ultra Retina XDR display, super-fast Wi-Fi 7 and 5G Connectivity, Neural Accelerators for AI workloads and a redesigned iPadOS, there’s no limit to what you can do with iPad Pro. Paired with Apple Pencil Pro and Magic Keyboard for iPad Pro, it brings endless versatility, creativity and productivity to your fingertips.</p>",
+  "published_at": "2025-10-16T11:40:24+08:00",
+  "created_at": "2025-10-15T22:13:49+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 949900,
+  "price_min": 949900,
+  "price_max": 949900,
+  "price_varies": false,
+  "compare_at_price": 949900,
+  "compare_at_price_min": 949900,
+  "compare_at_price_max": 949900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43737844908143,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MDYN4ZP/A",
+      "price": 949900,
+      "compare_at_price": 949900,
+      "available": true,
+      "barcode": "195950399073",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291528_m_jpeg_1_e37dd721-f3d7-482d-8999-b9c3050c8811.jpg?v=1760537632",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291529_m_jpeg_1_88190f56-d586-41a8-b39b-2ecdd267bccf.jpg?v=1760537632",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291530_m_jpeg_1_265f5b36-dfeb-46f6-ab22-efb6eb343759.jpg?v=1760537632",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291531_m_jpeg_1_a5665145-ac2d-40ae-99ac-be62e7ec523f.jpg?v=1760537632",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291532_m_jpeg_1_c7c8815e-c556-4e70-8808-b810698c6761.jpg?v=1760537632",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291533_m_jpeg_1_1a28c2bd-883a-492a-8fcb-ea56bedd10e5.jpg?v=1760537632",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291534_m_jpeg_1_21ae0de3-bb06-4b45-99fb-7a7f6ce88a33.jpg?v=1760537632",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291535_m_jpeg_1_99596c95-8ad0-4706-9155-77db8fcd8956.jpg?v=1760537632",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291536_m_jpeg_1_593db676-e140-41fa-ae28-073951aba164.jpg?v=1760537632"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291528_m_jpeg_1_e37dd721-f3d7-482d-8999-b9c3050c8811.jpg?v=1760537632",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7907536404591,
+    "title": "13-inch iPad Pro Wi-Fi 1TB Standard Glass - Space Black (M5)",
+    "handle": "13-inch-ipad-pro-m5-mdyn4zp-a",
+    "description": "<p>iPad Pro, powered by the Apple M5 chip, delivers outrageous performance for effortless productivity and advanced AI workflows. With a stunning Ultra Retina XDR display, super-fast Wi-Fi 7 and 5G Connectivity, Neural Accelerators for AI workloads and a redesigned iPadOS, there’s no limit to what you can do with iPad Pro. Paired with Apple Pencil Pro and Magic Keyboard for iPad Pro, it brings endless versatility, creativity and productivity to your fingertips.</p>",
+    "published_at": "2025-10-16T11:40:24+08:00",
+    "created_at": "2025-10-15T22:13:49+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 949900,
+    "price_min": 949900,
+    "price_max": 949900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 949900,
+    "compare_at_price_min": 949900,
+    "compare_at_price_max": 949900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43737844908143,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MDYN4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "13-inch iPad Pro Wi-Fi 1TB Standard Glass - Space Black (M5)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 949900,
+        "weight": 0,
+        "compare_at_price": 949900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950399073",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291528_m_jpeg_1_e37dd721-f3d7-482d-8999-b9c3050c8811.jpg?v=1760537632",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291529_m_jpeg_1_88190f56-d586-41a8-b39b-2ecdd267bccf.jpg?v=1760537632",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291530_m_jpeg_1_265f5b36-dfeb-46f6-ab22-efb6eb343759.jpg?v=1760537632",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291531_m_jpeg_1_a5665145-ac2d-40ae-99ac-be62e7ec523f.jpg?v=1760537632",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291532_m_jpeg_1_c7c8815e-c556-4e70-8808-b810698c6761.jpg?v=1760537632",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291533_m_jpeg_1_1a28c2bd-883a-492a-8fcb-ea56bedd10e5.jpg?v=1760537632",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291534_m_jpeg_1_21ae0de3-bb06-4b45-99fb-7a7f6ce88a33.jpg?v=1760537632",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291535_m_jpeg_1_99596c95-8ad0-4706-9155-77db8fcd8956.jpg?v=1760537632",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291536_m_jpeg_1_593db676-e140-41fa-ae28-073951aba164.jpg?v=1760537632"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291528_m_jpeg_1_e37dd721-f3d7-482d-8999-b9c3050c8811.jpg?v=1760537632",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/13-inch-ipad-pro-m5-mdyn4zp-a",
+    "media": [
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_1__WWEN",
+        "id": 30813001777263,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291528_m_jpeg_1_e37dd721-f3d7-482d-8999-b9c3050c8811.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291528_m_jpeg_1_e37dd721-f3d7-482d-8999-b9c3050c8811.jpg?v=1760537632",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_2__WWEN",
+        "id": 30813001810031,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291529_m_jpeg_1_88190f56-d586-41a8-b39b-2ecdd267bccf.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291529_m_jpeg_1_88190f56-d586-41a8-b39b-2ecdd267bccf.jpg?v=1760537632",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_3__WWEN",
+        "id": 30813001842799,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291530_m_jpeg_1_265f5b36-dfeb-46f6-ab22-efb6eb343759.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291530_m_jpeg_1_265f5b36-dfeb-46f6-ab22-efb6eb343759.jpg?v=1760537632",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_4__WWEN",
+        "id": 30813001875567,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291531_m_jpeg_1_a5665145-ac2d-40ae-99ac-be62e7ec523f.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291531_m_jpeg_1_a5665145-ac2d-40ae-99ac-be62e7ec523f.jpg?v=1760537632",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_5__WWEN",
+        "id": 30813001908335,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291532_m_jpeg_1_c7c8815e-c556-4e70-8808-b810698c6761.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291532_m_jpeg_1_c7c8815e-c556-4e70-8808-b810698c6761.jpg?v=1760537632",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_6__WWEN",
+        "id": 30813001941103,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291533_m_jpeg_1_1a28c2bd-883a-492a-8fcb-ea56bedd10e5.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291533_m_jpeg_1_1a28c2bd-883a-492a-8fcb-ea56bedd10e5.jpg?v=1760537632",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_7__WWEN",
+        "id": 30813001973871,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291534_m_jpeg_1_21ae0de3-bb06-4b45-99fb-7a7f6ce88a33.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291534_m_jpeg_1_21ae0de3-bb06-4b45-99fb-7a7f6ce88a33.jpg?v=1760537632",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_8__WWEN",
+        "id": 30813002006639,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291535_m_jpeg_1_99596c95-8ad0-4706-9155-77db8fcd8956.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291535_m_jpeg_1_99596c95-8ad0-4706-9155-77db8fcd8956.jpg?v=1760537632",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_Pro_13-in_M5_WiFi_Space_Black_Silver_PDP_Image_Position_9__WWEN",
+        "id": 30813002039407,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291536_m_jpeg_1_593db676-e140-41fa-ae28-073951aba164.jpg?v=1760537632"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18291536_m_jpeg_1_593db676-e140-41fa-ae28-073951aba164.jpg?v=1760537632",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:22:36.733Z"
+}

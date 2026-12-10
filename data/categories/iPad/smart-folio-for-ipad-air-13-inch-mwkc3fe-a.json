@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7446054600815,
+  "title": "Smart Folio for iPad Air 13-inch (M2) - Sage",
+  "handle": "smart-folio-for-ipad-air-13-inch-mwkc3fe-a",
+  "url": "https://www.machines.com.my/products/smart-folio-for-ipad-air-13-inch-mwkc3fe-a",
+  "api_url": "https://www.machines.com.my/products/smart-folio-for-ipad-air-13-inch-mwkc3fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Smart Folio",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>The Smart Folio for iPad Air is constructed from a single piece of polyurethane to protect the front and back of your device. It automatically wakes your iPad when opened and puts it to sleep when closed. You can easily fold the Smart Folio into different positions to create a stand for reading, viewing, typing or making FaceTime calls.</p>",
+  "published_at": "2024-05-09T08:03:32+08:00",
+  "created_at": "2024-05-08T12:01:59+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41983213109359,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MWKC3FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": true,
+      "barcode": "195949438998",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_daa0ab4a-6bd5-4543-b7d0-ba2c8a2df660.jpg?v=1716472759",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_AV1_d6885f76-e7e4-4f64-8d2e-adfb9e5c62ab.jpg?v=1716472763",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MWKC3FE-A_sage_MWKC3_SW_COLOR_30a26c8f-ce7b-4fec-8d2d-8625e7f712f6.png?v=1716472765"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_daa0ab4a-6bd5-4543-b7d0-ba2c8a2df660.jpg?v=1716472759",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7446054600815,
+    "title": "Smart Folio for iPad Air 13-inch (M2) - Sage",
+    "handle": "smart-folio-for-ipad-air-13-inch-mwkc3fe-a",
+    "description": "<p>The Smart Folio for iPad Air is constructed from a single piece of polyurethane to protect the front and back of your device. It automatically wakes your iPad when opened and puts it to sleep when closed. You can easily fold the Smart Folio into different positions to create a stand for reading, viewing, typing or making FaceTime calls.</p>",
+    "published_at": "2024-05-09T08:03:32+08:00",
+    "created_at": "2024-05-08T12:01:59+08:00",
+    "vendor": "Apple",
+    "type": "Smart Folio",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41983213109359,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MWKC3FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Smart Folio for iPad Air 13-inch (M2) - Sage",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 11,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949438998",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_daa0ab4a-6bd5-4543-b7d0-ba2c8a2df660.jpg?v=1716472759",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_AV1_d6885f76-e7e4-4f64-8d2e-adfb9e5c62ab.jpg?v=1716472763",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MWKC3FE-A_sage_MWKC3_SW_COLOR_30a26c8f-ce7b-4fec-8d2d-8625e7f712f6.png?v=1716472765"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_daa0ab4a-6bd5-4543-b7d0-ba2c8a2df660.jpg?v=1716472759",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/smart-folio-for-ipad-air-13-inch-mwkc3fe-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26466048409711,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_daa0ab4a-6bd5-4543-b7d0-ba2c8a2df660.jpg?v=1716472759"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_daa0ab4a-6bd5-4543-b7d0-ba2c8a2df660.jpg?v=1716472759",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26466048770159,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_AV1_d6885f76-e7e4-4f64-8d2e-adfb9e5c62ab.jpg?v=1716472763"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/smart-folio-for-ipad-air-13-inch-m2-sage_MWKC3_AV1_d6885f76-e7e4-4f64-8d2e-adfb9e5c62ab.jpg?v=1716472763",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 26466048966767,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWKC3FE-A_sage_MWKC3_SW_COLOR_30a26c8f-ce7b-4fec-8d2d-8625e7f712f6.png?v=1716472765"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWKC3FE-A_sage_MWKC3_SW_COLOR_30a26c8f-ce7b-4fec-8d2d-8625e7f712f6.png?v=1716472765",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:06:40.889Z"
+}

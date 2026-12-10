@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876395335791,
+  "title": "49mm Light Blue Alpine Loop - Large - Natural Titanium Finish",
+  "handle": "2025-apple-watch-alpine-loop-mftk4fe-a",
+  "url": "https://www.machines.com.my/products/2025-apple-watch-alpine-loop-mftk4fe-a",
+  "api_url": "https://www.machines.com.my/products/2025-apple-watch-alpine-loop-mftk4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "AW Stripe 2025",
+    "cansdd",
+    "MACAWB80",
+    "Product Exclusion"
+  ],
+  "description": "The Alpine Loop contains 43% recycled content by weight, and 100% of the manufacturing electricity is covered by clean energy. The rugged Alpine Loop is made from two textile layers woven together into one continuous piece without stitching. High-strength yarns reinforce the top loops, and the corrosion-resistant titanium G-hook slides easily into the loops for secure fit.",
+  "published_at": "2025-10-08T20:47:46+08:00",
+  "created_at": "2025-09-10T10:24:07+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 44900,
+  "price_varies": false,
+  "compare_at_price": 44900,
+  "compare_at_price_min": 44900,
+  "compare_at_price_max": 44900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594695737455,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MFTK4FE/A",
+      "price": 44900,
+      "compare_at_price": 44900,
+      "available": true,
+      "barcode": "195950575200",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899749_m_jpeg_1.jpg?v=1757471049",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899747_m_jpeg_1.jpg?v=1757471049",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899748_m_jpeg_1.jpg?v=1757471049"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899749_m_jpeg_1.jpg?v=1757471049",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876395335791,
+    "title": "49mm Light Blue Alpine Loop - Large - Natural Titanium Finish",
+    "handle": "2025-apple-watch-alpine-loop-mftk4fe-a",
+    "description": "The Alpine Loop contains 43% recycled content by weight, and 100% of the manufacturing electricity is covered by clean energy. The rugged Alpine Loop is made from two textile layers woven together into one continuous piece without stitching. High-strength yarns reinforce the top loops, and the corrosion-resistant titanium G-hook slides easily into the loops for secure fit.",
+    "published_at": "2025-10-08T20:47:46+08:00",
+    "created_at": "2025-09-10T10:24:07+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "AW Stripe 2025",
+      "cansdd",
+      "MACAWB80",
+      "Product Exclusion"
+    ],
+    "price": 44900,
+    "price_min": 44900,
+    "price_max": 44900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 44900,
+    "compare_at_price_min": 44900,
+    "compare_at_price_max": 44900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594695737455,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MFTK4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "49mm Light Blue Alpine Loop - Large - Natural Titanium Finish",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 44900,
+        "weight": 0,
+        "compare_at_price": 44900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950575200",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899749_m_jpeg_1.jpg?v=1757471049",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899747_m_jpeg_1.jpg?v=1757471049",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899748_m_jpeg_1.jpg?v=1757471049"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899749_m_jpeg_1.jpg?v=1757471049",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-apple-watch-alpine-loop-mftk4fe-a",
+    "media": [
+      {
+        "alt": "49mm-light-blue-alpine-loop-large-natural-titanium-finish_MFTH4ref",
+        "id": 30555762360431,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899749_m_jpeg_1.jpg?v=1757471049"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899749_m_jpeg_1.jpg?v=1757471049",
+        "width": 4000
+      },
+      {
+        "alt": "49mm-light-blue-alpine-loop-large-natural-titanium-finish_MFTH4ref_AV1",
+        "id": 30555762393199,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899747_m_jpeg_1.jpg?v=1757471049"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899747_m_jpeg_1.jpg?v=1757471049",
+        "width": 4000
+      },
+      {
+        "alt": "49mm-light-blue-alpine-loop-large-natural-titanium-finish_MFTH4ref_AV2",
+        "id": 30555762425967,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899748_m_jpeg_1.jpg?v=1757471049"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-17899748_m_jpeg_1.jpg?v=1757471049",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:18:02.120Z"
+}

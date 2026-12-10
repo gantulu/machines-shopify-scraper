@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511099768943,
+  "title": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Desert Alpine Loop - L",
+  "handle": "apple-watch-ultra-4-alpine-loop-mjag4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-ultra-4-alpine-loop-mjag4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-ultra-4-alpine-loop-mjag4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AWUT4",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Ultra 4 is the ultimate running and sports watch with multi-day battery life to go the distance. It delivers game-changing health and fitness tracking, enabled by the most accurate heart rate sensing in a wearable. With high-frequency HRV readings for insights on stress, recovery and your readiness to take on the day. And now every day is more effortless with Siri AI and Audio Intelligence.",
+  "published_at": "2026-09-10T05:26:00+08:00",
+  "created_at": "2026-09-10T03:41:50+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 369900,
+  "price_min": 369900,
+  "price_max": 369900,
+  "price_varies": false,
+  "compare_at_price": 369900,
+  "compare_at_price_min": 369900,
+  "compare_at_price_max": 369900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260376993903,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MJAG4X/A",
+      "price": 369900,
+      "compare_at_price": 369900,
+      "available": true,
+      "barcode": "195951215709",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457016_m_jpeg_1.jpg?v=1788982914",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457017_m_jpeg_1.jpg?v=1788982913",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457018_m_jpeg_1.jpg?v=1788982913",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457019_m_jpeg_1.jpg?v=1788982912",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457020_m_jpeg_1.jpg?v=1788982913",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457021_m_jpeg_1.jpg?v=1788982914",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457022_m_jpeg_1.jpg?v=1788982913",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457023_m_jpeg_1.jpg?v=1788982912"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457016_m_jpeg_1.jpg?v=1788982914",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511099768943,
+    "title": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Desert Alpine Loop - L",
+    "handle": "apple-watch-ultra-4-alpine-loop-mjag4x-a",
+    "description": "Apple Watch Ultra 4 is the ultimate running and sports watch with multi-day battery life to go the distance. It delivers game-changing health and fitness tracking, enabled by the most accurate heart rate sensing in a wearable. With high-frequency HRV readings for insights on stress, recovery and your readiness to take on the day. And now every day is more effortless with Siri AI and Audio Intelligence.",
+    "published_at": "2026-09-10T05:26:00+08:00",
+    "created_at": "2026-09-10T03:41:50+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AWUT4",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 369900,
+    "price_min": 369900,
+    "price_max": 369900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 369900,
+    "compare_at_price_min": 369900,
+    "compare_at_price_max": 369900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260376993903,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MJAG4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Natural Titanium Case with Desert Alpine Loop - L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 369900,
+        "weight": 0,
+        "compare_at_price": 369900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951215709",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457016_m_jpeg_1.jpg?v=1788982914",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457017_m_jpeg_1.jpg?v=1788982913",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457018_m_jpeg_1.jpg?v=1788982913",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457019_m_jpeg_1.jpg?v=1788982912",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457020_m_jpeg_1.jpg?v=1788982913",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457021_m_jpeg_1.jpg?v=1788982914",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457022_m_jpeg_1.jpg?v=1788982913",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457023_m_jpeg_1.jpg?v=1788982912"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457016_m_jpeg_1.jpg?v=1788982914",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-ultra-4-alpine-loop-mjag4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Alpine_Loop_Desert_PDP_Image_Position_1__en-MY",
+        "id": 55506196037743,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457016_m_jpeg_1.jpg?v=1788982914"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457016_m_jpeg_1.jpg?v=1788982914",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Alpine_Loop_Desert_PDP_Image_Position_2__en-MY",
+        "id": 55506196070511,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457017_m_jpeg_1.jpg?v=1788982913"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457017_m_jpeg_1.jpg?v=1788982913",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Alpine_Loop_Desert_PDP_Image_Position_3__en-MY",
+        "id": 55506196103279,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457018_m_jpeg_1.jpg?v=1788982913"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457018_m_jpeg_1.jpg?v=1788982913",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Alpine_Loop_Desert_PDP_Image_Position_4__en-MY",
+        "id": 55506196136047,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457019_m_jpeg_1.jpg?v=1788982912"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457019_m_jpeg_1.jpg?v=1788982912",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Alpine_Loop_Desert_PDP_Image_Position_5__en-MY",
+        "id": 55506196168815,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457020_m_jpeg_1.jpg?v=1788982913"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457020_m_jpeg_1.jpg?v=1788982913",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Alpine_Loop_Desert_PDP_Image_Position_6__en-MY",
+        "id": 55506196201583,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457021_m_jpeg_1.jpg?v=1788982914"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457021_m_jpeg_1.jpg?v=1788982914",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Alpine_Loop_Desert_PDP_Image_Position_7__en-MY",
+        "id": 55506196234351,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457022_m_jpeg_1.jpg?v=1788982913"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457022_m_jpeg_1.jpg?v=1788982913",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_4_49mm_GPS_plus_Cellular_Natural_Titanium_Alpine_Loop_Desert_PDP_Image_Position_8__en-MY",
+        "id": 55506196267119,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457023_m_jpeg_1.jpg?v=1788982912"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21457023_m_jpeg_1.jpg?v=1788982912",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:31:10.864Z"
+}

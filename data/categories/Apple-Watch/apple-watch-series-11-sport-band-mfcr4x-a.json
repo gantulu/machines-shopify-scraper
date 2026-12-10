@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876388257903,
+  "title": "Apple Watch Series 11 GPS + Cellular 46mm Silver Aluminium Case with Purple Fog Sport Band - M/L",
+  "handle": "apple-watch-series-11-sport-band-mfcr4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-mfcr4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-series-11-sport-band-mfcr4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Series 11 brings you invaluable health insights including high or low heart rate notifications and sleep score. Boost your fitness with advanced metrics for all your workouts. Get up to 24 hours of battery life.",
+  "published_at": "2025-09-11T00:51:35+08:00",
+  "created_at": "2025-09-10T10:15:23+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 189900,
+  "price_min": 189900,
+  "price_max": 189900,
+  "price_varies": false,
+  "compare_at_price": 219900,
+  "compare_at_price_min": 219900,
+  "compare_at_price_max": 219900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594674929775,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MFCR4X/A",
+      "price": 189900,
+      "compare_at_price": 219900,
+      "available": true,
+      "barcode": "195950618792",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079987_m_jpeg_1_4c122fe6-f18b-4843-a26a-b1d2aa18f67f.jpg?v=1757470525",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079988_m_jpeg_1_793d2751-7dbc-4fe6-b9af-155edadc9997.jpg?v=1757470525",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079989_m_jpeg_1_5a6fa209-4dec-45d9-8bfd-35c01677ef86.jpg?v=1757470525",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079990_m_jpeg_1_25e410ce-e7a6-4c15-9014-bc78aece3496.jpg?v=1757470525",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079991_m_jpeg_1_77a3ba77-095b-46fa-91c2-3c6e3ef146ab.jpg?v=1757470525",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079992_m_jpeg_1_fcf33e2c-098a-44ca-9550-861f656e67e9.jpg?v=1757470526",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079993_m_jpeg_1_6e220117-f4d2-4356-87bb-b1f0b354a58d.jpg?v=1757470526",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079994_m_jpeg_1_9697857f-9ee5-4253-95f5-50fb08f49d52.jpg?v=1757470526"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079987_m_jpeg_1_4c122fe6-f18b-4843-a26a-b1d2aa18f67f.jpg?v=1757470525",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876388257903,
+    "title": "Apple Watch Series 11 GPS + Cellular 46mm Silver Aluminium Case with Purple Fog Sport Band - M/L",
+    "handle": "apple-watch-series-11-sport-band-mfcr4x-a",
+    "description": "Apple Watch Series 11 brings you invaluable health insights including high or low heart rate notifications and sleep score. Boost your fitness with advanced metrics for all your workouts. Get up to 24 hours of battery life.",
+    "published_at": "2025-09-11T00:51:35+08:00",
+    "created_at": "2025-09-10T10:15:23+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 189900,
+    "price_min": 189900,
+    "price_max": 189900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 219900,
+    "compare_at_price_min": 219900,
+    "compare_at_price_max": 219900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594674929775,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MFCR4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Apple Watch Series 11 GPS + Cellular 46mm Silver Aluminium Case with Purple Fog Sport Band - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 189900,
+        "weight": 0,
+        "compare_at_price": 219900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950618792",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079987_m_jpeg_1_4c122fe6-f18b-4843-a26a-b1d2aa18f67f.jpg?v=1757470525",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079988_m_jpeg_1_793d2751-7dbc-4fe6-b9af-155edadc9997.jpg?v=1757470525",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079989_m_jpeg_1_5a6fa209-4dec-45d9-8bfd-35c01677ef86.jpg?v=1757470525",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079990_m_jpeg_1_25e410ce-e7a6-4c15-9014-bc78aece3496.jpg?v=1757470525",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079991_m_jpeg_1_77a3ba77-095b-46fa-91c2-3c6e3ef146ab.jpg?v=1757470525",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079992_m_jpeg_1_fcf33e2c-098a-44ca-9550-861f656e67e9.jpg?v=1757470526",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079993_m_jpeg_1_6e220117-f4d2-4356-87bb-b1f0b354a58d.jpg?v=1757470526",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079994_m_jpeg_1_9697857f-9ee5-4253-95f5-50fb08f49d52.jpg?v=1757470526"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079987_m_jpeg_1_4c122fe6-f18b-4843-a26a-b1d2aa18f67f.jpg?v=1757470525",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-series-11-sport-band-mfcr4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Silver_Aluminum_Sport_Band_Purple_Fog_PDP_Image_Position_1__WWEN",
+        "id": 30555631648879,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079987_m_jpeg_1_4c122fe6-f18b-4843-a26a-b1d2aa18f67f.jpg?v=1757470525"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079987_m_jpeg_1_4c122fe6-f18b-4843-a26a-b1d2aa18f67f.jpg?v=1757470525",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Silver_Aluminum_Sport_Band_Purple_Fog_PDP_Image_Position_2__WWEN",
+        "id": 30555631681647,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079988_m_jpeg_1_793d2751-7dbc-4fe6-b9af-155edadc9997.jpg?v=1757470525"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079988_m_jpeg_1_793d2751-7dbc-4fe6-b9af-155edadc9997.jpg?v=1757470525",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Silver_Aluminum_Sport_Band_Purple_Fog_PDP_Image_Position_3__WWEN",
+        "id": 30555631714415,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079989_m_jpeg_1_5a6fa209-4dec-45d9-8bfd-35c01677ef86.jpg?v=1757470525"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079989_m_jpeg_1_5a6fa209-4dec-45d9-8bfd-35c01677ef86.jpg?v=1757470525",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Silver_Aluminum_Sport_Band_Purple_Fog_PDP_Image_Position_4__WWEN",
+        "id": 30555631747183,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079990_m_jpeg_1_25e410ce-e7a6-4c15-9014-bc78aece3496.jpg?v=1757470525"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079990_m_jpeg_1_25e410ce-e7a6-4c15-9014-bc78aece3496.jpg?v=1757470525",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Silver_Aluminum_Sport_Band_Purple_Fog_PDP_Image_Position_5__WWEN",
+        "id": 30555631779951,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079991_m_jpeg_1_77a3ba77-095b-46fa-91c2-3c6e3ef146ab.jpg?v=1757470525"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079991_m_jpeg_1_77a3ba77-095b-46fa-91c2-3c6e3ef146ab.jpg?v=1757470525",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Silver_Aluminum_Sport_Band_Purple_Fog_PDP_Image_Position_6__WWEN",
+        "id": 30555631812719,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079992_m_jpeg_1_fcf33e2c-098a-44ca-9550-861f656e67e9.jpg?v=1757470526"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079992_m_jpeg_1_fcf33e2c-098a-44ca-9550-861f656e67e9.jpg?v=1757470526",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Silver_Aluminum_Sport_Band_Purple_Fog_PDP_Image_Position_7__WWEN",
+        "id": 30555631845487,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079993_m_jpeg_1_6e220117-f4d2-4356-87bb-b1f0b354a58d.jpg?v=1757470526"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079993_m_jpeg_1_6e220117-f4d2-4356-87bb-b1f0b354a58d.jpg?v=1757470526",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Series_11_46mm_LTE_Silver_Aluminum_Sport_Band_Purple_Fog_PDP_Image_Position_9__WWEN",
+        "id": 30555631878255,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079994_m_jpeg_1_9697857f-9ee5-4253-95f5-50fb08f49d52.jpg?v=1757470526"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18079994_m_jpeg_1_9697857f-9ee5-4253-95f5-50fb08f49d52.jpg?v=1757470526",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:14:40.885Z"
+}

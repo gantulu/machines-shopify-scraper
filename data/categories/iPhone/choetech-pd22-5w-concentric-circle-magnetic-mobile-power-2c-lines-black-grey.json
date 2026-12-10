@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15504147054703,
+  "title": "Choetech PD22.5W Concentric Circle Magnetic Mobile Power 2C Lines - Black & Grey",
+  "handle": "choetech-pd22-5w-concentric-circle-magnetic-mobile-power-2c-lines-black-grey",
+  "url": "https://www.machines.com.my/products/choetech-pd22-5w-concentric-circle-magnetic-mobile-power-2c-lines-black-grey",
+  "api_url": "https://www.machines.com.my/products/choetech-pd22-5w-concentric-circle-magnetic-mobile-power-2c-lines-black-grey.js",
+  "vendor": "Choetech",
+  "product_type": "Power Bank",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:28+08:00",
+  "created_at": "2026-09-07T22:05:54+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 21900,
+  "price_min": 21900,
+  "price_max": 21900,
+  "price_varies": false,
+  "compare_at_price": 21900,
+  "compare_at_price_min": 21900,
+  "compare_at_price_max": 21900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54243539746927,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "6932112111920",
+      "price": 21900,
+      "compare_at_price": 21900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00-2gy.jpg?v=1788939336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00-1gy-cc.jpg?v=1788939336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00-3gy-CC.jpg?v=1788939336",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/00-4-gy-Cc.jpg?v=1788939336"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/00-2gy.jpg?v=1788939336",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15504147054703,
+    "title": "Choetech PD22.5W Concentric Circle Magnetic Mobile Power 2C Lines - Black & Grey",
+    "handle": "choetech-pd22-5w-concentric-circle-magnetic-mobile-power-2c-lines-black-grey",
+    "description": "",
+    "published_at": "2026-09-18T10:53:28+08:00",
+    "created_at": "2026-09-07T22:05:54+08:00",
+    "vendor": "Choetech",
+    "type": "Power Bank",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 21900,
+    "price_min": 21900,
+    "price_max": 21900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 21900,
+    "compare_at_price_min": 21900,
+    "compare_at_price_max": 21900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54243539746927,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "6932112111920",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Choetech PD22.5W Concentric Circle Magnetic Mobile Power 2C Lines - Black & Grey",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 21900,
+        "weight": 0,
+        "compare_at_price": 21900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00-2gy.jpg?v=1788939336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00-1gy-cc.jpg?v=1788939336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00-3gy-CC.jpg?v=1788939336",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/00-4-gy-Cc.jpg?v=1788939336"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/00-2gy.jpg?v=1788939336",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/choetech-pd22-5w-concentric-circle-magnetic-mobile-power-2c-lines-black-grey",
+    "media": [
+      {
+        "alt": null,
+        "id": 55494870204527,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00-2gy.jpg?v=1788939336"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00-2gy.jpg?v=1788939336",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55494870171759,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00-1gy-cc.jpg?v=1788939336"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00-1gy-cc.jpg?v=1788939336",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55494870237295,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00-3gy-CC.jpg?v=1788939336"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00-3gy-CC.jpg?v=1788939336",
+        "width": 2000
+      },
+      {
+        "alt": null,
+        "id": 55494870270063,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00-4-gy-Cc.jpg?v=1788939336"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/00-4-gy-Cc.jpg?v=1788939336",
+        "width": 2000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:45.225Z"
+}

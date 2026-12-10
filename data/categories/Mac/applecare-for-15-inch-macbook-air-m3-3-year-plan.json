@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7320607260783,
+  "title": "AppleCare+ for 15‑inch MacBook Air (M3) (3 year plan)",
+  "handle": "applecare-for-15-inch-macbook-air-m3-3-year-plan",
+  "url": "https://www.machines.com.my/products/applecare-for-15-inch-macbook-air-m3-3-year-plan",
+  "api_url": "https://www.machines.com.my/products/applecare-for-15-inch-macbook-air-m3-3-year-plan.js",
+  "vendor": "Apple QA",
+  "product_type": "AppleCare",
+  "tags": [
+    "apple_care",
+    "apple_care_care+",
+    "cansdd",
+    "Product Exclusion",
+    "spo-cs-disabled",
+    "spo-default",
+    "spo-disabled",
+    "spo-notify-me-disable"
+  ],
+  "description": "<!---->",
+  "published_at": "2025-03-19T10:58:01+08:00",
+  "created_at": "2024-04-08T08:20:37+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 119900,
+  "price_min": 119900,
+  "price_max": 119900,
+  "price_varies": false,
+  "compare_at_price": 119900,
+  "compare_at_price_min": 119900,
+  "compare_at_price_max": 119900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41700161323119,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "SLPL2ZX/A",
+      "price": 119900,
+      "compare_at_price": 119900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 7,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": false,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_e131cbcb-b751-4b19-83ee-2ab983215321.png?v=1742352943"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_e131cbcb-b751-4b19-83ee-2ab983215321.png?v=1742352943",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7320607260783,
+    "title": "AppleCare+ for 15‑inch MacBook Air (M3) (3 year plan)",
+    "handle": "applecare-for-15-inch-macbook-air-m3-3-year-plan",
+    "description": "<!---->",
+    "published_at": "2025-03-19T10:58:01+08:00",
+    "created_at": "2024-04-08T08:20:37+08:00",
+    "vendor": "Apple QA",
+    "type": "AppleCare",
+    "tags": [
+      "apple_care",
+      "apple_care_care+",
+      "cansdd",
+      "Product Exclusion",
+      "spo-cs-disabled",
+      "spo-default",
+      "spo-disabled",
+      "spo-notify-me-disable"
+    ],
+    "price": 119900,
+    "price_min": 119900,
+    "price_max": 119900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 119900,
+    "compare_at_price_min": 119900,
+    "compare_at_price_max": 119900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41700161323119,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "SLPL2ZX/A",
+        "requires_shipping": false,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AppleCare+ for 15‑inch MacBook Air (M3) (3 year plan)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 119900,
+        "weight": 7,
+        "compare_at_price": 119900,
+        "inventory_quantity": -96,
+        "inventory_management": null,
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_e131cbcb-b751-4b19-83ee-2ab983215321.png?v=1742352943"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_e131cbcb-b751-4b19-83ee-2ab983215321.png?v=1742352943",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/applecare-for-15-inch-macbook-air-m3-3-year-plan",
+    "media": [
+      {
+        "alt": null,
+        "id": 25994111582319,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 110,
+          "width": 110,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_e131cbcb-b751-4b19-83ee-2ab983215321.png?v=1742352943"
+        },
+        "aspect_ratio": 1,
+        "height": 110,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/applecare_plus_icon__cqfj0er7b3o2_large_e131cbcb-b751-4b19-83ee-2ab983215321.png?v=1742352943",
+        "width": 110
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:05:38.245Z"
+}

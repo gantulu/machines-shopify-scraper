@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7215418933359,
+  "title": "AirPods Max Pink",
+  "handle": "airpods-max-pink",
+  "url": "https://www.machines.com.my/products/airpods-max-pink",
+  "api_url": "https://www.machines.com.my/products/airpods-max-pink.js",
+  "vendor": "Apple",
+  "product_type": "AirPods",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<div class=\"transparent_2 description\">\n<div class=\"collapseTheTd2 overviewVal\"><span>AirPods Max reimagine over-ear headphones. An Apple-designed driver provides high-fidelity audio. Every detail, from canopy to cushions, has been designed for an exceptional fit. Industry-leading Active Noise Cancellation blocks outside noise, while Transparency mode lets it in.</span></div>\n</div>",
+  "published_at": "2024-01-23T00:04:07+08:00",
+  "created_at": "2024-01-16T20:37:31+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 209900,
+  "price_min": 209900,
+  "price_max": 209900,
+  "price_varies": false,
+  "compare_at_price": 249900,
+  "compare_at_price_min": 249900,
+  "compare_at_price_max": 249900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41347063578735,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MGYM3ZA/A",
+      "price": 209900,
+      "compare_at_price": 249900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_02_60bf9b59-d126-45b2-8742-1a9b01cb42c0.jpg?v=1705408651",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_01_a35a5304-5a12-4e19-a78c-afb97935d0c0.jpg?v=1705408651",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_9e98e309-70de-49fb-a619-312e7ab73150.jpg?v=1705408651",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_7fd414d7-a5c5-408e-a949-d54bea9c0f21.jpg?v=1705408651",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_03_b554e93a-bb46-4db5-b6f2-d5399c1564b8.jpg?v=1705408651"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_02_60bf9b59-d126-45b2-8742-1a9b01cb42c0.jpg?v=1705408651",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7215418933359,
+    "title": "AirPods Max Pink",
+    "handle": "airpods-max-pink",
+    "description": "<div class=\"transparent_2 description\">\n<div class=\"collapseTheTd2 overviewVal\"><span>AirPods Max reimagine over-ear headphones. An Apple-designed driver provides high-fidelity audio. Every detail, from canopy to cushions, has been designed for an exceptional fit. Industry-leading Active Noise Cancellation blocks outside noise, while Transparency mode lets it in.</span></div>\n</div>",
+    "published_at": "2024-01-23T00:04:07+08:00",
+    "created_at": "2024-01-16T20:37:31+08:00",
+    "vendor": "Apple",
+    "type": "AirPods",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 209900,
+    "price_min": 209900,
+    "price_max": 209900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 249900,
+    "compare_at_price_min": 249900,
+    "compare_at_price_max": 249900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41347063578735,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MGYM3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "AirPods Max Pink",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 209900,
+        "weight": 0,
+        "compare_at_price": 249900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_02_60bf9b59-d126-45b2-8742-1a9b01cb42c0.jpg?v=1705408651",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_01_a35a5304-5a12-4e19-a78c-afb97935d0c0.jpg?v=1705408651",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_9e98e309-70de-49fb-a619-312e7ab73150.jpg?v=1705408651",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_7fd414d7-a5c5-408e-a949-d54bea9c0f21.jpg?v=1705408651",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_03_b554e93a-bb46-4db5-b6f2-d5399c1564b8.jpg?v=1705408651"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_02_60bf9b59-d126-45b2-8742-1a9b01cb42c0.jpg?v=1705408651",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/airpods-max-pink",
+    "media": [
+      {
+        "alt": null,
+        "id": 25554784223343,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_02_60bf9b59-d126-45b2-8742-1a9b01cb42c0.jpg?v=1705408651"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_02_60bf9b59-d126-45b2-8742-1a9b01cb42c0.jpg?v=1705408651",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554784256111,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_01_a35a5304-5a12-4e19-a78c-afb97935d0c0.jpg?v=1705408651"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_01_a35a5304-5a12-4e19-a78c-afb97935d0c0.jpg?v=1705408651",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554784288879,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_9e98e309-70de-49fb-a619-312e7ab73150.jpg?v=1705408651"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_01_9e98e309-70de-49fb-a619-312e7ab73150.jpg?v=1705408651",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554784321647,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_7fd414d7-a5c5-408e-a949-d54bea9c0f21.jpg?v=1705408651"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_PDP_02_7fd414d7-a5c5-408e-a949-d54bea9c0f21.jpg?v=1705408651",
+        "width": 800
+      },
+      {
+        "alt": null,
+        "id": 25554784354415,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 800,
+          "width": 800,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_03_b554e93a-bb46-4db5-b6f2-d5399c1564b8.jpg?v=1705408651"
+        },
+        "aspect_ratio": 1,
+        "height": 800,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/AirPods_Max_Pink_03_b554e93a-bb46-4db5-b6f2-d5399c1564b8.jpg?v=1705408651",
+        "width": 800
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:04:15.313Z"
+}

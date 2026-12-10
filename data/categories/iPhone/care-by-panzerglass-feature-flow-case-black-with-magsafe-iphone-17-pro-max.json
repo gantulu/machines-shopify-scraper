@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7879605518447,
+  "title": "CARE by PanzerGlass® Feature FLOW Case Black with MagSafe iPhone 17 Pro Max",
+  "handle": "care-by-panzerglass-feature-flow-case-black-with-magsafe-iphone-17-pro-max",
+  "url": "https://www.machines.com.my/products/care-by-panzerglass-feature-flow-case-black-with-magsafe-iphone-17-pro-max",
+  "api_url": "https://www.machines.com.my/products/care-by-panzerglass-feature-flow-case-black-with-magsafe-iphone-17-pro-max.js",
+  "vendor": "PanzerGlass",
+  "product_type": "Cases",
+  "tags": [
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2025-09-19T09:42:15+08:00",
+  "created_at": "2025-09-15T00:49:16+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 12900,
+  "price_min": 12900,
+  "price_max": 12900,
+  "price_varies": false,
+  "compare_at_price": 12900,
+  "compare_at_price_min": 12900,
+  "compare_at_price_max": 12900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43605623996527,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "5715685027260",
+      "price": 12900,
+      "compare_at_price": 12900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_01.jpg?v=1758183208",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_04.jpg?v=1758269546",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_02.jpg?v=1758269546",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_03.jpg?v=1758269546",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_05.jpg?v=1758183208"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_01.jpg?v=1758183208",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7879605518447,
+    "title": "CARE by PanzerGlass® Feature FLOW Case Black with MagSafe iPhone 17 Pro Max",
+    "handle": "care-by-panzerglass-feature-flow-case-black-with-magsafe-iphone-17-pro-max",
+    "description": "",
+    "published_at": "2025-09-19T09:42:15+08:00",
+    "created_at": "2025-09-15T00:49:16+08:00",
+    "vendor": "PanzerGlass",
+    "type": "Cases",
+    "tags": [
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 12900,
+    "price_min": 12900,
+    "price_max": 12900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 12900,
+    "compare_at_price_min": 12900,
+    "compare_at_price_max": 12900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43605623996527,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "5715685027260",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "CARE by PanzerGlass® Feature FLOW Case Black with MagSafe iPhone 17 Pro Max",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 12900,
+        "weight": 0,
+        "compare_at_price": 12900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_01.jpg?v=1758183208",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_04.jpg?v=1758269546",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_02.jpg?v=1758269546",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_03.jpg?v=1758269546",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_05.jpg?v=1758183208"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/cr83131_01.jpg?v=1758183208",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/care-by-panzerglass-feature-flow-case-black-with-magsafe-iphone-17-pro-max",
+    "media": [
+      {
+        "alt": null,
+        "id": 30620439773295,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_01.jpg?v=1758183208"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_01.jpg?v=1758183208",
+        "width": 1200
+      },
+      {
+        "alt": null,
+        "id": 30620439969903,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_04.jpg?v=1758269546"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_04.jpg?v=1758269546",
+        "width": 1200
+      },
+      {
+        "alt": null,
+        "id": 30620439838831,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_02.jpg?v=1758269546"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_02.jpg?v=1758269546",
+        "width": 1200
+      },
+      {
+        "alt": null,
+        "id": 30620439904367,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_03.jpg?v=1758269546"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_03.jpg?v=1758269546",
+        "width": 1200
+      },
+      {
+        "alt": null,
+        "id": 30620440002671,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1200,
+          "width": 1200,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_05.jpg?v=1758183208"
+        },
+        "aspect_ratio": 1,
+        "height": 1200,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/cr83131_05.jpg?v=1758183208",
+        "width": 1200
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:21:25.813Z"
+}

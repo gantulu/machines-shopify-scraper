@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15347145113711,
+  "title": "AmazingThing Radix Full Glass for iPhone 17e/16e - Clear",
+  "handle": "amazingthing-radix-full-glass-for-iphone-17e-16e-clear",
+  "url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-iphone-17e-16e-clear",
+  "api_url": "https://www.machines.com.my/products/amazingthing-radix-full-glass-for-iphone-17e-16e-clear.js",
+  "vendor": "AmazingThing",
+  "product_type": "Screen Protector",
+  "tags": [
+    "cansdd",
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-07-09T10:34:56+08:00",
+  "created_at": "2026-07-09T10:31:42+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 6900,
+  "price_min": 6900,
+  "price_max": 6900,
+  "price_varies": false,
+  "compare_at_price": 6900,
+  "compare_at_price_min": 6900,
+  "compare_at_price_max": 6900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 53756325298287,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4892878130264",
+      "price": 6900,
+      "compare_at_price": 6900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_6c0e1261-2ae5-4243-b28e-4cf82b717fc9.jpg?v=1757384587",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Air-Glass_RADIX__Full-Glass-02.jpg?v=1757384587",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-03_575b51de-1686-4bb7-ab33-e6eba49eb2b4.jpg?v=1757384582"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_6c0e1261-2ae5-4243-b28e-4cf82b717fc9.jpg?v=1757384587",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15347145113711,
+    "title": "AmazingThing Radix Full Glass for iPhone 17e/16e - Clear",
+    "handle": "amazingthing-radix-full-glass-for-iphone-17e-16e-clear",
+    "description": "",
+    "published_at": "2026-07-09T10:34:56+08:00",
+    "created_at": "2026-07-09T10:31:42+08:00",
+    "vendor": "AmazingThing",
+    "type": "Screen Protector",
+    "tags": [
+      "cansdd",
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 6900,
+    "price_min": 6900,
+    "price_max": 6900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 6900,
+    "compare_at_price_min": 6900,
+    "compare_at_price_max": 6900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 53756325298287,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4892878130264",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "AmazingThing Radix Full Glass for iPhone 17e/16e - Clear",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 6900,
+        "weight": 0,
+        "compare_at_price": 6900,
+        "inventory_quantity": 15,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_6c0e1261-2ae5-4243-b28e-4cf82b717fc9.jpg?v=1757384587",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Air-Glass_RADIX__Full-Glass-02.jpg?v=1757384587",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-03_575b51de-1686-4bb7-ab33-e6eba49eb2b4.jpg?v=1757384582"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_6c0e1261-2ae5-4243-b28e-4cf82b717fc9.jpg?v=1757384587",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/amazingthing-radix-full-glass-for-iphone-17e-16e-clear",
+    "media": [
+      {
+        "alt": null,
+        "id": 30522541867119,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_6c0e1261-2ae5-4243-b28e-4cf82b717fc9.jpg?v=1757384587"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-01_6c0e1261-2ae5-4243-b28e-4cf82b717fc9.jpg?v=1757384587",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 30522541834351,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Air-Glass_RADIX__Full-Glass-02.jpg?v=1757384587"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Air-Glass_RADIX__Full-Glass-02.jpg?v=1757384587",
+        "width": 1080
+      },
+      {
+        "alt": null,
+        "id": 30522541899887,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1080,
+          "width": 1080,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-03_575b51de-1686-4bb7-ab33-e6eba49eb2b4.jpg?v=1757384582"
+        },
+        "aspect_ratio": 1,
+        "height": 1080,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/WB_iPhone-17-Glass_RADIX__Full-Glass-03_575b51de-1686-4bb7-ab33-e6eba49eb2b4.jpg?v=1757384582",
+        "width": 1080
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:06.736Z"
+}

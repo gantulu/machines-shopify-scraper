@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15511123591279,
+  "title": "42mm Mulberry Modern Buckle - Medium",
+  "handle": "2026-apple-watch-modern-buckle-ml3l4fe-a",
+  "url": "https://www.machines.com.my/products/2026-apple-watch-modern-buckle-ml3l4fe-a",
+  "api_url": "https://www.machines.com.my/products/2026-apple-watch-modern-buckle-ml3l4fe-a.js",
+  "vendor": "Apple",
+  "product_type": "Band",
+  "tags": [
+    "Apple Watch accessories 2026",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "A small French tannery established in 1803 produces the supple Granada leather for this elegant strap. The smooth top-grain leather is lightly milled and tumbled to maintain its refined texture. What looks like a solid buckle is actually a two-piece magnetic closure that’s delightfully simple to secure. We also added an inner layer of Vectran weave for strength and stretch resistance. It’s the same material NASA used to make the landing airbags for the Mars rover spacecraft.",
+  "published_at": "2026-09-10T06:19:11+08:00",
+  "created_at": "2026-09-10T04:02:17+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 94900,
+  "price_min": 94900,
+  "price_max": 94900,
+  "price_varies": false,
+  "compare_at_price": 94900,
+  "compare_at_price_min": 94900,
+  "compare_at_price_max": 94900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54260439810159,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "ML3L4FE/A",
+      "price": 94900,
+      "compare_at_price": 94900,
+      "available": false,
+      "barcode": "195951436012",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045009_m_jpeg_1.jpg?v=1788984140",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045007_m_jpeg_1.jpg?v=1788984139",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045008_m_jpeg_1.jpg?v=1788984139"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045009_m_jpeg_1.jpg?v=1788984140",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15511123591279,
+    "title": "42mm Mulberry Modern Buckle - Medium",
+    "handle": "2026-apple-watch-modern-buckle-ml3l4fe-a",
+    "description": "A small French tannery established in 1803 produces the supple Granada leather for this elegant strap. The smooth top-grain leather is lightly milled and tumbled to maintain its refined texture. What looks like a solid buckle is actually a two-piece magnetic closure that’s delightfully simple to secure. We also added an inner layer of Vectran weave for strength and stretch resistance. It’s the same material NASA used to make the landing airbags for the Mars rover spacecraft.",
+    "published_at": "2026-09-10T06:19:11+08:00",
+    "created_at": "2026-09-10T04:02:17+08:00",
+    "vendor": "Apple",
+    "type": "Band",
+    "tags": [
+      "Apple Watch accessories 2026",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 94900,
+    "price_min": 94900,
+    "price_max": 94900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 94900,
+    "compare_at_price_min": 94900,
+    "compare_at_price_max": 94900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54260439810159,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "ML3L4FE/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "42mm Mulberry Modern Buckle - Medium",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 94900,
+        "weight": 0,
+        "compare_at_price": 94900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951436012",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045009_m_jpeg_1.jpg?v=1788984140",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045007_m_jpeg_1.jpg?v=1788984139",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045008_m_jpeg_1.jpg?v=1788984139"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045009_m_jpeg_1.jpg?v=1788984140",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2026-apple-watch-modern-buckle-ml3l4fe-a",
+    "media": [
+      {
+        "alt": "42mm-mulberry-modern-buckle-m_ML3K4ref",
+        "id": 55506339004527,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045009_m_jpeg_1.jpg?v=1788984140"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045009_m_jpeg_1.jpg?v=1788984140",
+        "width": 4000
+      },
+      {
+        "alt": "42mm-mulberry-modern-buckle-m_ML3K4ref_AV1",
+        "id": 55506339037295,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045007_m_jpeg_1.jpg?v=1788984139"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045007_m_jpeg_1.jpg?v=1788984139",
+        "width": 4000
+      },
+      {
+        "alt": "42mm-mulberry-modern-buckle-m_ML3K4ref_AV2",
+        "id": 55506339070063,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045008_m_jpeg_1.jpg?v=1788984139"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-21045008_m_jpeg_1.jpg?v=1788984139",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:37:15.908Z"
+}

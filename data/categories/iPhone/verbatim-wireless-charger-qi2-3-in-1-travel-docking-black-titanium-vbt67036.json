@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15503854370927,
+  "title": "Verbatim Wireless Charger Qi2 3-in-1 Travel Docking - Black Titanium",
+  "handle": "verbatim-wireless-charger-qi2-3-in-1-travel-docking-black-titanium-vbt67036",
+  "url": "https://www.machines.com.my/products/verbatim-wireless-charger-qi2-3-in-1-travel-docking-black-titanium-vbt67036",
+  "api_url": "https://www.machines.com.my/products/verbatim-wireless-charger-qi2-3-in-1-travel-docking-black-titanium-vbt67036.js",
+  "vendor": "Verbatim",
+  "product_type": "Charger",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:54+08:00",
+  "created_at": "2026-09-07T17:03:23+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 26900,
+  "price_min": 26900,
+  "price_max": 26900,
+  "price_varies": false,
+  "compare_at_price": 26900,
+  "compare_at_price_min": 26900,
+  "compare_at_price_max": 26900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54242793422959,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "4895117970362",
+      "price": 26900,
+      "compare_at_price": 26900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/VBT67036.png?v=1788925756"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/VBT67036.png?v=1788925756",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15503854370927,
+    "title": "Verbatim Wireless Charger Qi2 3-in-1 Travel Docking - Black Titanium",
+    "handle": "verbatim-wireless-charger-qi2-3-in-1-travel-docking-black-titanium-vbt67036",
+    "description": "",
+    "published_at": "2026-09-18T10:53:54+08:00",
+    "created_at": "2026-09-07T17:03:23+08:00",
+    "vendor": "Verbatim",
+    "type": "Charger",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 26900,
+    "price_min": 26900,
+    "price_max": 26900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 26900,
+    "compare_at_price_min": 26900,
+    "compare_at_price_max": 26900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54242793422959,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "4895117970362",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Verbatim Wireless Charger Qi2 3-in-1 Travel Docking - Black Titanium",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 26900,
+        "weight": 0,
+        "compare_at_price": 26900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/VBT67036.png?v=1788925756"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/VBT67036.png?v=1788925756",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/verbatim-wireless-charger-qi2-3-in-1-travel-docking-black-titanium-vbt67036",
+    "media": [
+      {
+        "alt": null,
+        "id": 55487454806127,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/VBT67036.png?v=1788925756"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/VBT67036.png?v=1788925756",
+        "width": 1000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:34.902Z"
+}

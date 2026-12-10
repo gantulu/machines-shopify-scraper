@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7876388585583,
+  "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Black Titanium Case with Black/Charcoal Trail Loop - M/L",
+  "handle": "apple-watch-ultra-3-trail-loop-mf1h4x-a",
+  "url": "https://www.machines.com.my/products/apple-watch-ultra-3-trail-loop-mf1h4x-a",
+  "api_url": "https://www.machines.com.my/products/apple-watch-ultra-3-trail-loop-mf1h4x-a.js",
+  "vendor": "Apple",
+  "product_type": "Apple Watch",
+  "tags": [
+    "AW 2025",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "Apple Watch Ultra 3 now features multiday battery life and the largest, brightest display in an Apple Watch. It also delivers advanced metrics, Custom Workouts, dual-frequency GPS, and invaluable health insights like high or low heart rate notifications and sleep score. It’s not called Ultra for nothing.",
+  "published_at": "2025-09-11T08:05:25+08:00",
+  "created_at": "2025-09-10T10:15:31+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 299900,
+  "price_min": 299900,
+  "price_max": 299900,
+  "price_varies": false,
+  "compare_at_price": 319900,
+  "compare_at_price_min": 319900,
+  "compare_at_price_max": 319900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43594675552367,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MF1H4X/A",
+      "price": 299900,
+      "compare_at_price": 319900,
+      "available": false,
+      "barcode": "195950610680",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081331_m_jpeg_1_1197b539-6dcc-40e1-aa18-67c1f33c4d8b.jpg?v=1757470533",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081332_m_jpeg_1_b15d4c1a-8e8a-4b73-97fc-16d43469e81f.jpg?v=1757470533",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081333_m_jpeg_1_0d2a092b-1ef0-417a-86ee-28d442d54eca.jpg?v=1757470533",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081334_m_jpeg_1_77a16af7-bfe5-4573-987c-9646cda9300f.jpg?v=1757470533",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081335_m_jpeg_1_d11636b1-86f1-41e8-bacb-a6ce18e74e39.jpg?v=1757470534",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081336_m_jpeg_1_7aaa1b3a-5a85-4cda-89a7-bede38a02f7f.jpg?v=1757470534",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081337_m_jpeg_1_a6d800a5-a229-44e1-bfc8-5971ae785719.jpg?v=1757470534"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081331_m_jpeg_1_1197b539-6dcc-40e1-aa18-67c1f33c4d8b.jpg?v=1757470533",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7876388585583,
+    "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Black Titanium Case with Black/Charcoal Trail Loop - M/L",
+    "handle": "apple-watch-ultra-3-trail-loop-mf1h4x-a",
+    "description": "Apple Watch Ultra 3 now features multiday battery life and the largest, brightest display in an Apple Watch. It also delivers advanced metrics, Custom Workouts, dual-frequency GPS, and invaluable health insights like high or low heart rate notifications and sleep score. It’s not called Ultra for nothing.",
+    "published_at": "2025-09-11T08:05:25+08:00",
+    "created_at": "2025-09-10T10:15:31+08:00",
+    "vendor": "Apple",
+    "type": "Apple Watch",
+    "tags": [
+      "AW 2025",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 299900,
+    "price_min": 299900,
+    "price_max": 299900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 319900,
+    "compare_at_price_min": 319900,
+    "compare_at_price_max": 319900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43594675552367,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MF1H4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Apple Watch Ultra 3 GPS + Cellular 49mm Black Titanium Case with Black/Charcoal Trail Loop - M/L",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 299900,
+        "weight": 0,
+        "compare_at_price": 319900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950610680",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081331_m_jpeg_1_1197b539-6dcc-40e1-aa18-67c1f33c4d8b.jpg?v=1757470533",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081332_m_jpeg_1_b15d4c1a-8e8a-4b73-97fc-16d43469e81f.jpg?v=1757470533",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081333_m_jpeg_1_0d2a092b-1ef0-417a-86ee-28d442d54eca.jpg?v=1757470533",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081334_m_jpeg_1_77a16af7-bfe5-4573-987c-9646cda9300f.jpg?v=1757470533",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081335_m_jpeg_1_d11636b1-86f1-41e8-bacb-a6ce18e74e39.jpg?v=1757470534",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081336_m_jpeg_1_7aaa1b3a-5a85-4cda-89a7-bede38a02f7f.jpg?v=1757470534",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081337_m_jpeg_1_a6d800a5-a229-44e1-bfc8-5971ae785719.jpg?v=1757470534"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081331_m_jpeg_1_1197b539-6dcc-40e1-aa18-67c1f33c4d8b.jpg?v=1757470533",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/apple-watch-ultra-3-trail-loop-mf1h4x-a",
+    "media": [
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Black_Titanium_Trail_Loop_Charcoal_No_Satellite_PDP_Image_Position_1__WWEN",
+        "id": 30555636203631,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081331_m_jpeg_1_1197b539-6dcc-40e1-aa18-67c1f33c4d8b.jpg?v=1757470533"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081331_m_jpeg_1_1197b539-6dcc-40e1-aa18-67c1f33c4d8b.jpg?v=1757470533",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Black_Titanium_Trail_Loop_Charcoal_No_Satellite_PDP_Image_Position_2__WWEN",
+        "id": 30555636269167,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081332_m_jpeg_1_b15d4c1a-8e8a-4b73-97fc-16d43469e81f.jpg?v=1757470533"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081332_m_jpeg_1_b15d4c1a-8e8a-4b73-97fc-16d43469e81f.jpg?v=1757470533",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Black_Titanium_Trail_Loop_Charcoal_No_Satellite_PDP_Image_Position_3__WWEN",
+        "id": 30555636301935,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081333_m_jpeg_1_0d2a092b-1ef0-417a-86ee-28d442d54eca.jpg?v=1757470533"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081333_m_jpeg_1_0d2a092b-1ef0-417a-86ee-28d442d54eca.jpg?v=1757470533",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Black_Titanium_Trail_Loop_Charcoal_No_Satellite_PDP_Image_Position_5__WWEN",
+        "id": 30555636367471,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081334_m_jpeg_1_77a16af7-bfe5-4573-987c-9646cda9300f.jpg?v=1757470533"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081334_m_jpeg_1_77a16af7-bfe5-4573-987c-9646cda9300f.jpg?v=1757470533",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Black_Titanium_Trail_Loop_Charcoal_No_Satellite_PDP_Image_Position_6__WWEN",
+        "id": 30555636433007,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081335_m_jpeg_1_d11636b1-86f1-41e8-bacb-a6ce18e74e39.jpg?v=1757470534"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081335_m_jpeg_1_d11636b1-86f1-41e8-bacb-a6ce18e74e39.jpg?v=1757470534",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Black_Titanium_Trail_Loop_Charcoal_No_Satellite_PDP_Image_Position_8__WWEN",
+        "id": 30555636498543,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081336_m_jpeg_1_7aaa1b3a-5a85-4cda-89a7-bede38a02f7f.jpg?v=1757470534"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081336_m_jpeg_1_7aaa1b3a-5a85-4cda-89a7-bede38a02f7f.jpg?v=1757470534",
+        "width": 4000
+      },
+      {
+        "alt": "Apple_Watch_Ultra_3_49mm_LTE_Black_Titanium_Trail_Loop_Charcoal_No_Satellite_PDP_Image_Position_9__WWEN",
+        "id": 30555636564079,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081337_m_jpeg_1_a6d800a5-a229-44e1-bfc8-5971ae785719.jpg?v=1757470534"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-18081337_m_jpeg_1_a6d800a5-a229-44e1-bfc8-5971ae785719.jpg?v=1757470534",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:14:52.424Z"
+}

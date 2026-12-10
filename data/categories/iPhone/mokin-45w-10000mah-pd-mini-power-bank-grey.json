@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 15505163059311,
+  "title": "MOKiN 45W 10000mAh PD Mini Power Bank - Grey",
+  "handle": "mokin-45w-10000mah-pd-mini-power-bank-grey",
+  "url": "https://www.machines.com.my/products/mokin-45w-10000mah-pd-mini-power-bank-grey",
+  "api_url": "https://www.machines.com.my/products/mokin-45w-10000mah-pd-mini-power-bank-grey.js",
+  "vendor": "MOKiN",
+  "product_type": "Power Bank",
+  "tags": [
+    "iPhone 18 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2026-09-18T10:53:42+08:00",
+  "created_at": "2026-09-07T23:19:54+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 19900,
+  "price_min": 19900,
+  "price_max": 19900,
+  "price_varies": false,
+  "compare_at_price": 19900,
+  "compare_at_price_min": 19900,
+  "compare_at_price_max": 19900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 54244970496111,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "6976301935898",
+      "price": 19900,
+      "compare_at_price": 19900,
+      "available": true,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MOPB0902BK.jpg?v=1788940748"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MOPB0902BK.jpg?v=1788940748",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 15505163059311,
+    "title": "MOKiN 45W 10000mAh PD Mini Power Bank - Grey",
+    "handle": "mokin-45w-10000mah-pd-mini-power-bank-grey",
+    "description": "",
+    "published_at": "2026-09-18T10:53:42+08:00",
+    "created_at": "2026-09-07T23:19:54+08:00",
+    "vendor": "MOKiN",
+    "type": "Power Bank",
+    "tags": [
+      "iPhone 18 3PP",
+      "Product Exclusion"
+    ],
+    "price": 19900,
+    "price_min": 19900,
+    "price_max": 19900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 19900,
+    "compare_at_price_min": 19900,
+    "compare_at_price_max": 19900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 54244970496111,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "6976301935898",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "MOKiN 45W 10000mAh PD Mini Power Bank - Grey",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 19900,
+        "weight": 0,
+        "compare_at_price": 19900,
+        "inventory_quantity": 1,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MOPB0902BK.jpg?v=1788940748"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/MOPB0902BK.jpg?v=1788940748",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/mokin-45w-10000mah-pd-mini-power-bank-grey",
+    "media": [
+      {
+        "alt": null,
+        "id": 55494978338927,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 2000,
+          "width": 2000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MOPB0902BK.jpg?v=1788940748"
+        },
+        "aspect_ratio": 1,
+        "height": 2000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MOPB0902BK.jpg?v=1788940748",
+        "width": 2000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:27:59.386Z"
+}

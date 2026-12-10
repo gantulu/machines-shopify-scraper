@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7196520710255,
+  "title": "iPhone 14 256GB Midnight",
+  "handle": "iphone-14-mpvx3zp-a",
+  "url": "https://www.machines.com.my/products/iphone-14-mpvx3zp-a",
+  "api_url": "https://www.machines.com.my/products/iphone-14-mpvx3zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>iPhone 14. With the most impressive dual-camera system on iPhone. Capture stunning photos in low light and bright light. Get peace of mind with vital safety features.</p>",
+  "published_at": "2024-01-23T00:09:39+08:00",
+  "created_at": "2023-12-08T06:18:43+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 289900,
+  "price_min": 289900,
+  "price_max": 289900,
+  "price_varies": false,
+  "compare_at_price": 289900,
+  "compare_at_price_min": 289900,
+  "compare_at_price_max": 289900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41270721871983,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MPVX3ZP/A",
+      "price": 289900,
+      "compare_at_price": 289900,
+      "available": false,
+      "barcode": "194253409915",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1A__WWEN.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1B__WWEN_a122763c-9fd4-4af3-b35a-49e224bb0e16.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-2__WWEN_052a2015-d5fb-41e9-a0e3-68572dbd1d4a.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-3__WWEN_f98cf60e-421a-43d9-b380-1da276ba971c.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__GBEN_0311c9a8-22d2-4f97-8514-5804dcf07472.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__GBEN_c7f5c35b-7c15-49cc-976d-1198c1dfc480.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__GBEN_00212bd9-b114-414c-baa5-4308282ef864.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__GBEN_690f7b3a-dd78-497e-a8a2-3e5a603b15e2.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-8__WWEN_d17cc791-aa89-4092-bd35-659093d93a13.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-9__WWEN_82d2053a-a3c1-4530-aa9e-acdfcea1d8ce.jpg?v=1705598587",
+    "//cdn.shopify.com/s/files/1/1043/3082/products/MPVX3ZP-A_midnight_iphone-14-midnight-select-202209_SW_COLOR.png?v=1705598587"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1A__WWEN.jpg?v=1705598587",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7196520710255,
+    "title": "iPhone 14 256GB Midnight",
+    "handle": "iphone-14-mpvx3zp-a",
+    "description": "<p>iPhone 14. With the most impressive dual-camera system on iPhone. Capture stunning photos in low light and bright light. Get peace of mind with vital safety features.</p>",
+    "published_at": "2024-01-23T00:09:39+08:00",
+    "created_at": "2023-12-08T06:18:43+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 289900,
+    "price_min": 289900,
+    "price_max": 289900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 289900,
+    "compare_at_price_min": 289900,
+    "compare_at_price_max": 289900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41270721871983,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MPVX3ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPhone 14 256GB Midnight",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 289900,
+        "weight": 0,
+        "compare_at_price": 289900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "194253409915",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1A__WWEN.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1B__WWEN_a122763c-9fd4-4af3-b35a-49e224bb0e16.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-2__WWEN_052a2015-d5fb-41e9-a0e3-68572dbd1d4a.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-3__WWEN_f98cf60e-421a-43d9-b380-1da276ba971c.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__GBEN_0311c9a8-22d2-4f97-8514-5804dcf07472.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__GBEN_c7f5c35b-7c15-49cc-976d-1198c1dfc480.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__GBEN_00212bd9-b114-414c-baa5-4308282ef864.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__GBEN_690f7b3a-dd78-497e-a8a2-3e5a603b15e2.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-8__WWEN_d17cc791-aa89-4092-bd35-659093d93a13.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-9__WWEN_82d2053a-a3c1-4530-aa9e-acdfcea1d8ce.jpg?v=1705598587",
+      "//cdn.shopify.com/s/files/1/1043/3082/products/MPVX3ZP-A_midnight_iphone-14-midnight-select-202209_SW_COLOR.png?v=1705598587"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1A__WWEN.jpg?v=1705598587",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-14-mpvx3zp-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 25555767361647,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1A__WWEN.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1A__WWEN.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767394415,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1B__WWEN_a122763c-9fd4-4af3-b35a-49e224bb0e16.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-1B__WWEN_a122763c-9fd4-4af3-b35a-49e224bb0e16.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767427183,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-2__WWEN_052a2015-d5fb-41e9-a0e3-68572dbd1d4a.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-2__WWEN_052a2015-d5fb-41e9-a0e3-68572dbd1d4a.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767459951,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-3__WWEN_f98cf60e-421a-43d9-b380-1da276ba971c.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-3__WWEN_f98cf60e-421a-43d9-b380-1da276ba971c.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767492719,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__GBEN_0311c9a8-22d2-4f97-8514-5804dcf07472.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-4_Spring23__GBEN_0311c9a8-22d2-4f97-8514-5804dcf07472.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767525487,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__GBEN_c7f5c35b-7c15-49cc-976d-1198c1dfc480.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-5_Spring23__GBEN_c7f5c35b-7c15-49cc-976d-1198c1dfc480.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767558255,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__GBEN_00212bd9-b114-414c-baa5-4308282ef864.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-6_Spring23__GBEN_00212bd9-b114-414c-baa5-4308282ef864.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767591023,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__GBEN_690f7b3a-dd78-497e-a8a2-3e5a603b15e2.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_PDP_Image_Position-7a_Spring23__GBEN_690f7b3a-dd78-497e-a8a2-3e5a603b15e2.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767623791,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-8__WWEN_d17cc791-aa89-4092-bd35-659093d93a13.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-8__WWEN_d17cc791-aa89-4092-bd35-659093d93a13.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 25555767656559,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-9__WWEN_82d2053a-a3c1-4530-aa9e-acdfcea1d8ce.jpg?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/iPhone_14_Midnight_PDP_Image_Position-9__WWEN_82d2053a-a3c1-4530-aa9e-acdfcea1d8ce.jpg?v=1705598587",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 25555767328879,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPVX3ZP-A_midnight_iphone-14-midnight-select-202209_SW_COLOR.png?v=1705598587"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/products/MPVX3ZP-A_midnight_iphone-14-midnight-select-202209_SW_COLOR.png?v=1705598587",
+        "width": 204
+      },
+      {
+        "alt": null,
+        "id": 25354594844783,
+        "position": 12,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/82209d9945894ae185d4273e98058c1b.thumbnail.0000000000.jpg?v=1701987657"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 59000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/82209d9945894ae185d4273e98058c1b/82209d9945894ae185d4273e98058c1b.SD-480p-1.5Mbps-21685179.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/82209d9945894ae185d4273e98058c1b/82209d9945894ae185d4273e98058c1b.HD-1080p-7.2Mbps-21685179.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/82209d9945894ae185d4273e98058c1b/82209d9945894ae185d4273e98058c1b.HD-720p-4.5Mbps-21685179.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/82209d9945894ae185d4273e98058c1b/82209d9945894ae185d4273e98058c1b.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:03:29.182Z"
+}

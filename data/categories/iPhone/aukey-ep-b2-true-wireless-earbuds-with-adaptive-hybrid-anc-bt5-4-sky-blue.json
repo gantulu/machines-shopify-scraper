@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7879600439407,
+  "title": "Aukey EP-B2 True Wireless Earbuds With Adaptive Hybrid ANC BT5.4 (Sky Blue)",
+  "handle": "aukey-ep-b2-true-wireless-earbuds-with-adaptive-hybrid-anc-bt5-4-sky-blue",
+  "url": "https://www.machines.com.my/products/aukey-ep-b2-true-wireless-earbuds-with-adaptive-hybrid-anc-bt5-4-sky-blue",
+  "api_url": "https://www.machines.com.my/products/aukey-ep-b2-true-wireless-earbuds-with-adaptive-hybrid-anc-bt5-4-sky-blue.js",
+  "vendor": "Aukey",
+  "product_type": "Earbuds",
+  "tags": [
+    "iPhone 17 3PP",
+    "Product Exclusion"
+  ],
+  "description": "",
+  "published_at": "2025-09-19T09:42:17+08:00",
+  "created_at": "2025-09-15T00:00:13+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 22900,
+  "price_min": 22900,
+  "price_max": 22900,
+  "price_varies": false,
+  "compare_at_price": 22900,
+  "compare_at_price_min": 22900,
+  "compare_at_price_max": 22900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 43605591294063,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "689323788620",
+      "price": 22900,
+      "compare_at_price": 22900,
+      "available": false,
+      "barcode": null,
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EP-B2-SkyBlue-_2.jpg?v=1758198137",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/AukeyEP-B2.jpg?v=1758199024",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/1168c8c9eea9bb5f172111066b34690e40f366ebc77736a8c.jpg?v=1758364805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/46122e12751e8ef7dfb4594ba7f26976a7b766ebc776de01d.jpg?v=1758364805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/6678c5bd491d3d84ab3acfd3cc982fdcb22d66ebc7770184a.jpg?v=1758364805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/7693df03ccc7c9274ffd310e5b2904e7c9c466ebc7771d89d.jpg?v=1758364805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/8993f24e53e520955b7a12513a25d0d8abe466ebc776c1704.jpg?v=1758364805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/93040c7b1cdbc0142b8f24fa7deb45440b3c66ebc776a811c.jpg?v=1758364805",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/9550e9e4cab9c93f7f12f4a29a2ffb53738266ebc7776ccda.jpg?v=1758364805"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/EP-B2-SkyBlue-_2.jpg?v=1758198137",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7879600439407,
+    "title": "Aukey EP-B2 True Wireless Earbuds With Adaptive Hybrid ANC BT5.4 (Sky Blue)",
+    "handle": "aukey-ep-b2-true-wireless-earbuds-with-adaptive-hybrid-anc-bt5-4-sky-blue",
+    "description": "",
+    "published_at": "2025-09-19T09:42:17+08:00",
+    "created_at": "2025-09-15T00:00:13+08:00",
+    "vendor": "Aukey",
+    "type": "Earbuds",
+    "tags": [
+      "iPhone 17 3PP",
+      "Product Exclusion"
+    ],
+    "price": 22900,
+    "price_min": 22900,
+    "price_max": 22900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 22900,
+    "compare_at_price_min": 22900,
+    "compare_at_price_max": 22900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 43605591294063,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "689323788620",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "Aukey EP-B2 True Wireless Earbuds With Adaptive Hybrid ANC BT5.4 (Sky Blue)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 22900,
+        "weight": 0,
+        "compare_at_price": 22900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": null,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EP-B2-SkyBlue-_2.jpg?v=1758198137",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/AukeyEP-B2.jpg?v=1758199024",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/1168c8c9eea9bb5f172111066b34690e40f366ebc77736a8c.jpg?v=1758364805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/46122e12751e8ef7dfb4594ba7f26976a7b766ebc776de01d.jpg?v=1758364805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/6678c5bd491d3d84ab3acfd3cc982fdcb22d66ebc7770184a.jpg?v=1758364805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/7693df03ccc7c9274ffd310e5b2904e7c9c466ebc7771d89d.jpg?v=1758364805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/8993f24e53e520955b7a12513a25d0d8abe466ebc776c1704.jpg?v=1758364805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/93040c7b1cdbc0142b8f24fa7deb45440b3c66ebc776a811c.jpg?v=1758364805",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/9550e9e4cab9c93f7f12f4a29a2ffb53738266ebc7776ccda.jpg?v=1758364805"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/EP-B2-SkyBlue-_2.jpg?v=1758198137",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/aukey-ep-b2-true-wireless-earbuds-with-adaptive-hybrid-anc-bt5-4-sky-blue",
+    "media": [
+      {
+        "alt": null,
+        "id": 30622106943599,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 0.8,
+          "height": 1250,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EP-B2-SkyBlue-_2.jpg?v=1758198137"
+        },
+        "aspect_ratio": 0.8,
+        "height": 1250,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EP-B2-SkyBlue-_2.jpg?v=1758198137",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 30622106976367,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AukeyEP-B2.jpg?v=1758199024"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/AukeyEP-B2.jpg?v=1758199024",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 30622107238511,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/1168c8c9eea9bb5f172111066b34690e40f366ebc77736a8c.jpg?v=1758364805"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/1168c8c9eea9bb5f172111066b34690e40f366ebc77736a8c.jpg?v=1758364805",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 30622107140207,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/46122e12751e8ef7dfb4594ba7f26976a7b766ebc776de01d.jpg?v=1758364805"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/46122e12751e8ef7dfb4594ba7f26976a7b766ebc776de01d.jpg?v=1758364805",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 30622107566191,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/6678c5bd491d3d84ab3acfd3cc982fdcb22d66ebc7770184a.jpg?v=1758364805"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/6678c5bd491d3d84ab3acfd3cc982fdcb22d66ebc7770184a.jpg?v=1758364805",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 30622107107439,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/7693df03ccc7c9274ffd310e5b2904e7c9c466ebc7771d89d.jpg?v=1758364805"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/7693df03ccc7c9274ffd310e5b2904e7c9c466ebc7771d89d.jpg?v=1758364805",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 30622107074671,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/8993f24e53e520955b7a12513a25d0d8abe466ebc776c1704.jpg?v=1758364805"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/8993f24e53e520955b7a12513a25d0d8abe466ebc776c1704.jpg?v=1758364805",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 30622107500655,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/93040c7b1cdbc0142b8f24fa7deb45440b3c66ebc776a811c.jpg?v=1758364805"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/93040c7b1cdbc0142b8f24fa7deb45440b3c66ebc776a811c.jpg?v=1758364805",
+        "width": 1000
+      },
+      {
+        "alt": null,
+        "id": 30622107205743,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1000,
+          "width": 1000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/9550e9e4cab9c93f7f12f4a29a2ffb53738266ebc7776ccda.jpg?v=1758364805"
+        },
+        "aspect_ratio": 1,
+        "height": 1000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/9550e9e4cab9c93f7f12f4a29a2ffb53738266ebc7776ccda.jpg?v=1758364805",
+        "width": 1000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:21:09.005Z"
+}

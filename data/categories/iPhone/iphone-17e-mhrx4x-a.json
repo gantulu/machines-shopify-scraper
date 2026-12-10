@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 14912272924783,
+  "title": "iPhone 17e 256GB Soft Pink",
+  "handle": "iphone-17e-mhrx4x-a",
+  "url": "https://www.machines.com.my/products/iphone-17e-mhrx4x-a",
+  "api_url": "https://www.machines.com.my/products/iphone-17e-mhrx4x-a.js",
+  "vendor": "Apple",
+  "product_type": "iPhone",
+  "tags": [
+    "cansdd",
+    "IP17",
+    "iphone17e",
+    "Product Exclusion"
+  ],
+  "description": "iPhone 17e features a beautiful 6.1-inch Super Retina XDR display, the fast and capable A19 chip, all-day battery life and 256GB starting storage.",
+  "published_at": "2026-03-04T14:15:23+08:00",
+  "created_at": "2026-03-03T02:33:39+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 329900,
+  "price_min": 329900,
+  "price_max": 329900,
+  "price_varies": false,
+  "compare_at_price": 329900,
+  "compare_at_price_min": 329900,
+  "compare_at_price_max": 329900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 52756562280559,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MHRX4X/A",
+      "price": 329900,
+      "compare_at_price": 329900,
+      "available": true,
+      "barcode": "195951030951",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242463_m_jpeg_1.jpg?v=1772476422",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242464_m_jpeg_1.jpg?v=1772476422",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242465_m_jpeg_1.jpg?v=1772476421",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242466_m_jpeg_1.jpg?v=1772476421",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242467_m_jpeg_1.jpg?v=1772476422",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242468_m_jpeg_1.jpg?v=1772476421",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242469_m_jpeg_1.jpg?v=1772476421",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242470_m_jpeg_1.jpg?v=1772476422"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242463_m_jpeg_1.jpg?v=1772476422",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 14912272924783,
+    "title": "iPhone 17e 256GB Soft Pink",
+    "handle": "iphone-17e-mhrx4x-a",
+    "description": "iPhone 17e features a beautiful 6.1-inch Super Retina XDR display, the fast and capable A19 chip, all-day battery life and 256GB starting storage.",
+    "published_at": "2026-03-04T14:15:23+08:00",
+    "created_at": "2026-03-03T02:33:39+08:00",
+    "vendor": "Apple",
+    "type": "iPhone",
+    "tags": [
+      "cansdd",
+      "IP17",
+      "iphone17e",
+      "Product Exclusion"
+    ],
+    "price": 329900,
+    "price_min": 329900,
+    "price_max": 329900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 329900,
+    "compare_at_price_min": 329900,
+    "compare_at_price_max": 329900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 52756562280559,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MHRX4X/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "iPhone 17e 256GB Soft Pink",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 329900,
+        "weight": 0,
+        "compare_at_price": 329900,
+        "inventory_quantity": 9,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195951030951",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242463_m_jpeg_1.jpg?v=1772476422",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242464_m_jpeg_1.jpg?v=1772476422",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242465_m_jpeg_1.jpg?v=1772476421",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242466_m_jpeg_1.jpg?v=1772476421",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242467_m_jpeg_1.jpg?v=1772476422",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242468_m_jpeg_1.jpg?v=1772476421",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242469_m_jpeg_1.jpg?v=1772476421",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242470_m_jpeg_1.jpg?v=1772476422"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242463_m_jpeg_1.jpg?v=1772476422",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/iphone-17e-mhrx4x-a",
+    "media": [
+      {
+        "alt": "iPhone_17e_Soft_Pink_PDP_Image_Position_1__SEA-EN",
+        "id": 52744694562927,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242463_m_jpeg_1.jpg?v=1772476422"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242463_m_jpeg_1.jpg?v=1772476422",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Soft_Pink_PDP_Image_Position_1b__SEA-EN",
+        "id": 52744694595695,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242464_m_jpeg_1.jpg?v=1772476422"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242464_m_jpeg_1.jpg?v=1772476422",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Soft_Pink_PDP_Image_Position_2__SEA-EN",
+        "id": 52744694628463,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242465_m_jpeg_1.jpg?v=1772476421"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242465_m_jpeg_1.jpg?v=1772476421",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Soft_Pink_PDP_Image_Position_3__SEA-EN",
+        "id": 52744694661231,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242466_m_jpeg_1.jpg?v=1772476421"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242466_m_jpeg_1.jpg?v=1772476421",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Soft_Pink_PDP_Image_Position_4__SEA-EN",
+        "id": 52744694693999,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242467_m_jpeg_1.jpg?v=1772476422"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242467_m_jpeg_1.jpg?v=1772476422",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Soft_Pink_PDP_Image_Position_5__SEA-EN",
+        "id": 52744694726767,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242468_m_jpeg_1.jpg?v=1772476421"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242468_m_jpeg_1.jpg?v=1772476421",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Soft_Pink_PDP_Image_Position_6__SEA-EN",
+        "id": 52744694759535,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242469_m_jpeg_1.jpg?v=1772476421"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242469_m_jpeg_1.jpg?v=1772476421",
+        "width": 4000
+      },
+      {
+        "alt": "iPhone_17e_Soft_Pink_PDP_Image_Position_7__SEA-EN",
+        "id": 52744694792303,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242470_m_jpeg_1.jpg?v=1772476422"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-19242470_m_jpeg_1.jpg?v=1772476422",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 52744694857839,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "width": 1920,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/preview_images/1cd6e58dd34e499085c9bee8c438aaa2.thumbnail.0000000000.jpg?v=1772476471"
+        },
+        "aspect_ratio": 1.775,
+        "duration": 54000,
+        "media_type": "video",
+        "sources": [
+          {
+            "format": "mp4",
+            "height": 480,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/1cd6e58dd34e499085c9bee8c438aaa2/1cd6e58dd34e499085c9bee8c438aaa2.SD-480p-1.5Mbps-76977878.mp4",
+            "width": 852
+          },
+          {
+            "format": "mp4",
+            "height": 1080,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/1cd6e58dd34e499085c9bee8c438aaa2/1cd6e58dd34e499085c9bee8c438aaa2.HD-1080p-7.2Mbps-76977878.mp4",
+            "width": 1920
+          },
+          {
+            "format": "mp4",
+            "height": 720,
+            "mime_type": "video/mp4",
+            "url": "https://cdn.shopify.com/videos/c/vp/1cd6e58dd34e499085c9bee8c438aaa2/1cd6e58dd34e499085c9bee8c438aaa2.HD-720p-4.5Mbps-76977878.mp4",
+            "width": 1280
+          },
+          {
+            "format": "m3u8",
+            "height": 1080,
+            "mime_type": "application/x-mpegURL",
+            "url": "https://cdn.shopify.com/videos/c/vp/1cd6e58dd34e499085c9bee8c438aaa2/1cd6e58dd34e499085c9bee8c438aaa2.m3u8",
+            "width": 1920
+          }
+        ]
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:24:01.678Z"
+}

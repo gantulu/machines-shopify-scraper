@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7446031925359,
+  "title": "Magic Keyboard for iPad Pro 11‑inch (M4) - US English - Black",
+  "handle": "magic-keyboard-for-ipad-pro-11-m4-mwr23za-a",
+  "url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-pro-11-m4-mwr23za-a",
+  "api_url": "https://www.machines.com.my/products/magic-keyboard-for-ipad-pro-11-m4-mwr23za-a.js",
+  "vendor": "Apple",
+  "product_type": "Magic Keyboard",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Magic Keyboard for iPad Pro delivers an amazing typing and trackpad experience in a sleek, portable new design with aluminium palm rest. The keyboard includes a 14-key function row for quick access to features like screen brightness and volume controls, and a USB-C connector for pass-through charging. Its floating cantilever design smoothly adjusts to multiple viewing angles. A new larger trackpad with haptic feedback is perfect for precision tasks like editing a spreadsheet and selecting text, or simply navigating your iPad with intuitive and familiar Multi-Touch gestures. And a durable outer cover provides front and back protection, perfect for taking iPad Pro anywhere.</p>",
+  "published_at": "2024-05-09T08:05:08+08:00",
+  "created_at": "2024-05-08T10:54:09+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 139900,
+  "price_min": 139900,
+  "price_max": 139900,
+  "price_varies": false,
+  "compare_at_price": 139900,
+  "compare_at_price_min": 139900,
+  "compare_at_price_max": 139900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 41982984159343,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MWR23ZA/A",
+      "price": 139900,
+      "compare_at_price": 139900,
+      "available": true,
+      "barcode": "195949483394",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_2cb4f868-7cae-47b6-bc25-f47d89a694ea.jpg?v=1716467786",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV1_3564b130-df5d-40de-adaa-8c73de709144.jpg?v=1716467788",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV2_6f80c76d-13c1-4068-b877-2944737d2dff.jpg?v=1716467790",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23Z_AV3_a2ae1c8c-eccd-44ba-bc9b-ab420fb40306.jpg?v=1716467793",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV4_94dd8daf-e511-477f-b07a-4082c543e07e.jpg?v=1716467795",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/MWR23ZA-A_black_MWR23_SW_COLOR_61018e70-fc18-421a-975b-8d0b46d7a199.png?v=1716467797"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_2cb4f868-7cae-47b6-bc25-f47d89a694ea.jpg?v=1716467786",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7446031925359,
+    "title": "Magic Keyboard for iPad Pro 11‑inch (M4) - US English - Black",
+    "handle": "magic-keyboard-for-ipad-pro-11-m4-mwr23za-a",
+    "description": "<p>Magic Keyboard for iPad Pro delivers an amazing typing and trackpad experience in a sleek, portable new design with aluminium palm rest. The keyboard includes a 14-key function row for quick access to features like screen brightness and volume controls, and a USB-C connector for pass-through charging. Its floating cantilever design smoothly adjusts to multiple viewing angles. A new larger trackpad with haptic feedback is perfect for precision tasks like editing a spreadsheet and selecting text, or simply navigating your iPad with intuitive and familiar Multi-Touch gestures. And a durable outer cover provides front and back protection, perfect for taking iPad Pro anywhere.</p>",
+    "published_at": "2024-05-09T08:05:08+08:00",
+    "created_at": "2024-05-08T10:54:09+08:00",
+    "vendor": "Apple",
+    "type": "Magic Keyboard",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 139900,
+    "price_min": 139900,
+    "price_max": 139900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 139900,
+    "compare_at_price_min": 139900,
+    "compare_at_price_max": 139900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 41982984159343,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MWR23ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Magic Keyboard for iPad Pro 11‑inch (M4) - US English - Black",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 139900,
+        "weight": 0,
+        "compare_at_price": 139900,
+        "inventory_quantity": 2,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949483394",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_2cb4f868-7cae-47b6-bc25-f47d89a694ea.jpg?v=1716467786",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV1_3564b130-df5d-40de-adaa-8c73de709144.jpg?v=1716467788",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV2_6f80c76d-13c1-4068-b877-2944737d2dff.jpg?v=1716467790",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23Z_AV3_a2ae1c8c-eccd-44ba-bc9b-ab420fb40306.jpg?v=1716467793",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV4_94dd8daf-e511-477f-b07a-4082c543e07e.jpg?v=1716467795",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/MWR23ZA-A_black_MWR23_SW_COLOR_61018e70-fc18-421a-975b-8d0b46d7a199.png?v=1716467797"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_2cb4f868-7cae-47b6-bc25-f47d89a694ea.jpg?v=1716467786",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/magic-keyboard-for-ipad-pro-11-m4-mwr23za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26465630486639,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_2cb4f868-7cae-47b6-bc25-f47d89a694ea.jpg?v=1716467786"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_2cb4f868-7cae-47b6-bc25-f47d89a694ea.jpg?v=1716467786",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465630781551,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV1_3564b130-df5d-40de-adaa-8c73de709144.jpg?v=1716467788"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV1_3564b130-df5d-40de-adaa-8c73de709144.jpg?v=1716467788",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465630879855,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV2_6f80c76d-13c1-4068-b877-2944737d2dff.jpg?v=1716467790"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV2_6f80c76d-13c1-4068-b877-2944737d2dff.jpg?v=1716467790",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465631010927,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23Z_AV3_a2ae1c8c-eccd-44ba-bc9b-ab420fb40306.jpg?v=1716467793"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23Z_AV3_a2ae1c8c-eccd-44ba-bc9b-ab420fb40306.jpg?v=1716467793",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 26465631109231,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV4_94dd8daf-e511-477f-b07a-4082c543e07e.jpg?v=1716467795"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/magic-keyboard-for-ipad-pro-11inch-m4-us-english-black_MWR23_AV4_94dd8daf-e511-477f-b07a-4082c543e07e.jpg?v=1716467795",
+        "width": 4000
+      },
+      {
+        "alt": "ColorSwatch",
+        "id": 26465631469679,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 204,
+          "width": 204,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWR23ZA-A_black_MWR23_SW_COLOR_61018e70-fc18-421a-975b-8d0b46d7a199.png?v=1716467797"
+        },
+        "aspect_ratio": 1,
+        "height": 204,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/MWR23ZA-A_black_MWR23_SW_COLOR_61018e70-fc18-421a-975b-8d0b46d7a199.png?v=1716467797",
+        "width": 204
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:05:53.544Z"
+}

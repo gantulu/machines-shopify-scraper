@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7541236203631,
+  "title": "EarPods with Lightning Connector",
+  "handle": "earpods-with-lightning-connector-mwty3za-a",
+  "url": "https://www.machines.com.my/products/earpods-with-lightning-connector-mwty3za-a",
+  "api_url": "https://www.machines.com.my/products/earpods-with-lightning-connector-mwty3za-a.js",
+  "vendor": "Apple",
+  "product_type": "Audio",
+  "tags": [
+    "3PP-Campaign",
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "<p>Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.</p>",
+  "published_at": "2024-11-20T08:58:56+08:00",
+  "created_at": "2024-06-19T14:32:14+08:00",
+  "updated_at": null,
+  "available": true,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
+  "price_varies": false,
+  "compare_at_price": 9900,
+  "compare_at_price_min": 9900,
+  "compare_at_price_max": 9900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42197344125039,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MWTY3ZA/A",
+      "price": 9900,
+      "compare_at_price": 9900,
+      "available": true,
+      "barcode": "195949506109",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/EarPods_with_LightningConnector-SCREEN.jpg?v=1718778736"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/EarPods_with_LightningConnector-SCREEN.jpg?v=1718778736",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7541236203631,
+    "title": "EarPods with Lightning Connector",
+    "handle": "earpods-with-lightning-connector-mwty3za-a",
+    "description": "<p>Unlike traditional, circular earbuds, the design of the EarPods is defined by the geometry of the ear. Which makes them more comfortable for more people than any other earbud-style headphones.</p>",
+    "published_at": "2024-11-20T08:58:56+08:00",
+    "created_at": "2024-06-19T14:32:14+08:00",
+    "vendor": "Apple",
+    "type": "Audio",
+    "tags": [
+      "3PP-Campaign",
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
+    "available": true,
+    "price_varies": false,
+    "compare_at_price": 9900,
+    "compare_at_price_min": 9900,
+    "compare_at_price_max": 9900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42197344125039,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MWTY3ZA/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "EarPods with Lightning Connector",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 9900,
+        "weight": 0,
+        "compare_at_price": 9900,
+        "inventory_quantity": 30,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195949506109",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/EarPods_with_LightningConnector-SCREEN.jpg?v=1718778736"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/EarPods_with_LightningConnector-SCREEN.jpg?v=1718778736",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/earpods-with-lightning-connector-mwty3za-a",
+    "media": [
+      {
+        "alt": null,
+        "id": 26659514777711,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 1024,
+          "width": 1024,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EarPods_with_LightningConnector-SCREEN.jpg?v=1718778736"
+        },
+        "aspect_ratio": 1,
+        "height": 1024,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/EarPods_with_LightningConnector-SCREEN.jpg?v=1718778736",
+        "width": 1024
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:07:14.220Z"
+}

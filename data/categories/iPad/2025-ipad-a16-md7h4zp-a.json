@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.1",
+  "source": "machines.com.my",
+  "id": 7753294119023,
+  "title": "iPad Wi-Fi + Cellular 128GB - Yellow (A16)",
+  "handle": "2025-ipad-a16-md7h4zp-a",
+  "url": "https://www.machines.com.my/products/2025-ipad-a16-md7h4zp-a",
+  "api_url": "https://www.machines.com.my/products/2025-ipad-a16-md7h4zp-a.js",
+  "vendor": "Apple",
+  "product_type": "iPad",
+  "tags": [
+    "cansdd",
+    "Product Exclusion"
+  ],
+  "description": "The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.",
+  "published_at": "2025-03-06T09:51:23+08:00",
+  "created_at": "2025-03-06T07:06:48+08:00",
+  "updated_at": null,
+  "available": false,
+  "price": 274900,
+  "price_min": 274900,
+  "price_max": 274900,
+  "price_varies": false,
+  "compare_at_price": 274900,
+  "compare_at_price_min": 274900,
+  "compare_at_price_max": 274900,
+  "compare_at_price_varies": false,
+  "currency": "MYR",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": 42866536644719,
+      "title": "Default Title",
+      "public_title": null,
+      "sku": "MD7H4ZP/A",
+      "price": 274900,
+      "compare_at_price": 274900,
+      "available": false,
+      "barcode": "195950105186",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "weight": 0,
+      "weight_unit": null,
+      "grams": null,
+      "taxable": true,
+      "requires_shipping": true,
+      "featured_image": null
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744934.jpg?v=1741310912",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744935.jpg?v=1741310912",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744936.jpg?v=1741310911",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744937.jpg?v=1741310912",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744938.jpg?v=1741310911",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744939.jpg?v=1741310912",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744940.jpg?v=1741310911",
+    "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_A16_Cellular_Yellow_PDP_Image_Position_8__SGMY-EN.jpg?v=1741566341"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744934.jpg?v=1741310912",
+  "requires_selling_plan": false,
+  "selling_plan_groups": [],
+  "shopify": {
+    "id": 7753294119023,
+    "title": "iPad Wi-Fi + Cellular 128GB - Yellow (A16)",
+    "handle": "2025-ipad-a16-md7h4zp-a",
+    "description": "The 11-inch iPad is now more capable than ever with the superfast A16 chip, Liquid Retina display, advanced cameras, fast Wi-Fi 6 and 5G, USB-C connector, and four gorgeous colours. iPad delivers a powerful way to create, stay connected and get things done — all for a surprisingly affordable price.",
+    "published_at": "2025-03-06T09:51:23+08:00",
+    "created_at": "2025-03-06T07:06:48+08:00",
+    "vendor": "Apple",
+    "type": "iPad",
+    "tags": [
+      "cansdd",
+      "Product Exclusion"
+    ],
+    "price": 274900,
+    "price_min": 274900,
+    "price_max": 274900,
+    "available": false,
+    "price_varies": false,
+    "compare_at_price": 274900,
+    "compare_at_price_min": 274900,
+    "compare_at_price_max": 274900,
+    "compare_at_price_varies": false,
+    "variants": [
+      {
+        "id": 42866536644719,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "MD7H4ZP/A",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "name": "iPad Wi-Fi + Cellular 128GB - Yellow (A16)",
+        "public_title": null,
+        "options": [
+          "Default Title"
+        ],
+        "price": 274900,
+        "weight": 0,
+        "compare_at_price": 274900,
+        "inventory_quantity": 0,
+        "inventory_management": "shopify",
+        "inventory_policy": "deny",
+        "barcode": "195950105186",
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "quantity_price_breaks": [],
+        "requires_selling_plan": false,
+        "selling_plan_allocations": []
+      }
+    ],
+    "images": [
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744934.jpg?v=1741310912",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744935.jpg?v=1741310912",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744936.jpg?v=1741310911",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744937.jpg?v=1741310912",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744938.jpg?v=1741310911",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744939.jpg?v=1741310912",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744940.jpg?v=1741310911",
+      "//cdn.shopify.com/s/files/1/1043/3082/files/iPad_A16_Cellular_Yellow_PDP_Image_Position_8__SGMY-EN.jpg?v=1741566341"
+    ],
+    "featured_image": "//cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744934.jpg?v=1741310912",
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "url": "/products/2025-ipad-a16-md7h4zp-a",
+    "media": [
+      {
+        "alt": "iPad_A16_Cellular_Yellow_PDP_Image_Position_1__GBEN",
+        "id": 28547110502511,
+        "position": 1,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744934.jpg?v=1741310912"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744934.jpg?v=1741310912",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_Cellular_Yellow_PDP_Image_Position_2__GBEN",
+        "id": 28547110535279,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744935.jpg?v=1741310912"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744935.jpg?v=1741310912",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_Cellular_Yellow_PDP_Image_Position_3__GBEN",
+        "id": 28547110568047,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744936.jpg?v=1741310911"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744936.jpg?v=1741310911",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_Cellular_Yellow_PDP_Image_Position_4__GBEN",
+        "id": 28547110600815,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744937.jpg?v=1741310912"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744937.jpg?v=1741310912",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_Cellular_Yellow_PDP_Image_Position_5__GBEN",
+        "id": 28547110633583,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744938.jpg?v=1741310911"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744938.jpg?v=1741310911",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_Cellular_Yellow_PDP_Image_Position_6__GBEN",
+        "id": 28547110666351,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744939.jpg?v=1741310912"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744939.jpg?v=1741310912",
+        "width": 4000
+      },
+      {
+        "alt": "iPad_A16_Cellular_Yellow_PDP_Image_Position_7__GBEN",
+        "id": 28547110699119,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744940.jpg?v=1741310911"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/IMG-16744940.jpg?v=1741310911",
+        "width": 4000
+      },
+      {
+        "alt": null,
+        "id": 28562394906735,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1,
+          "height": 4000,
+          "width": 4000,
+          "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_A16_Cellular_Yellow_PDP_Image_Position_8__SGMY-EN.jpg?v=1741566341"
+        },
+        "aspect_ratio": 1,
+        "height": 4000,
+        "media_type": "image",
+        "src": "https://cdn.shopify.com/s/files/1/1043/3082/files/iPad_A16_Cellular_Yellow_PDP_Image_Position_8__SGMY-EN.jpg?v=1741566341",
+        "width": 4000
+      }
+    ],
+    "requires_selling_plan": false,
+    "selling_plan_groups": []
+  },
+  "scraped_at": "2026-12-10T17:10:41.490Z"
+}
