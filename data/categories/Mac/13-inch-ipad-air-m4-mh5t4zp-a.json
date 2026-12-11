@@ -17,7 +17,7 @@
   "published_at": "2026-03-03T11:53:21+08:00",
   "created_at": "2026-03-03T02:32:49+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 379900,
   "price_min": 379900,
   "price_max": 379900,
@@ -44,7 +44,7 @@
       "sku": "MH5T4ZP/A",
       "price": 379900,
       "compare_at_price": 439900,
-      "available": true,
+      "available": false,
       "barcode": "195950798609",
       "option1": "Default Title",
       "option2": null,
@@ -89,7 +89,7 @@
     "price": 379900,
     "price_min": 379900,
     "price_max": 379900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 439900,
     "compare_at_price_min": 439900,
@@ -106,7 +106,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "13-inch iPad Air Wi-Fi 128GB - Purple (M4)",
         "public_title": null,
         "options": [
@@ -115,7 +115,7 @@
         "price": 379900,
         "weight": 0,
         "compare_at_price": 439900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950798609",
@@ -361,5 +361,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-10T17:23:26.927Z"
+  "scraped_at": "2026-12-11T18:49:29.995Z"
 }

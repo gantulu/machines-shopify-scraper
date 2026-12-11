@@ -16,7 +16,7 @@
   "published_at": "2024-01-23T00:35:33+08:00",
   "created_at": "2023-11-30T14:01:05+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 349900,
   "price_min": 349900,
   "price_max": 349900,
@@ -43,7 +43,7 @@
       "sku": "MTP73ZP/A",
       "price": 349900,
       "compare_at_price": 349900,
-      "available": true,
+      "available": false,
       "barcode": "195949037153",
       "option1": "Default Title",
       "option2": null,
@@ -88,7 +88,7 @@
     "price": 349900,
     "price_min": 349900,
     "price_max": 349900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 349900,
     "compare_at_price_min": 349900,
@@ -105,7 +105,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "iPhone 15 256GB Pink",
         "public_title": null,
         "options": [
@@ -114,7 +114,7 @@
         "price": 349900,
         "weight": 0,
         "compare_at_price": 349900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195949037153",
@@ -377,5 +377,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-10T17:00:15.610Z"
+  "scraped_at": "2026-12-11T18:25:19.328Z"
 }

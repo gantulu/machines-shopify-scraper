@@ -114,7 +114,7 @@
         "price": 499900,
         "weight": 0,
         "compare_at_price": 549900,
-        "inventory_quantity": 18,
+        "inventory_quantity": 13,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950689006",
@@ -299,5 +299,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-10T17:26:10.123Z"
+  "scraped_at": "2026-12-11T18:52:18.598Z"
 }
