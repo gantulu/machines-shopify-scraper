@@ -18,9 +18,9 @@
   "created_at": "2023-12-08T10:50:22+08:00",
   "updated_at": null,
   "available": true,
-  "price": 28900,
-  "price_min": 28900,
-  "price_max": 28900,
+  "price": 34900,
+  "price_min": 34900,
+  "price_max": 34900,
   "price_varies": false,
   "compare_at_price": 34900,
   "compare_at_price_min": 34900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MUWA3ZA/A",
-      "price": 28900,
+      "price": 34900,
       "compare_at_price": 34900,
       "available": true,
       "barcode": "195949133671",
@@ -79,9 +79,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 28900,
-    "price_min": 28900,
-    "price_max": 28900,
+    "price": 34900,
+    "price_min": 34900,
+    "price_max": 34900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 34900,
@@ -105,7 +105,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 28900,
+        "price": 34900,
         "weight": 0,
         "compare_at_price": 34900,
         "inventory_quantity": 30,
@@ -191,5 +191,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T18:28:45.573Z"
+  "scraped_at": "2026-12-12T17:06:21.632Z"
 }

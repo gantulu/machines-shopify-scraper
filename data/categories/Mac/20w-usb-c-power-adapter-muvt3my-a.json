@@ -18,9 +18,9 @@
   "created_at": "2024-03-12T14:24:54+08:00",
   "updated_at": null,
   "available": true,
-  "price": 8500,
-  "price_min": 8500,
-  "price_max": 8500,
+  "price": 9900,
+  "price_min": 9900,
+  "price_max": 9900,
   "price_varies": false,
   "compare_at_price": 9900,
   "compare_at_price_min": 9900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MUVT3MY/A",
-      "price": 8500,
+      "price": 9900,
       "compare_at_price": 9900,
       "available": true,
       "barcode": "195949121340",
@@ -79,9 +79,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 8500,
-    "price_min": 8500,
-    "price_max": 8500,
+    "price": 9900,
+    "price_min": 9900,
+    "price_max": 9900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 9900,
@@ -105,7 +105,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 8500,
+        "price": 9900,
         "weight": 0,
         "compare_at_price": 9900,
         "inventory_quantity": 30,
@@ -191,5 +191,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T18:30:48.794Z"
+  "scraped_at": "2026-12-12T17:08:20.526Z"
 }

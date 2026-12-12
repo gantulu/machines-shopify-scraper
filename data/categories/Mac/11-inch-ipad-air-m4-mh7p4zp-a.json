@@ -18,9 +18,9 @@
   "created_at": "2026-03-03T02:32:48+08:00",
   "updated_at": null,
   "available": true,
-  "price": 619900,
-  "price_min": 619900,
-  "price_max": 619900,
+  "price": 679900,
+  "price_min": 679900,
+  "price_max": 679900,
   "price_varies": false,
   "compare_at_price": 679900,
   "compare_at_price_min": 679900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MH7P4ZP/A",
-      "price": 619900,
+      "price": 679900,
       "compare_at_price": 679900,
       "available": true,
       "barcode": "195950814149",
@@ -86,9 +86,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 619900,
-    "price_min": 619900,
-    "price_max": 619900,
+    "price": 679900,
+    "price_min": 679900,
+    "price_max": 679900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 679900,
@@ -112,7 +112,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 619900,
+        "price": 679900,
         "weight": 0,
         "compare_at_price": 679900,
         "inventory_quantity": 1,
@@ -361,5 +361,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T18:49:28.673Z"
+  "scraped_at": "2026-12-12T17:26:30.973Z"
 }

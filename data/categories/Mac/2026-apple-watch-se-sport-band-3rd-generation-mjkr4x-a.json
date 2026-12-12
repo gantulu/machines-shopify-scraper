@@ -19,9 +19,9 @@
   "created_at": "2026-09-10T03:55:40+08:00",
   "updated_at": null,
   "available": true,
-  "price": 89900,
-  "price_min": 89900,
-  "price_max": 89900,
+  "price": 104900,
+  "price_min": 104900,
+  "price_max": 104900,
   "price_varies": false,
   "compare_at_price": 104900,
   "compare_at_price_min": 104900,
@@ -43,7 +43,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJKR4X/A",
-      "price": 89900,
+      "price": 104900,
       "compare_at_price": 104900,
       "available": true,
       "barcode": "195951258584",
@@ -86,9 +86,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 89900,
-    "price_min": 89900,
-    "price_max": 89900,
+    "price": 104900,
+    "price_min": 104900,
+    "price_max": 104900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 104900,
@@ -112,10 +112,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 89900,
+        "price": 104900,
         "weight": 0,
         "compare_at_price": 104900,
-        "inventory_quantity": 30,
+        "inventory_quantity": 17,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951258584",
@@ -283,5 +283,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T19:01:53.769Z"
+  "scraped_at": "2026-12-12T17:38:33.292Z"
 }

@@ -18,9 +18,9 @@
   "created_at": "2025-09-10T10:25:23+08:00",
   "updated_at": null,
   "available": true,
-  "price": 79900,
-  "price_min": 79900,
-  "price_max": 79900,
+  "price": 99900,
+  "price_min": 99900,
+  "price_max": 99900,
   "price_varies": false,
   "compare_at_price": 99900,
   "compare_at_price_min": 99900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MFHP4ZA/A",
-      "price": 79900,
+      "price": 99900,
       "compare_at_price": 99900,
       "available": true,
       "barcode": "195950543728",
@@ -84,9 +84,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 79900,
-    "price_min": 79900,
-    "price_max": 79900,
+    "price": 99900,
+    "price_min": 99900,
+    "price_max": 99900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 99900,
@@ -110,7 +110,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 79900,
+        "price": 99900,
         "weight": 0,
         "compare_at_price": 99900,
         "inventory_quantity": 30,
@@ -281,5 +281,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T18:45:28.032Z"
+  "scraped_at": "2026-12-12T17:22:36.092Z"
 }

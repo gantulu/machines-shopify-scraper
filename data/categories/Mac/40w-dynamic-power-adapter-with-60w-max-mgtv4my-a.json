@@ -18,9 +18,9 @@
   "created_at": "2025-11-14T02:56:03+08:00",
   "updated_at": null,
   "available": true,
-  "price": 15900,
-  "price_min": 15900,
-  "price_max": 15900,
+  "price": 18900,
+  "price_min": 18900,
+  "price_max": 18900,
   "price_varies": false,
   "compare_at_price": 18900,
   "compare_at_price_min": 18900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MGTV4MY/A",
-      "price": 15900,
+      "price": 18900,
       "compare_at_price": 18900,
       "available": true,
       "barcode": "195950674002",
@@ -79,9 +79,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 15900,
-    "price_min": 15900,
-    "price_max": 15900,
+    "price": 18900,
+    "price_min": 18900,
+    "price_max": 18900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 18900,
@@ -105,7 +105,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 15900,
+        "price": 18900,
         "weight": 0,
         "compare_at_price": 18900,
         "inventory_quantity": 30,
@@ -191,5 +191,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T18:48:48.809Z"
+  "scraped_at": "2026-12-12T17:25:52.234Z"
 }

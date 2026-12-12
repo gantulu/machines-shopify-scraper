@@ -18,9 +18,9 @@
   "created_at": "2026-03-03T02:33:31+08:00",
   "updated_at": null,
   "available": true,
-  "price": 329900,
-  "price_min": 329900,
-  "price_max": 329900,
+  "price": 389900,
+  "price_min": 389900,
+  "price_max": 389900,
   "price_varies": false,
   "compare_at_price": 389900,
   "compare_at_price_min": 389900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MH364ZP/A",
-      "price": 329900,
+      "price": 389900,
       "compare_at_price": 389900,
       "available": true,
       "barcode": "195950824827",
@@ -86,9 +86,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 329900,
-    "price_min": 329900,
-    "price_max": 329900,
+    "price": 389900,
+    "price_min": 389900,
+    "price_max": 389900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 389900,
@@ -112,10 +112,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 329900,
+        "price": 389900,
         "weight": 0,
         "compare_at_price": 389900,
-        "inventory_quantity": 3,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950824827",
@@ -361,5 +361,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T18:50:00.598Z"
+  "scraped_at": "2026-12-12T17:27:01.990Z"
 }

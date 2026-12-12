@@ -18,9 +18,9 @@
   "created_at": "2026-03-04T01:18:52+08:00",
   "updated_at": null,
   "available": true,
-  "price": 804900,
-  "price_min": 804900,
-  "price_max": 804900,
+  "price": 854900,
+  "price_min": 854900,
+  "price_max": 854900,
   "price_varies": false,
   "compare_at_price": 854900,
   "compare_at_price_min": 854900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MDVF4ZP/A",
-      "price": 804900,
+      "price": 854900,
       "compare_at_price": 854900,
       "available": true,
       "barcode": "195950696820",
@@ -85,9 +85,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 804900,
-    "price_min": 804900,
-    "price_max": 804900,
+    "price": 854900,
+    "price_min": 854900,
+    "price_max": 854900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 854900,
@@ -111,10 +111,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 804900,
+        "price": 854900,
         "weight": 0,
         "compare_at_price": 854900,
-        "inventory_quantity": 2,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950696820",
@@ -299,5 +299,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T18:51:41.474Z"
+  "scraped_at": "2026-12-12T17:28:40.469Z"
 }

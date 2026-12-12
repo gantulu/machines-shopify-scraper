@@ -19,9 +19,9 @@
   "created_at": "2025-09-10T10:15:36+08:00",
   "updated_at": null,
   "available": true,
-  "price": 129900,
-  "price_min": 129900,
-  "price_max": 129900,
+  "price": 144900,
+  "price_min": 144900,
+  "price_max": 144900,
   "price_varies": false,
   "compare_at_price": 144900,
   "compare_at_price_min": 144900,
@@ -43,7 +43,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MEPH4X/A",
-      "price": 129900,
+      "price": 144900,
       "compare_at_price": 144900,
       "available": true,
       "barcode": "195950608670",
@@ -86,9 +86,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 129900,
-    "price_min": 129900,
-    "price_max": 129900,
+    "price": 144900,
+    "price_min": 144900,
+    "price_max": 144900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 144900,
@@ -112,10 +112,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 129900,
+        "price": 144900,
         "weight": 0,
         "compare_at_price": 144900,
-        "inventory_quantity": 2,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950608670",
@@ -283,5 +283,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T18:40:41.249Z"
+  "scraped_at": "2026-12-12T17:17:57.490Z"
 }

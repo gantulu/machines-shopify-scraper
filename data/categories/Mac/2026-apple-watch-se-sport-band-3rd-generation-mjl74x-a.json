@@ -19,9 +19,9 @@
   "created_at": "2026-09-10T03:57:48+08:00",
   "updated_at": null,
   "available": true,
-  "price": 104900,
-  "price_min": 104900,
-  "price_max": 104900,
+  "price": 119900,
+  "price_min": 119900,
+  "price_max": 119900,
   "price_varies": false,
   "compare_at_price": 119900,
   "compare_at_price_min": 119900,
@@ -43,7 +43,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJL74X/A",
-      "price": 104900,
+      "price": 119900,
       "compare_at_price": 119900,
       "available": true,
       "barcode": "195951259840",
@@ -86,9 +86,9 @@
       "Machines December DDS",
       "Product Exclusion"
     ],
-    "price": 104900,
-    "price_min": 104900,
-    "price_max": 104900,
+    "price": 119900,
+    "price_min": 119900,
+    "price_max": 119900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 119900,
@@ -112,10 +112,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 104900,
+        "price": 119900,
         "weight": 0,
         "compare_at_price": 119900,
-        "inventory_quantity": 7,
+        "inventory_quantity": 4,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951259840",
@@ -283,5 +283,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-11T19:02:30.964Z"
+  "scraped_at": "2026-12-12T17:39:09.659Z"
 }
