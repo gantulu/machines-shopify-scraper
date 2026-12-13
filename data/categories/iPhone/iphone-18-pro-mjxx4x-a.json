@@ -19,7 +19,7 @@
   "published_at": "2026-09-10T04:24:03+08:00",
   "created_at": "2026-09-10T04:00:38+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 899900,
   "price_min": 899900,
   "price_max": 899900,
@@ -46,7 +46,7 @@
       "sku": "MJXX4X/A",
       "price": 899900,
       "compare_at_price": 899900,
-      "available": false,
+      "available": true,
       "barcode": "195951411705",
       "option1": "Default Title",
       "option2": null,
@@ -94,7 +94,7 @@
     "price": 899900,
     "price_min": 899900,
     "price_max": 899900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 899900,
     "compare_at_price_min": 899900,
@@ -111,7 +111,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "iPhone 18 Pro Max 1TB Black",
         "public_title": null,
         "options": [
@@ -120,7 +120,7 @@
         "price": 899900,
         "weight": 0,
         "compare_at_price": 899900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951411705",
@@ -383,5 +383,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-12T17:40:06.746Z"
+  "scraped_at": "2026-12-13T16:52:01.276Z"
 }
