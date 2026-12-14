@@ -17,7 +17,7 @@
   "published_at": "2026-08-26T10:23:54+08:00",
   "created_at": "2026-08-25T23:30:38+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 469900,
   "price_min": 469900,
   "price_max": 469900,
@@ -44,7 +44,7 @@
       "sku": "MHQL4ZP/A",
       "price": 469900,
       "compare_at_price": 469900,
-      "available": false,
+      "available": true,
       "barcode": "195951021676",
       "option1": "Default Title",
       "option2": null,
@@ -87,7 +87,7 @@
     "price": 469900,
     "price_min": 469900,
     "price_max": 469900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 469900,
     "compare_at_price_min": 469900,
@@ -104,7 +104,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "Mac mini: Apple M6 chip with 12-core CPU and 12-core GPU, 512GB SSD - Silver",
         "public_title": null,
         "options": [
@@ -113,7 +113,7 @@
         "price": 469900,
         "weight": 0,
         "compare_at_price": 469900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951021676",
@@ -281,5 +281,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-13T16:42:25.036Z"
+  "scraped_at": "2026-12-14T18:12:11.952Z"
 }
