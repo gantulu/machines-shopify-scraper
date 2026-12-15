@@ -16,7 +16,7 @@
   "published_at": "2025-10-16T11:41:44+08:00",
   "created_at": "2025-10-15T22:13:32+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 729900,
   "price_min": 729900,
   "price_max": 729900,
@@ -43,7 +43,7 @@
       "sku": "ME2Q4ZP/A",
       "price": 729900,
       "compare_at_price": 729900,
-      "available": false,
+      "available": true,
       "barcode": "195950401370",
       "option1": "Default Title",
       "option2": null,
@@ -86,7 +86,7 @@
     "price": 729900,
     "price_min": 729900,
     "price_max": 729900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 729900,
     "compare_at_price_min": 729900,
@@ -103,7 +103,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "11-inch iPad Pro Wi-Fi + Cellular 512GB Standard Glass - Space Black (M5)",
         "public_title": null,
         "options": [
@@ -112,7 +112,7 @@
         "price": 729900,
         "weight": 0,
         "compare_at_price": 729900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950401370",
@@ -297,5 +297,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-14T18:07:11.804Z"
+  "scraped_at": "2026-12-15T22:16:24.648Z"
 }
