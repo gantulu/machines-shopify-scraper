@@ -17,7 +17,7 @@
   "published_at": "2025-09-11T00:51:28+08:00",
   "created_at": "2025-09-10T10:15:58+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 139900,
   "price_min": 139900,
   "price_max": 139900,
@@ -44,7 +44,7 @@
       "sku": "MEUX4X/A",
       "price": 139900,
       "compare_at_price": 169900,
-      "available": false,
+      "available": true,
       "barcode": "195950617955",
       "option1": "Default Title",
       "option2": null,
@@ -87,7 +87,7 @@
     "price": 139900,
     "price_min": 139900,
     "price_max": 139900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 169900,
     "compare_at_price_min": 169900,
@@ -104,7 +104,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "Apple Watch Series 11 GPS 46mm Jet Black Aluminium Case with Black Sport Band - M/L",
         "public_title": null,
         "options": [
@@ -113,7 +113,7 @@
         "price": 139900,
         "weight": 0,
         "compare_at_price": 169900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950617955",
@@ -281,5 +281,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-15T22:09:17.363Z"
+  "scraped_at": "2026-12-16T13:52:11.310Z"
 }
