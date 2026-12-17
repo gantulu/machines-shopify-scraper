@@ -18,7 +18,7 @@
   "published_at": "2026-09-10T06:46:30+08:00",
   "created_at": "2026-09-10T03:46:25+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 129900,
   "price_min": 129900,
   "price_max": 129900,
@@ -45,7 +45,7 @@
       "sku": "MJLG4X/A",
       "price": 129900,
       "compare_at_price": 129900,
-      "available": false,
+      "available": true,
       "barcode": "195951260655",
       "option1": "Default Title",
       "option2": null,
@@ -89,7 +89,7 @@
     "price": 129900,
     "price_min": 129900,
     "price_max": 129900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 129900,
     "compare_at_price_min": 129900,
@@ -106,7 +106,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "Apple Watch SE 3 GPS + Cellular 40mm Midnight Aluminium Case with Navy Blue Sport Band - S/M",
         "public_title": null,
         "options": [
@@ -115,7 +115,7 @@
         "price": 129900,
         "weight": 0,
         "compare_at_price": 129900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951260655",
@@ -283,5 +283,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-16T14:09:11.573Z"
+  "scraped_at": "2026-12-17T09:09:42.676Z"
 }
