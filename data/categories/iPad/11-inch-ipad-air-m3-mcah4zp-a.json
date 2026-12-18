@@ -16,7 +16,7 @@
   "published_at": "2025-03-06T09:51:26+08:00",
   "created_at": "2025-03-06T07:13:09+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 429900,
   "price_min": 429900,
   "price_max": 429900,
@@ -43,7 +43,7 @@
       "sku": "MCAH4ZP/A",
       "price": 429900,
       "compare_at_price": 476900,
-      "available": true,
+      "available": false,
       "barcode": "195950000139",
       "option1": "Default Title",
       "option2": null,
@@ -87,7 +87,7 @@
     "price": 429900,
     "price_min": 429900,
     "price_max": 429900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 476900,
     "compare_at_price_min": 476900,
@@ -104,7 +104,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "11-inch iPad Air Wi-Fi 1TB - Space Gray (M3)",
         "public_title": null,
         "options": [
@@ -113,7 +113,7 @@
         "price": 429900,
         "weight": 0,
         "compare_at_price": 476900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950000139",
@@ -359,5 +359,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-17T08:49:52.786Z"
+  "scraped_at": "2026-12-18T08:42:41.797Z"
 }
