@@ -16,7 +16,7 @@
   "published_at": "2025-10-16T11:41:40+08:00",
   "created_at": "2025-10-15T22:13:13+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 639900,
   "price_min": 639900,
   "price_max": 639900,
@@ -43,7 +43,7 @@
       "sku": "MDWN4ZP/A",
       "price": 639900,
       "compare_at_price": 639900,
-      "available": true,
+      "available": false,
       "barcode": "195950396171",
       "option1": "Default Title",
       "option2": null,
@@ -86,7 +86,7 @@
     "price": 639900,
     "price_min": 639900,
     "price_max": 639900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 639900,
     "compare_at_price_min": 639900,
@@ -103,7 +103,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "11-inch iPad Pro Wi-Fi 512GB Standard Glass - Silver (M5)",
         "public_title": null,
         "options": [
@@ -112,7 +112,7 @@
         "price": 639900,
         "weight": 0,
         "compare_at_price": 639900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950396171",
@@ -297,5 +297,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-18T08:52:33.819Z"
+  "scraped_at": "2026-12-19T08:31:35.653Z"
 }
