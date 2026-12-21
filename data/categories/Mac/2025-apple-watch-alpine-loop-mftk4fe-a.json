@@ -18,7 +18,7 @@
   "published_at": "2025-10-08T20:47:46+08:00",
   "created_at": "2025-09-10T10:24:07+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 44900,
   "price_min": 44900,
   "price_max": 44900,
@@ -45,7 +45,7 @@
       "sku": "MFTK4FE/A",
       "price": 44900,
       "compare_at_price": 44900,
-      "available": true,
+      "available": false,
       "barcode": "195950575200",
       "option1": "Default Title",
       "option2": null,
@@ -84,7 +84,7 @@
     "price": 44900,
     "price_min": 44900,
     "price_max": 44900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 44900,
     "compare_at_price_min": 44900,
@@ -101,7 +101,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "49mm Light Blue Alpine Loop - Large - Natural Titanium Finish",
         "public_title": null,
         "options": [
@@ -110,7 +110,7 @@
         "price": 44900,
         "weight": 0,
         "compare_at_price": 44900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950575200",
@@ -193,5 +193,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-20T08:45:50.422Z"
+  "scraped_at": "2026-12-21T09:32:50.182Z"
 }
