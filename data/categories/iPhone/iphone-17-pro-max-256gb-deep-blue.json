@@ -17,7 +17,7 @@
   "published_at": "2025-09-10T06:59:19+08:00",
   "created_at": "2025-09-10T05:57:50+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 539900,
   "price_min": 539900,
   "price_max": 539900,
@@ -44,7 +44,7 @@
       "sku": "MFYP4X/A",
       "price": 539900,
       "compare_at_price": 599900,
-      "available": false,
+      "available": true,
       "barcode": "195950639278",
       "option1": "Default Title",
       "option2": null,
@@ -89,7 +89,7 @@
     "price": 539900,
     "price_min": 539900,
     "price_max": 539900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 599900,
     "compare_at_price_min": 599900,
@@ -106,7 +106,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "iPhone 17 Pro Max 256GB Deep Blue",
         "public_title": null,
         "options": [
@@ -115,7 +115,7 @@
         "price": 539900,
         "weight": 0,
         "compare_at_price": 599900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950639278",
@@ -361,5 +361,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-22T09:27:44.383Z"
+  "scraped_at": "2026-12-23T09:09:00.523Z"
 }
