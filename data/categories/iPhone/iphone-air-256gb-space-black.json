@@ -7,7 +7,7 @@
   "url": "https://www.machines.com.my/products/iphone-air-256gb-space-black",
   "api_url": "https://www.machines.com.my/products/iphone-air-256gb-space-black.js",
   "vendor": "Machines",
-  "product_type": "iPhone 17",
+  "product_type": "iPhone Air",
   "tags": [
     "cansdd",
     "IPAir",
@@ -80,7 +80,7 @@
     "published_at": "2025-09-10T08:17:00+08:00",
     "created_at": "2025-09-10T07:21:57+08:00",
     "vendor": "Machines",
-    "type": "iPhone 17",
+    "type": "iPhone Air",
     "tags": [
       "cansdd",
       "IPAir",
@@ -317,5 +317,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-23T09:09:17.069Z"
+  "scraped_at": "2026-12-24T09:14:42.022Z"
 }

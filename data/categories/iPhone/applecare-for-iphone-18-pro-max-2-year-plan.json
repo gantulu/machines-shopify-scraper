@@ -120,7 +120,7 @@
         "price": 104900,
         "weight": 29,
         "compare_at_price": 104900,
-        "inventory_quantity": -234,
+        "inventory_quantity": -235,
         "inventory_management": null,
         "inventory_policy": "deny",
         "barcode": "195951572529",
@@ -169,5 +169,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-23T09:32:20.487Z"
+  "scraped_at": "2026-12-24T09:37:45.758Z"
 }

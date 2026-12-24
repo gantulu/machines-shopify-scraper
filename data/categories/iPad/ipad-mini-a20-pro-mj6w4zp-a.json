@@ -17,7 +17,7 @@
   "published_at": "2026-10-26T22:03:37+08:00",
   "created_at": "2026-10-26T21:16:25+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 429900,
   "price_min": 429900,
   "price_max": 429900,
@@ -44,7 +44,7 @@
       "sku": "MJ6W4ZP/A",
       "price": 429900,
       "compare_at_price": 429900,
-      "available": false,
+      "available": true,
       "barcode": "195951207452",
       "option1": "Default Title",
       "option2": null,
@@ -89,7 +89,7 @@
     "price": 429900,
     "price_min": 429900,
     "price_max": 429900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 429900,
     "compare_at_price_min": 429900,
@@ -106,7 +106,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "iPad mini Wi-Fi 512GB Standard Glass - Starlight (A20 Pro)",
         "public_title": null,
         "options": [
@@ -115,7 +115,7 @@
         "price": 429900,
         "weight": 0,
         "compare_at_price": 429900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951207452",
@@ -317,5 +317,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-23T09:32:57.336Z"
+  "scraped_at": "2026-12-24T09:38:22.614Z"
 }
