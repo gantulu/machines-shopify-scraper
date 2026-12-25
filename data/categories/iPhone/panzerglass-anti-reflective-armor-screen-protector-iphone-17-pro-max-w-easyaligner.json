@@ -17,7 +17,7 @@
   "published_at": "2025-12-19T10:19:26+08:00",
   "created_at": "2025-09-08T17:31:42+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 15900,
   "price_min": 15900,
   "price_max": 15900,
@@ -44,7 +44,7 @@
       "sku": "5715685026744",
       "price": 15900,
       "compare_at_price": 15900,
-      "available": false,
+      "available": true,
       "barcode": null,
       "option1": "Default Title",
       "option2": null,
@@ -84,7 +84,7 @@
     "price": 15900,
     "price_min": 15900,
     "price_max": 15900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 15900,
     "compare_at_price_min": 15900,
@@ -101,7 +101,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "PanzerGlass UWF Glass for iPhone 17 Pro Max (Anti-Reflective)",
         "public_title": null,
         "options": [
@@ -110,7 +110,7 @@
         "price": 15900,
         "weight": 0,
         "compare_at_price": 15900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": null,
@@ -227,5 +227,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-24T09:14:15.364Z"
+  "scraped_at": "2026-12-25T09:27:58.955Z"
 }
