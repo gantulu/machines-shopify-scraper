@@ -17,7 +17,7 @@
   "published_at": "2025-09-10T06:59:17+08:00",
   "created_at": "2025-09-10T06:44:25+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 589900,
   "price_min": 589900,
   "price_max": 589900,
@@ -44,7 +44,7 @@
       "sku": "MG8K4X/A",
       "price": 589900,
       "compare_at_price": 649900,
-      "available": true,
+      "available": false,
       "barcode": "195950627824",
       "option1": "Default Title",
       "option2": null,
@@ -89,7 +89,7 @@
     "price": 589900,
     "price_min": 589900,
     "price_max": 589900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 649900,
     "compare_at_price_min": 649900,
@@ -106,7 +106,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "iPhone 17 Pro 512GB Silver",
         "public_title": null,
         "options": [
@@ -115,7 +115,7 @@
         "price": 589900,
         "weight": 0,
         "compare_at_price": 649900,
-        "inventory_quantity": 2,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950627824",
@@ -361,5 +361,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-25T09:28:18.699Z"
+  "scraped_at": "2026-12-26T09:03:46.365Z"
 }

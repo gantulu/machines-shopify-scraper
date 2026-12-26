@@ -18,7 +18,7 @@
   "published_at": "2025-09-11T01:31:45+08:00",
   "created_at": "2025-09-10T10:15:29+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 129900,
   "price_min": 129900,
   "price_max": 129900,
@@ -45,7 +45,7 @@
       "sku": "MEP94X/A",
       "price": 129900,
       "compare_at_price": 129900,
-      "available": true,
+      "available": false,
       "barcode": "195950608618",
       "option1": "Default Title",
       "option2": null,
@@ -89,7 +89,7 @@
     "price": 129900,
     "price_min": 129900,
     "price_max": 129900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 129900,
     "compare_at_price_min": 129900,
@@ -106,7 +106,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "Apple Watch SE 3 GPS + Cellular 40mm Midnight Aluminium Case with Midnight Sport Band - S/M",
         "public_title": null,
         "options": [
@@ -115,7 +115,7 @@
         "price": 129900,
         "weight": 0,
         "compare_at_price": 129900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950608618",
@@ -283,5 +283,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-25T09:29:06.098Z"
+  "scraped_at": "2026-12-26T09:04:32.121Z"
 }

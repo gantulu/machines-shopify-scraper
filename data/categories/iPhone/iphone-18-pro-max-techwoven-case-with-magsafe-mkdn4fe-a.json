@@ -17,7 +17,7 @@
   "published_at": "2026-09-10T07:06:30+08:00",
   "created_at": "2026-09-10T03:54:36+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 20900,
   "price_min": 20900,
   "price_max": 20900,
@@ -44,7 +44,7 @@
       "sku": "MKDN4FE/A",
       "price": 20900,
       "compare_at_price": 24900,
-      "available": false,
+      "available": true,
       "barcode": "195951381718",
       "option1": "Default Title",
       "option2": null,
@@ -83,7 +83,7 @@
     "price": 20900,
     "price_min": 20900,
     "price_max": 20900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 24900,
     "compare_at_price_min": 24900,
@@ -100,7 +100,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "iPhone 18 Pro Max TechWoven Case with MagSafe – Mulberry",
         "public_title": null,
         "options": [
@@ -109,7 +109,7 @@
         "price": 20900,
         "weight": 0,
         "compare_at_price": 24900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951381718",
@@ -209,5 +209,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-25T09:49:44.635Z"
+  "scraped_at": "2026-12-26T09:24:27.138Z"
 }
