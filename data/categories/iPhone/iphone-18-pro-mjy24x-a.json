@@ -20,9 +20,9 @@
   "created_at": "2026-09-10T03:34:58+08:00",
   "updated_at": null,
   "available": true,
-  "price": 1199900,
-  "price_min": 1199900,
-  "price_max": 1199900,
+  "price": 1179900,
+  "price_min": 1179900,
+  "price_max": 1179900,
   "price_varies": false,
   "compare_at_price": 1199900,
   "compare_at_price_min": 1199900,
@@ -44,7 +44,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJY24X/A",
-      "price": 1199900,
+      "price": 1179900,
       "compare_at_price": 1199900,
       "available": true,
       "barcode": "195951411743",
@@ -91,9 +91,9 @@
       "npisdd",
       "Product Exclusion"
     ],
-    "price": 1199900,
-    "price_min": 1199900,
-    "price_max": 1199900,
+    "price": 1179900,
+    "price_min": 1179900,
+    "price_max": 1179900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 1199900,
@@ -117,7 +117,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 1199900,
+        "price": 1179900,
         "weight": 0,
         "compare_at_price": 1199900,
         "inventory_quantity": 1,
@@ -383,5 +383,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:18:40.014Z"
+  "scraped_at": "2026-12-27T09:31:09.201Z"
 }

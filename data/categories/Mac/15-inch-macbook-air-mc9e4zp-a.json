@@ -18,9 +18,9 @@
   "created_at": "2024-10-31T01:59:51+08:00",
   "updated_at": null,
   "available": false,
-  "price": 449900,
-  "price_min": 449900,
-  "price_max": 449900,
+  "price": 444900,
+  "price_min": 444900,
+  "price_max": 444900,
   "price_varies": false,
   "compare_at_price": 599900,
   "compare_at_price_min": 599900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MC9E4ZP/A",
-      "price": 449900,
+      "price": 444900,
       "compare_at_price": 599900,
       "available": false,
       "barcode": "195949905643",
@@ -86,9 +86,9 @@
       "Product Exclusion",
       "pwp-microsoft"
     ],
-    "price": 449900,
-    "price_min": 449900,
-    "price_max": 449900,
+    "price": 444900,
+    "price_min": 444900,
+    "price_max": 444900,
     "available": false,
     "price_varies": false,
     "compare_at_price": 599900,
@@ -112,7 +112,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 449900,
+        "price": 444900,
         "weight": 0,
         "compare_at_price": 599900,
         "inventory_quantity": 0,
@@ -317,5 +317,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:59:18.469Z"
+  "scraped_at": "2026-12-27T09:11:19.602Z"
 }

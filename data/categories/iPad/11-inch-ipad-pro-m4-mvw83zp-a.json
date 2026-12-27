@@ -19,9 +19,9 @@
   "created_at": "2024-05-08T11:03:10+08:00",
   "updated_at": null,
   "available": true,
-  "price": 884900,
-  "price_min": 884900,
-  "price_max": 884900,
+  "price": 879900,
+  "price_min": 879900,
+  "price_max": 879900,
   "price_varies": false,
   "compare_at_price": 944900,
   "compare_at_price_min": 944900,
@@ -43,7 +43,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MVW83ZP/A",
-      "price": 884900,
+      "price": 879900,
       "compare_at_price": 944900,
       "available": true,
       "barcode": "195949231131",
@@ -89,9 +89,9 @@
       "Product Exclusion",
       "Q425DG"
     ],
-    "price": 884900,
-    "price_min": 884900,
-    "price_max": 884900,
+    "price": 879900,
+    "price_min": 879900,
+    "price_max": 879900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 944900,
@@ -115,7 +115,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 884900,
+        "price": 879900,
         "weight": 0,
         "compare_at_price": 944900,
         "inventory_quantity": 1,
@@ -381,5 +381,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:56:04.737Z"
+  "scraped_at": "2026-12-27T09:08:01.009Z"
 }

@@ -18,9 +18,9 @@
   "created_at": "2026-09-10T03:47:23+08:00",
   "updated_at": null,
   "available": false,
-  "price": 374900,
-  "price_min": 374900,
-  "price_max": 374900,
+  "price": 404900,
+  "price_min": 404900,
+  "price_max": 404900,
   "price_varies": false,
   "compare_at_price": 404900,
   "compare_at_price_min": 404900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJGW4X/A",
-      "price": 374900,
+      "price": 404900,
       "compare_at_price": 404900,
       "available": false,
       "barcode": "195951235806",
@@ -84,9 +84,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 374900,
-    "price_min": 374900,
-    "price_max": 374900,
+    "price": 404900,
+    "price_min": 404900,
+    "price_max": 404900,
     "available": false,
     "price_varies": false,
     "compare_at_price": 404900,
@@ -110,7 +110,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 374900,
+        "price": 404900,
         "weight": 0,
         "compare_at_price": 404900,
         "inventory_quantity": 0,
@@ -281,5 +281,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:22:02.826Z"
+  "scraped_at": "2026-12-27T09:34:37.623Z"
 }

@@ -17,9 +17,9 @@
   "created_at": "2024-05-08T11:40:24+08:00",
   "updated_at": null,
   "available": true,
-  "price": 409900,
-  "price_min": 409900,
-  "price_max": 409900,
+  "price": 404900,
+  "price_min": 404900,
+  "price_max": 404900,
   "price_varies": false,
   "compare_at_price": 479900,
   "compare_at_price_min": 479900,
@@ -41,7 +41,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MUWT3ZP/A",
-      "price": 409900,
+      "price": 404900,
       "compare_at_price": 479900,
       "available": true,
       "barcode": "195949192050",
@@ -85,9 +85,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 409900,
-    "price_min": 409900,
-    "price_max": 409900,
+    "price": 404900,
+    "price_min": 404900,
+    "price_max": 404900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 479900,
@@ -111,7 +111,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 409900,
+        "price": 404900,
         "weight": 0,
         "compare_at_price": 479900,
         "inventory_quantity": 1,
@@ -377,5 +377,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:56:11.101Z"
+  "scraped_at": "2026-12-27T09:08:07.494Z"
 }

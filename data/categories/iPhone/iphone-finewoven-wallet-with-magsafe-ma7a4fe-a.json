@@ -9,7 +9,8 @@
   "vendor": "Apple",
   "product_type": "Wallet",
   "tags": [
-    "cansdd"
+    "cansdd",
+    "Product Exclusion"
   ],
   "description": "<p>Designed with both style and function in mind, the new iPhone FineWoven Wallet with MagSafe is the perfect way to keep your ID and credit cards close at hand. It supports Find My, so you can be notified of your wallet’s last known location if it gets separated from your phone. Made from durable micro-twill, the material has a smooth and seamless feel. The FineWoven material in this accessory is made from 100 per cent post-consumer recycled content and significantly reduces carbon emissions compared to leather. The wallet features strong built-in magnets that allow it to effortlessly snap into place on the back of your iPhone. You can even stack it on top of a case with MagSafe to create a look that’s unique to you. The FineWoven wallet supports up to three cards and is shielded so it’s safe for credit cards.</p>",
   "published_at": "2025-09-18T15:03:04+08:00",
@@ -75,7 +76,8 @@
     "vendor": "Apple",
     "type": "Wallet",
     "tags": [
-      "cansdd"
+      "cansdd",
+      "Product Exclusion"
     ],
     "price": 22900,
     "price_min": 22900,
@@ -223,5 +225,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:57:52.355Z"
+  "scraped_at": "2026-12-27T09:09:51.333Z"
 }

@@ -18,9 +18,9 @@
   "created_at": "2026-09-10T03:55:37+08:00",
   "updated_at": null,
   "available": false,
-  "price": 224900,
-  "price_min": 224900,
-  "price_max": 224900,
+  "price": 254900,
+  "price_min": 254900,
+  "price_max": 254900,
   "price_varies": false,
   "compare_at_price": 254900,
   "compare_at_price_min": 254900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJGD4X/A",
-      "price": 224900,
+      "price": 254900,
       "compare_at_price": 254900,
       "available": false,
       "barcode": "195951232768",
@@ -84,9 +84,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 224900,
-    "price_min": 224900,
-    "price_max": 224900,
+    "price": 254900,
+    "price_min": 254900,
+    "price_max": 254900,
     "available": false,
     "price_varies": false,
     "compare_at_price": 254900,
@@ -110,7 +110,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 224900,
+        "price": 254900,
         "weight": 0,
         "compare_at_price": 254900,
         "inventory_quantity": 0,
@@ -281,5 +281,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:24:46.224Z"
+  "scraped_at": "2026-12-27T09:37:25.831Z"
 }

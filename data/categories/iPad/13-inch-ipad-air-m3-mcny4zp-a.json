@@ -17,9 +17,9 @@
   "created_at": "2025-03-06T07:13:09+08:00",
   "updated_at": null,
   "available": true,
-  "price": 429900,
-  "price_min": 429900,
-  "price_max": 429900,
+  "price": 424900,
+  "price_min": 424900,
+  "price_max": 424900,
   "price_varies": false,
   "compare_at_price": 476900,
   "compare_at_price_min": 476900,
@@ -41,7 +41,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MCNY4ZP/A",
-      "price": 429900,
+      "price": 424900,
       "compare_at_price": 476900,
       "available": true,
       "barcode": "195949977985",
@@ -84,9 +84,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 429900,
-    "price_min": 429900,
-    "price_max": 429900,
+    "price": 424900,
+    "price_min": 424900,
+    "price_max": 424900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 476900,
@@ -110,10 +110,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 429900,
+        "price": 424900,
         "weight": 0,
         "compare_at_price": 476900,
-        "inventory_quantity": 2,
+        "inventory_quantity": 5,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195949977985",
@@ -359,5 +359,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:02:04.596Z"
+  "scraped_at": "2026-12-27T09:14:09.488Z"
 }

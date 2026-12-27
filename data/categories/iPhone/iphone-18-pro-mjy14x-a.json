@@ -20,9 +20,9 @@
   "created_at": "2026-09-10T03:35:37+08:00",
   "updated_at": null,
   "available": true,
-  "price": 899900,
-  "price_min": 899900,
-  "price_max": 899900,
+  "price": 879900,
+  "price_min": 879900,
+  "price_max": 879900,
   "price_varies": false,
   "compare_at_price": 899900,
   "compare_at_price_min": 899900,
@@ -44,7 +44,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJY14X/A",
-      "price": 899900,
+      "price": 879900,
       "compare_at_price": 899900,
       "available": true,
       "barcode": "195951411736",
@@ -91,9 +91,9 @@
       "npisdd",
       "Product Exclusion"
     ],
-    "price": 899900,
-    "price_min": 899900,
-    "price_max": 899900,
+    "price": 879900,
+    "price_min": 879900,
+    "price_max": 879900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 899900,
@@ -117,10 +117,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 899900,
+        "price": 879900,
         "weight": 0,
         "compare_at_price": 899900,
-        "inventory_quantity": 26,
+        "inventory_quantity": 28,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951411736",
@@ -383,5 +383,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:18:51.376Z"
+  "scraped_at": "2026-12-27T09:31:20.855Z"
 }

@@ -18,7 +18,7 @@
   "published_at": "2025-10-08T20:59:55+08:00",
   "created_at": "2025-09-10T10:25:03+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 44900,
   "price_min": 44900,
   "price_max": 44900,
@@ -45,7 +45,7 @@
       "sku": "MG9P4FE/A",
       "price": 44900,
       "compare_at_price": 44900,
-      "available": true,
+      "available": false,
       "barcode": "195950649598",
       "option1": "Default Title",
       "option2": null,
@@ -82,7 +82,7 @@
     "price": 44900,
     "price_min": 44900,
     "price_max": 44900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 44900,
     "compare_at_price_min": 44900,
@@ -99,7 +99,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "49mm Green/Neon Trail Loop - M/L - Black Titanium Finish",
         "public_title": null,
         "options": [
@@ -108,7 +108,7 @@
         "price": 44900,
         "weight": 0,
         "compare_at_price": 44900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950649598",
@@ -157,5 +157,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:08:48.515Z"
+  "scraped_at": "2026-12-27T09:21:02.542Z"
 }

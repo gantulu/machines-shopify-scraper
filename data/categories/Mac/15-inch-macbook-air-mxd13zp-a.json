@@ -21,9 +21,9 @@
   "created_at": "2024-03-05T06:52:00+08:00",
   "updated_at": null,
   "available": true,
-  "price": 509900,
-  "price_min": 509900,
-  "price_max": 509900,
+  "price": 504900,
+  "price_min": 504900,
+  "price_max": 504900,
   "price_varies": false,
   "compare_at_price": 589900,
   "compare_at_price_min": 589900,
@@ -45,7 +45,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MXD13ZP/A",
-      "price": 509900,
+      "price": 504900,
       "compare_at_price": 589900,
       "available": true,
       "barcode": "195949637810",
@@ -92,9 +92,9 @@
       "Product Exclusion",
       "pwp-microsoft"
     ],
-    "price": 509900,
-    "price_min": 509900,
-    "price_max": 509900,
+    "price": 504900,
+    "price_min": 504900,
+    "price_max": 504900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 589900,
@@ -118,10 +118,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 509900,
+        "price": 504900,
         "weight": 0,
         "compare_at_price": 589900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 4,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195949637810",
@@ -367,5 +367,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:55:14.006Z"
+  "scraped_at": "2026-12-27T09:07:09.039Z"
 }

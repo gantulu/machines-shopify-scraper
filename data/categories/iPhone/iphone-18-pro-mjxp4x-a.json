@@ -20,9 +20,9 @@
   "created_at": "2026-09-10T03:49:11+08:00",
   "updated_at": null,
   "available": true,
-  "price": 599900,
-  "price_min": 599900,
-  "price_max": 599900,
+  "price": 579900,
+  "price_min": 579900,
+  "price_max": 579900,
   "price_varies": false,
   "compare_at_price": 599900,
   "compare_at_price_min": 599900,
@@ -44,7 +44,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJXP4X/A",
-      "price": 599900,
+      "price": 579900,
       "compare_at_price": 599900,
       "available": true,
       "barcode": "195951411637",
@@ -91,9 +91,9 @@
       "npisdd",
       "Product Exclusion"
     ],
-    "price": 599900,
-    "price_min": 599900,
-    "price_max": 599900,
+    "price": 579900,
+    "price_min": 579900,
+    "price_max": 579900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 599900,
@@ -117,7 +117,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 599900,
+        "price": 579900,
         "weight": 0,
         "compare_at_price": 599900,
         "inventory_quantity": 30,
@@ -383,5 +383,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:22:36.980Z"
+  "scraped_at": "2026-12-27T09:35:12.858Z"
 }

@@ -20,9 +20,9 @@
   "created_at": "2026-09-10T04:00:43+08:00",
   "updated_at": null,
   "available": true,
-  "price": 549900,
-  "price_min": 549900,
-  "price_max": 549900,
+  "price": 529900,
+  "price_min": 529900,
+  "price_max": 529900,
   "price_varies": false,
   "compare_at_price": 549900,
   "compare_at_price_min": 549900,
@@ -44,7 +44,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJRQ4X/A",
-      "price": 549900,
+      "price": 529900,
       "compare_at_price": 549900,
       "available": true,
       "barcode": "195951417271",
@@ -91,9 +91,9 @@
       "npisdd",
       "Product Exclusion"
     ],
-    "price": 549900,
-    "price_min": 549900,
-    "price_max": 549900,
+    "price": 529900,
+    "price_min": 529900,
+    "price_max": 529900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 549900,
@@ -117,7 +117,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 549900,
+        "price": 529900,
         "weight": 0,
         "compare_at_price": 549900,
         "inventory_quantity": 27,
@@ -383,5 +383,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:26:25.145Z"
+  "scraped_at": "2026-12-27T09:39:07.939Z"
 }

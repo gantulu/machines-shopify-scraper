@@ -18,9 +18,9 @@
   "created_at": "2024-10-31T02:02:20+08:00",
   "updated_at": null,
   "available": true,
-  "price": 549900,
-  "price_min": 549900,
-  "price_max": 549900,
+  "price": 544900,
+  "price_min": 544900,
+  "price_max": 544900,
   "price_varies": false,
   "compare_at_price": 669900,
   "compare_at_price_min": 669900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MC9J4ZP/A",
-      "price": 549900,
+      "price": 544900,
       "compare_at_price": 669900,
       "available": true,
       "barcode": "195949907524",
@@ -86,9 +86,9 @@
       "Product Exclusion",
       "pwp-microsoft"
     ],
-    "price": 549900,
-    "price_min": 549900,
-    "price_max": 549900,
+    "price": 544900,
+    "price_min": 544900,
+    "price_max": 544900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 669900,
@@ -112,10 +112,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 549900,
+        "price": 544900,
         "weight": 0,
         "compare_at_price": 669900,
-        "inventory_quantity": 2,
+        "inventory_quantity": 6,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195949907524",
@@ -317,5 +317,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:59:21.005Z"
+  "scraped_at": "2026-12-27T09:11:22.195Z"
 }

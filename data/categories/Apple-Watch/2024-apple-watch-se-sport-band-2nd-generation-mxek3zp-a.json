@@ -17,9 +17,9 @@
   "created_at": "2024-09-10T22:27:11+08:00",
   "updated_at": null,
   "available": true,
-  "price": 74900,
-  "price_min": 74900,
-  "price_max": 74900,
+  "price": 69900,
+  "price_min": 69900,
+  "price_max": 69900,
   "price_varies": false,
   "compare_at_price": 114900,
   "compare_at_price_min": 114900,
@@ -41,7 +41,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MXEK3ZP/A",
-      "price": 74900,
+      "price": 69900,
       "compare_at_price": 114900,
       "available": true,
       "barcode": "195949644320",
@@ -83,9 +83,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 74900,
-    "price_min": 74900,
-    "price_max": 74900,
+    "price": 69900,
+    "price_min": 69900,
+    "price_max": 69900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 114900,
@@ -109,10 +109,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 74900,
+        "price": 69900,
         "weight": 0,
         "compare_at_price": 114900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 2,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195949644320",
@@ -297,5 +297,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:58:17.671Z"
+  "scraped_at": "2026-12-27T09:10:17.302Z"
 }

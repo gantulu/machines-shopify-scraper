@@ -21,9 +21,9 @@
   "created_at": "2024-03-05T06:49:46+08:00",
   "updated_at": null,
   "available": true,
-  "price": 529900,
-  "price_min": 529900,
-  "price_max": 529900,
+  "price": 524900,
+  "price_min": 524900,
+  "price_max": 524900,
   "price_varies": false,
   "compare_at_price": 641900,
   "compare_at_price_min": 641900,
@@ -45,7 +45,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MRYQ3ZP/A",
-      "price": 529900,
+      "price": 524900,
       "compare_at_price": 641900,
       "available": true,
       "barcode": "195949130496",
@@ -92,9 +92,9 @@
       "Product Exclusion",
       "pwp-microsoft"
     ],
-    "price": 529900,
-    "price_min": 529900,
-    "price_max": 529900,
+    "price": 524900,
+    "price_min": 524900,
+    "price_max": 524900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 641900,
@@ -118,10 +118,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 529900,
+        "price": 524900,
         "weight": 0,
         "compare_at_price": 641900,
-        "inventory_quantity": 2,
+        "inventory_quantity": 6,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195949130496",
@@ -367,5 +367,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:55:07.663Z"
+  "scraped_at": "2026-12-27T09:07:02.538Z"
 }

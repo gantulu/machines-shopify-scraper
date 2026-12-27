@@ -17,9 +17,9 @@
   "created_at": "2023-12-08T11:16:19+08:00",
   "updated_at": null,
   "available": false,
-  "price": 509900,
-  "price_min": 509900,
-  "price_max": 509900,
+  "price": 504900,
+  "price_min": 504900,
+  "price_max": 504900,
   "price_varies": false,
   "compare_at_price": 829900,
   "compare_at_price_min": 829900,
@@ -41,7 +41,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MR7K3ZP/A",
-      "price": 509900,
+      "price": 504900,
       "compare_at_price": 829900,
       "available": false,
       "barcode": "195949015502",
@@ -85,9 +85,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 509900,
-    "price_min": 509900,
-    "price_max": 509900,
+    "price": 504900,
+    "price_min": 504900,
+    "price_max": 504900,
     "available": false,
     "price_varies": false,
     "compare_at_price": 829900,
@@ -111,7 +111,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 509900,
+        "price": 504900,
         "weight": 0,
         "compare_at_price": 829900,
         "inventory_quantity": 0,
@@ -333,5 +333,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:53:56.934Z"
+  "scraped_at": "2026-12-27T09:05:50.289Z"
 }

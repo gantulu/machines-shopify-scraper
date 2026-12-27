@@ -19,9 +19,9 @@
   "created_at": "2024-05-08T11:00:34+08:00",
   "updated_at": null,
   "available": true,
-  "price": 964900,
-  "price_min": 964900,
-  "price_max": 964900,
+  "price": 959900,
+  "price_min": 959900,
+  "price_max": 959900,
   "price_varies": false,
   "compare_at_price": 1024900,
   "compare_at_price_min": 1024900,
@@ -43,7 +43,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MWRH3ZP/A",
-      "price": 964900,
+      "price": 959900,
       "compare_at_price": 1024900,
       "available": true,
       "barcode": "195949468360",
@@ -89,9 +89,9 @@
       "Product Exclusion",
       "Q425DG"
     ],
-    "price": 964900,
-    "price_min": 964900,
-    "price_max": 964900,
+    "price": 959900,
+    "price_min": 959900,
+    "price_max": 959900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 1024900,
@@ -115,7 +115,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 964900,
+        "price": 959900,
         "weight": 0,
         "compare_at_price": 1024900,
         "inventory_quantity": 1,
@@ -381,5 +381,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:56:02.201Z"
+  "scraped_at": "2026-12-27T09:07:58.417Z"
 }

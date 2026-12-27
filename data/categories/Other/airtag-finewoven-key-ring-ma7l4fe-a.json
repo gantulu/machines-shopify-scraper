@@ -9,7 +9,8 @@
   "vendor": "Apple",
   "product_type": "AirTag",
   "tags": [
-    "cansdd"
+    "cansdd",
+    "Product Exclusion"
   ],
   "description": "<p>The FineWoven key ring is thoughtfully crafted from innovative materials. The stainless steel is as striking as it is strong, while the durable micro-twill has a suede-like feel and is made from 68 per cent post-consumer recycled content, significantly reducing carbon emissions compared to leather. And it fits snugly over your AirTag, so you never have to worry about it falling out. AirTag is sold separately.</p>",
   "published_at": "2026-01-29T08:29:52+08:00",
@@ -73,7 +74,8 @@
     "vendor": "Apple",
     "type": "AirTag",
     "tags": [
-      "cansdd"
+      "cansdd",
+      "Product Exclusion"
     ],
     "price": 15900,
     "price_min": 15900,
@@ -231,5 +233,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:57:58.674Z"
+  "scraped_at": "2026-12-27T09:09:57.829Z"
 }

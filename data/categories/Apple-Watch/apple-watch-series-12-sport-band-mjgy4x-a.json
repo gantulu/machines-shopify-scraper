@@ -18,9 +18,9 @@
   "created_at": "2026-09-10T04:01:46+08:00",
   "updated_at": null,
   "available": true,
-  "price": 374900,
-  "price_min": 374900,
-  "price_max": 374900,
+  "price": 404900,
+  "price_min": 404900,
+  "price_max": 404900,
   "price_varies": false,
   "compare_at_price": 404900,
   "compare_at_price_min": 404900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MJGY4X/A",
-      "price": 374900,
+      "price": 404900,
       "compare_at_price": 404900,
       "available": true,
       "barcode": "195951236186",
@@ -84,9 +84,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 374900,
-    "price_min": 374900,
-    "price_max": 374900,
+    "price": 404900,
+    "price_min": 404900,
+    "price_max": 404900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 404900,
@@ -110,7 +110,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 374900,
+        "price": 404900,
         "weight": 0,
         "compare_at_price": 404900,
         "inventory_quantity": 1,
@@ -281,5 +281,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:26:33.972Z"
+  "scraped_at": "2026-12-27T09:39:17.066Z"
 }

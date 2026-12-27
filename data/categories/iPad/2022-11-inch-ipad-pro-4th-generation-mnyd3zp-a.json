@@ -19,9 +19,9 @@
   "created_at": "2023-12-07T17:13:28+08:00",
   "updated_at": null,
   "available": false,
-  "price": 369900,
-  "price_min": 369900,
-  "price_max": 369900,
+  "price": 364900,
+  "price_min": 364900,
+  "price_max": 364900,
   "price_varies": false,
   "compare_at_price": 464900,
   "compare_at_price_min": 464900,
@@ -43,7 +43,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MNYD3ZP/A",
-      "price": 369900,
+      "price": 364900,
       "compare_at_price": 464900,
       "available": false,
       "barcode": "194253277101",
@@ -89,9 +89,9 @@
       "Non-PPT",
       "Product Exclusion"
     ],
-    "price": 369900,
-    "price_min": 369900,
-    "price_max": 369900,
+    "price": 364900,
+    "price_min": 364900,
+    "price_max": 364900,
     "available": false,
     "price_varies": false,
     "compare_at_price": 464900,
@@ -115,7 +115,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 369900,
+        "price": 364900,
         "weight": 0,
         "compare_at_price": 464900,
         "inventory_quantity": 0,
@@ -337,5 +337,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:51:08.398Z"
+  "scraped_at": "2026-12-27T09:02:56.933Z"
 }

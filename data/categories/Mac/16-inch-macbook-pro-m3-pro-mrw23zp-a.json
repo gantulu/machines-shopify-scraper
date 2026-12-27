@@ -17,9 +17,9 @@
   "created_at": "2023-12-08T11:03:06+08:00",
   "updated_at": null,
   "available": true,
-  "price": 899900,
-  "price_min": 899900,
-  "price_max": 899900,
+  "price": 894900,
+  "price_min": 894900,
+  "price_max": 894900,
   "price_varies": false,
   "compare_at_price": 1359900,
   "compare_at_price_min": 1359900,
@@ -41,7 +41,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MRW23ZP/A",
-      "price": 899900,
+      "price": 894900,
       "compare_at_price": 1359900,
       "available": true,
       "barcode": "195949074660",
@@ -85,9 +85,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 899900,
-    "price_min": 899900,
-    "price_max": 899900,
+    "price": 894900,
+    "price_min": 894900,
+    "price_max": 894900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 1359900,
@@ -111,10 +111,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 899900,
+        "price": 894900,
         "weight": 0,
         "compare_at_price": 1359900,
-        "inventory_quantity": 2,
+        "inventory_quantity": 6,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195949074660",
@@ -333,5 +333,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:53:29.045Z"
+  "scraped_at": "2026-12-27T09:05:21.681Z"
 }

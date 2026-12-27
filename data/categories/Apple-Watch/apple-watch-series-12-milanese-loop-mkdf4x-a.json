@@ -18,9 +18,9 @@
   "created_at": "2026-09-10T03:47:30+08:00",
   "updated_at": null,
   "available": false,
-  "price": 249900,
-  "price_min": 249900,
-  "price_max": 249900,
+  "price": 279900,
+  "price_min": 279900,
+  "price_max": 279900,
   "price_varies": false,
   "compare_at_price": 279900,
   "compare_at_price_min": 279900,
@@ -42,7 +42,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MKDF4X/A",
-      "price": 249900,
+      "price": 279900,
       "compare_at_price": 279900,
       "available": false,
       "barcode": "195951375649",
@@ -84,9 +84,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 249900,
-    "price_min": 249900,
-    "price_max": 249900,
+    "price": 279900,
+    "price_min": 279900,
+    "price_max": 279900,
     "available": false,
     "price_varies": false,
     "compare_at_price": 279900,
@@ -110,7 +110,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 249900,
+        "price": 279900,
         "weight": 0,
         "compare_at_price": 279900,
         "inventory_quantity": 0,
@@ -281,5 +281,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T09:22:09.170Z"
+  "scraped_at": "2026-12-27T09:34:44.103Z"
 }

@@ -17,9 +17,9 @@
   "created_at": "2024-05-08T12:22:48+08:00",
   "updated_at": null,
   "available": true,
-  "price": 549900,
-  "price_min": 549900,
-  "price_max": 549900,
+  "price": 544900,
+  "price_min": 544900,
+  "price_max": 544900,
   "price_varies": false,
   "compare_at_price": 639900,
   "compare_at_price_min": 639900,
@@ -41,7 +41,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MV773ZP/A",
-      "price": 549900,
+      "price": 544900,
       "compare_at_price": 639900,
       "available": true,
       "barcode": "195949270208",
@@ -85,9 +85,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 549900,
-    "price_min": 549900,
-    "price_max": 549900,
+    "price": 544900,
+    "price_min": 544900,
+    "price_max": 544900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 639900,
@@ -111,10 +111,10 @@
         "options": [
           "Default Title"
         ],
-        "price": 549900,
+        "price": 544900,
         "weight": 0,
         "compare_at_price": 639900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 2,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195949270208",
@@ -377,5 +377,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:56:54.182Z"
+  "scraped_at": "2026-12-27T09:08:51.646Z"
 }

@@ -17,9 +17,9 @@
   "created_at": "2024-05-08T12:16:38+08:00",
   "updated_at": null,
   "available": true,
-  "price": 489900,
-  "price_min": 489900,
-  "price_max": 489900,
+  "price": 484900,
+  "price_min": 484900,
+  "price_max": 484900,
   "price_varies": false,
   "compare_at_price": 569900,
   "compare_at_price_min": 569900,
@@ -41,7 +41,7 @@
       "title": "Default Title",
       "public_title": null,
       "sku": "MV2Q3ZP/A",
-      "price": 489900,
+      "price": 484900,
       "compare_at_price": 569900,
       "available": true,
       "barcode": "195949256905",
@@ -85,9 +85,9 @@
       "cansdd",
       "Product Exclusion"
     ],
-    "price": 489900,
-    "price_min": 489900,
-    "price_max": 489900,
+    "price": 484900,
+    "price_min": 484900,
+    "price_max": 484900,
     "available": true,
     "price_varies": false,
     "compare_at_price": 569900,
@@ -111,7 +111,7 @@
         "options": [
           "Default Title"
         ],
-        "price": 489900,
+        "price": 484900,
         "weight": 0,
         "compare_at_price": 569900,
         "inventory_quantity": 1,
@@ -377,5 +377,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-26T08:56:46.575Z"
+  "scraped_at": "2026-12-27T09:08:43.790Z"
 }
