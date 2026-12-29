@@ -17,7 +17,7 @@
   "published_at": "2026-03-05T13:53:31+08:00",
   "created_at": "2026-03-04T01:18:52+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 854900,
   "price_min": 854900,
   "price_max": 854900,
@@ -44,7 +44,7 @@
       "sku": "MDVF4ZP/A",
       "price": 854900,
       "compare_at_price": 854900,
-      "available": true,
+      "available": false,
       "barcode": "195950696820",
       "option1": "Default Title",
       "option2": null,
@@ -88,7 +88,7 @@
     "price": 854900,
     "price_min": 854900,
     "price_max": 854900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 854900,
     "compare_at_price_min": 854900,
@@ -105,7 +105,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "15-inch MacBook Air: Apple M5 chip with 10-core CPU and 10-core GPU, 1TB SSD - Starlight",
         "public_title": null,
         "options": [
@@ -114,7 +114,7 @@
         "price": 854900,
         "weight": 0,
         "compare_at_price": 854900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195950696820",
@@ -299,5 +299,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-28T10:24:13.889Z"
+  "scraped_at": "2026-12-29T10:11:44.666Z"
 }
