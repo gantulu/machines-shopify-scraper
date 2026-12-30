@@ -17,7 +17,7 @@
   "published_at": "2026-10-14T07:48:59+08:00",
   "created_at": "2026-10-13T21:40:01+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 64900,
   "price_min": 64900,
   "price_max": 64900,
@@ -44,7 +44,7 @@
       "sku": "MGHL4ZP/A",
       "price": 64900,
       "compare_at_price": 64900,
-      "available": true,
+      "available": false,
       "barcode": "195951263687",
       "option1": "Default Title",
       "option2": null,
@@ -88,7 +88,7 @@
     "price": 64900,
     "price_min": 64900,
     "price_max": 64900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 64900,
     "compare_at_price_min": 64900,
@@ -105,7 +105,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "HomePod mini 2 - Green",
         "public_title": null,
         "options": [
@@ -114,7 +114,7 @@
         "price": 64900,
         "weight": 0,
         "compare_at_price": 64900,
-        "inventory_quantity": 2,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951263687",
@@ -343,5 +343,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-29T10:23:55.028Z"
+  "scraped_at": "2026-12-30T10:14:28.562Z"
 }
