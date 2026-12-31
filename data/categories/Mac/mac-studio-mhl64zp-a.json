@@ -17,7 +17,7 @@
   "published_at": "2026-08-26T12:11:10+08:00",
   "created_at": "2026-08-25T23:30:40+08:00",
   "updated_at": null,
-  "available": false,
+  "available": true,
   "price": 1099900,
   "price_min": 1099900,
   "price_max": 1099900,
@@ -44,7 +44,7 @@
       "sku": "MHL64ZP/A",
       "price": 1099900,
       "compare_at_price": 1099900,
-      "available": false,
+      "available": true,
       "barcode": "195951078762",
       "option1": "Default Title",
       "option2": null,
@@ -87,7 +87,7 @@
     "price": 1099900,
     "price_min": 1099900,
     "price_max": 1099900,
-    "available": false,
+    "available": true,
     "price_varies": false,
     "compare_at_price": 1099900,
     "compare_at_price_min": 1099900,
@@ -104,7 +104,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": false,
+        "available": true,
         "name": "Mac Studio: Apple M5 Max chip with 18-core CPU and 32-core GPU, 512GB SSD",
         "public_title": null,
         "options": [
@@ -113,7 +113,7 @@
         "price": 1099900,
         "weight": 0,
         "compare_at_price": 1099900,
-        "inventory_quantity": 0,
+        "inventory_quantity": 1,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": "195951078762",
@@ -281,5 +281,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2026-12-30T10:04:00.573Z"
+  "scraped_at": "2026-12-31T10:05:48.646Z"
 }
