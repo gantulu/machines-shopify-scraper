@@ -16,7 +16,7 @@
   "published_at": "2026-09-18T10:53:54+08:00",
   "created_at": "2026-09-07T17:03:23+08:00",
   "updated_at": null,
-  "available": true,
+  "available": false,
   "price": 26900,
   "price_min": 26900,
   "price_max": 26900,
@@ -43,7 +43,7 @@
       "sku": "4895117970362",
       "price": 26900,
       "compare_at_price": 26900,
-      "available": true,
+      "available": false,
       "barcode": null,
       "option1": "Default Title",
       "option2": null,
@@ -78,7 +78,7 @@
     "price": 26900,
     "price_min": 26900,
     "price_max": 26900,
-    "available": true,
+    "available": false,
     "price_varies": false,
     "compare_at_price": 26900,
     "compare_at_price_min": 26900,
@@ -95,7 +95,7 @@
         "requires_shipping": true,
         "taxable": true,
         "featured_image": null,
-        "available": true,
+        "available": false,
         "name": "Verbatim Wireless Charger Qi2 3-in-1 Travel Docking - Black Titanium",
         "public_title": null,
         "options": [
@@ -104,7 +104,7 @@
         "price": 26900,
         "weight": 0,
         "compare_at_price": 26900,
-        "inventory_quantity": 1,
+        "inventory_quantity": 0,
         "inventory_management": "shopify",
         "inventory_policy": "deny",
         "barcode": null,
@@ -153,5 +153,5 @@
     "requires_selling_plan": false,
     "selling_plan_groups": []
   },
-  "scraped_at": "2027-01-01T10:24:45.160Z"
+  "scraped_at": "2027-01-02T09:49:39.842Z"
 }
